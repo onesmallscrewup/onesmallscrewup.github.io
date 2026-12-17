@@ -5,7 +5,7 @@
 <meta property="og:title" content="One Small Screwup"><meta property="og:description" content="One true story. One lesson. One 7-day challenge."><meta property="og:image" content="casos/001-knight-capital/miniatura.jpg">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Atkinson+Hyperlegible:wght@400;700&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head><body>
 <nav class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
@@ -13,11 +13,11 @@
 <a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
 
 <header class="hero"><div class="wrap"><div>
-<p class="mono" style="color:var(--yel);margin:0 0 14px">Case files · official sources only</p>
-<h1 class="d">Tiny mistakes.<br><em>Giant</em> <b>consequences.</b></h1>
+<p class="mono eyebrow">Case files · official sources only</p>
+<h1 class="d">Tiny mistakes.<br><em>Giant consequences.</em></h1>
 <p>One true story. One lesson. One 7-day challenge. Every case here comes with the official report, a timeline, and a free tool so it doesn't happen to you.</p>
 <a class="btn y" href="#cases">Open the case files</a> <a class="btn o" href="https://www.youtube.com/@OneSmallScrewup" target="_blank" rel="noopener">Watch on YouTube</a>
-</div><div class="dom" aria-hidden="true"><i></i><i></i><i></i></div></div></header>
+</div><div class="dom" aria-hidden="true"><div class="sc"><div class="floor"></div><div class="dm a"><i></i><s></s><u></u></div><div class="dm b"><i></i><s></s><u></u></div><div class="dm c"><i></i><s></s><u></u></div></div></div></div></header>
 
 <main>
 <section id="cases"><div class="wrap">
@@ -26,19 +26,20 @@
 <div class="grid" id="grid"><p>Loading cases…</p></div>
 </div></section>
 
-<section id="toolkit" style="background:var(--bg2)"><div class="wrap">
+<section id="toolkit" class="alt"><div class="wrap">
 <div class="sh"><div><h2 class="d">Free tools from every case</h2><p>Interactive audits, printable workbooks and checklists. No sign-up.</p></div></div>
 <div class="res" id="tools"></div>
 </div></section>
 
 <section id="about"><div class="wrap two">
-<div><h2 class="d" style="font-size:52px">How we make a case</h2></div>
+<div><h2 class="d">How we make a case</h2></div>
 <div><p>We only tell stories with an official source: regulators, accident boards, court records. If it isn't verified, it isn't said. Every video is animated from scratch for this channel.</p>
 <p>Then we turn the mistake into something you can use today: a diagnostic, a checklist, a calculator. Got a story for us? Tell us in the comments of the latest video.</p></div>
 </div></section>
 </main>
 <footer><div class="wrap"><span>© One Small Screwup · Educational content, not financial, legal or medical advice.</span><a href="https://www.youtube.com/@OneSmallScrewup" target="_blank" rel="noopener">youtube.com/@OneSmallScrewup</a></div></footer>
 
+<script src="assets/fx.js"></script>
 <script>
 // Las tarjetas salen de data/casos.json: para sumar un video se agrega una entrada ahí.
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -51,7 +52,7 @@ fetch('data/casos.json').then(r=>r.json()).then(({casos,proximos})=>{
   <a class="card" href="casos/${esc(c.slug)}/"><div class="th" style="background-image:url('casos/${esc(c.slug)}/miniatura.jpg')"><span class="n mono">Case ${esc(c.num)}</span>${c.youtube?'':'<span class="st mono">Premieres soon</span>'}</div>
   <div class="bd"><h3 class="d">${esc(c.titulo)}</h3><p>${esc(c.gancho)}</p><div class="ft">${c.temas.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}<span class="tag k">${esc(c.herramienta)}</span></div></div></a>`).join('')
   +(on==='All'?proximos.map(p=>`<div class="card soon"><div class="th"><span>?</span></div><div class="bd"><h3 class="d">${esc(p)}</h3><p>Coming soon. Vote for it in the comments.</p></div></div>`).join(''):'');};
- draw();
+ draw();fx();
  document.getElementById('tools').innerHTML=casos.flatMap(c=>c.recursos.filter(r=>r.propio).map(r=>`<a class="ri own" href="casos/${esc(c.slug)}/${esc(r.url)}"><span class="mono">Case ${esc(c.num)} · ${esc(r.tipo)}</span><b>${esc(r.nombre)}</b><span>${esc(r.desc)}</span></a>`)).join('');
 }).catch(()=>{document.getElementById('grid').textContent='Could not load the cases.';});
 </script>
