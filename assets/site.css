@@ -164,7 +164,7 @@ section+section{border-top:1px solid var(--line)}
 .tk .s{width:var(--z);height:var(--h);background:linear-gradient(var(--cs),#000);transform:translateX(calc(var(--w) - var(--z)/2)) rotateY(90deg);border-radius:3px}
 .tk .t{width:var(--w);height:var(--z);background:var(--ct);transform:translateY(calc(var(--z)/-2)) rotateX(90deg);border-radius:3px}
 .tk.x{--c1:#ff5d52;--c2:#c41d16;--cs:#7a100b;--ct:#ff8279}
-.tk.on .f{box-shadow:0 0 0 3px var(--yel),0 0 24px rgba(255,210,31,.55)}
+.tk.on .f{box-shadow:0 0 0 3px var(--yel)}
 .scrub{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(8,1fr);position:relative}
 .scrub::before{content:"";position:absolute;left:6%;right:6%;top:9px;height:2px;background:var(--line2)}
 .scrub button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;text-align:center}
