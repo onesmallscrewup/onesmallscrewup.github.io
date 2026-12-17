@@ -63,7 +63,18 @@ a{color:inherit;font-weight:600;text-decoration-color:var(--acc);text-decoration
 .owner{display:none;gap:18px;margin-top:8px;font:500 11px "IBM Plex Mono",monospace}.owner span{flex:1;border-bottom:1px solid #111;padding-bottom:12px}
 .pr-head,#sheet{display:none}
 footer{margin-top:44px;font-size:14px;color:var(--mute)}
+@media (min-width:1180px){
+ .wrap{max-width:1320px;padding:0 32px 60px}
+ header.noprint{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start}
+ .hr h2{margin-top:4px}.caps{grid-template-columns:1fr 1fr}
+ .lay{display:grid;grid-template-columns:minmax(0,1fr) 470px;gap:32px;align-items:start;margin-top:28px}
+ #report{position:sticky;top:12px;margin:0;max-height:calc(100vh - 24px);overflow:auto;padding:22px}
+ #report .charts{grid-template-columns:1fr}#report .score b{font-size:52px}
+ #report .chart svg{max-width:250px;margin:0 auto}#report h2{font-size:19px}
+ .hr .chain svg{max-height:780px;width:auto!important}
+}
 @media print{
+ #report{max-height:none!important;overflow:visible!important}
  :root{--bg:#fff;--card:#fff;--ink:#111;--mute:#444;--line:#ccc;--soft:#eee}
  body{font-size:11.5px}.wrap{max-width:none;padding:0}
  body *{visibility:hidden}#report,#report *,.pr-head,.pr-head *{visibility:visible}
@@ -81,21 +92,21 @@ footer{margin-top:44px;font-size:14px;color:var(--mute)}
 </style></head><body><div class="wrap">
 <nav class="top noprint"><a href="../">← Case 001 · One Small Screwup</a><button class="theme" type="button" onclick="const d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;localStorage.setItem('oss-theme',n)">Light / Dark</button></nav>
 
-<header class="noprint"><span class="kick">Case 001 · Knight Capital · Free tool</span>
+<header class="noprint"><div class="hl"><span class="kick">Case 001 · Knight Capital · Free tool</span>
 <h1>The Warning Audit.<br><b>Find your 97 emails.</b></h1>
-<p class="lead">On August 1, 2012, Knight Capital received 97 automated emails about the problem before the market opened. The SEC found that four things were missing that morning. This audit measures the same four things in your own life, and shows you where you look most like Knight.</p>
+<p class="lead">On August 1, 2012, Knight Capital received 97 automated emails about the problem before the market opened. Investigators found that four things were missing that morning. This audit measures the same four things in your own life, and shows you where you look most like Knight.</p>
 <div class="caps">
- <div class="cap"><span class="k">1 · Detect</span><p>A warning reaches you, and it looks like a warning. Knight's emails weren't designed as alerts (SEC ¶19).</p></div>
- <div class="cap"><span class="k">2 · Own</span><p>One named person reads it and acts. Nobody at Knight was assigned to them (¶19).</p></div>
- <div class="cap"><span class="k">3 · Stop</span><p>Something limits the damage without waiting for a human. Knight's limits weren't automatic (¶23–25).</p></div>
- <div class="cap"><span class="k">4 · Verify</span><p>You've checked that it works. Nobody verified the 8th server (¶15).</p></div>
+ <div class="cap"><span class="k">1 · Detect</span><p>A warning reaches you, and it looks like a warning. Knight's emails weren't designed as alerts.</p></div>
+ <div class="cap"><span class="k">2 · Own</span><p>One named person reads it and acts. Nobody at Knight was assigned to them.</p></div>
+ <div class="cap"><span class="k">3 · Stop</span><p>Something limits the damage without waiting for a human. Knight's limits weren't automatic.</p></div>
+ <div class="cap"><span class="k">4 · Verify</span><p>You've checked that it works. Nobody verified the 8th server.</p></div>
 </div>
 <p class="muted small">Answer each question with one of four levels:</p>
 <p class="scale"><span><b>No</b> · not in place</span><span><b>Partly</b> · I think so, or only some</span><span><b>Yes</b> · set up</span><span><b>Yes, checked</b> · set up and tested or automatic</span></p>
 <p style="margin-top:18px"><a class="btn alt" href="warning-audit-workbook.pdf" download>Printable version (PDF)</a> <a class="btn" href="#report">Skip to my report</a></p>
-
-<h2>How 97 warnings became $460 million</h2>
-<p class="muted small">Each box is a finding from the SEC order. Red boxes are the moments a missing owner made it worse.</p>
+</div>
+<div class="hr"><h2>How 97 warnings became $460 million</h2>
+<p class="muted small">Red boxes are the moments a missing owner made it worse.</p>
 <div class="chain"><pre class="mermaid">
 flowchart TB
   A["2003 · Power Peg code<br>stops being used, stays in"] --> B["2005 · its fill counter<br>is moved, never retested"]
@@ -109,13 +120,14 @@ flowchart TB
   classDef red fill:#FDE3E1,color:#8E120D,stroke:#D62A22,stroke-width:1.5px
   classDef loss fill:#16161A,color:#fff,stroke:#16161A,stroke-width:1.5px
 </pre></div>
-<p class="src">Source: <a href="https://www.sec.gov/litigation/admin/2013/34-70694.pdf" target="_blank" rel="noopener">SEC Order 34-70694</a>, ¶13–¶27.</p>
+<p class="src">Source: <a href="https://www.sec.gov/litigation/admin/2013/34-70694.pdf" target="_blank" rel="noopener">SEC Order 34-70694</a>.</p></div>
 </header>
 
+<div class="lay"><div class="qs">
 <div class="prog noprint" aria-live="polite"><span id="pn">0 of 0 answered</span><i><u id="pb"></u></i></div>
-<div id="audit" class="noprint"></div>
+<div id="audit" class="noprint"></div></div>
 
-<section id="report" aria-live="polite"></section>
+<section id="report" aria-live="polite"></section></div>
 <div id="sheet"></div>
 
 <footer class="noprint">Every fact about Knight Capital comes from the <a href="https://www.sec.gov/litigation/admin/2013/34-70694.pdf" target="_blank" rel="noopener">SEC order, Release No. 34-70694</a> and <a href="https://www.sec.gov/news/press-release/2013-222" target="_blank" rel="noopener">SEC press release 2013-222</a>. General safety information only, not financial, legal or medical advice. Your answers stay in this browser and are never sent anywhere.<br>All cases and tools: <a href="https://onesmallscrewup.github.io">onesmallscrewup.github.io</a> · <a href="https://www.youtube.com/@OneSmallScrewup" target="_blank" rel="noopener">youtube.com/@OneSmallScrewup</a></footer>
@@ -149,11 +161,11 @@ const A=[
 {id:'shared',name:'Shared warnings',why:'Knight\'s 97 emails went to a group. A group is not an owner.',q:[
  {id:'s1',a:'Write the home warning list with one owner per row.',d:'own',p:2,q:'At home, does every recurring warning (bills, car, filters, renewals) have exactly one named person?',f:'Make a two-column list, warning and owner, with one name per row and never "us". Put it where everyone sees it.'},
  {id:'s2',a:'Next "has anyone looked at this?", answer with a name and a date.',d:'own',p:2,q:'At work, when someone writes "has anyone looked at this?", does it get a named owner the same day?',f:'Next time, answer with a name and a date: "I\'ll own this, update by Thursday", or ask one specific person to own it.'}]},
-{id:'dev',name:'If you ship software',bonus:true,why:'Built from the SEC\'s findings about Knight. Skip it if you don\'t work in tech.',q:[
- {id:'v1',a:'Add a version check on every node after each deploy.',d:'verify',p:3,q:'Does someone other than the deployer, or an automated check, confirm every production deploy reached every server?',f:'Knight used no second technician to review the deployment (SEC ¶15). Add a version check on every node.'},
- {id:'v2',a:'Route actionable errors to one on-call owner.',d:'own',p:3,q:'Do actionable errors page one named on-call person instead of landing in a shared inbox?',f:'Knight\'s 97 automated emails weren\'t designed as alerts and generally weren\'t reviewed (¶19). Route actionable errors to an owner and delete the noise.',s:L('https://sre.google/sre-book/monitoring-distributed-systems/','Google SRE book: Monitoring')},
- {id:'v3',a:'Add an automatic limit or kill switch.',d:'stop',p:3,q:'Is there a limit or kill switch that trips on its own, without waiting for a human?',f:'Knight\'s limits weren\'t linked to automated controls and its monitoring relied on people watching (¶23–25).'},
- {id:'v4',a:'Write the incident and rollback plan.',d:'own',p:2,q:'Is there a written incident plan that says who decides and how to roll back safely?',f:'Knight had no incident procedures, and its rollback spread the problem to all eight servers (¶27).',s:L('https://sre.google/sre-book/managing-incidents/','Google SRE book: Managing incidents')}]}];
+{id:'dev',name:'If you ship software',bonus:true,why:'Built from what went wrong inside Knight. Skip it if you don\'t work in tech.',q:[
+ {id:'v1',a:'Add a version check on every node after each deploy.',d:'verify',p:3,q:'Does someone other than the deployer, or an automated check, confirm every production deploy reached every server?',f:'Knight used no second technician to review the deployment. Add a version check on every node.'},
+ {id:'v2',a:'Route actionable errors to one on-call owner.',d:'own',p:3,q:'Do actionable errors page one named on-call person instead of landing in a shared inbox?',f:'Knight\'s 97 automated emails weren\'t designed as alerts and generally weren\'t reviewed. Route actionable errors to an owner and delete the noise.',s:L('https://sre.google/sre-book/monitoring-distributed-systems/','Google SRE book: Monitoring')},
+ {id:'v3',a:'Add an automatic limit or kill switch.',d:'stop',p:3,q:'Is there a limit or kill switch that trips on its own, without waiting for a human?',f:'Knight\'s limits weren\'t linked to automated controls and its monitoring relied on people watching.'},
+ {id:'v4',a:'Write the incident and rollback plan.',d:'own',p:2,q:'Is there a written incident plan that says who decides and how to roll back safely?',f:'Knight had no incident procedures, and its rollback spread the problem to all eight servers.',s:L('https://sre.google/sre-book/managing-incidents/','Google SRE book: Managing incidents')}]}];
 // o: respuestas propias de la pregunta, de peor (0) a mejor (3).
 const LV=['No','Partly','Yes','Yes, checked'];
 const K='oss-001-audit-v2';let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
@@ -196,13 +208,13 @@ function draw(){
  <p>${verdict}</p>
  <div class="charts">
   <div class="chart"><h3>By area</h3><p class="muted small" style="margin:0">Further from the center is better.</p>${radar(areas.length>=3?areas:[...areas,...[['',0],['',0]].slice(0,3-areas.length)])}</div>
-  <div class="chart bars"><h3>The four abilities: you vs. Knight</h3><p class="muted small" style="margin:0 0 6px">Knight's line is based on the SEC's findings for August 1, 2012.</p>
+  <div class="chart bars"><h3>The four abilities: you vs. Knight</h3><p class="muted small" style="margin:0 0 6px">The grey line is Knight on the morning of August 1, 2012.</p>
    ${dims.map(([k,v])=>`<div class="row"><span>${DIM[k]}</span><div><div class="tr"><span class="you" style="width:${Math.max(pctc(v),2)}%;background:${col(v)}"></span></div><div class="kn" style="width:${Math.max(pctc(KNIGHT[k]),1)}%"></div></div><b>${pctc(v)}</b></div>`).join('')}
    <div class="legend"><span><i style="background:linear-gradient(90deg,var(--red),var(--amb),var(--grn))"></i>You (red weak, green strong)</span><span><i style="background:var(--knight)"></i>Knight, Aug 1, 2012</span></div></div>
  </div>
  <div class="insight"><b>Your weakest ability: ${DIM[weak[0]]} (${pctc(weak[1])}/100).</b> ${WHY[weak[0]]}</div>
  ${like.length?`<div class="insight">On <b>${like.join(', ')}</b>, your score is close to Knight's on the morning it lost $460 million.</div>`:''}
- ${partly.length?`<div class="insight"><b>${partly.length} answer${partly.length>1?'s':''} of "Partly".</b> These are the warnings you believe are handled but haven't confirmed. In the SEC order, the 8th server was exactly this kind of assumption.</div>`:''}
+ ${partly.length?`<div class="insight"><b>${partly.length} answer${partly.length>1?'s':''} of "Partly".</b> These are the warnings you believe are handled but haven't confirmed. Knight's 8th server was exactly this kind of assumption.</div>`:''}
  <h2>Your biggest gaps</h2>
  ${gaps.length?`<ol class="gaps">${gaps.slice(0,6).map(q=>`<li><span class="lv">${q.area} · ${DIM[q.d]} · ${S[q.id]===0?'not in place':'partly'}</span><br><b>${q.q}</b><br>${q.f}${q.s?`<div class="src">Source: ${q.s}</div>`:''}<div class="owner"><span>Owner:</span><span>Done by:</span></div></li>`).join('')}</ol>`:'<p>No gaps in what you answered. Re-check one "Yes" with a real test this week.</p>'}
  <h2>Your 7-day plan</h2>
