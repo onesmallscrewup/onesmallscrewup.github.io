@@ -16,14 +16,14 @@
      "propio": true,
      "tipo": "Interactive diagnostic",
      "nombre": "The Warning Audit",
-     "desc": "23 yes/no questions. Every 'no' shows the exact fix. Get a score and a 7-day plan.",
+     "desc": "Measures the four abilities Knight lacked (detect, own, stop, verify). Charts of your answers, your biggest gaps and a 7-day plan.",
      "url": "audit/"
     },
     {
      "propio": true,
      "tipo": "Printable PDF",
      "nombre": "Warning Audit workbook",
-     "desc": "7 pages with checkboxes, owner and due-date lines. Print it or fill it on a tablet.",
+     "desc": "Two-page sheet to fill by hand, with every official link.",
      "url": "audit/warning-audit-workbook.pdf"
     }
    ]
