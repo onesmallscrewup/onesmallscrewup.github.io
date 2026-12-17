@@ -14,28 +14,28 @@
  "numeros": [
   {
    "v": "97",
-   "l": "automated 'Power Peg disabled' emails before the 9:30 open (SEC ¶19)"
+   "l": "automated warning emails before the market opened"
   },
   {
    "v": "~45 min",
-   "l": "how long the runaway orders lasted (SEC ¶1)"
+   "l": "of orders nobody asked for"
   },
   {
    "v": "4M+",
-   "l": "executions from 212 small customer orders (SEC ¶1)"
+   "l": "trades from 212 small customer orders"
   },
   {
    "v": "$460M+",
-   "l": "lost by Knight Capital (SEC ¶1)",
+   "l": "lost by Knight Capital in one morning",
    "rojo": true
   },
   {
    "v": "7 of 8",
-   "l": "servers that got the new code (SEC ¶15)"
+   "l": "servers got the new code"
   },
   {
    "v": "$12M",
-   "l": "SEC fine under the market access rule (press release 2013-222)",
+   "l": "fine paid to the SEC",
    "rojo": true
   }
  ],
@@ -76,35 +76,54 @@
    "d": "The SEC fines Knight $12 million."
   }
  ],
- "mermaid": "flowchart TB\n  A[\"2003: Power Peg unused\"] --> B[\"2005: counter moved, no retest\"]\n  B --> C[\"Jul 27, 2012: code on 7 of 8 servers\"]\n  C --> D[\"No second check\"]:::red\n  D --> E[\"97 warning emails\"]\n  E --> F[\"Nobody owns the inbox\"]:::red\n  F --> G[\"9:30: server 8 fires orders\"]\n  G --> H[\"No automatic limit\"]:::red\n  H --> I[\"$460M+ lost\"]:::loss\n  classDef red fill:#E5261F,color:#fff,stroke:#111,stroke-width:3px\n  classDef loss fill:#111,color:#FFD21F,stroke:#111,stroke-width:3px",
  "leccion": "Knight had the warnings in time. What it didn't have was a person assigned to read them. Each day below is one specific fix you can do today, with the official source.",
  "reto": [
   {
-   "txt": "Take the free Warning Audit: see where you look most like Knight, with charts and your own plan.",
-   "url": "audit/"
+   "area": "Audit",
+   "icon": "audit",
+   "txt": "Take the Warning Audit. It shows where your warnings look most like Knight's, with charts and your own plan.",
+   "url": "audit/",
+   "enlace": "Open the audit"
   },
   {
-   "txt": "Money: turn on an alert for every card charge, and get your free credit reports.",
-   "url": "https://www.annualcreditreport.com"
+   "area": "Money",
+   "icon": "card",
+   "txt": "Turn on an alert for every card charge, then get your free credit reports.",
+   "url": "https://www.annualcreditreport.com",
+   "enlace": "AnnualCreditReport.com"
   },
   {
-   "txt": "Accounts: check your email for breaches and turn on multifactor authentication.",
-   "url": "https://www.cisa.gov/secure-our-world/turn-mfa"
+   "area": "Accounts",
+   "icon": "lock",
+   "txt": "Check your email for known breaches, then turn on multifactor authentication.",
+   "url": "https://www.cisa.gov/secure-our-world/turn-mfa",
+   "enlace": "CISA: Turn on MFA"
   },
   {
-   "txt": "Data: back up with the 3-2-1 rule, then restore one file to prove it works.",
-   "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+   "area": "Data",
+   "icon": "cloud",
+   "txt": "Back up with the 3-2-1 rule, then restore one file to prove it works.",
+   "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf",
+   "enlace": "CISA: Backup options"
   },
   {
-   "txt": "Car: check your VIN for open safety recalls.",
-   "url": "https://www.nhtsa.gov/recalls"
+   "area": "Car",
+   "icon": "car",
+   "txt": "Put your VIN into the recall lookup and book any open safety recall.",
+   "url": "https://www.nhtsa.gov/recalls",
+   "enlace": "NHTSA recall lookup"
   },
   {
-   "txt": "Home: test every smoke alarm (monthly; replace every 10 years).",
-   "url": "https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms"
+   "area": "Home",
+   "icon": "flame",
+   "txt": "Test every smoke alarm, and replace any that is more than 10 years old.",
+   "url": "https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms",
+   "enlace": "NFPA: Smoke alarms"
   },
   {
-   "txt": "Shared: write one name next to every shared warning, at home and at work."
+   "area": "Shared",
+   "icon": "people",
+   "txt": "Write one name next to every shared warning, at home and at work. Never \"us\"."
   }
  ],
  "recursos": [
@@ -125,44 +144,51 @@
   {
    "tipo": "Official report",
    "nombre": "SEC Order 34-70694",
-   "desc": "The full findings. Every number in the video comes from here.",
-   "url": "https://www.sec.gov/litigation/admin/2013/34-70694.pdf"
+   "desc": "The full findings of the investigation.",
+   "url": "https://www.sec.gov/litigation/admin/2013/34-70694.pdf",
+   "grupo": "record"
   },
   {
    "tipo": "Official",
    "nombre": "SEC press release 2013-222",
    "desc": "The $12 million fine and the market access rule.",
-   "url": "https://www.sec.gov/news/press-release/2013-222"
+   "url": "https://www.sec.gov/news/press-release/2013-222",
+   "grupo": "record"
   },
   {
    "tipo": "Free book chapter",
    "nombre": "Google SRE: Monitoring",
    "desc": "How engineers design alerts that a human actually acts on.",
-   "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+   "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+   "grupo": "deeper"
   },
   {
    "tipo": "Free book chapter",
    "nombre": "Google SRE: Managing incidents",
    "desc": "Who decides what when everything is on fire.",
-   "url": "https://sre.google/sre-book/managing-incidents/"
+   "url": "https://sre.google/sre-book/managing-incidents/",
+   "grupo": "deeper"
   },
   {
    "tipo": "Free book chapter",
    "nombre": "Google SRE: Postmortem culture",
    "desc": "How to learn from a screwup without blaming one person.",
-   "url": "https://sre.google/sre-book/postmortem-culture/"
+   "url": "https://sre.google/sre-book/postmortem-culture/",
+   "grupo": "deeper"
   },
   {
-   "tipo": "Official tool",
+   "tipo": "Free tool",
    "nombre": "Have I Been Pwned",
    "desc": "Check if your email shows up in a known data breach.",
-   "url": "https://haveibeenpwned.com"
+   "url": "https://haveibeenpwned.com",
+   "grupo": "check"
   },
   {
    "tipo": "Official guide",
    "nombre": "USA.gov: credit freeze",
    "desc": "Freeze your credit for free at the three bureaus.",
-   "url": "https://www.usa.gov/credit-freeze"
+   "url": "https://www.usa.gov/credit-freeze",
+   "grupo": "check"
   }
  ],
  "fuentes": [
