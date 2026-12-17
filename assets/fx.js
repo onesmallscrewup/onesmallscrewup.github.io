@@ -1,6 +1,10 @@
 // Efectos: inclinación 3D de tarjetas, dominós que siguen el cursor y aparición al hacer scroll.
 // Las páginas llaman fx() después de pintar su contenido.
 (() => {
+  // Modo claro (por defecto) u oscuro, guardado en localStorage.
+  const de = document.documentElement, label = () => document.querySelectorAll('.theme').forEach(b => b.textContent = de.dataset.theme === 'dark' ? 'Light mode' : 'Dark mode');
+  document.addEventListener('click', e => { if (!e.target.closest('.theme')) return; const n = de.dataset.theme === 'dark' ? 'light' : 'dark'; de.dataset.theme = n; localStorage.setItem('oss-theme', n); label(); });
+  document.addEventListener('DOMContentLoaded', label);
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (!calm && fine) {
