@@ -1,0 +1,37 @@
+{
+ "casos": [
+  {
+   "num": "001",
+   "slug": "001-knight-capital",
+   "titulo": "97 Warnings Nobody Read Cost $460 Million",
+   "gancho": "One file missed one server. 97 warning emails went unread. 45 minutes later, a Wall Street giant was gone.",
+   "temas": [
+    "Money",
+    "Tech"
+   ],
+   "herramienta": "Warning Audit",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "tipo": "Interactive diagnostic",
+     "nombre": "The Warning Audit",
+     "desc": "23 yes/no questions. Every 'no' shows the exact fix. Get a score and a 7-day plan.",
+     "url": "audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "Printable PDF",
+     "nombre": "Warning Audit workbook",
+     "desc": "7 pages with checkboxes, owner and due-date lines. Print it or fill it on a tablet.",
+     "url": "audit/warning-audit-workbook.pdf"
+    }
+   ]
+  }
+ ],
+ "proximos": [
+  "The Spacecraft Lost to a Units Mix-Up",
+  "The Jet That Ran Out of Fuel Mid-Air",
+  "The Rocket That Destroyed Itself"
+ ]
+}

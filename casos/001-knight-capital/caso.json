@@ -1,0 +1,299 @@
+{
+ "num": "001",
+ "slug": "001-knight-capital",
+ "titulo": "97 Warnings Nobody Read Cost $460 Million",
+ "gancho": "One file missed one server. 97 warning emails went unread. 45 minutes later, a Wall Street giant was gone.",
+ "resumen": "On August 1, 2012, Knight Capital's trading system went rogue for about 45 minutes. The warnings arrived before the market even opened. Nobody owned them.",
+ "fecha": "August 1, 2012",
+ "temas": [
+  "Money",
+  "Tech"
+ ],
+ "herramienta": "Warning Audit",
+ "youtube": "",
+ "numeros": [
+  {
+   "v": "97",
+   "l": "automated 'Power Peg disabled' emails before the 9:30 open (SEC ¶19)"
+  },
+  {
+   "v": "~45 min",
+   "l": "how long the runaway orders lasted (SEC ¶1)"
+  },
+  {
+   "v": "4M+",
+   "l": "executions from 212 small customer orders (SEC ¶1)"
+  },
+  {
+   "v": "$460M+",
+   "l": "lost by Knight Capital (SEC ¶1)",
+   "rojo": true
+  },
+  {
+   "v": "7 of 8",
+   "l": "servers that got the new code (SEC ¶15)"
+  },
+  {
+   "v": "$12M",
+   "l": "SEC fine under the market access rule (press release 2013-222)",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "2003",
+   "d": "Knight stops using an old function called Power Peg. The code stays."
+  },
+  {
+   "t": "2005",
+   "d": "Part of Power Peg (the counter that knows an order is filled) is moved. Power Peg is never retested."
+  },
+  {
+   "t": "July 27, 2012",
+   "d": "New code is copied to the servers. One of eight is missed, with no second check and no written procedure.",
+   "rojo": true
+  },
+  {
+   "t": "Aug 1 · 8:01 AM",
+   "d": "Automated emails start arriving: 97 by the open. Not designed as alerts. Nobody acts.",
+   "rojo": true
+  },
+  {
+   "t": "Aug 1 · 9:30 AM",
+   "d": "The market opens. Server eight runs Power Peg and keeps sending orders that were already filled."
+  },
+  {
+   "t": "Aug 1 · morning",
+   "d": "The new code is removed from the seven healthy servers, which makes things worse. Limits are not linked to automatic controls.",
+   "rojo": true
+  },
+  {
+   "t": "~45 minutes later",
+   "d": "Knight stops the orders. Loss: more than $460 million."
+  },
+  {
+   "t": "Oct 16, 2013",
+   "d": "The SEC fines Knight $12 million."
+  }
+ ],
+ "mermaid": "flowchart TB\n  A[\"2003: Power Peg unused\"] --> B[\"2005: counter moved, no retest\"]\n  B --> C[\"Jul 27, 2012: code on 7 of 8 servers\"]\n  C --> D[\"No second check\"]:::red\n  D --> E[\"97 warning emails\"]\n  E --> F[\"Nobody owns the inbox\"]:::red\n  F --> G[\"9:30: server 8 fires orders\"]\n  G --> H[\"No automatic limit\"]:::red\n  H --> I[\"$460M+ lost\"]:::loss\n  classDef red fill:#E5261F,color:#fff,stroke:#111,stroke-width:3px\n  classDef loss fill:#111,color:#FFD21F,stroke:#111,stroke-width:3px",
+ "leccion": "A warning without an owner is just noise. Each day is one concrete fix, with the official source.",
+ "reto": [
+  {
+   "txt": "Take the free Warning Audit: 23 questions, your score and your own plan.",
+   "url": "audit/"
+  },
+  {
+   "txt": "Money: turn on an alert for every card charge, and get your free credit reports.",
+   "url": "https://www.annualcreditreport.com"
+  },
+  {
+   "txt": "Accounts: check your email for breaches and turn on multifactor authentication.",
+   "url": "https://www.cisa.gov/secure-our-world/turn-mfa"
+  },
+  {
+   "txt": "Data: back up with the 3-2-1 rule, then restore one file to prove it works.",
+   "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+  },
+  {
+   "txt": "Car: check your VIN for open safety recalls.",
+   "url": "https://www.nhtsa.gov/recalls"
+  },
+  {
+   "txt": "Home: test every smoke alarm (monthly; replace every 10 years).",
+   "url": "https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms"
+  },
+  {
+   "txt": "Shared: write one name next to every shared warning, at home and at work."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "tipo": "Interactive diagnostic",
+   "nombre": "The Warning Audit",
+   "desc": "23 yes/no questions. Every 'no' shows the exact fix. Get a score and a 7-day plan.",
+   "url": "audit/"
+  },
+  {
+   "propio": true,
+   "tipo": "Printable PDF",
+   "nombre": "Warning Audit workbook",
+   "desc": "7 pages with checkboxes, owner and due-date lines. Print it or fill it on a tablet.",
+   "url": "audit/warning-audit-workbook.pdf"
+  },
+  {
+   "tipo": "Official report",
+   "nombre": "SEC Order 34-70694",
+   "desc": "The full findings. Every number in the video comes from here.",
+   "url": "https://www.sec.gov/litigation/admin/2013/34-70694.pdf"
+  },
+  {
+   "tipo": "Official",
+   "nombre": "SEC press release 2013-222",
+   "desc": "The $12 million fine and the market access rule.",
+   "url": "https://www.sec.gov/news/press-release/2013-222"
+  },
+  {
+   "tipo": "Free book chapter",
+   "nombre": "Google SRE: Monitoring",
+   "desc": "How engineers design alerts that a human actually acts on.",
+   "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+  },
+  {
+   "tipo": "Free book chapter",
+   "nombre": "Google SRE: Managing incidents",
+   "desc": "Who decides what when everything is on fire.",
+   "url": "https://sre.google/sre-book/managing-incidents/"
+  },
+  {
+   "tipo": "Free book chapter",
+   "nombre": "Google SRE: Postmortem culture",
+   "desc": "How to learn from a screwup without blaming one person.",
+   "url": "https://sre.google/sre-book/postmortem-culture/"
+  },
+  {
+   "tipo": "Official tool",
+   "nombre": "Have I Been Pwned",
+   "desc": "Check if your email shows up in a known data breach.",
+   "url": "https://haveibeenpwned.com"
+  },
+  {
+   "tipo": "Official guide",
+   "nombre": "USA.gov: credit freeze",
+   "desc": "Freeze your credit for free at the three bureaus.",
+   "url": "https://www.usa.gov/credit-freeze"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "SEC Order 34-70694",
+   "url": "https://www.sec.gov/litigation/admin/2013/34-70694.pdf"
+  },
+  {
+   "nombre": "SEC press release 2013-222",
+   "url": "https://www.sec.gov/news/press-release/2013-222"
+  }
+ ],
+ "transcripcion": [
+  "Ninety-seven emails.",
+  "On the morning of August first, 2012, ninety-seven automated emails landed in one company's inbox before the stock market even opened.",
+  "Every single one of them was a warning.",
+  "Nobody acted on them.",
+  "Forty-five minutes after the opening bell, that company had lost more than four hundred and sixty million dollars.",
+  "This is the story of Knight Capital, and the tiny mistake that almost erased it.",
+  "Stay until the end, because I'll give you a seven-day challenge to make sure this never happens to you.",
+  "And if you've ever ignored a warning light yourself, hit like. Let's see how many of us there are.",
+  "In 2012, Knight Capital was a giant you've probably never heard of.",
+  "It handled roughly ten percent of all trading in U.S. listed stocks.",
+  "About one in every ten trades.",
+  "Its engine was a piece of software called SMARS.",
+  "SMARS took orders from customers, chopped them into smaller pieces, and fired them into the market at incredible speed.",
+  "And in the summer of 2012, Knight needed to teach SMARS a new trick.",
+  "The New York Stock Exchange was launching a new program for retail investors, starting August first.",
+  "Knight wanted its customers in on day one.",
+  "So its engineers wrote new code.",
+  "And this is where our small screwup begins.",
+  "Deep inside SMARS sat some old code called Power Peg.",
+  "Knight had stopped using Power Peg back in 2003.",
+  "Nobody deleted it. It just sat there. Dormant. Still callable.",
+  "In 2005, engineers moved one piece of it, the part that counted how many shares had already been filled.",
+  "And nobody tested Power Peg again.",
+  "Think of it as a car parked in the garage for nine years, with the brakes quietly removed.",
+  "The new code did something clever. It reused an old switch, a flag, that used to turn Power Peg on.",
+  "Now, that same switch would turn on the new program instead.",
+  "As long as the new code was on every server, everything would be fine.",
+  "Starting on July twenty-seventh, a technician began copying the new code onto Knight's servers, a few at a time.",
+  "There were eight servers.",
+  "The code made it onto seven.",
+  "The eighth one was missed.",
+  "No second person checked the work. And Knight had no written procedure that required anyone to.",
+  "So on server number eight, the old switch still pointed to Power Peg.",
+  "Nobody knew it yet. In a few days the market would open, and a nine-year-old piece of code was waiting.",
+  "August first. Eight oh one in the morning.",
+  "Knight's own system started sending emails to a group of employees.",
+  "Each one flagged an error with two words that should have stopped everyone cold. Power Peg disabled.",
+  "By nine thirty, ninety-seven of them had arrived.",
+  "But these emails were never designed as alerts. They looked like routine system noise.",
+  "So nobody reviewed them. Nobody owned them.",
+  "Nine thirty. The opening bell rings.",
+  "Orders from the new retail program start flowing in.",
+  "Seven servers handle them perfectly.",
+  "But the orders that hit server eight flip the old switch.",
+  "And Power Peg wakes up after nine years of sleep.",
+  "Remember the counter that was moved in 2005? The part that said, stop, this order is filled?",
+  "It didn't work anymore.",
+  "So server eight kept firing. Buying. Selling. Again and again. For orders that were already complete.",
+  "And every one of those trades was real money.",
+  "Two hundred and twelve small customer orders went into the machine.",
+  "What came out was more than four million trades.",
+  "In one hundred and fifty-four different stocks.",
+  "More than three hundred and ninety-seven million shares.",
+  "In dozens of stocks, Knight alone was more than half of all the trading, moving prices by more than ten percent.",
+  "And in seventy-five stocks, Knight was more than twenty percent of the trading, pushing prices more than five percent.",
+  "Other traders across the market got prices they should never have gotten.",
+  "Inside Knight, senior staff could see a massive pile of positions growing in a single account.",
+  "But their main risk tool only displayed numbers. It didn't stop anything. It relied on a human watching, and knowing the limits by heart.",
+  "Knight even had a limit on that account. Two million dollars.",
+  "But the limit wasn't connected to anything automatic. Nothing blocked the orders when the account blew straight past it.",
+  "Engineers rushed to find the bug, while the system stayed connected to the market.",
+  "And there was no written plan for an emergency like this. No playbook. Just people improvising in real time, while the losses grew.",
+  "Then they made a decision that made everything worse.",
+  "They removed the new code from the seven healthy servers.",
+  "Which meant those seven servers now fell back to Power Peg too.",
+  "The problem wasn't on one machine anymore. It was on all eight.",
+  "Every minute, the hole got deeper.",
+  "By the time Knight stopped the orders, about forty-five minutes in, it was holding roughly three and a half billion dollars of stocks it never meant to buy.",
+  "And it had bet against another three point one five billion.",
+  "Nearly seven billion dollars of accidental positions.",
+  "Getting out of them cost more than four hundred and sixty million dollars.",
+  "That's more than ten million dollars for every minute of the glitch.",
+  "The firm was left with serious capital problems.",
+  "Less than a year later, Knight no longer stood on its own. It merged with another trading firm called GETCO.",
+  "And the regulators came too. The SEC fined Knight twelve million dollars, for not having the controls to prevent exactly this.",
+  "The SEC found that Knight violated the market access rule, which requires firms to have controls that block erroneous orders before they ever reach the market.",
+  "So what actually caused all of this?",
+  "Not a hacker. Not a market crash. Not a genius gone rogue.",
+  "One file that didn't get copied to one server.",
+  "And ninety-seven warnings that landed in a shared inbox, where everyone could see them, which meant nobody had to.",
+  "Now, you're probably not running a trading firm.",
+  "But I bet you have your own ninety-seven emails.",
+  "The check engine light you've been driving with for three weeks.",
+  "The low storage warning on your phone that you swipe away every morning.",
+  "The bank notification you never open.",
+  "The backup reminder. The password about to expire. That weird noise the dryer makes.",
+  "The group chat where someone said, hey, has anyone looked at this? And everyone assumed someone else would.",
+  "Knight had smart engineers, expensive systems, and years of experience. It didn't matter. The warnings still fell between people.",
+  "Each one is tiny. Each one is easy to ignore.",
+  "And that's exactly the problem. Small warnings don't feel urgent, until they're catastrophic.",
+  "Here's the lesson from Knight Capital.",
+  "A warning without an owner is just noise.",
+  "Knight's disaster actually had three missing owners.",
+  "Nobody owned the deployment. One person copied the code, and no one checked it.",
+  "Nobody owned the warnings. Ninety-seven emails, zero readers.",
+  "And nobody owned the off switch. There was no automatic limit to stop the orders when the losses exploded.",
+  "Three gaps. Each one small. Together, four hundred and sixty million dollars.",
+  "Knight had the information. It arrived on time. It even named the exact problem.",
+  "What it didn't have was a name attached to it. One person whose job was to read it, and act.",
+  "So here's a simple test you can run on any warning in your life. Three questions.",
+  "One. Who reads it? A real name. Not a team. Not everyone.",
+  "Two. What do they do when it fires? If the answer is, it depends, that's not a plan.",
+  "Three. What stops the damage if nobody shows up? A limit. An automatic payment. A backup that runs on its own.",
+  "If a warning fails all three, it isn't a warning. It's decoration.",
+  "So here's your seven-day challenge. And this time, no vague advice. Real fixes, with real links.",
+  "Day one. Take the free Warning Audit, linked in the description. Twenty-three yes or no questions. Every no shows you the exact fix and how long it takes. At the end, you get a score and your own plan.",
+  "Day two. Money. Turn on an alert for every charge on your cards, and get your free credit reports at annual credit report dot com. It's the only site the U.S. government authorizes for that.",
+  "Day three. Your accounts. Put your email into have I been pwned dot com, and turn on two-factor authentication for your main email. That inbox can reset every other password you have. It's your server number eight.",
+  "Day four. Your data. Use the three two one rule. Three copies of your important files, on two different kinds of storage, one somewhere else. Then restore one file, to prove the backup actually works.",
+  "Day five. Your car. Type your VIN into the NHTSA recall lookup. It takes three minutes, and if there's an open safety recall, you'll know before it finds you.",
+  "Day six. Your home. Press the test button on every smoke alarm. The National Fire Protection Association says test them every month, and replace them every ten years.",
+  "Day seven. For anything you share, a home, a project, a team, write one name next to every warning. Not us. A name.",
+  "Seven days. Zero ignored warnings.",
+  "And if you write software for a living, the audit has a bonus section built straight from the SEC's findings on Knight. Two-person deploys. Alerts with an owner. A kill switch that doesn't wait for a human.",
+  "The Warning Audit, a printable PDF workbook, and the SEC's full report are all linked below.",
+  "And tell me in the comments. Which warning are you finally going to fix? And which tiny mistake should I cover next?",
+  "If this story made you check your own warnings, subscribe. Every week, one true story, one lesson, one seven-day challenge.",
+  "Because the biggest disasters rarely start big.",
+  "They start with one small screwup."
+ ]
+}
