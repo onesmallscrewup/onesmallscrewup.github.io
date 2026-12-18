@@ -1,55 +1,68 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>One Small Screwup: true stories, real lessons</title>
-<meta name="description" content="True stories of tiny mistakes with giant consequences. Every case comes with official sources and a free tool to keep it from happening to you.">
-<meta property="og:title" content="One Small Screwup"><meta property="og:description" content="One true story. One lesson. One 7-day challenge."><meta property="og:image" content="casos/001-knight-capital/miniatura.jpg">
+<title>One Small Screwup: true stories, real lessons, free tools</title>
+<meta name="description" content="True stories of tiny mistakes with giant consequences, from official records. Every case comes with free tools that check your own money, accounts, car and home.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/">
+<meta property="og:type" content="website"><meta property="og:title" content="One Small Screwup"><meta property="og:description" content="Tiny mistakes. Giant consequences. Free tools so yours stays small.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/home.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"One Small Screwup","url":"https://onesmallscrewup.github.io/","sameAs":["https://www.youtube.com/@OneSmallScrewup"]}</script>
 </head><body>
 <nav class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
-<a class="l" href="#cases">Cases</a><a class="l" href="#toolkit">Free tools</a>
+<a class="l" href="#cases">Cases</a><a class="l" href="#tools">Free tools</a>
 <button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
 <a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
 
 <header class="hero"><div class="wrap"><div>
 <h1 class="d">Tiny mistakes.<br><em>Giant consequences.</em></h1>
-<p>Every case is a real story from an official record, with the numbers, a timeline, and a free tool you can use today.</p>
-<a class="btn y" href="#cases">Open the case files</a> <a class="btn o" href="https://www.youtube.com/@OneSmallScrewup" target="_blank" rel="noopener">Watch on YouTube</a>
-</div><div class="dom" aria-hidden="true"><div class="sc"><div class="dm a"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div><div class="dm b"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div><div class="dm c"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div><div class="dm e"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div></div></div></header>
+<p>Real stories from official records. Then free tools that check your own money, accounts, car and home for the same mistake.</p>
+<div class="count" aria-live="off"><span class="mono">Since you opened this page, Knight Capital would have lost</span><b id="cnt">$0</b>
+<small>$460 million in about 45 minutes, because 97 warnings had no owner. <a href="https://www.sec.gov/litigation/admin/2013/34-70694.pdf" target="_blank" rel="noopener">SEC record ↗</a></small></div>
+<div><a class="btn y" href="#tools">Check yourself, free</a> <a class="btn o" href="#cases">Open the case files</a></div>
+<div class="hstats" id="hstats"></div>
+</div><div class="dom" aria-hidden="true"><div class="sc"><div class="dm a"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div><div class="dm b"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div><div class="dm c"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div><div class="dm e"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div></div></div></div></header>
 
 <main>
-<section id="cases"><div class="wrap">
-<div class="sh"><div><h2 class="d">The case files</h2><p>Pick a story. Each one opens the full file: video, numbers, sources and tools.</p></div>
+<section id="tools"><div class="wrap">
+<div class="sh"><div><h2 class="d">Free tools that check you, not quiz you</h2><p>They work on your real data, in your browser. No sign-up, nothing uploaded.</p></div>
+<div id="privh"></div></div>
+<div class="tgrid" id="tgrid"></div>
+</div></section>
+
+<section id="cases" class="alt"><div class="wrap">
+<div class="sh"><div><h2 class="d">The case files</h2><p>Each one opens the full file: the chain of events, the numbers, the sources and its tools.</p></div>
 <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div></div>
 <div class="grid" id="grid"><p>Loading cases…</p></div>
 </div></section>
-
-<section id="toolkit" class="alt"><div class="wrap">
-<div class="sh"><div><h2 class="d">Free tools from every case</h2><p>Interactive audits, printable workbooks and checklists. No sign-up.</p></div></div>
-<div class="res" id="tools"></div>
-</div></section>
-
 </main>
 <footer><div class="wrap"><span>© One Small Screwup · Educational content, not financial, legal or medical advice.</span><a href="https://www.youtube.com/@OneSmallScrewup" target="_blank" rel="noopener">youtube.com/@OneSmallScrewup</a></div></footer>
 
-<script src="assets/fx.js"></script>
+<script src="assets/fx.js"></script><script src="assets/kit.js"></script>
 <script>
-// Las tarjetas salen de data/casos.json: para sumar un video se agrega una entrada ahí.
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-fetch('data/casos.json').then(r=>r.json()).then(({casos,proximos})=>{
+// Las tarjetas salen de data/casos.json (las arma sitio.py) y las herramientas de data/tools.json.
+const esc=K.esc,ico=(p,s=26)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+document.getElementById('privh').innerHTML=K.privacy('Every tool runs on your device. Close the tab and your data is gone.');
+Promise.all(['data/casos.json','data/tools.json'].map(u=>fetch(u).then(r=>r.json()))).then(([{casos,proximos},{tools}])=>{
+ const audits=casos.flatMap(c=>c.recursos.filter(r=>r.propio&&!/\.pdf$/i.test(r.url)).map(r=>({...r,c})));
+ document.getElementById('hstats').innerHTML=`<div><b>${casos.length}</b><span>case ${casos.length===1?'file':'files'}</span></div><div><b>${tools.length+audits.length}</b><span>free tools</span></div><div><b>0</b><span>sign-ups</span></div>`;
+ document.getElementById('tgrid').innerHTML=tools.map(t=>`<a class="tool-t tilt" href="${esc(t.url)}"><span class="ic">${ico(t.icon)}</span><span class="mono">${esc(t.name)}</span><b>${esc(t.use||t.name)}</b><p>${esc(t.desc)}</p><span class="go">Open it →</span></a>`).join('')
+  +audits.map(r=>`<a class="tool-t tilt audit" href="casos/${esc(r.c.slug)}/${esc(r.url)}"><span class="ic">${ico("<rect x='5' y='4' width='14' height='17' rx='2'/><path d='M9 4h6v3H9zM8.5 13.5l2.5 2.5 4.5-5'/>")}</span><span class="mono">Case ${esc(r.c.num)} · ${esc(r.nombre)}</span><b>${esc(r.para||r.nombre)}</b><p>${esc(r.desc)}</p><span class="go">Start →</span></a>`).join('');
+ const byTool=Object.fromEntries(tools.map(t=>[t.slug,t]));
  const tags=[...new Set(casos.flatMap(c=>c.temas))];let on='All';
  const chips=document.getElementById('chips');
  const draw=()=>{chips.innerHTML=['All',...tags].map(t=>`<button class="chip" aria-pressed="${t===on}">${esc(t)}</button>`).join('');
   chips.querySelectorAll('button').forEach(b=>b.onclick=()=>{on=b.textContent;draw();});
   document.getElementById('grid').innerHTML=casos.filter(c=>on==='All'||c.temas.includes(on)).map(c=>`
-  <a class="card" href="casos/${esc(c.slug)}/"><div class="th" style="background-image:url('casos/${esc(c.slug)}/miniatura.jpg')"><span class="n mono">Case ${esc(c.num)}</span>${c.youtube?'':'<span class="st mono">Premieres soon</span>'}</div>
-  <div class="bd"><h3 class="d">${esc(c.titulo)}</h3><p>${esc(c.gancho)}</p><div class="ft">${c.temas.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}<span class="tag k">${esc(c.herramienta)}</span></div></div></a>`).join('')
-  +(on==='All'?proximos.map(p=>`<div class="card soon"><div class="th"><span>?</span></div><div class="bd"><h3 class="d">${esc(p)}</h3><p>Coming soon. Vote for it in the comments.</p></div></div>`).join(''):'');};
+  <a class="card case-f" data-tab="CASE ${esc(c.num)}" href="casos/${esc(c.slug)}/">
+  <div class="th" style="background-image:url('casos/${esc(c.slug)}/miniatura.jpg')">${c.youtube?'':'<span class="st mono">Premieres soon</span>'}</div>
+  <div class="bd">${c.costo?`<span class="stamp">${esc(c.costo.v)}<small>${esc(c.costo.l)}</small></span>`:''}<h3 class="d">${esc(c.titulo)}</h3><p>${esc(c.gancho)}</p>
+  ${(c.tools||[]).length?`<div class="tools"><span class="lbl">${c.tools.length} free tools</span>${c.tools.filter(k=>byTool[k]).map(k=>`<i title="${esc(byTool[k].name)}">${ico(byTool[k].icon,16)}</i>`).join('')}</div>`:''}
+  <div class="ft">${c.temas.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div></a>`).join('')
+  +(on==='All'?proximos.map(p=>`<div class="card soon case-f" data-tab="NEXT"><div class="th"><span>?</span></div><div class="bd"><h3 class="d">${esc(p)}</h3><p>Coming soon. Tell us which story you want next in the comments.</p></div></div>`).join(''):'');};
  draw();fx();
- document.getElementById('tools').innerHTML=casos.flatMap(c=>c.recursos.filter(r=>r.propio).map(r=>`<a class="ri own" href="casos/${esc(c.slug)}/${esc(r.url)}"><span class="mono">Case ${esc(c.num)} · ${esc(r.tipo)}</span><b>${esc(r.nombre)}</b><span>${esc(r.desc)}</span></a>`)).join('');
 }).catch(()=>{document.getElementById('grid').textContent='Could not load the cases.';});
 </script>
 </body></html>
