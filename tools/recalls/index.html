@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Car Recall Check: safety recalls for your car (NHTSA data) · One Small Screwup</title>
+<meta name="description" content="Enter your VIN or your car's year, make and model and see every safety recall from NHTSA: what can fail, how serious it is and how it gets fixed for free.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/recalls/">
+<meta property="og:type" content="website"><meta property="og:title" content="Car Recall Check"><meta property="og:description" content="Every safety recall for your car, straight from NHTSA, mapped on the car.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/recalls.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.car{width:100%;height:auto;margin:4px 0 10px}
+.car .body{fill:var(--soft);stroke:var(--line2);stroke-width:1.5}
+.car .glass{fill:var(--bg2);stroke:var(--line2)}
+.car .whl{fill:var(--txt)}.car .hub{fill:var(--line2)}
+.car .pin{cursor:pointer}.car .pin circle{fill:#E5261F;stroke:var(--card);stroke-width:3;transition:r .2s}
+.car .pin:hover circle,.car .pin.on circle{r:15}
+.car .pin text{font:600 11px var(--sans);fill:#fff;pointer-events:none}
+.car .pin .pl{font:600 9px var(--mono);fill:var(--txt);letter-spacing:.05em;opacity:0;transition:opacity .2s;paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.car .pin:hover .pl,.car .pin.on .pl{opacity:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.legend .chip{font-size:13px;padding:5px 12px}.legend .chip b{color:var(--red);margin-left:4px}.legend .chip.on{border-color:var(--amb);color:var(--txt)}
+.rl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rl li{padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);transition:border-color .2s,background .2s}
+.rl li.on{border-color:var(--amb);background:rgba(255,210,31,.07)}
+.rl .hd{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.rl b{display:block;font-size:16px;line-height:1.35;margin-bottom:4px}
+.rl p{font-size:14.5px;color:var(--mute);margin:4px 0 0;max-width:none}
+.rl p strong{color:var(--txt);font-weight:600}
+.danger{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:12px;background:#C21D16;color:#fff;font-weight:600;font-size:15px;margin:0 0 14px}
+.garage{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.seg2{display:inline-flex;padding:3px;border-radius:999px;background:var(--bg);border:1px solid var(--line2);margin-bottom:16px}
+.seg2 button{font:inherit;font-size:14px;border:0;background:none;color:var(--mute);padding:6px 14px;border-radius:999px;cursor:pointer}
+.seg2 button[aria-selected=true]{background:var(--txt);color:var(--bg)}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+
+<main class="tool"><div class="wrap">
+<div class="top"><div><a class="crumb" href="../../#tools">← Free tools</a><p class="mono kicker" style="margin-top:14px">Official NHTSA data</p>
+<h1 class="d">Car Recall Check</h1><p>A recall is a warning the maker already sent. Millions of cars still drive with theirs unfixed. The repair is free.</p></div>
+<div id="priv"></div></div>
+
+<div class="two-col">
+<section class="panel">
+ <div class="seg2" role="tablist"><button role="tab" id="t-vin" aria-selected="true">By VIN</button><button role="tab" id="t-ymm" aria-selected="false">By year, make, model</button></div>
+ <form id="fv"><div class="field"><label for="vin">VIN (17 characters)</label><input class="inp" id="vin" maxlength="17" spellcheck="false" autocapitalize="characters" placeholder="e.g. 1HGCP2F31CA000000" style="font-family:var(--mono);letter-spacing:.06em"></div>
+  <p class="note">It's on your registration, your insurance card, and at the bottom of the windshield on the driver's side.</p>
+  <button class="btn y" type="submit" style="margin:0">Check recalls</button><p class="err" id="ev" hidden></p></form>
+ <form id="fm" hidden><div class="row3"><div class="field"><label for="yr">Year</label><select class="inp" id="yr"></select></div>
+  <div class="field"><label for="mk">Make</label><select class="inp" id="mk" disabled><option>—</option></select></div>
+  <div class="field"><label for="md">Model</label><select class="inp" id="md" disabled><option>—</option></select></div></div>
+  <button class="btn y" type="submit" style="margin:0" id="bm" disabled>Check recalls</button><p class="err" id="em" hidden></p></form>
+ <div id="gar" hidden style="margin-top:20px"><span class="lbl">Your garage</span><div class="garage" id="garage"></div></div>
+</section>
+
+<section class="panel" id="out" aria-live="polite">
+ <div class="empty"><svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M4 16v-3l2-5h12l2 5v3zM4 16v2M20 16v2"/><circle cx="8" cy="16" r="1.6"/><circle cx="16" cy="16" r="1.6"/></svg>
+ <b style="color:var(--txt)">Recalls will show up here, mapped on the car</b><span class="note">Data comes live from the U.S. National Highway Traffic Safety Administration.</span></div>
+</section>
+</div>
+</div></main>
+<footer><div class="wrap"><span>Data: <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA recalls</a> and <a href="https://vpic.nhtsa.dot.gov/api/" target="_blank" rel="noopener">vPIC VIN decoder</a>. U.S. vehicles.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('Your VIN goes straight from this page to NHTSA\'s public API. Your garage stays in this browser only.');
+const $=id=>document.getElementById(id),out=$('out'),API='https://api.nhtsa.gov',G=K.store('oss-garage',[]);
+const tab=k=>{['vin','ymm'].forEach(x=>$('t-'+x).setAttribute('aria-selected',x===k));$('fv').hidden=k!=='vin';$('fm').hidden=k!=='ymm';};
+$('t-vin').onclick=()=>tab('vin');$('t-ymm').onclick=()=>tab('ymm');
+const err=(id,m)=>{$(id).hidden=!m;$(id).textContent=m||'';};
+const get=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});
+
+// Año -> marcas -> modelos, de la lista de NHTSA (solo los que tienen recalls).
+const now=new Date().getFullYear();$('yr').innerHTML='<option value="">—</option>'+Array.from({length:now-1979},(_,i)=>`<option>${now+1-i}</option>`).join('');
+$('yr').onchange=async()=>{const y=$('yr').value;$('mk').disabled=$('md').disabled=$('bm').disabled=true;if(!y)return;
+ $('mk').innerHTML='<option>Loading…</option>';
+ try{const d=await get(`${API}/products/vehicle/makes?modelYear=${y}&issueType=r`);$('mk').innerHTML='<option value="">—</option>'+d.results.map(m=>`<option>${K.esc(m.make)}</option>`).join('');$('mk').disabled=false;}catch(e){err('em','NHTSA did not answer. Try again in a moment.');}};
+$('mk').onchange=async()=>{const y=$('yr').value,m=$('mk').value;$('md').disabled=$('bm').disabled=true;if(!m)return;$('md').innerHTML='<option>Loading…</option>';
+ try{const d=await get(`${API}/products/vehicle/models?modelYear=${y}&make=${encodeURIComponent(m)}&issueType=r`);const ms=[...new Set(d.results.map(x=>x.model))].sort();
+  $('md').innerHTML='<option value="">—</option>'+ms.map(x=>`<option>${K.esc(x)}</option>`).join('');$('md').disabled=false;}catch(e){err('em','NHTSA did not answer. Try again in a moment.');}};
+$('md').onchange=()=>{$('bm').disabled=!$('md').value;};
+$('fm').onsubmit=e=>{e.preventDefault();err('em');check({year:$('yr').value,make:$('mk').value,model:$('md').value});};
+
+$('fv').onsubmit=async e=>{e.preventDefault();err('ev');const v=$('vin').value.trim().toUpperCase();
+ if(!/^[A-HJ-NPR-Z0-9]{17}$/.test(v))return err('ev','A VIN has exactly 17 letters and numbers, and never uses I, O or Q.');
+ out.innerHTML='<div class="empty"><span class="spin"></span><span class="note">Decoding your VIN…</span></div>';
+ try{const r=(await get(`https://vpic.nhtsa.dot.gov/api/vehicles/decodevinvalues/${v}?format=json`)).Results[0];
+  if(!r.Make||!r.ModelYear||!r.Model)throw new Error('vin');check({year:r.ModelYear,make:r.Make,model:r.Model},v);}
+ catch(e){out.innerHTML='';err('ev',e.message==='vin'?'NHTSA could not decode that VIN. Check it, or search by year, make and model.':'NHTSA did not answer. Try again in a moment.');}};
+
+// Dónde va cada sistema sobre el dibujo del carro (vista lateral, frente a la derecha).
+const SPOT=[[/AIR BAG/,'Air bags',236,70],[/SEAT BELT|SEATS|CHILD|LATCH/,'Seats & belts',176,92],[/STEERING/,'Steering',262,84],[/BRAKE|WHEEL|TIRE/,'Brakes & wheels',300,128],
+ [/SUSPENSION/,'Suspension',96,128],[/FUEL/,'Fuel',112,104],[/ENGINE|POWER TRAIN|HYBRID|PROPULSION/,'Engine',330,92],[/LIGHT/,'Lights',372,96],
+ [/VISIBILITY|WIPER|MIRROR|WINDOW/,'Visibility',262,50],[/STRUCTURE|LATCHES|DOOR/,'Body',150,60],[/ELECTR|COLLISION|LANE|BACK OVER|SPEED CONTROL|STABILITY|CAMERA/,'Electronics',212,116]];
+const spotOf=c=>SPOT.find(s=>s[0].test(c))||[null,'Other',40,90];
+function car(groups){
+ return `<svg class="car" viewBox="0 0 410 160" role="img" aria-label="Where the recalls are on the car">
+  <path class="body" d="M22 118c-6 0-8-4-8-10v-14c0-8 6-12 14-14l56-12 52-30c8-5 16-6 26-6h92c12 0 20 4 28 12l34 30 52 10c12 2 20 8 22 18l2 16c1 6-2 10-8 10z"/>
+  <path class="glass" d="M146 52c6-4 12-5 20-5h46v29h-91zM220 47h40c8 0 13 3 19 9l22 20h-81z"/>
+  <g><circle class="whl" cx="96" cy="122" r="24"/><circle class="hub" cx="96" cy="122" r="10"/><circle class="whl" cx="304" cy="122" r="24"/><circle class="hub" cx="304" cy="122" r="10"/></g>
+  ${groups.map(g=>`<g class="pin" data-g="${K.esc(g.name)}" tabindex="0" role="button" aria-label="${K.esc(g.name)}: ${g.n} recall${g.n>1?'s':''}"><circle cx="${g.x}" cy="${g.y}" r="12"/><text x="${g.x}" y="${g.y+4}" text-anchor="middle">${g.n}</text><text class="pl" x="${g.x}" y="${g.y-18}" text-anchor="middle">${K.esc(g.name.toUpperCase())}</text></g>`).join('')}</svg>`;
+}
+const date=s=>{const [d,m,y]=String(s).split('/');return new Date(+y,+m-1,+d);};
+
+async function check(v,vin){
+ out.innerHTML='<div class="empty"><span class="spin"></span><span class="note">Asking NHTSA…</span></div>';
+ let rs;try{rs=(await get(`${API}/recalls/recallsByVehicle?make=${encodeURIComponent(v.make)}&model=${encodeURIComponent(v.model)}&modelYear=${v.year}`)).results||[];}
+ catch(e){out.innerHTML='<div class="empty"><b>NHTSA did not answer.</b><span class="note">Try again in a moment.</span></div>';return;}
+ const name=`${v.year} ${v.make} ${v.model}`.replace(/\b([A-Z])([A-Z]+)\b/g,(m,a,b)=>a+b.toLowerCase());
+ // Garaje: solo año, marca y modelo (sin VIN).
+ const gar=G.get().filter(g=>g.name!==name);gar.unshift({...v,name,n:rs.length});G.set(gar.slice(0,5));drawGarage();
+ if(!rs.length){out.innerHTML=`<div class="verdict" style="padding:16px 18px;border-radius:14px;border:1px solid var(--line)"><span class="badge ok">No recalls</span><b style="display:block;font-size:22px;margin-top:8px">${K.esc(name)}: no safety recalls on file.</b><span class="note">NHTSA lists none for this model. Check again once or twice a year.</span></div>`;return;}
+ rs.sort((a,b)=>date(b.ReportReceivedDate)-date(a.ReportReceivedDate));
+ const groups={};rs.forEach(r=>{const s=spotOf(r.Component);r._g=s[1];(groups[s[1]]=groups[s[1]]||{name:s[1],x:s[2],y:s[3],n:0}).n++;});
+ const urgent=rs.filter(r=>r.parkIt||r.parkOutSide);
+ out.innerHTML=`<p class="mono" style="color:var(--dim);margin:0 0 6px">${K.esc(name)}${vin?' · VIN '+K.esc(vin.slice(0,8))+'…':''}</p>
+  <div class="kpis"><div class="kpi red"><b>${rs.length}</b><span>safety ${rs.length>1?'recalls':'recall'} for this model</span></div><div class="kpi"><b>${Object.keys(groups).length}</b><span>systems affected</span></div><div class="kpi ok"><b>$0</b><span>cost of a recall repair at the dealer</span></div></div>
+  ${urgent.length?`<div class="danger"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 21h20zM12 10v5M12 18v.01"/></svg>${urgent.some(r=>r.parkIt)?'NHTSA says: do not drive this vehicle until it is repaired.':'NHTSA says: park this vehicle outside, away from buildings, until it is repaired.'}</div>`:''}
+  ${car(Object.values(groups))}
+  <div class="legend">${Object.values(groups).sort((a,b)=>b.n-a.n).map(g=>`<button class="chip" data-g="${K.esc(g.name)}">${K.esc(g.name)}<b>${g.n}</b></button>`).join('')}</div>
+  <div class="note" style="margin:-4px 0 14px;padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line)">These are recalls for this <b>model</b>. To see which ones are still <b>unrepaired on your car</b>, enter your VIN at <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov/recalls</a> or call any dealer of the brand.</div>
+  <ul class="rl">${rs.map(r=>`<li data-g="${K.esc(r._g)}"><div class="hd"><span class="badge yel">${K.esc(r._g)}</span>${r.parkIt?'<span class="badge red">Do not drive</span>':''}${r.parkOutSide?'<span class="badge red">Park outside</span>':''}${r.overTheAirUpdate?'<span class="badge">Over-the-air fix</span>':''}<span class="mono" style="color:var(--dim);margin-left:auto">${K.esc(r.NHTSACampaignNumber)} · ${date(r.ReportReceivedDate).toLocaleDateString('en-US',{month:'short',year:'numeric'})}</span></div>
+   <b>${K.esc(r.Component.split(':').slice(-2).join(' · ').toLowerCase().replace(/^\w/,c=>c.toUpperCase()))}</b>
+   <p><strong>Risk:</strong> ${K.esc(r.Consequence)}</p><p><strong>Fix:</strong> ${K.esc(r.Remedy)}</p>
+   <p><a href="https://www.nhtsa.gov/recalls?nhtsaId=${encodeURIComponent(r.NHTSACampaignNumber)}" target="_blank" rel="noopener">Full recall on NHTSA ↗</a></p></li>`).join('')}</ul>
+  <div class="acts noprint"><button class="btn y sm" id="cal" type="button">Remind me to call the dealer</button><button class="btn o sm" id="shr" type="button">Share</button><button class="btn o sm" type="button" onclick="print()">Print</button></div>`;
+ const hl=g=>{out.querySelectorAll('.legend .chip').forEach(p=>p.classList.toggle('on',p.dataset.g===g));out.querySelectorAll('.pin').forEach(p=>p.classList.toggle('on',p.dataset.g===g));out.querySelectorAll('.rl li').forEach(li=>li.classList.toggle('on',li.dataset.g===g));};
+ out.querySelectorAll('.pin').forEach(p=>{const go=()=>{hl(p.dataset.g);out.querySelector(`.rl li[data-g="${CSS.escape(p.dataset.g)}"]`).scrollIntoView({behavior:'smooth',block:'nearest'});};p.onclick=go;p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};p.onmouseenter=()=>hl(p.dataset.g);});
+ out.querySelectorAll('.legend .chip').forEach(b=>b.onclick=()=>{hl(b.dataset.g);out.querySelector(`.rl li[data-g="${CSS.escape(b.dataset.g)}"]`).scrollIntoView({behavior:'smooth',block:'nearest'});});
+ $('cal').onclick=()=>{K.calendar([{title:`Call the dealer: ${rs.length} recall${rs.length>1?'s':''} on the ${name}`,desc:`Ask which of these campaigns are open on your VIN and book the free repair: ${rs.map(r=>r.NHTSACampaignNumber).join(', ')}.`,url:'https://www.nhtsa.gov/recalls',start:K.at9(1)}],'recall-reminder.ics');toast('Reminder downloaded: open it to add it to your calendar');};
+ $('shr').onclick=()=>K.share({kicker:'Car Recall Check',big:String(rs.length),line:`safety recalls on the ${name}.`,sub:'Check your car with official NHTSA data. The repair is free.',red:true},'my-car-recalls.png');
+}
+function drawGarage(){const g=G.get();$('gar').hidden=!g.length;$('garage').innerHTML=g.map((c,i)=>`<button class="chip" data-i="${i}">${K.esc(c.name)}${c.n?` · <b style="color:var(--red)">${c.n}</b>`:''}</button>`).join('');
+ $('garage').querySelectorAll('button').forEach(b=>b.onclick=()=>check(g[+b.dataset.i]));}
+drawGarage();
+</script>
+</body></html>
