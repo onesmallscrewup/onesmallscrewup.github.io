@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warning Owner Board: give every warning in your life an owner · One Small Screwup</title>
+<meta name="description" content="List the warnings in your life, give each one an owner and a date, and send them all to your calendar. The fix for the mistake that cost Knight Capital $460 million.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/alerts/">
+<meta property="og:type" content="website"><meta property="og:title" content="Warning Owner Board"><meta property="og:description" content="Every warning gets a name and a date. Then it goes to your calendar.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/alerts.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.presets .chip{font-size:14px}.presets .chip[disabled]{opacity:.4;cursor:default}
+.cov{display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;margin-bottom:16px}
+.cov svg{width:100%;height:auto}
+.cov .trk{fill:none;stroke:var(--soft);stroke-width:18}.cov .val{fill:none;stroke-width:18;stroke-linecap:round;transition:stroke-dashoffset .8s var(--ease),stroke .3s}
+.cov .c1{font:600 34px var(--sans);fill:var(--txt);letter-spacing:-.02em}.cov .c2{font:500 9px var(--mono);fill:var(--dim);letter-spacing:.1em}
+.tl{position:relative;height:64px;margin:6px 0 0;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.tl::before{content:"";position:absolute;left:14px;right:14px;top:32px;height:2px;background:var(--line2)}
+.tl i{position:absolute;top:25px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--yel);border:2px solid var(--txt)}
+.tl i.no{background:var(--red);border-color:var(--red)}
+.tl span{position:absolute;bottom:4px;font:500 9px var(--mono);color:var(--dim);transform:translateX(-50%)}
+.board{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.board li{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 130px 150px 34px;gap:8px;align-items:center;padding:10px 10px 10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg)}
+.board li.no{border-color:rgba(194,29,22,.45);background:rgba(229,38,31,.05)}
+.board .nm b{display:block;font-size:15px;line-height:1.3}.board .nm a{font-size:12.5px;color:var(--mute)}
+.board .nm .flag{font:500 10px var(--mono);letter-spacing:.06em;color:var(--red);text-transform:uppercase}
+.board .inp{padding:8px 10px;font-size:14px}
+.x{font:inherit;width:34px;height:34px;border-radius:9px;border:1px solid var(--line2);background:var(--card);color:var(--dim);cursor:pointer}.x:hover{color:var(--red);border-color:var(--red)}
+@media (max-width:800px){.board li{grid-template-columns:1fr 1fr}.cov{grid-template-columns:1fr}.cov svg{max-width:200px;margin:auto}}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+
+<main class="tool"><div class="wrap">
+<div class="top"><div><a class="crumb" href="../../#tools">← Free tools</a><p class="mono kicker" style="margin-top:14px">Planner + calendar</p>
+<h1 class="d">Warning Owner Board</h1><p>Knight Capital got 97 warnings and lost $460 million, because nobody's name was on them. Put a name and a date on yours.</p></div>
+<div id="priv"></div></div>
+
+<div class="two-col">
+<section class="panel">
+ <span class="lbl">Add common warnings</span>
+ <div class="presets" id="presets" style="margin:10px 0 18px"></div>
+ <form id="f"><span class="lbl">Or add your own</span>
+  <div class="field" style="margin-top:10px"><label for="n">Warning</label><input class="inp" id="n" placeholder="e.g. Car registration renewal" required maxlength="80"></div>
+  <div class="row3"><div class="field"><label for="o">Owner</label><input class="inp" id="o" placeholder="A name, not “us”" maxlength="40"></div>
+  <div class="field"><label for="e">Repeats</label><select class="inp" id="e"></select></div>
+  <div class="field"><label for="d">Next date</label><input class="inp" id="d" type="date"></div></div>
+  <button class="btn o sm" type="submit" style="margin:0">Add to the board</button></form>
+</section>
+
+<section class="panel" id="out" aria-live="polite"></section>
+</div>
+</div></main>
+<footer><div class="wrap"><span>Source for the Knight Capital numbers: <a href="https://www.sec.gov/litigation/admin/2013/34-70694.pdf" target="_blank" rel="noopener">SEC Order 34-70694</a>.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('Your board is saved in this browser only. The calendar file is made on your device.');
+const $=id=>document.getElementById(id),out=$('out'),B=K.store('oss-alerts',[]);
+const EV={once:['Once',null],monthly:['Monthly','FREQ=MONTHLY'],quarterly:['Every 3 months','FREQ=MONTHLY;INTERVAL=3'],half:['Every 6 months','FREQ=MONTHLY;INTERVAL=6'],yearly:['Yearly','FREQ=YEARLY']};
+$('e').innerHTML=Object.entries(EV).map(([k,[l]])=>`<option value="${k}"${k==='monthly'?' selected':''}>${l}</option>`).join('');
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const inDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d);};
+$('d').value=inDays(7);
+// Avisos frecuentes, cada uno con su fuente oficial o la herramienta del sitio que lo resuelve.
+const PRE=[
+ ['Test every smoke alarm','monthly','https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms'],
+ ['Test the carbon monoxide alarm','monthly','https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center'],
+ ['Review card charges and subscriptions','monthly','../subscriptions/'],
+ ['Install phone and computer updates','monthly','https://www.cisa.gov/secure-our-world/update-software'],
+ ['Restore one file from the backup','quarterly','https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf'],
+ ['Pull a free credit report','quarterly','https://www.annualcreditreport.com'],
+ ['Check the car for open recalls','half','../recalls/'],
+ ['Check passwords against breaches','half','../passwords/'],
+ ['Check passport and license expiry dates','yearly','https://travel.state.gov/content/travel/en/passports/have-passport/renew.html']];
+const add=a=>{B.set([...B.get(),{id:Date.now()+Math.random(),...a}]);draw();};
+$('f').onsubmit=e=>{e.preventDefault();add({n:$('n').value.trim(),o:$('o').value.trim(),e:$('e').value,d:$('d').value||inDays(7)});$('n').value='';$('o').value='';toast('Added to the board');};
+
+function draw(){
+ const L=B.get(),has=new Set(L.map(a=>a.n));
+ $('presets').innerHTML=PRE.map(([n],i)=>`<button class="chip" data-i="${i}"${has.has(n)?' disabled':''}>+ ${K.esc(n)}</button>`).join('');
+ $('presets').querySelectorAll('button').forEach(b=>b.onclick=()=>{const[n,e,u]=PRE[+b.dataset.i];add({n,e,u,o:'',d:inDays(3+B.get().length*4)});});
+ if(!L.length){out.innerHTML=`<div class="empty"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6c0 5-2 6-2 6h16s-2-1-2-6a6 6 0 0 0-6-6zM10 19a2 2 0 0 0 4 0"/></svg><b style="color:var(--txt)">Your board is empty</b><span class="note">Add the warnings you get at home and at work. Start with the common ones on the left.</span></div>`;return;}
+ const owned=L.filter(a=>a.o&&a.d),pct=owned.length/L.length,C=2*Math.PI*70;
+ const col=pct===1?'#1E8E4E':pct>=.5?'#F2A900':'#E5261F';
+ // Próximos 90 días: un punto por aviso; los rojos aún no tienen dueño.
+ const t0=new Date(iso(new Date())),pts=L.map(a=>({a,dd:(new Date(a.d+'T00:00')-t0)/864e5})).filter(p=>p.dd>=0&&p.dd<=90);
+ out.innerHTML=`<div class="cov"><svg viewBox="0 0 180 180" role="img" aria-label="${owned.length} of ${L.length} warnings have an owner and a date"><circle class="trk" cx="90" cy="90" r="70"/>
+  <circle class="val" cx="90" cy="90" r="70" stroke="${col}" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-pct)}" transform="rotate(-90 90 90)"/>
+  <text class="c1" x="90" y="96" text-anchor="middle">${owned.length}/${L.length}</text><text class="c2" x="90" y="116" text-anchor="middle">HAVE AN OWNER</text></svg>
+  <div><b style="font-size:20px;display:block;line-height:1.3">${pct===1?'Every warning has a name and a date.':`${L.length-owned.length} ${L.length-owned.length===1?'warning has':'warnings have'} no owner. That is how Knight lost $460M.`}</b>
+  <span class="lbl" style="display:block;margin-top:14px">Next 90 days</span><div class="tl">${pts.map(p=>`<i class="${p.a.o?'':'no'}" style="left:calc(14px + (100% - 28px) * ${(p.dd/90).toFixed(3)})" title="${K.esc(p.a.n)} · ${p.a.d}"></i>`).join('')}<span style="left:14px;transform:none">Today</span><span style="left:50%">45 days</span><span style="right:14px;left:auto;transform:none">90 days</span></div></div></div>
+ <ul class="board">${L.map(a=>`<li class="${a.o?'':'no'}" data-id="${a.id}"><div class="nm"><b>${K.esc(a.n)}</b>${a.o?'':'<span class="flag">No owner</span> '}${a.u?`<a href="${K.esc(a.u)}"${/^http/.test(a.u)?' target="_blank" rel="noopener"':''}>${/^http/.test(a.u)?'Official guide ↗':'Open the tool →'}</a>`:''}</div>
+  <input class="inp" data-f="o" value="${K.esc(a.o)}" placeholder="Owner's name" aria-label="Owner of ${K.esc(a.n)}">
+  <select class="inp" data-f="e" aria-label="How often">${Object.entries(EV).map(([k,[l]])=>`<option value="${k}"${k===a.e?' selected':''}>${l}</option>`).join('')}</select>
+  <input class="inp" type="date" data-f="d" value="${K.esc(a.d)}" aria-label="Next date for ${K.esc(a.n)}">
+  <button class="x" aria-label="Remove ${K.esc(a.n)}">×</button></li>`).join('')}</ul>
+ <div class="acts noprint"><button class="btn y sm" id="cal" type="button">Send all to my calendar</button><button class="btn o sm" id="shr" type="button">Share my board</button><button class="btn o sm" type="button" onclick="print()">Print</button></div>`;
+ out.querySelectorAll('.board li').forEach(li=>{const id=+li.dataset.id;
+  li.querySelectorAll('[data-f]').forEach(inp=>inp.onchange=()=>{B.set(B.get().map(a=>a.id===id?{...a,[inp.dataset.f]:inp.value.trim()}:a));draw();});
+  li.querySelector('.x').onclick=()=>{B.set(B.get().filter(a=>a.id!==id));draw();};});
+ $('cal').onclick=()=>{const noOwner=L.filter(a=>!a.o).length;
+  K.calendar(L.map(a=>({title:`${a.n}${a.o?' · '+a.o:' · NO OWNER YET'}`,desc:`Owner: ${a.o||'nobody yet. Pick one name.'}`,url:a.u&&/^http/.test(a.u)?a.u:'https://onesmallscrewup.github.io/tools/alerts/',start:(d=>{d.setHours(9,0,0,0);return d;})(new Date(a.d+'T00:00')),rrule:EV[a.e][1]})),'warning-owners.ics');
+  toast(noOwner?`Downloaded. ${noOwner} still ${noOwner===1?'has':'have'} no owner.`:'Calendar file downloaded');};
+ $('shr').onclick=()=>K.share({kicker:'Warning Owner Board',big:`${owned.length}/${L.length}`,line:'warnings in my life now have an owner and a date.',sub:'Knight Capital ignored 97 warnings and lost $460 million.',red:pct<1},'my-warning-board.png');
+}
+draw();
+</script>
+</body></html>
