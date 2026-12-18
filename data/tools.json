@@ -1,0 +1,40 @@
+{
+ "tools": [
+  {
+   "slug": "subscriptions",
+   "use": "Stop paying for things you forgot",
+   "name": "Forgotten Charges Finder",
+   "kind": "Bank statement scanner",
+   "desc": "Drop your bank's CSV. It finds every recurring charge, price hikes and double charges, and adds up what they cost you per year.",
+   "url": "tools/subscriptions/",
+   "icon": "<rect x='3' y='5' width='18' height='14' rx='2.5'/><path d='M3 9.5h18M7 15h3'/><circle cx='17' cy='15' r='2.2'/><path d='M17 13.8v1.2l.8.6'/>"
+  },
+  {
+   "slug": "passwords",
+   "use": "Is my password leaked?",
+   "name": "Leaked Password Check",
+   "kind": "Breach lookup",
+   "desc": "Tells you if a password already appears in known data breaches, and how strong it is, without ever sending it anywhere.",
+   "url": "tools/passwords/",
+   "icon": "<rect x='5' y='11' width='14' height='9' rx='2'/><path d='M8 11V8a4 4 0 0 1 8 0v3'/><path d='M12 14.5v2'/>"
+  },
+  {
+   "slug": "recalls",
+   "use": "Is my car safe to drive?",
+   "name": "Car Recall Check",
+   "kind": "Official NHTSA data",
+   "desc": "Enter your VIN or your car's year, make and model. See every open safety recall, what can fail and how it gets fixed for free.",
+   "url": "tools/recalls/",
+   "icon": "<path d='M4 16v-3l2-5h12l2 5v3zM4 16v2M20 16v2'/><circle cx='8' cy='16' r='1.6'/><circle cx='16' cy='16' r='1.6'/><path d='M12 3v3'/>"
+  },
+  {
+   "slug": "alerts",
+   "use": "Never miss a warning again",
+   "name": "Warning Owner Board",
+   "kind": "Planner + calendar",
+   "desc": "List the warnings in your life, give each one an owner and a date, and send them all to your calendar so none gets ignored.",
+   "url": "tools/alerts/",
+   "icon": "<path d='M12 3a6 6 0 0 0-6 6c0 5-2 6-2 6h16s-2-1-2-6a6 6 0 0 0-6-6zM10 19a2 2 0 0 0 4 0'/><circle cx='18' cy='5' r='2.2'/>"
+  }
+ ]
+}

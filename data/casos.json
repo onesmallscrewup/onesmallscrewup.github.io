@@ -3,7 +3,7 @@
   {
    "num": "001",
    "slug": "001-knight-capital",
-   "titulo": "97 Warnings Nobody Read Cost $460 Million",
+   "titulo": "This Company Ignored 97 Emails and Lost $460 Million",
    "gancho": "Seven servers got the new code. The eighth didn't. 97 warning emails arrived before the open, and nobody was assigned to read them.",
    "temas": [
     "Money",
@@ -15,17 +15,21 @@
     {
      "propio": true,
      "tipo": "Interactive diagnostic",
+     "para": "Find your weak spots",
      "nombre": "The Warning Audit",
      "desc": "Measures the four abilities Knight lacked (detect, own, stop, verify). Charts of your answers, your biggest gaps and a 7-day plan.",
      "url": "audit/"
-    },
-    {
-     "propio": true,
-     "tipo": "Printable PDF",
-     "nombre": "Warning Audit workbook",
-     "desc": "Two-page sheet to fill by hand, with every official link.",
-     "url": "audit/warning-audit-workbook.pdf"
     }
+   ],
+   "costo": {
+    "v": "$460M",
+    "l": "in ~45 minutes"
+   },
+   "tools": [
+    "subscriptions",
+    "passwords",
+    "recalls",
+    "alerts"
    ]
   }
  ],
