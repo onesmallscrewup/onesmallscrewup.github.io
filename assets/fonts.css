@@ -1,0 +1,4 @@
+/* Fuentes alojadas en el sitio (OFL). Plex Sans es variable: un archivo cubre 400–600. Anton solo para el logo. */
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/IBMPlexSans.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/IBMPlexMono.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Anton;src:url(fonts/Anton.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}

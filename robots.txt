@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://onesmallscrewup.github.io/sitemap.xml

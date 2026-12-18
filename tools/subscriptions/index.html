@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forgotten Charges Finder: find every subscription in your bank statement · One Small Screwup</title>
+<meta name="description" content="Drop your bank's CSV and see every recurring charge, price hike and double charge, with the yearly total. Runs in your browser: nothing is uploaded.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/subscriptions/">
+<meta property="og:type" content="website"><meta property="og:title" content="Forgotten Charges Finder"><meta property="og:description" content="Find every subscription, price hike and double charge in your bank statement. Nothing is uploaded.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/subscriptions.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.ring{display:grid;grid-template-columns:230px 1fr;gap:22px;align-items:center;margin-bottom:18px}
+.ring svg{width:100%;height:auto;overflow:visible}
+.ring .seg{cursor:pointer;transition:transform .25s var(--ease),opacity .2s;transform-origin:120px 120px}
+.ring .seg:hover,.ring .seg.on{transform:scale(1.04)}
+.ring.hl .seg:not(.on){opacity:.35}
+.ring .c1{font:600 26px var(--sans);fill:var(--txt);letter-spacing:-.02em}.ring .c2{font:500 9.5px var(--mono);fill:var(--dim);letter-spacing:.1em}
+.bars{width:100%;height:auto}.bars rect{fill:var(--amb)}.bars text{font:500 9px var(--mono);fill:var(--dim)}
+.subs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.subs li{display:grid;grid-template-columns:22px minmax(0,1.6fr) 90px 1fr 110px;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);transition:background .2s}
+.subs li.on{background:rgba(255,210,31,.08)}.subs li.off{opacity:.55}
+.subs li.cut b{text-decoration:line-through;text-decoration-color:var(--red)}
+.subs .nm b{display:block;font-size:15.5px;line-height:1.3}.subs .nm>span{display:block;color:var(--dim);font-size:12px;line-height:1.7}
+.subs .amt{text-align:right}.subs .amt b{display:block;font-size:15.5px}.subs .amt span{color:var(--dim);font-size:12px}
+.subs .sp{height:28px;width:100%}.subs .sp path{fill:none;stroke:var(--mute);stroke-width:1.5}.subs .sp .up{stroke:var(--red)}
+.subs .ac{display:flex;gap:6px;justify-content:flex-end}
+.subs input[type=checkbox]{width:18px;height:18px;accent-color:var(--red);cursor:pointer}
+.ib{font:inherit;background:var(--bg);border:1px solid var(--line2);border-radius:9px;width:34px;height:34px;display:grid;place-items:center;color:var(--mute);cursor:pointer}.ib:hover{color:var(--txt);border-color:var(--mute)}
+.alert{padding:14px 16px;border-radius:12px;border:1px solid rgba(194,29,22,.35);background:rgba(229,38,31,.06);margin:0 0 16px;font-size:14.5px}
+.alert b{color:var(--red)}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 12px}
+.cols .field{margin:0}
+.save{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-radius:12px;background:var(--bg);border:1px solid var(--line);margin:14px 0 0}
+.save b{font-size:20px;color:#1E8E4E}:root[data-theme=dark] .save b{color:#5BD68C}
+@media (max-width:700px){.ring{grid-template-columns:1fr}.ring svg{max-width:220px;margin:auto}.subs li{grid-template-columns:22px 1fr 90px}.subs .sp,.subs .ac{display:none}}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+
+<main class="tool"><div class="wrap">
+<div class="top"><div><a class="crumb" href="../../#tools">← Free tools</a><p class="mono kicker" style="margin-top:14px">Bank statement scanner</p>
+<h1 class="d">Forgotten Charges Finder</h1><p>Your bank already shows every charge. Nobody reads it. This does: subscriptions, price hikes and double charges, with what they cost you per year.</p></div>
+<div id="priv"></div></div>
+
+<div class="two-col">
+<section class="panel noprint" aria-labelledby="h-in">
+ <h2 class="lbl" id="h-in" style="margin:0 0 12px">1 · Your statement</h2>
+ <label class="drop" id="drop"><input type="file" id="file" accept=".csv,text/csv" aria-label="Choose a CSV file from your bank">
+  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 18v-6M9.5 14.5 12 12l2.5 2.5"/></svg>
+  <b>Drop your bank's CSV here</b><span>or click to choose it · 6–12 months works best</span></label>
+ <div class="or">or</div>
+ <button class="btn o sm" type="button" id="demo">Try it with made-up sample data</button>
+ <div id="map" hidden style="margin-top:18px"><h2 class="lbl" style="margin:0 0 10px">2 · Columns we found</h2><div class="cols" id="cols"></div><p class="err" id="perr" hidden></p></div>
+ <details style="margin-top:18px"><summary class="note" style="cursor:pointer">How do I get the CSV?</summary>
+  <p class="note">Sign in to your bank or card website on a computer, open your transactions, and look for <b>Download</b> or <b>Export</b>. Pick <b>CSV</b> (sometimes called “spreadsheet” or “Excel”) and the widest date range. Do it for each card you use.</p>
+  <p class="note">If you spot a charge you don't recognize, call the number on your card. The FTC explains your rights: <a href="https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges" target="_blank" rel="noopener">Using credit cards and disputing charges</a>.</p></details>
+</section>
+
+<section class="panel" id="out" aria-live="polite">
+ <div class="empty"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 3v4M21 12h-4"/></svg>
+ <b style="color:var(--txt)">Your recurring charges will show up here</b><span class="note">Nothing is uploaded: the file is read by this page, on your device.</span></div>
+</section>
+</div>
+</div></main>
+<footer><div class="wrap"><span>Educational tool, not financial advice. Detection is automatic: check each charge with your bank before you cancel it.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script><script src="scan.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('The CSV is read in this tab with JavaScript. Close the tab and it is gone.');
+const $=id=>document.getElementById(id),out=$('out');let rows=null,cols=null,res=null,cut={};
+const fmtD=d=>d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+const RR={'weekly':'FREQ=WEEKLY','every 2 weeks':'FREQ=WEEKLY;INTERVAL=2','monthly':'FREQ=MONTHLY','quarterly':'FREQ=MONTHLY;INTERVAL=3','yearly':'FREQ=YEARLY'};
+
+function load(text){
+ rows=Scan.parseCSV(text);
+ if(rows.length<3){return fail('That file has fewer than 3 rows. Export a longer date range.');}
+ cols=Scan.detectColumns(rows[0]);
+ // Sin encabezado reconocible: la columna con más fechas, la de más texto y la de más números.
+ const body=rows.slice(1,40),n=rows[0].length,score=f=>[...Array(n).keys()].map(i=>body.filter(r=>f(r[i])).length);
+ const best=a=>a.indexOf(Math.max(...a));
+ if(cols.date<0)cols.date=best(score(v=>Scan.parseDate(v)));
+ if(cols.desc<0)cols.desc=best(score(v=>v&&/[a-z]{3}/i.test(v)&&Scan.parseAmount(v)==null).map((s,i)=>i===cols.date?-1:s));
+ if(cols.amount<0&&cols.debit<0)cols.amount=best(score(v=>Scan.parseAmount(v)!=null).map((s,i)=>i===cols.date?-1:s));
+ drawMap();run();
+}
+function fail(msg){$('map').hidden=false;$('perr').hidden=false;$('perr').textContent=msg;}
+function drawMap(){
+ $('map').hidden=false;const opts=sel=>['<option value="-1">—</option>',...rows[0].map((h,i)=>`<option value="${i}"${i===sel?' selected':''}>${K.esc(h||'Column '+(i+1))}</option>`)].join('');
+ const f=[['date','Date'],['desc','Description'],...(cols.debit>=0?[['debit','Charges (debit)'],['credit','Credits']]:[['amount','Amount']])];
+ $('cols').innerHTML=f.map(([k,l])=>`<div class="field"><label for="c-${k}">${l}</label><select class="inp" id="c-${k}" data-k="${k}">${opts(cols[k])}</select></div>`).join('');
+ $('cols').querySelectorAll('select').forEach(s=>s.onchange=()=>{cols[s.dataset.k]=+s.value;run();});
+}
+function run(){
+ $('perr').hidden=true;cut={};
+ try{res=Scan.analyze(Scan.charges(rows,cols));}catch(e){return fail('Could not read those columns. Pick them by hand above.');}
+ if(!res.start)return fail('No charges found. Check that the amount and date columns are right.');
+ draw();
+}
+const spark=a=>{const mn=Math.min(...a),mx=Math.max(...a),w=100,h=26,pts=a.map((v,i)=>[a.length<2?w/2:i*w/(a.length-1),mx===mn?h/2:h-3-(v-mn)/(mx-mn)*(h-6)]);
+ return `<svg class="sp" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path class="${a[a.length-1]>a[0]?'up':''}" d="M${pts.map(p=>p.map(n=>n.toFixed(1)).join(' ')).join('L')}"/></svg>`;};
+
+function ring(subs,total){
+ // Anillo: cada suscripción activa ocupa su parte del gasto anual. Las que subieron de precio van en rojo.
+ const C=120,R=96,r=64;let a0=-Math.PI/2;const P=(rad,a)=>`${(C+rad*Math.cos(a)).toFixed(2)} ${(C+rad*Math.sin(a)).toFixed(2)}`;
+ const shades=['#F2A900','#FFD21F','#C98A00','#FFE580','#E0B400','#8A6A00'];
+ return `<svg viewBox="0 0 240 240" role="img" aria-label="Share of yearly cost per subscription">${subs.map((s,i)=>{
+  const f=s.annual/total,a1=a0+f*Math.PI*2-.012,big=a1-a0>Math.PI?1:0,d=`M${P(R,a0)}A${R} ${R} 0 ${big} 1 ${P(R,a1)}L${P(r,a1)}A${r} ${r} 0 ${big} 0 ${P(r,a0)}Z`;a0+=f*Math.PI*2;
+  return `<path class="seg" data-k="${K.esc(s.key)}" d="${d}" fill="${s.hike?'#E5261F':shades[i%shades.length]}"><title>${K.esc(s.name)}: ${K.money(s.annual)}/yr</title></path>`;}).join('')}
+  <text class="c1" x="120" y="122" text-anchor="middle">${K.money(total)}</text><text class="c2" x="120" y="140" text-anchor="middle">PER YEAR</text></svg>`;
+}
+function bars(m){
+ if(m.length<2)return '';const mx=Math.max(...m.map(x=>x.total)),W=520,H=120,bw=W/m.length;
+ return `<svg class="bars" viewBox="0 0 ${W} ${H+16}" role="img" aria-label="Recurring charges per month">${m.map((x,i)=>{const h=Math.max(2,x.total/mx*H);
+  return `<rect x="${(i*bw+3).toFixed(1)}" y="${(H-h).toFixed(1)}" width="${(bw-6).toFixed(1)}" height="${h.toFixed(1)}" rx="3"><title>${x.month}: ${K.money(x.total,1)}</title></rect><text x="${(i*bw+bw/2).toFixed(1)}" y="${H+12}" text-anchor="middle">${x.month.slice(5)}</text>`;}).join('')}</svg>`;
+}
+
+function draw(){
+ const act=res.subs.filter(s=>s.active),stop=res.subs.filter(s=>!s.active),hikes=act.filter(s=>s.hike);
+ if(!res.subs.length){out.innerHTML=`<div class="empty"><b style="color:var(--txt)">No recurring charges found</b><span class="note">Read ${fmtD(res.start)} – ${fmtD(res.end)}. Try a longer date range, or another card.</span></div>`;return;}
+ const save=()=>act.filter(s=>cut[s.key]).reduce((t,s)=>t+s.annual,0);
+ out.innerHTML=`<p class="mono" style="color:var(--dim);margin:0 0 12px">Read ${fmtD(res.start)} – ${fmtD(res.end)}</p>
+ <div class="kpis"><div class="kpi red"><b>${K.money(res.annual)}</b><span>per year in ${act.length} recurring charges</span></div>
+  <div class="kpi"><b>${hikes.length}</b><span>price ${hikes.length===1?'hike':'hikes'} since the first charge</span></div>
+  <div class="kpi"><b>${res.dups.length}</b><span>possible double ${res.dups.length===1?'charge':'charges'}</span></div></div>
+ ${res.dups.length?`<div class="alert"><b>Possible double charges.</b> ${res.dups.map(d=>`${K.esc(d.name)}: ${K.money(d.amount,1)} on ${fmtD(d.a)} and ${fmtD(d.b)}`).join(' · ')}. Ask your bank about each one.</div>`:''}
+ <div class="ring" id="ring">${ring(act.length?act:res.subs,act.length?res.annual:1)}<div><span class="lbl">Recurring charges per month</span>${bars(res.monthly)}</div></div>
+ <span class="lbl">Mark the ones you will cancel</span>
+ <ul class="subs">${[...act,...stop].map(s=>`<li class="${s.active?'':'off'}" data-k="${K.esc(s.key)}">
+  ${s.active?`<input type="checkbox" aria-label="Cancel ${K.esc(s.name)}">`:'<span></span>'}
+  <div class="nm"><b>${K.esc(s.name)}</b><span>${s.cadence} · ${s.active?'next ≈ '+fmtD(s.next):'<span class="badge">stopped</span> last '+fmtD(s.dates[s.dates.length-1])}${s.hike?` · <span class="badge red">+${s.hike.pct.toFixed(0)}% since ${fmtD(s.dates[0])}</span>`:''}${s.confidence==='likely'?' · <span class="badge">only 2 charges</span>':''}</span></div>
+  <div class="amt"><b>${K.money(s.last,1)}</b><span>${K.money(s.annual)}/yr</span></div>
+  ${spark(s.amounts)}
+  <div class="ac">${s.active?`<button class="ib" data-cal="${K.esc(s.key)}" title="Reminder 2 days before each charge" aria-label="Add a reminder for ${K.esc(s.name)} to your calendar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg></button>`:''}</div></li>`).join('')}</ul>
+ <div class="save"><span>If you cancel the marked ones you keep</span><b id="sv">$0/yr</b></div>
+ <div class="acts noprint"><button class="btn y sm" id="calAll" type="button">Add reminders for all to my calendar</button><button class="btn o sm" id="shr" type="button">Share my result</button><button class="btn o sm" type="button" onclick="print()">Print my report</button></div>
+ <p class="note" style="margin-top:14px">Reminders land 2 days before each expected charge, so you have time to decide. To cancel, use the company's own account page; the FTC's <a href="https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions" target="_blank" rel="noopener">guide to free trials, auto-renewals and subscriptions</a> explains what to do if they make it hard.</p>`;
+ const by=Object.fromEntries(res.subs.map(s=>[s.key,s]));
+ out.querySelectorAll('.subs input').forEach(c=>c.onchange=()=>{const li=c.closest('li');cut[li.dataset.k]=c.checked;li.classList.toggle('cut',c.checked);$('sv').textContent=K.money(save())+'/yr';});
+ const rem=s=>({title:`${s.name} charges in 2 days (${K.money(s.last,1)})`,desc:`Expected ${s.cadence} charge of ${K.money(s.last,1)} (${K.money(s.annual)}/yr). Keep it or cancel it now.`,url:'https://onesmallscrewup.github.io/tools/subscriptions/',start:(d=>{d.setDate(d.getDate()-2);d.setHours(9,0,0,0);return d<new Date()?K.at9(1):d;})(new Date(s.next)),rrule:RR[s.cadence]});
+ out.querySelectorAll('[data-cal]').forEach(b=>b.onclick=()=>{K.calendar([rem(by[b.dataset.cal])],'reminder-'+b.dataset.cal.toLowerCase().replace(/\W+/g,'-')+'.ics');toast('Reminder downloaded: open it to add it to your calendar');});
+ $('calAll').onclick=()=>{K.calendar(act.filter(s=>!cut[s.key]).map(rem),'recurring-charges.ics');toast('Calendar file downloaded');};
+ $('shr').onclick=()=>K.share({kicker:'Forgotten Charges Finder',big:K.money(res.annual)+'/yr',line:`I found ${act.length} recurring charges in my bank statement.`,sub:hikes.length?`${hikes.length} of them went up in price without me noticing.`:'Check yours in your browser. Nothing is uploaded.',red:true},'my-recurring-charges.png');
+ const rg=$('ring'),hl=k=>{rg.classList.toggle('hl',!!k);rg.querySelectorAll('.seg').forEach(p=>p.classList.toggle('on',p.dataset.k===k));out.querySelectorAll('.subs li').forEach(li=>li.classList.toggle('on',li.dataset.k===k));};
+ rg.querySelectorAll('.seg').forEach(p=>{p.onmouseenter=()=>hl(p.dataset.k);p.onmouseleave=()=>hl(null);});
+ out.querySelectorAll('.subs li').forEach(li=>{li.onmouseenter=()=>hl(li.dataset.k);li.onmouseleave=()=>hl(null);});
+}
+
+const read=f=>{if(!f)return;if(f.size>15e6)return fail('That file is too big for a statement. Export a CSV, not a PDF.');f.text().then(load);};
+$('file').onchange=e=>read(e.target.files[0]);
+const dz=$('drop');['dragenter','dragover'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.add('over');}));
+['dragleave','drop'].forEach(t=>dz.addEventListener(t,()=>dz.classList.remove('over')));
+dz.addEventListener('drop',e=>{e.preventDefault();read(e.dataTransfer.files[0]);});
+$('demo').onclick=()=>{load(Scan.sample());toast('Sample data loaded (made up)');};
+</script>
+</body></html>
