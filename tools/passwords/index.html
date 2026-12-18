@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leaked Password Check: is your password in a data breach? · One Small Screwup</title>
+<meta name="description" content="Check if a password appears in known data breaches and how strong it is. Your password never leaves your device: only 5 characters of its hash are sent.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/passwords/">
+<meta property="og:type" content="website"><meta property="og:title" content="Leaked Password Check"><meta property="og:description" content="Is your password already in a data breach? Check it without sending it anywhere.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/passwords.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.pw{display:flex;gap:8px}.pw .inp{font-family:var(--mono);font-size:17px;letter-spacing:.02em}
+.hash{margin:16px 0 0;padding:14px 16px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font:500 13px/1.6 var(--mono);word-break:break-all}
+.hash .sent{background:var(--yel);color:#111;padding:1px 3px;border-radius:4px}.hash .kept{color:var(--dim)}
+.hash small{word-break:normal;display:block;font-family:var(--sans);color:var(--mute);font-size:13px;margin-top:6px}
+.res{display:grid;grid-template-columns:260px 1fr;gap:26px;align-items:center}
+.gauge{width:100%;height:auto;overflow:visible}
+.gauge .trk{fill:none;stroke:var(--soft);stroke-width:22;stroke-linecap:round}
+.gauge .seg{fill:none;stroke-width:22;stroke-linecap:butt}
+.gauge .ndl{transition:transform .9s cubic-bezier(.3,1.4,.5,1);transform-origin:130px 130px}
+.gauge .lb{font:500 9px var(--mono);fill:var(--dim);letter-spacing:.08em}
+.verdict{padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg);margin-bottom:14px}
+.verdict b{display:block;font-size:22px;letter-spacing:-.01em;line-height:1.25}
+.verdict.bad{border-color:rgba(194,29,22,.4);background:rgba(229,38,31,.06)}.verdict.bad b{color:var(--red)}
+.verdict.good b{color:#1E8E4E}:root[data-theme=dark] .verdict.good b{color:#5BD68C}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.why li{display:flex;gap:10px;font-size:15px;color:var(--mute)}.why li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;margin-top:8px;background:var(--line2)}
+.why li.x::before{background:var(--red)}.why li.ok::before{background:#1E8E4E}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:10px;font-size:15px}
+.steps li::before{content:counter(s);width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:var(--soft);font:600 13px var(--sans);box-shadow:var(--rim)}
+.gen{display:flex;gap:8px;align-items:center;margin-top:10px}.gen code{flex:1;font:500 15px var(--mono);padding:10px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line);word-break:break-all}
+@media (max-width:700px){.res{grid-template-columns:1fr}.gauge{max-width:240px;margin:auto}}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+
+<main class="tool"><div class="wrap">
+<div class="top"><div><a class="crumb" href="../../#tools">← Free tools</a><p class="mono kicker" style="margin-top:14px">Breach lookup</p>
+<h1 class="d">Leaked Password Check</h1><p>Criminals try leaked passwords first. Find out if yours is already on their list, and how strong it really is.</p></div>
+<div id="priv"></div></div>
+
+<div class="two-col">
+<section class="panel">
+ <form id="f" autocomplete="off"><div class="field"><label for="p">Password to check</label>
+ <div class="pw"><input class="inp" id="p" type="password" spellcheck="false" autocapitalize="off" required>
+ <button class="btn o sm" type="button" id="eye" aria-pressed="false" style="margin:0">Show</button></div></div>
+ <button class="btn y" type="submit" style="margin:0">Check it</button></form>
+ <div class="hash" id="hash" hidden></div>
+ <div class="or">or</div>
+ <span class="lbl">Make a strong one</span>
+ <div class="gen"><code id="g" aria-live="polite">—</code><button class="btn o sm" type="button" id="gn" style="margin:0">Generate</button><button class="btn o sm" type="button" id="cp" style="margin:0" disabled>Copy</button></div>
+ <p class="note" style="margin-top:10px">20 random characters from your device's secure generator. Save it in a password manager, not in a note.</p>
+</section>
+
+<section class="panel" id="out" aria-live="polite">
+ <div class="empty"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+ <b style="color:var(--txt)">Your result will show up here</b><span class="note">Test a password you actually use. It is never sent, stored or logged.</span></div>
+</section>
+</div>
+</div></main>
+<footer><div class="wrap"><span>Breach data: <a href="https://haveibeenpwned.com/Passwords" target="_blank" rel="noopener">Pwned Passwords by Have I Been Pwned</a> (k-anonymity range API).</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('Your password is hashed here (SHA-1). Only the first 5 characters of the hash go to the breach database.');
+const $=id=>document.getElementById(id),out=$('out');
+$('eye').onclick=()=>{const p=$('p'),on=p.type==='password';p.type=on?'text':'password';$('eye').textContent=on?'Hide':'Show';$('eye').setAttribute('aria-pressed',on);};
+
+// Fuerza: largo, variedad y patrones que los atacantes prueban primero. Sin tiempos de descifrado.
+const COMMON=['password','123456','12345678','qwerty','abc123','letmein','iloveyou','admin','welcome','monkey','dragon','football','baseball','sunshine','princess','master','shadow','superman','trustno1','starwars','login','passw0rd','hello','freedom','whatever','michael','jordan','summer','winter','spring'];
+const ROWS=['qwertyuiop','asdfghjkl','zxcvbnm','abcdefghijklmnopqrstuvwxyz','01234567890'];
+function strength(p){
+ const why=[],low=p.toLowerCase(),de=low.replace(/[@4]/g,'a').replace(/3/g,'e').replace(/[1!|]/g,'i').replace(/0/g,'o').replace(/[$5]/g,'s').replace(/7/g,'t');
+ const cls=[/[a-z]/,/[A-Z]/,/\d/,/[^A-Za-z0-9]/].filter(r=>r.test(p)).length,pool=[26,26,10,33].filter((_,i)=>[/[a-z]/,/[A-Z]/,/\d/,/[^A-Za-z0-9]/][i].test(p)).reduce((a,b)=>a+b,0);
+ let bits=p.length*Math.log2(Math.max(pool,2));
+ const seq=ROWS.some(r=>{for(let i=0;i+4<=r.length;i++){const s=r.slice(i,i+4);if(low.includes(s)||low.includes([...s].reverse().join('')))return true;}return false;});
+ const word=COMMON.find(w=>de.includes(w));
+ if(word){bits=Math.min(bits,18);why.push(['x',`Built on “${word}”, one of the most used passwords.`]);}
+ if(seq){bits-=12;why.push(['x','Has a keyboard or alphabet run (like “qwer” or “1234”).']);}
+ if(/(.)\1\1/.test(p)){bits-=8;why.push(['x','Repeats the same character three times.']);}
+ if(/(19|20)\d\d/.test(p)){bits-=6;why.push(['x','Contains a year. Birthdays and years are tried early.']);}
+ why.push([p.length>=15?'ok':p.length>=12?'':'x',`${p.length} characters. ${p.length>=15?'Long is the best defense.':'NIST asks for at least 15 when a password is the only lock (SP 800-63B).'}`]);
+ why.push([cls>=3?'ok':'',`${cls} of 4 character types (lower, upper, digits, symbols).`]);
+ const score=bits<28?0:bits<40?1:bits<60?2:bits<80?3:4;
+ return {score,why};
+}
+async function sha1(t){const b=await crypto.subtle.digest('SHA-1',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('').toUpperCase();}
+
+function gauge(score){
+ // Medio dial de 5 tramos; la aguja apunta al tramo de la fuerza.
+ const C=130,R=100,cols=['#C21D16','#E5261F','#F2A900','#9BBF2F','#1E8E4E'],names=['VERY WEAK','WEAK','FAIR','STRONG','VERY STRONG'];
+ const P=a=>`${(C+R*Math.cos(a)).toFixed(1)} ${(C+R*Math.sin(a)).toFixed(1)}`;
+ const segs=cols.map((c,i)=>{const a0=Math.PI+i*Math.PI/5+.02,a1=Math.PI+(i+1)*Math.PI/5-.02;return `<path class="seg" stroke="${c}" opacity="${i===score?1:.28}" d="M${P(a0)}A${R} ${R} 0 0 1 ${P(a1)}"/>`;}).join('');
+ const ang=-90+(score+.5)*36;
+ return `<svg class="gauge" viewBox="0 0 260 160" role="img" aria-label="Strength: ${names[score].toLowerCase()}"><path class="trk" d="M${P(Math.PI)}A${R} ${R} 0 0 1 ${P(0)}"/>${segs}
+  <g class="ndl" id="ndl" style="transform:rotate(-90deg)"><path d="M126 130 130 44 134 130Z" fill="var(--txt)"/><circle cx="130" cy="130" r="9" fill="var(--txt)"/><circle cx="130" cy="130" r="3" fill="var(--card)"/></g>
+  <text class="lb" x="130" y="156" text-anchor="middle">${names[score]}</text></svg>`;
+}
+
+$('f').onsubmit=async e=>{
+ e.preventDefault();const p=$('p').value;if(!p)return;
+ out.innerHTML='<div class="empty"><span class="spin"></span><span class="note">Checking…</span></div>';
+ const h=await sha1(p),pre=h.slice(0,5),suf=h.slice(5);
+ $('hash').hidden=false;$('hash').innerHTML=`<span class="lbl">What leaves your device</span><div><span class="sent">${pre}</span><span class="kept">${suf}</span></div><small>Only the 5 yellow characters are sent. The service returns hundreds of matches and this page looks for yours, here.</small>`;
+ let count=null;
+ try{const r=await fetch('https://api.pwnedpasswords.com/range/'+pre,{headers:{'Add-Padding':'true'}});if(!r.ok)throw 0;
+  const line=(await r.text()).split('\n').find(l=>l.startsWith(suf+':'));count=line?parseInt(line.split(':')[1]):0;}catch(err){count=null;}
+ const s=strength(p);
+ const v=count==null?`<div class="verdict"><b>Could not reach the breach database.</b><span class="note">Check your connection and try again. The strength check below still works.</span></div>`
+  :count>0?`<div class="verdict bad"><b>Found in ${count.toLocaleString('en-US')} breached ${count===1?'record':'records'}.</b><span class="note">Attackers already have it. Change it everywhere you use it, starting with email and banking.</span></div>`
+  :`<div class="verdict good"><b>Not found in known breaches.</b><span class="note">Good sign, not a guarantee. Still use it in only one place.</span></div>`;
+ out.innerHTML=`${v}<div class="res">${gauge(s.score)}<ul class="why">${s.why.map(([c,t])=>`<li class="${c}">${K.esc(t)}</li>`).join('')}</ul></div>
+  <h2 class="lbl" style="margin:22px 0 12px">What to do now</h2><ol class="steps">
+  <li><span>Use a password manager so every account gets its own long, random password. <a href="https://www.cisa.gov/secure-our-world/use-strong-passwords" target="_blank" rel="noopener">CISA: Use strong passwords</a></span></li>
+  <li><span>Turn on multifactor authentication on email, bank and social accounts first. <a href="https://www.cisa.gov/secure-our-world/turn-mfa" target="_blank" rel="noopener">CISA: Turn on MFA</a></span></li>
+  <li><span>Check which breaches your email address was in. <a href="https://haveibeenpwned.com" target="_blank" rel="noopener">Have I Been Pwned</a></span></li></ol>`;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{const n=$('ndl');if(n)n.style.transform=`rotate(${-90+(s.score+.5)*36}deg)`;}));
+};
+
+const CH='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%^&*-_=+?';
+$('gn').onclick=()=>{const v=new Uint32Array(20);crypto.getRandomValues(v);
+ // Rechazo para que cada carácter tenga la misma probabilidad.
+ let s='';for(let i=0;s.length<20;i++){const x=i<20?v[i]:crypto.getRandomValues(new Uint32Array(1))[0];const lim=Math.floor(2**32/CH.length)*CH.length;if(x<lim)s+=CH[x%CH.length];}
+ $('g').textContent=s;$('cp').disabled=false;};
+$('cp').onclick=()=>navigator.clipboard.writeText($('g').textContent).then(()=>toast('Copied. Paste it into your password manager.'));
+</script>
+</body></html>
