@@ -1,7 +1,7 @@
 {
  "num": "001",
  "slug": "001-knight-capital",
- "titulo": "97 Warnings Nobody Read Cost $460 Million",
+ "titulo": "This Company Ignored 97 Emails and Lost $460 Million",
  "gancho": "Seven servers got the new code. The eighth didn't. 97 warning emails arrived before the open, and nobody was assigned to read them.",
  "resumen": "On August 1, 2012, one of Knight Capital's eight servers was still running nine-year-old code. For about 45 minutes it kept sending orders nobody asked for. The warning emails had started arriving at 8:01 that morning.",
  "fecha": "August 1, 2012",
@@ -88,16 +88,18 @@
   {
    "area": "Money",
    "icon": "card",
-   "txt": "Turn on an alert for every card charge, then get your free credit reports.",
+   "txt": "Run your last bank statement through the Forgotten Charges Finder, turn on an alert for every card charge, then get your free credit reports.",
    "url": "https://www.annualcreditreport.com",
-   "enlace": "AnnualCreditReport.com"
+   "enlace": "AnnualCreditReport.com",
+   "tool": "subscriptions"
   },
   {
    "area": "Accounts",
    "icon": "lock",
-   "txt": "Check your email for known breaches, then turn on multifactor authentication.",
+   "txt": "Run your main passwords through the Leaked Password Check, then turn on multifactor authentication.",
    "url": "https://www.cisa.gov/secure-our-world/turn-mfa",
-   "enlace": "CISA: Turn on MFA"
+   "enlace": "CISA: Turn on MFA",
+   "tool": "passwords"
   },
   {
    "area": "Data",
@@ -109,9 +111,10 @@
   {
    "area": "Car",
    "icon": "car",
-   "txt": "Put your VIN into the recall lookup and book any open safety recall.",
+   "txt": "Run the Car Recall Check with your VIN, then book any open safety recall. The repair is free.",
    "url": "https://www.nhtsa.gov/recalls",
-   "enlace": "NHTSA recall lookup"
+   "enlace": "NHTSA recall lookup",
+   "tool": "recalls"
   },
   {
    "area": "Home",
@@ -123,26 +126,22 @@
   {
    "area": "Shared",
    "icon": "people",
-   "txt": "Write one name next to every shared warning, at home and at work. Never \"us\"."
+   "txt": "Put one name next to every shared warning on the Warning Owner Board, at home and at work. Never \"us\".",
+   "tool": "alerts"
   }
  ],
  "recursos": [
   {
    "propio": true,
    "tipo": "Interactive diagnostic",
+   "para": "Find your weak spots",
    "nombre": "The Warning Audit",
    "desc": "Measures the four abilities Knight lacked (detect, own, stop, verify). Charts of your answers, your biggest gaps and a 7-day plan.",
    "url": "audit/"
   },
   {
-   "propio": true,
-   "tipo": "Printable PDF",
-   "nombre": "Warning Audit workbook",
-   "desc": "Two-page sheet to fill by hand, with every official link.",
-   "url": "audit/warning-audit-workbook.pdf"
-  },
-  {
    "tipo": "Official report",
+   "para": "What really happened",
    "nombre": "SEC Order 34-70694",
    "desc": "The full findings of the investigation.",
    "url": "https://www.sec.gov/litigation/admin/2013/34-70694.pdf",
@@ -150,6 +149,7 @@
   },
   {
    "tipo": "Official",
+   "para": "The fine, in short",
    "nombre": "SEC press release 2013-222",
    "desc": "The $12 million fine and the market access rule.",
    "url": "https://www.sec.gov/news/press-release/2013-222",
@@ -157,6 +157,7 @@
   },
   {
    "tipo": "Free book chapter",
+   "para": "Alerts people act on",
    "nombre": "Google SRE: Monitoring",
    "desc": "How engineers design alerts that a human actually acts on.",
    "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
@@ -164,6 +165,7 @@
   },
   {
    "tipo": "Free book chapter",
+   "para": "Who decides in a crisis",
    "nombre": "Google SRE: Managing incidents",
    "desc": "Who decides what when everything is on fire.",
    "url": "https://sre.google/sre-book/managing-incidents/",
@@ -171,6 +173,7 @@
   },
   {
    "tipo": "Free book chapter",
+   "para": "Learn without blaming",
    "nombre": "Google SRE: Postmortem culture",
    "desc": "How to learn from a screwup without blaming one person.",
    "url": "https://sre.google/sre-book/postmortem-culture/",
@@ -178,6 +181,7 @@
   },
   {
    "tipo": "Free tool",
+   "para": "Is my email leaked?",
    "nombre": "Have I Been Pwned",
    "desc": "Check if your email shows up in a known data breach.",
    "url": "https://haveibeenpwned.com",
@@ -185,6 +189,7 @@
   },
   {
    "tipo": "Official guide",
+   "para": "Block identity theft",
    "nombre": "USA.gov: credit freeze",
    "desc": "Freeze your credit for free at the three bureaus.",
    "url": "https://www.usa.gov/credit-freeze",
@@ -200,5 +205,9 @@
    "nombre": "SEC press release 2013-222",
    "url": "https://www.sec.gov/news/press-release/2013-222"
   }
- ]
+ ],
+ "costo": {
+  "v": "$460M",
+  "l": "in ~45 minutes"
+ }
 }
