@@ -33,7 +33,8 @@ const CAL='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="c
 Promise.all([fetch('caso.json').then(r=>r.json()),fetch('../../data/tools.json').then(r=>r.json()).catch(()=>({tools:[]})),fetch('../../data/casos.json').then(r=>r.json()).catch(()=>({casos:[]}))]).then(([c,{tools},{casos}])=>{
  const TOOL=Object.fromEntries(tools.map(t=>[t.slug,t])),tl=k=>TOOL[k];
  const vid=c.youtube?`https://www.youtube-nocookie.com/embed/${encodeURIComponent(c.youtube)}?enablejsapi=1&rel=0`:'';
- const player=c.youtube?`<div class="player"><iframe id="yt" src="${vid}" title="${esc(c.titulo)}" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`:'';
+ const player=c.youtube?`<div class="player"><iframe id="yt" src="${vid}" title="${esc(c.titulo)}" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`
+  :`<div class="soon"><div class="sp"><img src="../../assets/obj/${esc(c.slug)}.webp" width="640" height="400" alt=""><i aria-hidden="true"></i></div><div><b>The video is on its way</b><p>This case is coming to YouTube, and it will play right here.</p><a class="btn o sm" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe to catch it</a></div></div>`;
  const orden=[...casos].sort((a,b)=>a.num-b.num),yo=orden.findIndex(x=>x.slug===c.slug),ant=orden[yo-1],sig=orden[yo+1];
  const tabs=[['week','Your 7 days'],['tools','Free tools'],['story','How it fell']];
  const own=c.recursos.filter(r=>r.propio),grp={record:'The record',check:'Check yourself',deeper:'Go deeper'};
@@ -42,7 +43,7 @@ Promise.all([fetch('caso.json').then(r=>r.json()),fetch('../../data/tools.json')
  const seekable=!!c.youtube&&c.linea.some(x=>x.s!=null);
  document.getElementById('app').innerHTML=`<header class="chead"><div class="wrap">
  <div><p class="crumbs"><a href="../../#cases">Cases</a><span>${esc(c.fecha)}</span></p><h1 class="d">${esc(c.titulo)}</h1><p class="sum">${esc(c.resumen)}</p>
-  <p class="acts">${audit?`<a class="btn y" href="${esc(audit.url)}">${esc(audit.para||audit.nombre)}</a>`:''}${c.fuentes[0]?`<a class="btn o" href="${esc(c.fuentes[0].url)}"${ext(c.fuentes[0].url)}>Read the official record</a>`:''}</p></div>
+  <p class="acts">${audit?`<a class="btn y" href="${esc(audit.url)}">${esc(audit.para||audit.nombre)}</a>`:''}${c.youtube?`<a class="btn o" href="https://www.youtube.com/watch?v=${encodeURIComponent(c.youtube)}" target="_blank" rel="noopener">Watch on YouTube</a>`:''}${c.fuentes[0]?`<a class="btn o" href="${esc(c.fuentes[0].url)}"${ext(c.fuentes[0].url)}>Read the official record</a>`:''}</p></div>
  <div class="st" id="st"><img src="../../assets/obj/${esc(c.slug)}.webp" width="640" height="400" alt=""></div></div></header>
  <div class="wrap cbody"><ul class="nums">${c.numeros.map(n=>`<li${n.rojo?' class="red"':''}><b>${esc(n.v)}</b><span>${esc(n.l)}</span></li>`).join('')}</ul>${player}
  <section class="cmain"><div class="tabs" role="tablist">${tabs.map(([k,t],i)=>`<button class="chip" role="tab" id="t-${k}" aria-controls="p-${k}" aria-selected="${i===0}" tabindex="${i===0?0:-1}">${t}</button>`).join('')}</div>
