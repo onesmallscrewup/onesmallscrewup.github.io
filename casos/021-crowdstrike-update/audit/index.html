@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ring Test: Everyone, or a few first? · One Small Screwup</title>
+<meta name="description" content="Send an update to a thousand computers in rings and see how many you lose if it turns out to be bad.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/casos/021-crowdstrike-update/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Ring Test"><meta property="og:description" content="Send an update to a thousand computers in rings and see how many you lose if it turns out to be bad.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/casos/021-crowdstrike-update/miniatura.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Ring Test</span></p>
+<h1 class="d">Everyone, or a few first?</h1><p>You have an update that stops a thief who is breaking in right now. It might also be broken. Nobody can tell you which, so choose who gets it first.</p></div><div id="priv" data-t=""></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>#c{width:100%;height:auto;display:block;border-radius:12px;background:#10141C}.ley{display:flex;gap:22px;flex-wrap:wrap;margin:14px 0 0;font-size:17px;color:var(--mute)}.ley i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:7px;vertical-align:-1px}</style>
+<div class="two-col"><section class="panel"><p class="q">Who gets it first?</p><div id="g"></div><div id="w" style="margin-top:22px"></div><div id="n"></div><button class="btn y" id="go" type="button" style="margin-top:18px">Send the update</button></section>
+<section class="panel vivo"><canvas id="c" width="1000" height="500" role="img" aria-label="A thousand computers"></canvas><p class="ley"><span><i style="background:#3A4354"></i>waiting</span><span><i style="background:#35B36B"></i>protected</span><span><i style="background:#2F6BFF"></i>down</span><span><i style="background:#FFD21F"></i>robbed</span></p><p class="ver" id="v" aria-live="polite"></p><p class="note" id="x" style="font-size:17px"></p></section></div>
+<script>
+const $=i=>document.getElementById(i),N=1000,ctx=$('c').getContext('2d'),COL=['#3A4354','#35B36B','#2F6BFF','#FFD21F'];let g=1000,w=30,n=20,E=new Uint8Array(N),tim=0,his=K.store('oss-rings',{b:0,j:0}),h=his.get();
+const pinta=()=>{ctx.clearRect(0,0,1000,500);for(let i=0;i<N;i++){ctx.fillStyle=COL[E[i]];ctx.fillRect((i%50)*20+3,((i/50)|0)*25+4,14,17);}};
+const anillos=()=>{const a=[];let q=g,t=0,s=0;while(s<N){const k=Math.min(q,N-s);a.push([t,k]);s+=k;q=q*10;t+=w;}return a;};
+const fmt=m=>m<60?`${Math.round(m)} minutes`:m%60?`${Math.floor(m/60)} h ${Math.round(m%60)} min`:`${m/60} hour${m>60?'s':''}`;
+const plan=()=>{const A=anillos(),fin=A[A.length-1][0],mal=A.filter(([t])=>t<n).reduce((s,a)=>s+a[1],0);$('v').className='ver';$('v').textContent=A.length>1?`${A.length} rings. Everybody has it after ${fmt(fin)}.`:'One ring. Everybody has it at once.';$('x').textContent=`If it's bad, you lose ${mal.toLocaleString('en-US')} before anybody notices.`;};
+const envia=()=>{clearInterval(tim);E.fill(0);const mala=Math.random()<.5,A=anillos(),fin=A[A.length-1][0],or=[...E.keys()].sort(()=>Math.random()-.5);let m=0,p=0,caidos=0,rob=0,parado=false,j=0;$('go').textContent='Send another one';const paso=Math.max(1,fin/90),T=Math.max(fin,mala?n:0);
+ tim=setInterval(()=>{while(!parado&&j<A.length&&A[j][0]<=m){if(mala&&m>=n){parado=true;break;}for(let k=0;k<A[j][1];k++){const i=or[p++];if(E[i]===3)continue;E[i]=mala?2:1;if(mala)caidos++;}j++;}
+ if(mala&&m>=n)parado=true;if(Math.random()<paso/12){const L=or.slice(p);if(L.length){const i=L[Math.random()*L.length|0];if(!E[i]){E[i]=3;rob++;}}}pinta();$('v').className='ver';$('v').textContent=`${fmt(m)} in`;$('x').textContent=mala&&caidos?`${caidos.toLocaleString('en-US')} computers have gone blue.`:'So far it looks fine.';
+ if((parado&&mala)||(!mala&&j>=A.length)||m>T+n){clearInterval(tim);h.j++;if(mala)h.b++;his.set(h);$('v').className='ver '+(mala?caidos>50?'mal':'bien':'bien');$('v').textContent=mala?`It was bad. You lost ${caidos.toLocaleString('en-US')}.`:`It was good. Everybody's protected${fin?' in '+fmt(fin):' at once'}.`;$('x').textContent=mala?caidos===N?'All of them, before the first phone call. Someone now has to walk to each one with a key ring.':caidos>50?'The next ring went out before anybody had time to complain. Wait longer than it takes you to notice.':`Somebody said "hang on" and the rest never found out.`:`Waiting cost you ${rob} ${rob===1?'computer':'computers'} robbed in the meantime. That is the price of caution, and it isn't zero.`;}m+=paso;},matchMedia('(prefers-reduced-motion: reduce)').matches?8:55);};
+K.opts($('g'),[['1000','Everybody','as it was done'],['100','A hundred','then the rest'],['10','Ten','then 100, then the rest'],['1','One','then 10, 100 and the rest']],v=>{g=+v;clearInterval(tim);E.fill(0);pinta();plan();},'1000');K.rango($('w'),{t:'Wait between rings',min:5,max:240,step:5,v:30,f:fmt},v=>{w=v;plan();});K.rango($('n'),{t:'Your team notices after',min:5,max:120,step:5,v:20,f:fmt},v=>{n=v;plan();});$('go').onclick=envia;pinta();plan();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf" target="_blank" rel="noopener">CrowdStrike, External Technical Root Cause Analysis</a>. A teaching model. A bad update knocks out every computer it reaches, and your team notices after the time you choose. The thief breaks into a few unprotected computers every hour.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

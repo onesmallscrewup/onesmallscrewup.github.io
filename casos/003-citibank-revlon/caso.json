@@ -1,0 +1,195 @@
+{
+ "num": "003",
+ "slug": "003-citibank-revlon",
+ "titulo": "Watch the Money: The $894 Million Mistake",
+ "gancho": "A bank meant to send $7.8 million. It sent almost $900 million. Three employees reviewed the payment, and a warning screen never said how much.",
+ "resumen": "On August 11, 2020, Citibank, acting as agent on a Revlon loan, meant to pay lenders $7.8 million of interest and keep the principal in an internal account. One of three required fields was set instead of all three, and the payment went out: about $894 million of the bank's own money to 315 lenders. The maker, checker and approver all believed one box was enough, and the warning screen did not say the amount. A district court let the lenders keep about $500 million in February 2021. The Second Circuit vacated that judgment in September 2022.",
+ "fecha": "August 11, 2020",
+ "temas": [
+  "Banking",
+  "Finance"
+ ],
+ "herramienta": "Six-Eye Test",
+ "youtube": "",
+ "numeros": [
+  {
+   "v": "$894M",
+   "l": "of the bank's own money sent to lenders by mistake",
+   "rojo": true
+  },
+  {
+   "v": "3",
+   "l": "people reviewed and approved the payment"
+  },
+  {
+   "v": "1 of 3",
+   "l": "required fields set: Front, Fund and Principal",
+   "rojo": true
+  },
+  {
+   "v": "$500M",
+   "l": "about how much 126 holders kept after recall notices",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "5:15–5:45 PM",
+   "d": "The maker builds the payment and checks only the PRINCIPAL field. The manual says FRONT, FUND and PRINCIPAL must all point to the wash account.",
+   "rojo": true
+  },
+  {
+   "t": "5:45 PM",
+   "d": "The maker emails the checker: principal to wash account, interest to the investors account."
+  },
+  {
+   "t": "Evening",
+   "d": "The checker emails the approver. The approver replies: \"Looks good, please proceed. Principal is going to wash.\""
+  },
+  {
+   "t": "About 6:00 PM",
+   "d": "A warning appears: funds will be sent out of the bank. It does not say how much. The checker, releasing interest, clicks yes.",
+   "rojo": true
+  },
+  {
+   "t": "6:53 PM",
+   "d": "Screenshots arrive showing both $7.8 million and $894 million in the Amount Paid field. Nobody notices."
+  },
+  {
+   "t": "Aug 12, 9:37 AM",
+   "d": "Reconciliation shows large cash breaks. The checker writes: it looks like funds have gone out along with principal."
+  },
+  {
+   "t": "Aug 12, about 2:25 PM",
+   "d": "Citibank starts sending recall notices to the lenders."
+  },
+  {
+   "t": "Feb 16, 2021",
+   "d": "The district court rules that the lenders who kept the money may keep it.",
+   "rojo": true
+  },
+  {
+   "t": "Sep 8, 2022",
+   "d": "The Second Circuit vacates the judgment and sends the case back: the loan was not due for three years."
+  }
+ ],
+ "leccion": "A review is worth what the reviewer can see, not what they are told. A second signature on a summary is not a second check, and a warning that never says how much is just a delay. Each day below gives you a tool to test your own approvals with your own data.",
+ "reto": [
+  {
+   "area": "Day 1",
+   "icon": "audit",
+   "txt": "Map one approval chain you are part of and mark what each reviewer really sees: the thing itself, a summary or someone's word.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Day 2",
+   "icon": "lock",
+   "txt": "Paste a warning from an app you use. It checks whether it says what, how much, to whom and whether it can be undone, and rewrites it with the number in front.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Day 3",
+   "icon": "card",
+   "txt": "Take something you are about to send for review, pick the one number that would hurt most if wrong, and put it first in a cover note.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "Day 4",
+   "icon": "people",
+   "txt": "Take the ten-request test and see how often the label fooled you and how often you opened the thing.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "Day 5",
+   "icon": "audit",
+   "txt": "Change one step in your chain so the last reviewer can open the thing, save a version and compare the real looks before and after.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Day 6",
+   "icon": "people",
+   "txt": "Send the rewritten warning, with the ready-made message, to the person who owns that screen.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Day 7",
+   "icon": "cloud",
+   "txt": "Print your one-page review report from everything you entered.",
+   "tool": "review-report"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "tipo": "Diagnostic + diagram",
+   "para": "Does my reviewer see the thing?",
+   "nombre": "Six-Eye Test",
+   "desc": "Map an approval chain and see how many reviewers look at the real thing.",
+   "url": "../../tools/six-eyes/"
+  },
+  {
+   "propio": true,
+   "tipo": "Test + rewriter",
+   "para": "Is my warning clear enough?",
+   "nombre": "Stop-Sign Rewriter",
+   "desc": "Check a warning for what, how much, to whom and undo, and rewrite it.",
+   "url": "../../tools/stop-sign/"
+  },
+  {
+   "propio": true,
+   "tipo": "Note builder + reminder",
+   "para": "Put the costly number first",
+   "nombre": "Cover Note",
+   "desc": "Pick the number that matters and get a one-line note that leads with it.",
+   "url": "../../tools/cover-note/"
+  },
+  {
+   "propio": true,
+   "tipo": "Test + chart",
+   "para": "How often does a label fool me?",
+   "nombre": "Looks-Good Test",
+   "desc": "Ten fictional approval requests: open the thing or trust the label.",
+   "url": "../../tools/looks-good/"
+  },
+  {
+   "propio": true,
+   "tipo": "Printable report",
+   "para": "My approvals on one page",
+   "nombre": "Review Report",
+   "desc": "One printable page built from everything you entered.",
+   "url": "../../tools/review-report/"
+  },
+  {
+   "tipo": "Court ruling",
+   "para": "What really happened",
+   "nombre": "District court ruling, 20-cv-6539",
+   "desc": "Findings of fact on the Revlon payment (S.D.N.Y., Feb. 16, 2021).",
+   "url": "https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Citibank%20Opinion.pdf",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Court ruling",
+   "para": "How it was reversed",
+   "nombre": "Second Circuit decision, 21-487",
+   "desc": "The appeals court vacates the judgment (Sept. 8, 2022).",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca2-21-00487/pdf/USCOURTS-ca2-21-00487-0.pdf",
+   "grupo": "record"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "In re Citibank August 11, 2020 Wire Transfers, 20-cv-6539 (S.D.N.Y., Feb. 16, 2021)",
+   "url": "https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Citibank%20Opinion.pdf"
+  },
+  {
+   "nombre": "Citibank, N.A. v. Brigade Capital Management, 21-487 (2d Cir., Sept. 8, 2022)",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca2-21-00487/pdf/USCOURTS-ca2-21-00487-0.pdf"
+  }
+ ],
+ "costo": {
+  "v": "$894M",
+  "l": "sent by mistake"
+ },
+ "grupo": "Money and code",
+ "ano": 2020
+}

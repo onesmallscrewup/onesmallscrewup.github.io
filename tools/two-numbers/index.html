@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Numbers: why don&#x27;t these two numbers agree? · One Small Screwup</title>
+<meta name="description" content="Enter two numbers that should match. It looks for the usual reasons they don&#x27;t: pounds and kilograms, swapped digits, a slipped decimal, monthly against yearly.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/two-numbers/">
+<meta property="og:type" content="website"><meta property="og:title" content="Two Numbers"><meta property="og:description" content="Enter two numbers that should match. It looks for the usual reasons they don&#x27;t: pounds and kilograms, swapped digits, a slipped decimal, monthly against yearly.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/two-numbers.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.bars{display:grid;gap:12px;margin:4px 0 20px}
+.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;font:600 18px var(--sans)}
+.bars i{display:block;height:34px;border-radius:6px;background:var(--yel);transition:width .5s var(--ease)}.bars div+div i{background:var(--txt)}
+.why{font:600 25px/1.3 var(--sans);letter-spacing:-.01em;margin:0 0 8px}
+.msg{white-space:pre-wrap;font:16px/1.55 var(--sans);padding:16px;border-radius:12px;border:1px solid var(--line2);background:var(--bg);margin:16px 0 0}
+.also{margin:14px 0 0;padding:0 0 0 18px;color:var(--mute);font-size:15px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media print{.noprint{display:none!important}}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Two Numbers</span></p>
+<h1 class="d">Why don't these two numbers agree?</h1><p>Hubble failed two cheap tests and passed the expensive one, and the cheap ones were right. When two answers disagree, the gap itself often says why: a unit, a swapped digit, a slipped decimal.</p></div><div id="priv"></div></div>
+<div class="two-col">
+<section class="panel">
+ <div class="field"><label for="n">What are both numbers supposed to be?</label><input class="inp" id="n" maxlength="60" placeholder="e.g. fuel on board, invoice total, room width"></div>
+ <div class="pair"><div class="field"><label for="a">First answer</label><input class="inp" id="a" inputmode="decimal" maxlength="24" placeholder="13,597"></div>
+ <div class="field"><label for="b">Second answer</label><input class="inp" id="b" inputmode="decimal" maxlength="24" placeholder="6,169"></div></div>
+ <span class="lbl">Try one</span>
+ <div class="acts" style="margin-top:8px"><button class="chip" type="button" data-x="Fuel on board, Air Canada 143|13,597|6,169">The Gimli fuel</button><button class="chip" type="button" data-x="Invoice total|4,392|4,932">An invoice</button><button class="chip" type="button" data-x="Rent we budgeted|1,450|17,400">A budget</button></div>
+</section>
+<section class="panel" aria-live="polite" id="out"></section></div>
+</div></main>
+<footer><div class="wrap"><span>Sources: <a href="https://ntrs.nasa.gov/citations/19910003124" target="_blank" rel="noopener">NASA, Hubble Optical Systems Failure Report</a> and <a href="https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf" target="_blank" rel="noopener">Board of Inquiry, Air Canada 143</a>. Conversion factors: <a href="https://www.nist.gov/pml/owm/metric-si/unit-conversion" target="_blank" rel="noopener">NIST</a>.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy("What you type stays in this browser. Nothing is sent anywhere.");
+const $=id=>document.getElementById(id),E=K.esc;
+// Razones conocidas entre dos cifras que deberían coincidir. Se compara la razón mayor/menor con 1 % de tolerancia.
+const RAZON=[[2.20462,'One is probably in pounds and the other in kilograms.','Which unit is each one in, pounds or kilograms?'],[1.60934,'One is probably in miles and the other in kilometers.','Is each one in miles or kilometers?'],
+ [3.28084,'One is probably in feet and the other in meters.','Is each one in feet or meters?'],[3.78541,'One is probably in gallons and the other in liters.','Is each one in U.S. gallons or liters?'],
+ [2.54,'One is probably in inches and the other in centimeters.','Is each one in inches or centimeters?'],[1.15078,'One is probably in knots and the other in miles per hour.','Is each one in knots or miles per hour?'],
+ [1.20095,'One is probably in U.S. gallons and the other in imperial gallons.','Which gallon is each one using?'],[28.3495,'One is probably in ounces and the other in grams.','Is each one in ounces or grams?'],
+ [12,'One is probably monthly and the other yearly, or one is in feet and the other in inches.','Is each one per month or per year?'],[52,'One is probably weekly and the other yearly.','Is each one per week or per year?'],[7,'One is probably daily and the other weekly.','Is each one per day or per week?'],
+ [60,'One is probably in minutes and the other in hours or seconds.','What unit of time is each one in?'],[24,'One is probably in hours and the other in days.','Is each one in hours or days?'],
+ [10,'A decimal point has probably slipped one place.','Can you check where the decimal point goes in each one?'],[100,'One is probably in cents and the other in dollars, or one is a percentage.','Is each one in cents or dollars?'],[1000,'One is probably in thousands.','Is either of these written in thousands?'],
+ [2,'Something was probably counted twice, or one is one way and the other a round trip.','Did either of us count something twice?']];
+const num=s=>{const m=String(s).replace(/[\s,$€£%]/g,'').match(/^-?\d*\.?\d+/);return m?Math.abs(parseFloat(m[0])):NaN;};
+function causa(a,b){if(a===b)return{ok:true};const hi=Math.max(a,b),lo=Math.min(a,b),r=hi/lo,L=[];if(!lo)return{r,L};
+ const x=String(a).replace('.',''),y=String(b).replace('.','');
+ if(x.length===y.length){const d=[...x].map((c,i)=>c!==y[i]?i:-1).filter(i=>i>=0);
+  if(d.length===2&&x[d[0]]===y[d[1]]&&x[d[1]]===y[d[0]])L.push([0,'Two digits are swapped.','Can you read yours back to me, digit by digit?']);
+  else if(d.length===1&&x.length>2)L.push([0,'One digit is different. It looks like a typing slip.','Can you read yours back to me, digit by digit?']);}
+ else if(Math.abs(x.length-y.length)===1){const g=x.length>y.length?x:y,c=x.length>y.length?y:x;if(c.length>2&&[...g].some((_,i)=>g.slice(0,i)+g.slice(i+1)===c)&&Math.abs(r-10)>.1)L.push([0,'One of them has an extra digit.','Can you read yours back to me, digit by digit?']);}
+ for(const[k,t,q]of RAZON){const e=Math.abs(r/k-1);if(e<.01)L.push([e+.001,t,q]);}
+ return{r,L:L.sort((p,q)=>p[0]-q[0])};}
+const S=K.store('oss-two',{n:'',a:'',b:''});
+['n','a','b'].forEach(k=>{$(k).value=S.get()[k];$(k).oninput=()=>{S.set({...S.get(),[k]:$(k).value});draw();};});
+document.querySelectorAll('[data-x]').forEach(t=>t.onclick=()=>{const[n,a,b]=t.dataset.x.split('|');S.set({n,a,b});['n','a','b'].forEach(k=>$(k).value=S.get()[k]);draw();});
+function draw(){const s=S.get(),a=num(s.a),b=num(s.b),o=$('out');
+ if(isNaN(a)||isNaN(b)){o.innerHTML='<div class="empty"><p>Type both numbers and the likely reason appears here.</p></div>';return;}
+ const c=causa(a,b),hi=Math.max(a,b)||1,bar=(v,t)=>`<div><i style="width:${Math.max(1,v/hi*100)}%"></i><span>${E(t)}</span></div>`,bars=`<div class="bars">${bar(a,s.a)}${bar(b,s.b)}</div>`;
+ if(c.ok){o.innerHTML=bars+'<p class="why">They agree.</p><p class="note">That helps only if they came from different places. Two people using the same method, or the same wrong number, agree too. That is what happened on the Gimli flight: the fuel was worked out twice with the same factor.</p>';return;}
+ const pc=(hi/Math.min(a,b)-1)*100,[p,...mas]=c.L,what=s.n||'the same thing';
+ const msg=`We have two answers for ${what}: ${s.a} and ${s.b}.\n${p?`The bigger one is ${c.r.toFixed(c.r<10?3:1)} times the smaller. ${p[1]}\n${p[2]}`:'Before we pick one: what exactly did each of us measure, when, and starting from what?'}`;
+ o.innerHTML=bars+`<p class="why">${p?p[1]:'No usual suspect fits this gap.'}</p><p class="note">The bigger one is ${pc<1000?pc.toFixed(pc<10?1:0)+'% more than':c.r.toFixed(0)+' times'} the smaller. ${p?'This is a likely reason, not proof. Ask before you fix either one.':'Don\'t settle it by trusting the better tool. Find out what each one measured, when, and what it started from.'}</p>${mas.length?`<ul class="also">${mas.map(m=>`<li>Also possible: ${m[1][0].toLowerCase()+m[1].slice(1)}</li>`).join('')}</ul>`:''}
+ <div class="msg" id="m">${E(msg)}</div><div class="acts noprint"><button class="btn y sm" id="cp" type="button">Copy the message</button></div>`;
+ $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(msg);toast('Copied');}catch(e){toast('Select the text and copy it');}};}
+draw();
+</script>
+</body></html>

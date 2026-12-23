@@ -1,11 +1,11 @@
 # One Small Screwup: case files and free tools
 
-Static site for GitHub Pages: one page per video (story, numbers, timeline, 7-day challenge, sources) and free tools that work on the visitor's own data, in the browser.
+Static site for GitHub Pages. One page per true story, with the part that failed as a 3D object you can move, a 7-day challenge, an interactive that lets you make the mistake yourself, and the official record. Everything runs in the browser and nothing the visitor types leaves it.
 
 - `index.html`: home. Cases come from `data/casos.json`, tools from `data/tools.json`.
-- `casos/<slug>/`: case page (built from `04_Herramientas/plantillas/sitio/caso.html` + `caso.json`), thumbnail and its own diagnostic (`audit/`).
-- `tools/<slug>/`: one page per tool (subscriptions, passwords, recalls, alerts). Shared helpers in `assets/kit.js` (calendar `.ics`, share card, storage, privacy note).
-- `assets/fx.js`: theme, 3D tilt, hero dominoes and live counter, search palette (Ctrl+K), skip link, toast.
-- `assets/fonts/`: self-hosted IBM Plex Sans/Mono and Anton (logo only), declared in `assets/fonts.css`.
-- Built from the channel's production folder with `python 04_Herramientas/sitio.py 03_Videos/NNN_slug` (also writes `sitemap.xml` and `robots.txt`). Share images: `python 04_Herramientas/og_sitio.py`.
+- `casos/<slug>/`: case page, its data (`caso.json`), its share image and its interactive (`audit/`).
+- `tools/<slug>/`: one page per tool. Shared helpers in `assets/kit.js` (options, ranges, storage, calendar `.ics`, share card).
+- `assets/stage.js`: the 3D stage (three.js, self-hosted). `assets/cosas/<slug>.js`: one object per case. `assets/obj/<slug>.webp`: its still photo, used in lists and when 3D is off.
+- `assets/fx.js`: theme, search palette (Ctrl+K), skip link, toast.
+- `assets/fonts/`: self-hosted IBM Plex Sans/Mono and Anton (logo only).
 - Preview: `python -m http.server 8765` inside this folder, then open http://127.0.0.1:8765

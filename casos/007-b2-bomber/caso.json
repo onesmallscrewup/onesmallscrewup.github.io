@@ -1,0 +1,164 @@
+{
+ "num": "007",
+ "slug": "007-b2-bomber",
+ "titulo": "A Little Rain Destroyed a $1.4 Billion Bomber",
+ "gancho": "Somebody already knew how to prevent it. It was one step in a different order, and it never made it into the checklist.",
+ "resumen": "On February 23, 2008, a B-2 crashed on takeoff in Guam. Rain had got into its air sensors, a calibration recorded the water as normal, and the computers pitched the nose up 30 degrees. Both pilots survived. About two years earlier, some crews had learned to turn on the sensor heaters first. It never became the official procedure.",
+ "fecha": "February 23, 2008",
+ "temas": [
+  "Aviation",
+  "Know-how"
+ ],
+ "herramienta": "One-Line Note",
+ "costo": {
+  "v": "$1.4B",
+  "l": "one airplane, on takeoff"
+ },
+ "numeros": [
+  {
+   "v": "2 years",
+   "l": "the fix was known before the crash",
+   "rojo": true
+  },
+  {
+   "v": "12 knots",
+   "l": "slower than the cockpit showed",
+   "rojo": true
+  },
+  {
+   "v": "20",
+   "l": "B-2s left, out of 21"
+  }
+ ],
+ "linea": [
+  {
+   "t": "About 2006",
+   "d": "Some people in the B-2 world run into strange readings from wet sensors. They find the answer: turn on the heaters, then calibrate."
+  },
+  {
+   "t": "The next two years",
+   "d": "It stays a technique, passed on by word of mouth. It never goes into the book.",
+   "rojo": true
+  },
+  {
+   "t": "February 2008",
+   "d": "Heavy rain on Guam gets into the small holes that feed the air sensors."
+  },
+  {
+   "t": "Before takeoff",
+   "d": "The sensors are calibrated wet. The crew follows the checklist, line by line.",
+   "rojo": true
+  },
+  {
+   "t": "Heaters on",
+   "d": "The water is gone, but the correction for it is still in the computers."
+  },
+  {
+   "t": "Takeoff",
+   "d": "The airplane is about 12 knots slower than it says, and the computers believe the nose is pointing down. They pull it up 30 degrees.",
+   "rojo": true
+  },
+  {
+   "t": "Seconds later",
+   "d": "The left wing drops onto the grass. Both pilots eject and live."
+  },
+  {
+   "t": "Afterward",
+   "d": "The fix goes out to everyone: heat first, then calibrate."
+  }
+ ],
+ "leccion": "The fix existed, in somebody's head. The report calls it \"ineffective communication of critical information\". You probably keep one of these too. These seven days get it out, with its reason, to where the next person will find it.",
+ "reto": [
+  {
+   "area": "Your trick",
+   "icon": "lock",
+   "txt": "Write down the thing you always do that nobody taught you. One line, with the reason.",
+   "tool": "one-line"
+  },
+  {
+   "area": "Their trick",
+   "icon": "people",
+   "txt": "Ask someone you work or live with: what do you do that isn't written anywhere? Write theirs down too, with their name on it.",
+   "tool": "one-line"
+  },
+  {
+   "area": "Car",
+   "icon": "car",
+   "txt": "A fix that never reaches you is the same as no fix. Check whether your car has an open recall waiting for you.",
+   "tool": "recalls"
+  },
+  {
+   "area": "Home",
+   "icon": "flame",
+   "txt": "The same goes for what's in the house. Look up the heater, the crib and the power tools in the official recall list.",
+   "url": "https://www.cpsc.gov/Recalls",
+   "enlace": "CPSC: product recalls"
+  },
+  {
+   "area": "Who needs it",
+   "icon": "people",
+   "txt": "Pick a fix you found this year and list everyone who does that job. Mark the ones who heard it from you.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Checklist",
+   "icon": "audit",
+   "txt": "Take a checklist you follow and ask why the steps are in that order. If one order is dangerous, the list should say so.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Test",
+   "icon": "cloud",
+   "txt": "Watch someone do the job with only your note. Every question they ask belongs in the note.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "tipo": "Note builder",
+   "para": "Write down what only you know",
+   "nombre": "One-Line Note",
+   "desc": "Turn the trick in your head into one line with its reason, and print it as a label.",
+   "url": "../../tools/one-line/"
+  },
+  {
+   "tipo": "Video",
+   "para": "Watch the takeoff",
+   "nombre": "The Aviationist, with the Air Force video",
+   "desc": "The official footage of the crash.",
+   "url": "https://theaviationist.com/2018/02/23/otd-in-2008-first-b-2-stealth-bomber-crash/",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Article",
+   "para": "What the investigators found",
+   "nombre": "Air & Space Forces Magazine",
+   "desc": "The accident board's findings, quoted.",
+   "url": "https://www.airandspaceforces.com/?p=19023",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Article",
+   "para": "The general's explanation",
+   "nombre": "Associated Press, June 6, 2008",
+   "desc": "Why the heaters were \"widely unknown\".",
+   "url": "https://www.aviationpros.com/home/press-release/10404405/air-force-sensor-moisture-caused-1st-b2-crash",
+   "grupo": "deeper"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Air & Space Forces Magazine, on the Accident Investigation Board report",
+   "url": "https://www.airandspaceforces.com/?p=19023"
+  },
+  {
+   "nombre": "Associated Press, June 6, 2008",
+   "url": "https://www.aviationpros.com/home/press-release/10404405/air-force-sensor-moisture-caused-1st-b2-crash"
+  }
+ ],
+ "youtube": "",
+ "portada": "vuela",
+ "grupo": "Planes and ships",
+ "ano": 2008
+}

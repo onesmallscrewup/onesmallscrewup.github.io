@@ -1,0 +1,166 @@
+{
+ "num": "023",
+ "slug": "023-mars-climate-orbiter",
+ "titulo": "NASA Missed Mars Because One File Was in Pounds",
+ "gancho": "The spaceship flew for nine months and arrived right on time. It came in a hundred miles too low, because one file was in pounds and the other side read newtons.",
+ "resumen": "In September 1999, NASA's Mars Climate Orbiter was supposed to pass 226 kilometers above Mars and passed at about 57. One file listed each push of the engine in pounds, and the team that read it expected newtons. The navigators had noticed something strange in April, but they mentioned it in the hallway and never filed it.",
+ "fecha": "September 23, 1999",
+ "grupo": "Space",
+ "ano": 1999,
+ "temas": [
+  "Units",
+  "Navigation"
+ ],
+ "herramienta": "Mars Flight",
+ "costo": {
+  "v": "57 km",
+  "l": "above Mars, where 80 was the minimum"
+ },
+ "numeros": [
+  {
+   "v": "4.45",
+   "l": "newtons in a pound of push",
+   "rojo": true
+  },
+  {
+   "v": "226 to 57",
+   "l": "kilometers, planned and real",
+   "rojo": true
+  },
+  {
+   "v": "9 months",
+   "l": "of small pushes counted wrong"
+  },
+  {
+   "v": "8",
+   "l": "holes in the net that should have caught it"
+  }
+ ],
+ "linea": [
+  {
+   "t": "December 1998",
+   "d": "The ship leaves for Mars. Sunlight pushes on its only panel, and small puffs of gas keep it steady."
+  },
+  {
+   "t": "The file",
+   "d": "One team writes the force of each puff in pounds. The other reads newtons. The number has no unit beside it.",
+   "rojo": true
+  },
+  {
+   "t": "April 1999",
+   "d": "The navigators notice something's off. They talk about it, but nobody files it.",
+   "rojo": true
+  },
+  {
+   "t": "September 15",
+   "d": "The last small burn. The target is 226 kilometers."
+  },
+  {
+   "t": "The last week",
+   "d": "The estimate falls to 170, then 150, then 110. There's a fifth correction ready, and it isn't used.",
+   "rojo": true
+  },
+  {
+   "t": "September 23",
+   "d": "The signal cuts out 49 seconds early, and it never comes back."
+  },
+  {
+   "t": "Six days later",
+   "d": "Someone puts the two halves of the file side by side. The real height was 57 kilometers."
+  }
+ ],
+ "leccion": "A number without its unit is half a number. And when it surprises you three times in the same direction, look at where it's going. These seven days hunt for bare numbers.",
+ "reto": [
+  {
+   "area": "The flight",
+   "icon": "audit",
+   "txt": "Get to Mars alive without touching the file. There's more than one way.",
+   "url": "audit/",
+   "enlace": "Open Mars Flight"
+  },
+  {
+   "area": "Bare numbers",
+   "icon": "card",
+   "txt": "Paste your last message with a figure in it and see which numbers are missing their unit.",
+   "url": "audit/",
+   "enlace": "Open Mars Flight"
+  },
+  {
+   "area": "Three in a row",
+   "icon": "card",
+   "txt": "Find a bill that has gone up three times in a row. Extend the line to next year.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "The hallway",
+   "icon": "people",
+   "txt": "Write down the worry you've only mentioned out loud, and send it to the person who can answer it.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "Time zones",
+   "icon": "lock",
+   "txt": "Write your next meeting with its time zone, using the official US clock.",
+   "url": "https://www.time.gov/",
+   "enlace": "NIST: official US time"
+  },
+  {
+   "area": "The other team",
+   "icon": "people",
+   "txt": "Find a number you pass on to someone else. Ask them which unit they think it's in.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The button",
+   "icon": "flame",
+   "txt": "Pick your plan B. Write down the exact figure that makes you use it.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive flight",
+   "para": "Can you fly it to Mars?",
+   "nombre": "Mars Flight",
+   "desc": "Make the four decisions of those nine months, see how high you come in, and then check your own messages for bare numbers.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The investigation",
+   "nombre": "NASA, Phase I report",
+   "desc": "The root cause and the eight that helped.",
+   "url": "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The ship's file card",
+   "nombre": "NASA Space Science Data Archive",
+   "desc": "Instruments, dates and orbit.",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-073A"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "check",
+   "para": "Convert it properly",
+   "nombre": "NIST unit conversion",
+   "desc": "Official tables for pounds, newtons and the rest.",
+   "url": "https://www.nist.gov/pml/owm/metric-si/unit-conversion"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "NASA, Mars Climate Orbiter Mishap Investigation Board, Phase I Report",
+   "url": "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
+  },
+  {
+   "nombre": "NASA NSSDCA, Mars Climate Orbiter",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-073A"
+  }
+ ],
+ "youtube": ""
+}

@@ -1,4 +1,11 @@
 {
+ "grupos": {
+  "money": "Money, accounts and car",
+  "warnings": "Warnings nobody owns",
+  "send": "Before you hit send",
+  "approve": "Approving things at work",
+  "change": "When something changes"
+ },
  "tools": [
   {
    "slug": "subscriptions",
@@ -7,7 +14,8 @@
    "kind": "Bank statement scanner",
    "desc": "Drop your bank's CSV. It finds every recurring charge, price hikes and double charges, and adds up what they cost you per year.",
    "url": "tools/subscriptions/",
-   "icon": "<rect x='3' y='5' width='18' height='14' rx='2.5'/><path d='M3 9.5h18M7 15h3'/><circle cx='17' cy='15' r='2.2'/><path d='M17 13.8v1.2l.8.6'/>"
+   "icon": "<rect x='3' y='5' width='18' height='14' rx='2.5'/><path d='M3 9.5h18M7 15h3'/><circle cx='17' cy='15' r='2.2'/><path d='M17 13.8v1.2l.8.6'/>",
+   "group": "money"
   },
   {
    "slug": "passwords",
@@ -16,7 +24,8 @@
    "kind": "Breach lookup",
    "desc": "Tells you if a password already appears in known data breaches, and how strong it is, without ever sending it anywhere.",
    "url": "tools/passwords/",
-   "icon": "<rect x='5' y='11' width='14' height='9' rx='2'/><path d='M8 11V8a4 4 0 0 1 8 0v3'/><path d='M12 14.5v2'/>"
+   "icon": "<rect x='5' y='11' width='14' height='9' rx='2'/><path d='M8 11V8a4 4 0 0 1 8 0v3'/><path d='M12 14.5v2'/>",
+   "group": "money"
   },
   {
    "slug": "recalls",
@@ -25,7 +34,8 @@
    "kind": "Official NHTSA data",
    "desc": "Enter your VIN or your car's year, make and model. See every open safety recall, what can fail and how it gets fixed for free.",
    "url": "tools/recalls/",
-   "icon": "<path d='M4 16v-3l2-5h12l2 5v3zM4 16v2M20 16v2'/><circle cx='8' cy='16' r='1.6'/><circle cx='16' cy='16' r='1.6'/><path d='M12 3v3'/>"
+   "icon": "<path d='M4 16v-3l2-5h12l2 5v3zM4 16v2M20 16v2'/><circle cx='8' cy='16' r='1.6'/><circle cx='16' cy='16' r='1.6'/><path d='M12 3v3'/>",
+   "group": "money"
   },
   {
    "slug": "alerts",
@@ -34,7 +44,118 @@
    "kind": "Planner + calendar",
    "desc": "List the warnings in your life, give each one an owner and a date, and send them all to your calendar so none gets ignored.",
    "url": "tools/alerts/",
-   "icon": "<path d='M12 3a6 6 0 0 0-6 6c0 5-2 6-2 6h16s-2-1-2-6a6 6 0 0 0-6-6zM10 19a2 2 0 0 0 4 0'/><circle cx='18' cy='5' r='2.2'/>"
+   "icon": "<path d='M12 3a6 6 0 0 0-6 6c0 5-2 6-2 6h16s-2-1-2-6a6 6 0 0 0-6-6zM10 19a2 2 0 0 0 4 0'/><circle cx='18' cy='5' r='2.2'/>",
+   "group": "warnings"
+  },
+  {
+   "slug": "button-audit",
+   "use": "Which of my buttons have no undo?",
+   "name": "Button Audit",
+   "kind": "Diagnostic + checklist",
+   "desc": "List the actions you can't take back (send, pay, delete) and see which ones have no barrier between you and a mistake.",
+   "url": "tools/button-audit/",
+   "icon": "<circle cx='12' cy='12' r='8'/><path d='M12 8v5M12 16v.5'/>",
+   "group": "send"
+  },
+  {
+   "slug": "oops-message",
+   "use": "Write the correction before I need it",
+   "name": "Oops Message",
+   "kind": "Message template",
+   "desc": "Fill in a ready-to-send correction for the mistake you hope never happens, so you are not writing it under pressure.",
+   "url": "tools/oops-message/",
+   "icon": "<path d='M4 5h16v11H9l-5 4z'/><path d='M8 9h8M8 12.5h5'/>",
+   "group": "send"
+  },
+  {
+   "slug": "six-eyes",
+   "use": "Does my reviewer see the thing?",
+   "name": "Six-Eye Test",
+   "kind": "Diagnostic + diagram",
+   "desc": "Map an approval chain and see how many reviewers look at the real thing, not a summary.",
+   "url": "tools/six-eyes/",
+   "icon": "<circle cx='7' cy='12' r='3'/><circle cx='17' cy='12' r='3'/><path d='M2 12s2-5 5-5M22 12s-2-5-5-5'/>",
+   "group": "approve"
+  },
+  {
+   "slug": "stop-sign",
+   "use": "Is my warning clear enough?",
+   "name": "Stop-Sign Rewriter",
+   "kind": "Test + rewriter",
+   "desc": "Check a warning for what, how much, to whom and undo, and get a clearer one.",
+   "url": "tools/stop-sign/",
+   "icon": "<path d='M8 3h8l5 5v8l-5 5H8l-5-5V8z'/><path d='M12 8v5M12 16v.5'/>",
+   "group": "warnings"
+  },
+  {
+   "slug": "cover-note",
+   "use": "Put the costly number first",
+   "name": "Cover Note",
+   "kind": "Note builder + reminder",
+   "desc": "Pick the number that would hurt most if wrong and lead your message with it.",
+   "url": "tools/cover-note/",
+   "icon": "<path d='M4 5h16v14H4z'/><path d='M8 10h8M8 14h5'/><circle cx='7' cy='8' r='.8'/>",
+   "group": "send"
+  },
+  {
+   "slug": "looks-good",
+   "use": "How often does a label fool me?",
+   "name": "Looks-Good Test",
+   "kind": "Test + chart",
+   "desc": "Ten fictional approval requests: open the thing or trust the label, then see your score.",
+   "url": "tools/looks-good/",
+   "icon": "<path d='M5 12l4 4 10-10'/><rect x='3' y='3' width='18' height='18' rx='3'/>",
+   "group": "approve"
+  },
+  {
+   "slug": "review-report",
+   "use": "My approvals on one page",
+   "name": "Review Report",
+   "kind": "Printable report",
+   "desc": "One printable page built from the other four tools, all in your browser.",
+   "url": "tools/review-report/",
+   "icon": "<path d='M6 3h9l4 4v14H6z'/><path d='M9 12h7M9 16h7M9 8h3'/>",
+   "group": "approve"
+  },
+  {
+   "slug": "two-numbers",
+   "use": "Why don't these two numbers agree?",
+   "name": "Two Numbers",
+   "kind": "Comparison",
+   "desc": "Enter two answers that should match. It looks for swapped digits, slipped decimals and mixed units, and writes the question to ask.",
+   "url": "tools/two-numbers/",
+   "icon": "<path d='M5 9h14M5 15h14M16 5 8 19'/>",
+   "group": "approve"
+  },
+  {
+   "slug": "built-for",
+   "use": "Does the old one still fit?",
+   "name": "Built-For Check",
+   "kind": "Check + chart",
+   "desc": "List what you inherited, what it was built for and what it gets today. See which ones are past their limit.",
+   "url": "tools/built-for/",
+   "icon": "<path d='M4 17a8 8 0 1 1 16 0'/><path d='M12 17l4-6'/><circle cx='12' cy='17' r='1.2'/>",
+   "group": "change"
+  },
+  {
+   "slug": "downstream",
+   "use": "Who else uses this number?",
+   "name": "Downstream List",
+   "kind": "Map + messages",
+   "desc": "Say what changed, map everything that leans on it, and send each one a ready-made message.",
+   "url": "tools/downstream/",
+   "icon": "<circle cx='5' cy='12' r='2'/><circle cx='19' cy='5' r='2'/><circle cx='19' cy='12' r='2'/><circle cx='19' cy='19' r='2'/><path d='M7 12h10M7 11l10-5M7 13l10 5'/>",
+   "group": "change"
+  },
+  {
+   "slug": "one-line",
+   "use": "Write down what only you know",
+   "name": "One-Line Note",
+   "kind": "Note builder",
+   "desc": "Turn the trick in your head into one line with its reason, and print it as a label.",
+   "url": "tools/one-line/",
+   "icon": "<path d='M4 7v10l3 3h13V4H7z'/><circle cx='8.5' cy='12' r='1.2'/><path d='M12 10h5M12 14h4'/>",
+   "group": "change"
   }
  ]
 }

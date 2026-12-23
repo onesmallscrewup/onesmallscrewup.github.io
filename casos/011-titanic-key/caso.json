@@ -1,0 +1,177 @@
+{
+ "num": "011",
+ "slug": "011-titanic-key",
+ "titulo": "The Titanic Key Everyone Blames for the Iceberg",
+ "gancho": "Two inquiries looked for what sank the Titanic. The famous key never made the list. A piece of paper left on a desk did.",
+ "resumen": "In April 1912 an officer left the Titanic with a locker key in his pocket, and the lookouts sailed without binoculars. For a century the key took the blame. The British inquiry said something else: the ship was going too fast toward ice it had been warned about, and one of those warnings never reached the bridge.",
+ "fecha": "April 14, 1912",
+ "grupo": "Planes and ships",
+ "ano": 1912,
+ "temas": [
+  "Ships",
+  "Warnings"
+ ],
+ "herramienta": "Iceberg Room",
+ "costo": {
+  "v": "1,500",
+  "l": "people lost, more or less"
+ },
+ "numeros": [
+  {
+   "v": "22 knots",
+   "l": "at night, toward reported ice",
+   "rojo": true
+  },
+  {
+   "v": "37 s",
+   "l": "to turn the ship, measured on her sister ship"
+  },
+  {
+   "v": "9:40 PM",
+   "l": "an ice warning is set aside in the radio room",
+   "rojo": true
+  },
+  {
+   "v": "2 h",
+   "l": "from that warning to the collision"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Southampton",
+   "d": "The crew is reshuffled. An officer goes ashore with a locker key, and the lookouts' binoculars stay behind."
+  },
+  {
+   "t": "All Sunday",
+   "d": "Several ships radio ice warnings. One of them spends hours in a pocket before it returns to the bridge.",
+   "rojo": true
+  },
+  {
+   "t": "9:00 PM",
+   "d": "Two officers on the bridge talk about how hard it will be to see ice on a sea this calm."
+  },
+  {
+   "t": "9:40 PM",
+   "d": "The Mesaba describes the exact field of ice ahead. The message is put aside and never reaches the bridge.",
+   "rojo": true
+  },
+  {
+   "t": "11:40 PM",
+   "d": "The lookout rings three times. The ice is about 500 yards away."
+  },
+  {
+   "t": "37 seconds",
+   "d": "The ship begins to turn. She has covered most of the distance by then."
+  },
+  {
+   "t": "July 30",
+   "d": "The British inquiry blames excessive speed. Asked if binoculars were necessary, it answers no."
+  }
+ ],
+ "leccion": "Go only as fast as you can see, and carry the warning to the person who's steering. These seven days look for your speed and your forgotten piece of paper.",
+ "reto": [
+  {
+   "area": "The ship",
+   "icon": "audit",
+   "txt": "Steer the Titanic with the inquiry's numbers. Find a speed that leaves you ten seconds to think.",
+   "url": "audit/",
+   "enlace": "Open Iceberg Room"
+  },
+  {
+   "area": "The paper",
+   "icon": "card",
+   "txt": "Find one warning that reached you this month and that somebody else needed. Give it an owner and a date.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The wording",
+   "icon": "cloud",
+   "txt": "Take the last warning you sent and check whether it says what, how much and what to do.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Headlights",
+   "icon": "car",
+   "txt": "Look up your car's headlight rating by year and model. That is how far you can really see at night.",
+   "url": "https://www.iihs.org/ratings",
+   "enlace": "IIHS headlight ratings"
+  },
+  {
+   "area": "The pocket",
+   "icon": "people",
+   "txt": "List the messages at work or at home that go through one person before they reach the one who acts.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The record",
+   "icon": "flame",
+   "txt": "Read the inquiry's 24 questions and answers. Look for the one about binoculars.",
+   "url": "https://www.gutenberg.org/files/39415/39415-h/39415-h.htm",
+   "enlace": "British inquiry, full report"
+  },
+  {
+   "area": "The first line",
+   "icon": "car",
+   "txt": "Rewrite a long update so the ice is in the first line.",
+   "tool": "cover-note"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive simulator",
+   "para": "Beat the iceberg",
+   "nombre": "Iceberg Room",
+   "desc": "Choose the speed and how early the ice is seen. The inquiry's own numbers tell you how long you have to think.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The 1912 report, with its verdict",
+   "nombre": "British Wreck Commissioner's Inquiry",
+   "desc": "Speed, ice warnings, the lookout and the 24 answers.",
+   "url": "https://www.gutenberg.org/files/39415/39415-h/39415-h.htm"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "What the lookout told the Senate",
+   "nombre": "Frederick Fleet, day 4",
+   "desc": "The testimony about the binoculars, question by question.",
+   "url": "https://www.titanicinquiry.org/USInq/AmInq04Fleet02.php"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "Why Shackleton wanted no binoculars",
+   "nombre": "Ernest Shackleton, day 26",
+   "desc": "The explorer explains speed, ice and eyesight.",
+   "url": "https://www.titanicinquiry.org/BOTInq/BOTInq26Shackleton01.php"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "check",
+   "para": "How far your low beams reach",
+   "nombre": "AAA headlight fact sheet",
+   "desc": "The test behind the 39 miles an hour in the video.",
+   "url": "https://newsroom.aaa.com/wp-content/uploads/2019/06/AET-Headlights-Fact-Sheet.pdf"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "British Wreck Commissioner's Inquiry, 1912",
+   "url": "https://www.gutenberg.org/files/39415/39415-h/39415-h.htm"
+  },
+  {
+   "nombre": "US Senate inquiry, Fleet testimony",
+   "url": "https://www.titanicinquiry.org/USInq/AmInq04Fleet02.php"
+  },
+  {
+   "nombre": "Encyclopedia Titanica, the crow's nest glasses",
+   "url": "https://www.encyclopedia-titanica.org/we-have-no-look-out-glasses-in-the-crows-nest.html"
+  }
+ ],
+ "youtube": ""
+}

@@ -135,7 +135,7 @@ flowchart TB
 // d = capacidad (detect/own/stop/verify), p = impacto (3 = dinero o seguridad). Fuentes revisadas el 2026-12-17.
 const L=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
 const DIM={detect:'Detect',own:'Own',stop:'Stop',verify:'Verify'};
-const KNIGHT={detect:1/3,own:0,stop:0,verify:0}; // SEC ¶19 (emails sent, not alerts), ¶19, ¶23–25, ¶15
+const KNIGHT={detect:1/3,own:0,stop:0,verify:0};
 const A=[
 {id:'money',name:'Money',why:'Knight watched a position grow and nothing stopped it. At home, the same thing is a charge nobody looks at.',q:[
  {id:'m1',a:'Turn on transaction alerts for every card.',d:'detect',p:3,q:'If someone made a $40 charge on one of your cards today, would your phone tell you before the statement does?',f:'Turn on <b>transaction alerts</b> for every card in its banking app, with a low threshold, plus a low-balance alert. "Partly" usually means one card has alerts and another doesn\'t.'},

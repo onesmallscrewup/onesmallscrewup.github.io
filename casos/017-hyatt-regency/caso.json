@@ -1,0 +1,166 @@
+{
+ "num": "017",
+ "slug": "017-hyatt-regency",
+ "titulo": "One Rod Became Two, and the Hotel Walkways Fell",
+ "gancho": "One steel rod became two on a drawing. It was easier to build, and it doubled the load on a single nut.",
+ "resumen": "The hanging walkways of the Hyatt Regency in Kansas City were drawn on one long rod. To make them easier to build, the rod was cut in two, and the nut under the upper walkway ended up carrying both. A technician asked about it and was told it was basically the same. Nobody did the sum. On July 17, 1981, during a dance contest, the walkways fell.",
+ "fecha": "July 17, 1981",
+ "grupo": "Cities and industry",
+ "ano": 1981,
+ "temas": [
+  "Engineering",
+  "Changes"
+ ],
+ "herramienta": "Rod Test",
+ "costo": {
+  "v": "113 lives",
+  "l": "and 186 people hurt"
+ },
+ "numeros": [
+  {
+   "v": "2×",
+   "l": "the load on one nut after the change",
+   "rojo": true
+  },
+  {
+   "v": "60%",
+   "l": "of the required strength, even in the first drawing"
+  },
+  {
+   "v": "63",
+   "l": "people at most on both walkways"
+  },
+  {
+   "v": "2 lines",
+   "l": "of arithmetic would have shown it"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The drawing",
+   "d": "One long rod holds up both walkways. Each nut carries one floor."
+  },
+  {
+   "t": "The change",
+   "d": "The steel shop asks to cut the rod in two. On paper it looks the same.",
+   "rojo": true
+  },
+  {
+   "t": "The question",
+   "d": "A technician asks about the two rods. The answer is that it's basically the same.",
+   "rojo": true
+  },
+  {
+   "t": "The stamps",
+   "d": "The engineers think the shop did the sum. The shop thinks the engineers did.",
+   "rojo": true
+  },
+  {
+   "t": "The second chance",
+   "d": "Part of the lobby roof falls during construction. The steel is reviewed again, and the walkways are called satisfactory.",
+   "rojo": true
+  },
+  {
+   "t": "July 17, 1981",
+   "d": "At 7:05 in the evening, one beam opens around its nut and both walkways fall."
+  },
+  {
+   "t": "The report",
+   "d": "The government lab builds copies of the joint and breaks them. The engineers lose their licenses."
+  }
+ ],
+ "leccion": "When someone says a change is basically the same, ask to see the number. These seven days look for the small changes nobody added up.",
+ "reto": [
+  {
+   "area": "The nut",
+   "icon": "audit",
+   "txt": "Hang both walkways each way with the same weight, and find the nut that changed.",
+   "url": "audit/",
+   "enlace": "Open Rod Test"
+  },
+  {
+   "area": "Basically the same",
+   "icon": "flame",
+   "txt": "Find the last change you approved because it was \"basically the same\". See what else it touched.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Your shelf",
+   "icon": "cloud",
+   "txt": "Look up the maximum load of a shelf, a rack or a TV mount at home, and compare it with what's on it.",
+   "tool": "built-for"
+  },
+  {
+   "area": "Who did the sum",
+   "icon": "people",
+   "txt": "Pick a job shared by two people. Find out which of them believes the other one checked it.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Tip-over",
+   "icon": "lock",
+   "txt": "Check the furniture that can fall on a child, with the federal anchoring guide.",
+   "url": "https://www.anchorit.gov/",
+   "enlace": "Anchor It, US product safety commission"
+  },
+  {
+   "area": "Ask twice",
+   "icon": "people",
+   "txt": "Write the question that asks for a number instead of an opinion.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Report it",
+   "icon": "cloud",
+   "txt": "See how engineers report a structural worry without giving names.",
+   "url": "https://www.cross-safety.org/us",
+   "enlace": "CROSS: structural safety reports"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive simulator",
+   "para": "One rod or two?",
+   "nombre": "Rod Test",
+   "desc": "Hang two walkways on one rod or on two, load them with people and watch what each nut has to carry.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The laboratory's report",
+   "nombre": "National Bureau of Standards, BSS 143",
+   "desc": "The joint, the tests and the photos.",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience143.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "What the judges said about the stamp",
+   "nombre": "Duncan v. Missouri Board for Architects",
+   "desc": "Whose job the sum was, and why custom didn't count.",
+   "url": "https://law.justia.com/cases/missouri/court-of-appeals/1988/52655-0.html"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "How NIST studies failures today",
+   "nombre": "NIST: disaster and failure studies",
+   "desc": "The same laboratory, on newer collapses.",
+   "url": "https://www.nist.gov/disaster-and-failure-studies"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "National Bureau of Standards, BSS 143",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience143.pdf"
+  },
+  {
+   "nombre": "Duncan v. Missouri Board for Architects, 744 S.W.2d 524",
+   "url": "https://law.justia.com/cases/missouri/court-of-appeals/1988/52655-0.html"
+  }
+ ],
+ "youtube": ""
+}

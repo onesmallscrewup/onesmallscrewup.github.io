@@ -1,10 +1,1192 @@
 {
  "casos": [
   {
+   "num": "030",
+   "slug": "030-penicillin-dish",
+   "titulo": "He Didn't Do the Dishes. It Saved Millions of Lives.",
+   "gancho": "He went on vacation and left the dishes dirty. When he came back, one of them had mold, and around the mold the germs were gone.",
+   "grupo": "Nature and medicine",
+   "ano": 1928,
+   "temas": [
+    "Mold",
+    "Second looks"
+   ],
+   "herramienta": "Second Look",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive dish and notebook",
+     "para": "Wait, that's odd",
+     "nombre": "Second Look",
+     "desc": "Put germs and mold in a dish, choose the days and look for the ring. Then keep your own notebook of odd things.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "Millions",
+    "l": "of lives, thanks to an unwashed dish"
+   },
+   "tools": [
+    "one-line",
+    "cover-note"
+   ],
+   "fuente": {
+    "nombre": "Alexander Fleming, Nobel Lecture, 1945",
+    "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf"
+   }
+  },
+  {
+   "num": "029",
+   "slug": "029-genesis-capsule",
+   "titulo": "A Piece of the Sun Crashed Because 1 Part Was Upside Down",
+   "gancho": "The capsule was bringing back a piece of the sun. The sensors that had to open the parachute were drawn upside down.",
+   "grupo": "Space",
+   "ano": 2004,
+   "temas": [
+    "Drawings",
+    "Tests"
+   ],
+   "herramienta": "Spin Test",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "3D centrifuge",
+     "para": "Which way is up?",
+     "nombre": "Spin Test",
+     "desc": "Put the switch in the centrifuge, turn up the force and see if the circuit closes. Then find the arrows in your own house.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "193 mph",
+    "l": "into the desert, with no parachute"
+   },
+   "tools": [
+    "downstream",
+    "one-line",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "NASA, Genesis Mishap Report, Volume I",
+    "url": "https://www.nasa.gov/wp-content/uploads/2015/01/149414main_Genesis_MIB.pdf"
+   }
+  },
+  {
+   "num": "028",
+   "slug": "028-morris-worm",
+   "titulo": "One Wrong Number Took Down the Internet in a Night",
+   "gancho": "His program asked each computer if it was already infected. One time in seven it ignored the answer, and that number brought down the internet of 1988.",
+   "grupo": "Money and code",
+   "ano": 1988,
+   "temas": [
+    "Networks",
+    "Numbers"
+   ],
+   "herramienta": "Seven Net",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive simulator",
+     "para": "How rare is one in seven?",
+     "nombre": "Seven Net",
+     "desc": "Let the program loose in a small network, change the number and see when the machines freeze. Nothing gets hurt.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "1 in 7",
+    "l": "the number that seemed small"
+   },
+   "tools": [
+    "passwords",
+    "downstream",
+    "subscriptions",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "GAO, Virus Highlights Need for Improved Internet Management",
+    "url": "https://www.gao.gov/products/imtec-89-57"
+   }
+  },
+  {
+   "num": "027",
+   "slug": "027-three-mile-island",
+   "titulo": "The Little Light That Melted Half a Nuclear Reactor",
+   "gancho": "The light told the truth: the order to close had been sent. Nobody told the operators that the valve was still open.",
+   "grupo": "Cities and industry",
+   "ano": 1979,
+   "temas": [
+    "Panels",
+    "Signals"
+   ],
+   "herramienta": "Night Board",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive control board",
+     "para": "What does the light know?",
+     "nombre": "Night Board",
+     "desc": "Take the night shift in the control room, make the calls and then switch on the X-ray to see what each light was measuring.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "Half",
+    "l": "of the reactor core melted"
+   },
+   "tools": [
+    "alerts",
+    "two-numbers",
+    "one-line",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "President's Commission, account of the accident",
+    "url": "http://www.pddoc.com/tmi2/kemeny/wednesday_march_28_1979.htm"
+   }
+  },
+  {
+   "num": "026",
+   "slug": "026-noaa-n-prime",
+   "titulo": "Everyone Signed for 24 Bolts. There Were None.",
+   "gancho": "Three people signed that the 24 bolts were in place. There wasn't one, and the satellite fell on the floor when they tilted it.",
+   "grupo": "Space",
+   "ano": 2003,
+   "temas": [
+    "Checklists",
+    "Signatures"
+   ],
+   "herramienta": "List Doctor",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "3D check and list doctor",
+     "para": "Ticked or checked?",
+     "nombre": "List Doctor",
+     "desc": "Walk around the cart in 3D and count the bolts. Then paste your own checklist and find the lines you could sign without looking.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$135M",
+    "l": "to repair it, more or less"
+   },
+   "tools": [
+    "downstream",
+    "six-eyes",
+    "looks-good"
+   ],
+   "fuente": {
+    "nombre": "NASA, NOAA N-PRIME Mishap Investigation, Final Report",
+    "url": "https://www.nasa.gov/pdf/65776main_noaa_np_mishap.pdf"
+   }
+  },
+  {
+   "num": "025",
+   "slug": "025-equifax-certificate",
+   "titulo": "They Robbed 148 Million People While the Camera Was Off",
+   "gancho": "For 76 days they took the data of 148 million people out the front door. The camera that should have seen them had been off for nineteen months, over an expired card.",
+   "grupo": "Money and code",
+   "ano": 2017,
+   "temas": [
+    "Expiry dates",
+    "Data"
+   ],
+   "herramienta": "Expiry Line",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Timeline with reminders",
+     "para": "What expires next?",
+     "nombre": "Expiry Line",
+     "desc": "Put your passport, your smoke alarm, your domain and your backup on one line. The ones that run out in silence show up in red.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "148M",
+    "l": "people with their data taken"
+   },
+   "tools": [
+    "passwords",
+    "downstream"
+   ],
+   "fuente": {
+    "nombre": "House Committee on Oversight, The Equifax Data Breach",
+    "url": "https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf"
+   }
+  },
+  {
+   "num": "024",
+   "slug": "024-sarajevo-wrong-turn",
+   "titulo": "The Wrong Turn That Put a Prince in Front of His Killer",
+   "gancho": "Six men failed that morning. Then a driver took the old route, because nobody had told him the plan had changed.",
+   "grupo": "War and false alarms",
+   "ano": 1914,
+   "temas": [
+    "Plans",
+    "Messages"
+   ],
+   "herramienta": "Wheel Map",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive map",
+     "para": "Who hasn't heard?",
+     "nombre": "Wheel Map",
+     "desc": "Replay the five minutes in Sarajevo and choose who to tell. Then do it with a plan of your own that just changed.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "1 sentence",
+    "l": "that nobody said to a driver"
+   },
+   "tools": [
+    "six-eyes",
+    "one-line",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "Brigham Young University, World War I Document Archive",
+    "url": "https://wwi.lib.byu.edu/index.php/Sarajevo,_June_28,_1914"
+   }
+  },
+  {
+   "num": "023",
+   "slug": "023-mars-climate-orbiter",
+   "titulo": "NASA Missed Mars Because One File Was in Pounds",
+   "gancho": "The spaceship flew for nine months and arrived right on time. It came in a hundred miles too low, because one file was in pounds and the other side read newtons.",
+   "grupo": "Space",
+   "ano": 1999,
+   "temas": [
+    "Units",
+    "Navigation"
+   ],
+   "herramienta": "Mars Flight",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive flight",
+     "para": "Can you fly it to Mars?",
+     "nombre": "Mars Flight",
+     "desc": "Make the four decisions of those nine months, see how high you come in, and then check your own messages for bare numbers.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "57 km",
+    "l": "above Mars, where 80 was the minimum"
+   },
+   "tools": [
+    "subscriptions",
+    "oops-message",
+    "two-numbers",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "NASA, Mars Climate Orbiter Mishap Investigation Board, Phase I Report",
+    "url": "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
+   }
+  },
+  {
+   "num": "022",
+   "slug": "022-molasses-flood",
+   "titulo": "Boston Drowned in Syrup. The Tank Had Leaked for Years.",
+   "gancho": "The tank leaked for years, and children filled buckets from it. The company's fix was to paint it brown.",
+   "grupo": "Cities and industry",
+   "ano": 1919,
+   "temas": [
+    "Leaks",
+    "Tests"
+   ],
+   "herramienta": "Tank Test",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive simulator",
+     "para": "Would it hold?",
+     "nombre": "Tank Test",
+     "desc": "Fill a tank with water, gasoline or molasses, choose the steel and watch how hard each ring is being pulled apart.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "21 lives",
+    "l": "after years of warnings"
+   },
+   "tools": [
+    "one-line",
+    "recalls",
+    "two-numbers",
+    "built-for",
+    "cover-note"
+   ],
+   "fuente": {
+    "nombre": "City of Boston",
+    "url": "https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+   }
+  },
+  {
+   "num": "021",
+   "slug": "021-crowdstrike-update",
+   "titulo": "One Empty Box Crashed 8.5 Million Computers",
+   "gancho": "A small file with 21 boxes reached a program that only had 20 answers. In one minute, 8.5 million computers went blue.",
+   "grupo": "Money and code",
+   "ano": 2024,
+   "temas": [
+    "Updates",
+    "Tests"
+   ],
+   "herramienta": "Ring Test",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive simulator",
+     "para": "Everyone, or a few first?",
+     "nombre": "Ring Test",
+     "desc": "A thousand computers and an update that may be bad. Choose who gets it first and how long you wait.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "8.5M",
+    "l": "computers down at once"
+   },
+   "tools": [
+    "review-report",
+    "looks-good",
+    "downstream",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "CrowdStrike, External Technical Root Cause Analysis",
+    "url": "https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf"
+   }
+  },
+  {
+   "num": "020",
+   "slug": "020-lost-order-191",
+   "titulo": "Three Cigars Wrapped in the Enemy's Secret Plan",
+   "gancho": "Lee's battle plan was lying in a field, wrapped around three cigars. The envelope that should have come back never did, and nobody asked.",
+   "grupo": "War and false alarms",
+   "ano": 1862,
+   "temas": [
+    "Secrets",
+    "Copies"
+   ],
+   "herramienta": "Copy Map",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive map",
+     "para": "Who has a copy?",
+     "nombre": "Copy Map",
+     "desc": "Name one sensitive document and where you've sent it. You'll see every place it lives and which ones nobody has closed.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "1 copy",
+    "l": "too many, and nobody was counting"
+   },
+   "tools": [
+    "oops-message",
+    "passwords",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "Library of Congress, Special Orders No. 191",
+    "url": "https://www.loc.gov/exhibits/civil-war-in-america/april-1862-november-1862.html"
+   }
+  },
+  {
+   "num": "019",
+   "slug": "019-norad-chip",
+   "titulo": "A 46-Cent Chip Told America It Was Under Attack",
+   "gancho": "In less than a year, the screens announced a nuclear attack more than once. One of the culprits was a chip that cost forty-six cents.",
+   "grupo": "War and false alarms",
+   "ano": 1980,
+   "temas": [
+    "Alarms",
+    "Checks"
+   ],
+   "herramienta": "Alarm Room",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive simulator",
+     "para": "Real or false?",
+     "nombre": "Alarm Room",
+     "desc": "The screen says missiles. You have three minutes and a few phones, and each call costs you time.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "46¢",
+    "l": "the price of the chip"
+   },
+   "tools": [
+    "two-numbers",
+    "alerts",
+    "downstream",
+    "looks-good"
+   ],
+   "fuente": {
+    "nombre": "National Security Archive, electronic briefing book 371",
+    "url": "https://nsarchive2.gwu.edu/nukevault/ebb371/"
+   }
+  },
+  {
+   "num": "018",
+   "slug": "018-australia-rabbits",
+   "titulo": "He Released 24 Rabbits. Australia Got 600 Million.",
+   "gancho": "Twenty-four rabbits came to Australia for Christmas in 1859. Ninety years later there were 600 million.",
+   "grupo": "Nature and medicine",
+   "ano": 1859,
+   "temas": [
+    "Animals",
+    "Growth"
+   ],
+   "herramienta": "Rabbit Map",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive map",
+     "para": "Can you stop the rabbits?",
+     "nombre": "Rabbit Map",
+     "desc": "Open the crate, choose the year you build the fence and watch the continent fill up. Then try to save the west.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$200M",
+    "l": "a year in damage, more or less"
+   },
+   "tools": [
+    "subscriptions",
+    "downstream",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "Alves and others, PNAS 2022",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436340/"
+   }
+  },
+  {
+   "num": "017",
+   "slug": "017-hyatt-regency",
+   "titulo": "One Rod Became Two, and the Hotel Walkways Fell",
+   "gancho": "One steel rod became two on a drawing. It was easier to build, and it doubled the load on a single nut.",
+   "grupo": "Cities and industry",
+   "ano": 1981,
+   "temas": [
+    "Engineering",
+    "Changes"
+   ],
+   "herramienta": "Rod Test",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive simulator",
+     "para": "One rod or two?",
+     "nombre": "Rod Test",
+     "desc": "Hang two walkways on one rod or on two, load them with people and watch what each nut has to carry.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "113 lives",
+    "l": "and 186 people hurt"
+   },
+   "tools": [
+    "downstream",
+    "built-for",
+    "six-eyes",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "National Bureau of Standards, BSS 143",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience143.pdf"
+   }
+  },
+  {
+   "num": "016",
+   "slug": "016-missing-comma",
+   "titulo": "One Missing Comma Cost This Company $5 Million",
+   "gancho": "A law listed the jobs that don't earn overtime. It was one comma short, and nobody could prove what it meant.",
+   "grupo": "Money and code",
+   "ano": 2017,
+   "temas": [
+    "Contracts",
+    "Words"
+   ],
+   "herramienta": "Two Readings",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Sentence checker",
+     "para": "Does your sentence say two things?",
+     "nombre": "Two Readings",
+     "desc": "Paste a line from a contract, a text or a to-do list. If it can split in two, you'll see both versions side by side.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$5M",
+    "l": "to settle one sentence"
+   },
+   "tools": [
+    "one-line",
+    "two-numbers",
+    "stop-sign",
+    "looks-good"
+   ],
+   "fuente": {
+    "nombre": "US Court of Appeals, First Circuit, No. 16-1901",
+    "url": "https://media.ca1.uscourts.gov/pdf.opinions/16-1901P-01A.pdf"
+   }
+  },
+  {
+   "num": "015",
+   "slug": "015-apollo-11-tapes",
+   "titulo": "NASA Erased the Best Moon Landing Footage by Accident",
+   "gancho": "The clearest pictures of the first moonwalk were on 45 reels. The boxes said \"magnetic tapes\" and nothing else.",
+   "grupo": "Space",
+   "ano": 1969,
+   "temas": [
+    "Archives",
+    "Labels"
+   ],
+   "herramienta": "Label Test",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Label maker",
+     "para": "Would anyone know what this is?",
+     "nombre": "Label Test",
+     "desc": "Type the name of one of your folders or boxes, see what a stranger would make of it, and print a label that works.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "45 reels",
+    "l": "of the best pictures, most likely erased"
+   },
+   "tools": [
+    "one-line",
+    "oops-message",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "NASA, The Apollo 11 Telemetry Data Recordings: A Final Report",
+    "url": "https://www.nasa.gov/pdf/398311main_Apollo_11_Report.pdf"
+   }
+  },
+  {
+   "num": "014",
+   "slug": "014-centralia-fire",
+   "titulo": "They Burned the Trash in 1962. The Town Is Still on Fire",
+   "gancho": "In 1962 somebody offered to dig out the fire for $175. It's still burning, and the bill has passed $48 million.",
+   "grupo": "Cities and industry",
+   "ano": 1962,
+   "temas": [
+    "Fire",
+    "Waiting"
+   ],
+   "herramienta": "Price of Waiting",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Calculator",
+     "para": "What will waiting cost you?",
+     "nombre": "Price of Waiting",
+     "desc": "Put in something you've been putting off and see your curve next to Centralia's, with both prices.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$48.8M",
+    "l": "spent, and it still burns"
+   },
+   "tools": [
+    "subscriptions",
+    "alerts",
+    "two-numbers",
+    "cover-note"
+   ],
+   "fuente": {
+    "nombre": "Pennsylvania DEP, Centralia chronology",
+    "url": "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/aml-program-information/centralia-mine-fire-resources/chronology"
+   }
+  },
+  {
+   "num": "013",
+   "slug": "013-ba-5390-windscreen",
+   "titulo": "Wrong Bolts, and the Pilot Was Sucked Out of the Window",
+   "gancho": "Ninety bolts held the captain's window. Eighty-four were thinner than they should have been, by about the thickness of a credit card.",
+   "grupo": "Planes and ships",
+   "ano": 1990,
+   "temas": [
+    "Aviation",
+    "Parts"
+   ],
+   "herramienta": "Bolt Test",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Eye test",
+     "para": "Are these two bolts the same?",
+     "nombre": "Bolt Test",
+     "desc": "Ten pairs of bolts at their real size, first in good light and then in the light of that night.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "22 min",
+    "l": "with the captain outside the airplane"
+   },
+   "tools": [
+    "recalls",
+    "oops-message",
+    "one-line",
+    "six-eyes",
+    "looks-good"
+   ],
+   "fuente": {
+    "nombre": "AAIB, Aircraft Accident Report 1/92",
+    "url": "https://www.gov.uk/aaib-reports/1-1992-bac-one-eleven-g-bjrt-10-june-1990"
+   }
+  },
+  {
+   "num": "012",
+   "slug": "012-titan-socket",
+   "titulo": "He Dropped a Socket on a Nuclear Missile",
+   "gancho": "It weighed about eight pounds and fell about seventy feet. There was a nuclear warhead at the top of the hole.",
+   "grupo": "War and false alarms",
+   "ano": 1980,
+   "temas": [
+    "Missiles",
+    "Tools"
+   ],
+   "herramienta": "Drop Room",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive simulator",
+     "para": "Drop it and see what arrives",
+     "nombre": "Drop Room",
+     "desc": "Let ordinary things fall from ordinary heights, with and without a cord, and see how hard they land.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "1 life",
+    "l": "and 21 people hurt"
+   },
+   "tools": [
+    "oops-message",
+    "button-audit",
+    "one-line",
+    "stop-sign",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "Encyclopedia of Arkansas",
+    "url": "https://encyclopediaofarkansas.net/entries/titan-ii-missile-explosion-2543/"
+   }
+  },
+  {
+   "num": "011",
+   "slug": "011-titanic-key",
+   "titulo": "The Titanic Key Everyone Blames for the Iceberg",
+   "gancho": "Two inquiries looked for what sank the Titanic. The famous key never made the list. A piece of paper left on a desk did.",
+   "grupo": "Planes and ships",
+   "ano": 1912,
+   "temas": [
+    "Ships",
+    "Warnings"
+   ],
+   "herramienta": "Iceberg Room",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive simulator",
+     "para": "Beat the iceberg",
+     "nombre": "Iceberg Room",
+     "desc": "Choose the speed and how early the ice is seen. The inquiry's own numbers tell you how long you have to think.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "1,500",
+    "l": "people lost, more or less"
+   },
+   "tools": [
+    "alerts",
+    "stop-sign",
+    "six-eyes",
+    "cover-note"
+   ],
+   "fuente": {
+    "nombre": "British Wreck Commissioner's Inquiry, 1912",
+    "url": "https://www.gutenberg.org/files/39415/39415-h/39415-h.htm"
+   }
+  },
+  {
+   "num": "010",
+   "slug": "010-blackout-2003",
+   "titulo": "The Alarm That Never Rang",
+   "gancho": "The alarm died without a sound. For almost two hours the screens in Ohio looked fine. Then fifty million people lost power in about seven minutes.",
+   "grupo": "Cities and industry",
+   "ano": 2003,
+   "temas": [
+    "Energy",
+    "Alarms"
+   ],
+   "herramienta": "Warning Owner Board",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive map",
+     "para": "The blackout, minute by minute",
+     "nombre": "Blackout Map",
+     "desc": "Move through the afternoon on a real night map: the frozen alarm, the three trees and the wave.",
+     "url": "audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "Board + calendar",
+     "para": "Never miss a warning again",
+     "nombre": "Warning Owner Board",
+     "desc": "Give every warning in your life an owner and a test date, and send them to your calendar.",
+     "url": "../../tools/alerts/"
+    }
+   ],
+   "costo": {
+    "v": "50 million",
+    "l": "people without power"
+   },
+   "tools": [
+    "alerts",
+    "passwords",
+    "downstream",
+    "two-numbers"
+   ],
+   "fuente": {
+    "nombre": "U.S.-Canada Power System Outage Task Force, final report (2004)",
+    "url": "https://www.energy.gov/sites/prod/files/oeprod/DocumentsandMedia/BlackoutFinal-Web.pdf"
+   }
+  },
+  {
+   "num": "009",
+   "slug": "009-apollo-13",
+   "titulo": "The Tiny Switch That Almost Killed Apollo 13",
+   "gancho": "The explosion was already on board at launch. It began with a number that changed on one page, and a part that was on another.",
+   "grupo": "Space",
+   "ano": 1970,
+   "temas": [
+    "Space",
+    "Change"
+   ],
+   "herramienta": "Downstream List",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "tipo": "Map + messages",
+     "para": "Who else uses this number?",
+     "nombre": "Downstream List",
+     "desc": "Say what changed, map everything that leans on it, and send each one a ready-made message.",
+     "url": "../../tools/downstream/"
+    }
+   ],
+   "costo": {
+    "v": "The Moon",
+    "l": "a landing that never happened"
+   },
+   "tools": [
+    "downstream",
+    "built-for",
+    "alerts",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "Report of the Apollo 13 Review Board (1970)",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt"
+   }
+  },
+  {
+   "num": "008",
+   "slug": "008-gimli-glider",
+   "titulo": "A Boeing 767 Ran Out of Fuel at 41,000 Feet",
+   "gancho": "They measured the fuel twice, in two cities, and got the same answer. It was in pounds. The airplane counted in kilograms.",
+   "grupo": "Planes and ships",
+   "ano": 1983,
+   "temas": [
+    "Aviation",
+    "Units"
+   ],
+   "herramienta": "Fuel Math",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive calculation",
+     "para": "Work out the fuel for Flight 143",
+     "nombre": "Fuel Math",
+     "desc": "The real sum from the inquiry, step by step. Choose the factor and see how much fuel ends up on board.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "69 people",
+    "l": "in a jet with empty tanks"
+   },
+   "tools": [
+    "two-numbers",
+    "six-eyes",
+    "one-line",
+    "cover-note",
+    "downstream"
+   ],
+   "fuente": {
+    "nombre": "Board of Inquiry, Air Canada 143, final report",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf"
+   }
+  },
+  {
+   "num": "007",
+   "slug": "007-b2-bomber",
+   "titulo": "A Little Rain Destroyed a $1.4 Billion Bomber",
+   "gancho": "Somebody already knew how to prevent it. It was one step in a different order, and it never made it into the checklist.",
+   "grupo": "Planes and ships",
+   "ano": 2008,
+   "temas": [
+    "Aviation",
+    "Know-how"
+   ],
+   "herramienta": "One-Line Note",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "tipo": "Note builder",
+     "para": "Write down what only you know",
+     "nombre": "One-Line Note",
+     "desc": "Turn the trick in your head into one line with its reason, and print it as a label.",
+     "url": "../../tools/one-line/"
+    }
+   ],
+   "costo": {
+    "v": "$1.4B",
+    "l": "one airplane, on takeoff"
+   },
+   "tools": [
+    "one-line",
+    "recalls",
+    "downstream",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "Air & Space Forces Magazine, on the Accident Investigation Board report",
+    "url": "https://www.airandspaceforces.com/?p=19023"
+   }
+  },
+  {
+   "num": "006",
+   "slug": "006-lake-peigneur",
+   "titulo": "They Drilled a Hole. The Lake Disappeared.",
+   "gancho": "An oil crew drilled into a shallow lake. Fifty-one people were working in a mine right under it, and nobody had put the two maps together.",
+   "grupo": "Cities and industry",
+   "ano": 1980,
+   "temas": [
+    "Industry",
+    "Maps"
+   ],
+   "herramienta": "Downstream List",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "tipo": "Map + messages",
+     "para": "Who else uses this number?",
+     "nombre": "Downstream List",
+     "desc": "Say what changed, map everything that leans on it, and send each one a ready-made message.",
+     "url": "../../tools/downstream/"
+    }
+   ],
+   "costo": {
+    "v": "One lake",
+    "l": "and 65 acres of shoreline"
+   },
+   "tools": [
+    "downstream",
+    "two-numbers",
+    "alerts",
+    "stop-sign",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "MSHA, The Jefferson Island Mine Inundation (1981)",
+    "url": "https://books.google.com/books?id=EbjC-q99VHAC"
+   }
+  },
+  {
+   "num": "005",
+   "slug": "005-ariane-5-flight-501",
+   "titulo": "One Number Destroyed a Brand-New Rocket in 40 Seconds",
+   "gancho": "A leftover piece of software from an older rocket was still running. It wasn't needed, and one of its numbers got too big.",
+   "grupo": "Space",
+   "ano": 1996,
+   "temas": [
+    "Space",
+    "Software"
+   ],
+   "herramienta": "Built-For Check",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "tipo": "Check + chart",
+     "para": "Does the old one still fit?",
+     "nombre": "Built-For Check",
+     "desc": "List what you inherited, what it was built for and what it gets today. See which ones are past their limit.",
+     "url": "../../tools/built-for/"
+    }
+   ],
+   "costo": {
+    "v": "39 s",
+    "l": "from engine start to the end of the rocket"
+   },
+   "tools": [
+    "built-for",
+    "subscriptions",
+    "passwords",
+    "downstream",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "Ariane 501 Inquiry Board report (1996)",
+    "url": "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf"
+   }
+  },
+  {
+   "num": "004",
+   "slug": "004-hubble-mirror",
+   "titulo": "1.3 Millimeters Blinded the Hubble Telescope",
+   "gancho": "A speck of missing paint fooled the most precise machine of its kind. Two cheaper tests said the mirror was wrong, and both were dismissed.",
+   "grupo": "Space",
+   "ano": 1990,
+   "temas": [
+    "Space",
+    "Measurement"
+   ],
+   "herramienta": "The 1.3 mm Ruler",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive photo",
+     "para": "Blur a real galaxy with 1.3 mm",
+     "nombre": "The 1.3 mm Ruler",
+     "desc": "Move the lens and watch what Hubble saw. Both ends are real photos of the same galaxy, before and after the repair.",
+     "url": "audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "Comparison",
+     "para": "Why don't these two numbers agree?",
+     "nombre": "Two Numbers",
+     "desc": "Enter two answers that should match. It looks for swapped digits, slipped decimals and mixed units, and writes the question to ask.",
+     "url": "../../tools/two-numbers/"
+    }
+   ],
+   "costo": {
+    "v": "3 years",
+    "l": "of blurred pictures, until the repair"
+   },
+   "tools": [
+    "two-numbers",
+    "alerts",
+    "six-eyes",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "NASA TM-103443, Hubble Space Telescope Optical Systems Failure Report",
+    "url": "https://ntrs.nasa.gov/citations/19910003124"
+   }
+  },
+  {
+   "num": "003",
+   "slug": "003-citibank-revlon",
+   "titulo": "Watch the Money: The $894 Million Mistake",
+   "gancho": "A bank meant to send $7.8 million. It sent almost $900 million. Three employees reviewed the payment, and a warning screen never said how much.",
+   "grupo": "Money and code",
+   "ano": 2020,
+   "temas": [
+    "Banking",
+    "Finance"
+   ],
+   "herramienta": "Six-Eye Test",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "tipo": "Diagnostic + diagram",
+     "para": "Does my reviewer see the thing?",
+     "nombre": "Six-Eye Test",
+     "desc": "Map an approval chain and see how many reviewers look at the real thing.",
+     "url": "../../tools/six-eyes/"
+    },
+    {
+     "propio": true,
+     "tipo": "Test + rewriter",
+     "para": "Is my warning clear enough?",
+     "nombre": "Stop-Sign Rewriter",
+     "desc": "Check a warning for what, how much, to whom and undo, and rewrite it.",
+     "url": "../../tools/stop-sign/"
+    },
+    {
+     "propio": true,
+     "tipo": "Note builder + reminder",
+     "para": "Put the costly number first",
+     "nombre": "Cover Note",
+     "desc": "Pick the number that matters and get a one-line note that leads with it.",
+     "url": "../../tools/cover-note/"
+    },
+    {
+     "propio": true,
+     "tipo": "Test + chart",
+     "para": "How often does a label fool me?",
+     "nombre": "Looks-Good Test",
+     "desc": "Ten fictional approval requests: open the thing or trust the label.",
+     "url": "../../tools/looks-good/"
+    },
+    {
+     "propio": true,
+     "tipo": "Printable report",
+     "para": "My approvals on one page",
+     "nombre": "Review Report",
+     "desc": "One printable page built from everything you entered.",
+     "url": "../../tools/review-report/"
+    }
+   ],
+   "costo": {
+    "v": "$894M",
+    "l": "sent by mistake"
+   },
+   "tools": [
+    "six-eyes",
+    "stop-sign",
+    "cover-note",
+    "looks-good",
+    "review-report"
+   ],
+   "fuente": {
+    "nombre": "In re Citibank August 11, 2020 Wire Transfers, 20-cv-6539 (S.D.N.Y., Feb. 16, 2021)",
+    "url": "https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Citibank%20Opinion.pdf"
+   }
+  },
+  {
+   "num": "002",
+   "slug": "002-hawaii-false-alarm",
+   "titulo": "This Is Not a Drill: Hawaii's 38 Minutes",
+   "gancho": "A drill nobody fully understood, a drop-down menu with live and test alerts side by side, and one \"Are you sure?\". The correction took 38 minutes.",
+   "grupo": "War and false alarms",
+   "ano": 2018,
+   "temas": [
+    "Emergencies",
+    "Tech"
+   ],
+   "herramienta": "Button Audit",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "tipo": "Diagnostic + checklist",
+     "para": "Which of my buttons have no undo?",
+     "nombre": "Button Audit",
+     "desc": "List the actions you can't take back and see which ones have no barrier.",
+     "url": "../../tools/button-audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "Message template",
+     "para": "Write the correction before I need it",
+     "nombre": "Oops Message",
+     "desc": "Fill in a ready-to-send correction for the mistake you hope never happens.",
+     "url": "../../tools/oops-message/"
+    }
+   ],
+   "costo": {
+    "v": "38 min",
+    "l": "from alert to correction"
+   },
+   "tools": [
+    "button-audit",
+    "oops-message",
+    "passwords",
+    "stop-sign",
+    "six-eyes",
+    "alerts"
+   ],
+   "fuente": {
+    "nombre": "FCC Public Safety and Homeland Security Bureau, report on the false alert in Hawaii (January 2018)",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-348923A2.pdf"
+   }
+  },
+  {
    "num": "001",
    "slug": "001-knight-capital",
-   "titulo": "This Company Ignored 97 Emails and Lost $460 Million",
+   "titulo": "The Ghost in Server Eight Cost $460 Million",
    "gancho": "Seven servers got the new code. The eighth didn't. 97 warning emails arrived before the open, and nobody was assigned to read them.",
+   "grupo": "Money and code",
+   "ano": 2012,
    "temas": [
     "Money",
     "Tech"
@@ -30,12 +1212,12 @@
     "passwords",
     "recalls",
     "alerts"
-   ]
+   ],
+   "fuente": {
+    "nombre": "SEC Order 34-70694",
+    "url": "https://www.sec.gov/litigation/admin/2013/34-70694.pdf"
+   }
   }
  ],
- "proximos": [
-  "The Spacecraft Lost to a Units Mix-Up",
-  "The Jet That Ran Out of Fuel Mid-Air",
-  "The Rocket That Destroyed Itself"
- ]
+ "proximos": []
 }

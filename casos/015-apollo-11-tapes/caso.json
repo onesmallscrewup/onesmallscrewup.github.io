@@ -1,0 +1,167 @@
+{
+ "num": "015",
+ "slug": "015-apollo-11-tapes",
+ "titulo": "NASA Erased the Best Moon Landing Footage by Accident",
+ "gancho": "The clearest pictures of the first moonwalk were on 45 reels. The boxes said \"magnetic tapes\" and nothing else.",
+ "resumen": "In 1969 three tracking stations recorded the moonwalk in better quality than anyone saw on television. The reels went into federal storage under a vague label. When retired engineers went looking decades later, almost every box in the group was gone. NASA says the most likely explanation is that the tapes were erased and used again. The broadcast itself was never lost.",
+ "fecha": "July 20, 1969",
+ "grupo": "Space",
+ "ano": 1969,
+ "temas": [
+  "Archives",
+  "Labels"
+ ],
+ "herramienta": "Label Test",
+ "costo": {
+  "v": "45 reels",
+  "l": "of the best pictures, most likely erased"
+ },
+ "numeros": [
+  {
+   "v": "10 / s",
+   "l": "pictures from the lunar camera, too few for a home TV"
+  },
+  {
+   "v": "2,614",
+   "l": "boxes in the group"
+  },
+  {
+   "v": "2",
+   "l": "boxes still on the shelf",
+   "rojo": true
+  },
+  {
+   "v": "25,000+",
+   "l": "boxes pulled for reuse in one year",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "July 1969",
+   "d": "The good picture is recorded in Australia and California. The world sees a camera pointed at a monitor."
+  },
+  {
+   "t": "Storage",
+   "d": "The reels go to a federal warehouse. The boxes say \"magnetic tapes\".",
+   "rojo": true
+  },
+  {
+   "t": "1981",
+   "d": "A new satellite needs 60 reels a day and fresh tape is failing. Over 25,000 old boxes are pulled, wiped and sent back out.",
+   "rojo": true
+  },
+  {
+   "t": "June 2004",
+   "d": "A reel kept in a garage for 36 years finally plays. It's a test recording from 1967."
+  },
+  {
+   "t": "January 2006",
+   "d": "The man who built the lunar camera searches the warehouse. One damaged box gives him a number."
+  },
+  {
+   "t": "The number",
+   "d": "Of 2,614 boxes, two are left. The sign-out cards say NASA Goddard.",
+   "rojo": true
+  },
+  {
+   "t": "2009",
+   "d": "NASA publishes its report, and better copies of the broadcast found along the way are restored."
+  }
+ ],
+ "leccion": "A label is a letter to someone who wasn't there. These seven days are about the boxes, folders and photos that only you can read.",
+ "reto": [
+  {
+   "area": "One label",
+   "icon": "cloud",
+   "txt": "Test the name of the folder you'd most hate to lose, then rename it with the label you get.",
+   "url": "audit/",
+   "enlace": "Open Label Test"
+  },
+  {
+   "area": "The only copy",
+   "icon": "cloud",
+   "txt": "Find a file or photo that exists in one place. Make the second copy today.",
+   "url": "https://www.archives.gov/preservation/family-archives",
+   "enlace": "National Archives: preserving family records"
+  },
+  {
+   "area": "What gets wiped",
+   "icon": "lock",
+   "txt": "See which old accounts delete your things if you don't sign in for a while.",
+   "url": "https://support.google.com/accounts/answer/12418290",
+   "enlace": "Google: inactive account policy"
+  },
+  {
+   "area": "The number",
+   "icon": "people",
+   "txt": "Give your most important box or drive a number, and write the list somewhere else.",
+   "tool": "one-line"
+  },
+  {
+   "area": "Before you erase",
+   "icon": "people",
+   "txt": "Pick the next thing you plan to clear out. Ask one person if anything in it matters, with a date to answer.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "Who remembers",
+   "icon": "people",
+   "txt": "Find something at work or at home that only one person understands.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "See what survived",
+   "icon": "car",
+   "txt": "Look at the restored broadcast and at the photos that were always safe.",
+   "url": "https://www.nasa.gov/mission/apollo-11/",
+   "enlace": "NASA: Apollo 11"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Label maker",
+   "para": "Would anyone know what this is?",
+   "nombre": "Label Test",
+   "desc": "Type the name of one of your folders or boxes, see what a stranger would make of it, and print a label that works.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "NASA's final report on the search",
+   "nombre": "The Apollo 11 Telemetry Data Recordings",
+   "desc": "Twelve pages of detective work, clue by clue.",
+   "url": "https://www.nasa.gov/pdf/398311main_Apollo_11_Report.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "What NASA said about the lost tapes",
+   "nombre": "Statement from 2019, via Space.com",
+   "desc": "What was lost, and what never was.",
+   "url": "https://www.space.com/nasa-apollo-11-moonwalk-lost-tapes-auction-statement.html"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "How to store what you want to keep",
+   "nombre": "Library of Congress: personal digital archiving",
+   "desc": "Photos, email, audio and video, step by step.",
+   "url": "https://www.loc.gov/digital-preservation/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "NASA, The Apollo 11 Telemetry Data Recordings: A Final Report",
+   "url": "https://www.nasa.gov/pdf/398311main_Apollo_11_Report.pdf"
+  },
+  {
+   "nombre": "NASA statement, 2019",
+   "url": "https://www.space.com/nasa-apollo-11-moonwalk-lost-tapes-auction-statement.html"
+  }
+ ],
+ "youtube": ""
+}

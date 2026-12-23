@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Button Audit: which of your buttons have no undo and no barrier · One Small Screwup</title>
+<meta name="description" content="List the actions in your life that can't be undone (send, pay, delete) and see which ones have no barrier. The fix for the Hawaii false missile alert.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/button-audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Button Audit"><meta property="og:description" content="Which of your buttons have no undo and no barrier?">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/button-audit.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.presets .chip{font-size:14px}.presets .chip[disabled]{opacity:.4;cursor:default}
+.cov{display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center;margin-bottom:16px}
+.cov svg{width:100%;height:auto}
+.cov .trk{fill:none;stroke:var(--soft);stroke-width:18}.cov .val{fill:none;stroke-width:18;stroke-linecap:round;transition:stroke-dashoffset .8s var(--ease),stroke .3s}
+.cov .c1{font:600 34px var(--sans);fill:var(--txt);letter-spacing:-.02em}.cov .c2{font:500 9px var(--mono);fill:var(--dim);letter-spacing:.1em}
+.btns{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.btns li{padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg)}
+.btns li.no{border-color:rgba(194,29,22,.45);background:rgba(229,38,31,.05)}
+.btns .top2{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.btns .top2 b{font-size:15px;line-height:1.3}.btns .flag{font:500 10px var(--mono);letter-spacing:.06em;color:var(--red);text-transform:uppercase}
+.bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+.bar label{display:flex;gap:7px;align-items:flex-start;font-size:13px;line-height:1.3;padding:8px;border-radius:9px;border:1px solid var(--line2);background:var(--card);cursor:pointer}
+.bar input{margin-top:2px}.bar label.on{border-color:#1E8E4E;background:rgba(30,142,78,.08)}
+.tip{margin:10px 0 0;font-size:13.5px;color:var(--mute)}
+.x{font:inherit;width:34px;height:34px;border-radius:9px;border:1px solid var(--line2);background:var(--card);color:var(--dim);cursor:pointer}.x:hover{color:var(--red);border-color:var(--red)}
+@media (max-width:800px){.bar{grid-template-columns:1fr 1fr}.cov{grid-template-columns:1fr}.cov svg{max-width:200px;margin:auto}}
+@media print{.bar label{border-color:#999}}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Button Audit</span></p>
+<h1 class="d">Which of my buttons have no undo?</h1><p>In Hawaii, one person, one drop-down menu and one “yes” sent a false missile alert to a whole state. List your own buttons with no undo and see which ones have no barrier.</p></div>
+<div id="priv"></div></div>
+
+<div class="two-col">
+<section class="panel">
+ <span class="lbl">Add common buttons</span>
+ <div class="presets" id="presets" style="margin:10px 0 18px"></div>
+ <form id="f"><span class="lbl">Or add your own</span>
+  <div class="field" style="margin-top:10px"><label for="n">A button that can't be undone</label><input class="inp" id="n" placeholder="e.g. Send the invoice run" required maxlength="80"></div>
+  <button class="btn o sm" type="submit" style="margin:0">Add to the audit</button></form>
+ <p class="note" style="margin-top:16px">A barrier is anything that stands between your finger and the result: a second person, a pause, a screen that shows exactly what will happen, or a way to undo it.</p>
+</section>
+<section class="panel" id="out" aria-live="polite"></section>
+</div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://docs.fcc.gov/public/attachments/DOC-348923A2.pdf" target="_blank" rel="noopener">FCC report on the false alert in Hawaii (January 2018)</a>. It found no rule requiring a colleague or supervisor to check before the alert was sent.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('Your list is saved in this browser only. Nothing is sent anywhere.');
+const $=id=>document.getElementById(id),out=$('out'),B=K.store('oss-buttons',[]);
+const BAR=[['p','A second person checks'],['d','A pause before it happens'],['s','A screen that shows exactly what will happen, and to whom'],['u','A way to undo it afterward']];
+const PRE=['Reply all to a big list','Send money or pay a bill','Delete files or a folder','Post something public','Send a message to a whole group','Submit a form or application','Cancel an account or policy','Run a script or change on a live system'];
+const add=n=>{B.set([...B.get(),{id:Date.now()+Math.random(),n,p:0,d:0,s:0,u:0}]);draw();};
+$('f').onsubmit=e=>{e.preventDefault();add($('n').value.trim());$('n').value='';toast('Added');};
+const score=a=>BAR.filter(([k])=>a[k]).length;
+const tip=a=>{const s=score(a);if(s)return s>=2?'Two or more barriers. Good. Test them once.':'One barrier. Add a second kind if the cost of a mistake is high.';
+ return 'Nothing stands between you and the result. Start with the cheapest barrier: before you press, write one line that says what will happen and to whom.';};
+function draw(){
+ const L=B.get(),has=new Set(L.map(a=>a.n));
+ $('presets').innerHTML=PRE.map((n,i)=>`<button class="chip" data-i="${i}"${has.has(n)?' disabled':''}>+ ${K.esc(n)}</button>`).join('');
+ $('presets').querySelectorAll('button').forEach(b=>b.onclick=()=>add(PRE[+b.dataset.i]));
+ if(!L.length){out.innerHTML=`<div class="empty"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v5M12 16v.5"/></svg><b style="color:var(--txt)">Your audit is empty</b><span class="note">Add the buttons you press that can't be taken back. Start with the common ones on the left.</span></div>`;return;}
+ const safe=L.filter(a=>score(a)>0),pct=safe.length/L.length,C=2*Math.PI*70,col=pct===1?'#1E8E4E':pct>=.5?'#F2A900':'#E5261F',bare=L.length-safe.length;
+ out.innerHTML=`<div class="cov"><svg viewBox="0 0 180 180" role="img" aria-label="${safe.length} of ${L.length} buttons have at least one barrier"><circle class="trk" cx="90" cy="90" r="70"/>
+  <circle class="val" cx="90" cy="90" r="70" stroke="${col}" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-pct)}" transform="rotate(-90 90 90)"/>
+  <text class="c1" x="90" y="96" text-anchor="middle">${safe.length}/${L.length}</text><text class="c2" x="90" y="116" text-anchor="middle">HAVE A BARRIER</text></svg>
+  <div><b style="font-size:20px;display:block;line-height:1.3">${bare?`${bare} ${bare===1?'button has':'buttons have'} nothing between you and “yes”. Same setup as Hawaii.`:'Every button has at least one barrier.'}</b>
+  <span class="note" style="display:block;margin-top:10px">Your 7-day challenge: add one barrier to the first red button, then write your oops message.</span></div></div>
+ <ul class="btns">${L.map(a=>`<li class="${score(a)?'':'no'}" data-id="${a.id}"><div class="top2"><div><b>${K.esc(a.n)}</b> ${score(a)?'':'<span class="flag">No barrier</span>'}</div><button class="x" aria-label="Remove ${K.esc(a.n)}">×</button></div>
+  <div class="bar">${BAR.map(([k,l])=>`<label class="${a[k]?'on':''}"><input type="checkbox" data-k="${k}"${a[k]?' checked':''}>${l}</label>`).join('')}</div><p class="tip">${tip(a)}</p></li>`).join('')}</ul>
+ <div class="acts noprint"><button class="btn o sm" id="shr" type="button">Share my result</button><button class="btn o sm" type="button" onclick="print()">Print</button><a class="btn y sm" href="../oops-message/">Write my oops message →</a></div>`;
+ out.querySelectorAll('.btns li').forEach(li=>{const id=+li.dataset.id;
+  li.querySelectorAll('[data-k]').forEach(c=>c.onchange=()=>{B.set(B.get().map(a=>a.id===id?{...a,[c.dataset.k]:c.checked?1:0}:a));draw();});
+  li.querySelector('.x').onclick=()=>{B.set(B.get().filter(a=>a.id!==id));draw();};});
+ $('shr').onclick=()=>K.share({kicker:'Button Audit',big:`${safe.length}/${L.length}`,line:'of my no-undo buttons have a barrier.',sub:'In Hawaii, one person and one “yes” sent a false missile alert.',red:pct<1},'my-button-audit.png');
+}
+draw();
+</script>
+</body></html>

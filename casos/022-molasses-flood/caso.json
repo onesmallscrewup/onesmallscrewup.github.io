@@ -1,0 +1,169 @@
+{
+ "num": "022",
+ "slug": "022-molasses-flood",
+ "titulo": "Boston Drowned in Syrup. The Tank Had Leaked for Years.",
+ "gancho": "The tank leaked for years, and children filled buckets from it. The company's fix was to paint it brown.",
+ "resumen": "On January 15, 1919, a tank holding 2.3 million gallons of molasses burst in Boston's North End. The wave was at least fifteen feet high and moved at thirty-five miles an hour. Twenty-one people died. The steel was about half as thick as it should have been, and the test with water had been cut short.",
+ "fecha": "January 15, 1919",
+ "grupo": "Cities and industry",
+ "ano": 1919,
+ "temas": [
+  "Leaks",
+  "Tests"
+ ],
+ "herramienta": "Tank Test",
+ "costo": {
+  "v": "21 lives",
+  "l": "after years of warnings"
+ },
+ "numeros": [
+  {
+   "v": "2.3M gal",
+   "l": "of molasses, 40% heavier than water"
+  },
+  {
+   "v": "Half",
+   "l": "the steel it needed",
+   "rojo": true
+  },
+  {
+   "v": "35 mph",
+   "l": "the speed of the wave"
+  },
+  {
+   "v": "5",
+   "l": "warnings that everybody knew about",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "1915",
+   "d": "A company in a hurry builds a tank in a crowded neighborhood. The treasurer supervises the work."
+  },
+  {
+   "t": "The test",
+   "d": "They were supposed to fill it with water first. They put in a little.",
+   "rojo": true
+  },
+  {
+   "t": "The noise",
+   "d": "Each time it's filled, the tank groans. People get used to it.",
+   "rojo": true
+  },
+  {
+   "t": "The paint",
+   "d": "The leaks run down the sides and the neighbors complain. The company paints the tank brown.",
+   "rojo": true
+  },
+  {
+   "t": "January 15, 1919",
+   "d": "It's full, and the day is warm. The rivets pop out and the wave takes the street."
+  },
+  {
+   "t": "The trial",
+   "d": "The company says it was a bomb. About three thousand witnesses tell what each of them knew."
+  },
+  {
+   "t": "April 1925",
+   "d": "The auditor rules that the tank was badly built. States start to ask for an engineer's signature."
+  }
+ ],
+ "leccion": "Every day it doesn't burst makes it look safer, and it's a little weaker. These seven days go and look at what you painted over.",
+ "reto": [
+  {
+   "area": "The wall",
+   "icon": "audit",
+   "txt": "Find the thickness that holds the molasses. Then try the test with water that they skipped.",
+   "url": "audit/",
+   "enlace": "Open Tank Test"
+  },
+  {
+   "area": "What you painted",
+   "icon": "cloud",
+   "txt": "Take a photo of a stain or a crack you covered, with a coin beside it and today's date. Compare it in a month.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The orange light",
+   "icon": "car",
+   "txt": "Look up what the warning lights in your car mean, and whether it has an open recall.",
+   "tool": "recalls"
+  },
+  {
+   "area": "Five neighbors",
+   "icon": "people",
+   "txt": "Ask three people what they've noticed about the same problem. Put the answers on one page.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "What it was built for",
+   "icon": "lock",
+   "txt": "Check the limit of a shelf, a deck or a water heater at home.",
+   "tool": "built-for"
+  },
+  {
+   "area": "Around you",
+   "icon": "cloud",
+   "txt": "See which industrial sites near your home handle dangerous materials.",
+   "url": "https://enviro.epa.gov/",
+   "enlace": "EPA: Envirofacts"
+  },
+  {
+   "area": "Say it in writing",
+   "icon": "car",
+   "txt": "Turn a complaint into a message with the date, the photo and what you're asking for.",
+   "tool": "cover-note"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive simulator",
+   "para": "Would it hold?",
+   "nombre": "Tank Test",
+   "desc": "Fill a tank with water, gasoline or molasses, choose the steel and watch how hard each ring is being pulled apart.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "A hundred years later",
+   "nombre": "City of Boston",
+   "desc": "The day, told by the city's archaeologist.",
+   "url": "https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The judge who heard three thousand witnesses",
+   "nombre": "Old North Church, Hugh Ogden",
+   "desc": "Who he was and how he decided.",
+   "url": "https://oldnorth.com/blog/the-1919-molasses-flood/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "The story in full",
+   "nombre": "Edwards Park, Smithsonian, 1983",
+   "desc": "The article that brought it back.",
+   "url": "http://edp.org/molpark.htm"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "City of Boston",
+   "url": "https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+  },
+  {
+   "nombre": "Old North Church, The Great Molasses Flood",
+   "url": "https://oldnorth.com/blog/the-1919-molasses-flood/"
+  },
+  {
+   "nombre": "Edwards Park, Smithsonian, November 1983",
+   "url": "http://edp.org/molpark.htm"
+  }
+ ],
+ "youtube": ""
+}

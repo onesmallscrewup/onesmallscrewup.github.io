@@ -1,0 +1,179 @@
+{
+ "num": "004",
+ "slug": "004-hubble-mirror",
+ "titulo": "1.3 Millimeters Blinded the Hubble Telescope",
+ "gancho": "A speck of missing paint fooled the most precise machine of its kind. Two cheaper tests said the mirror was wrong, and both were dismissed.",
+ "resumen": "Hubble's main mirror was polished almost perfectly, to the wrong shape. The device used to test it had one lens 1.3 millimeters out of place, because a laser bounced off a worn spot on a small metal cap instead of the tip of a measuring rod. Two simpler tests showed the error before launch. In December 1993, astronauts installed optics that cancel it out.",
+ "fecha": "June 21, 1990",
+ "temas": [
+  "Space",
+  "Measurement"
+ ],
+ "herramienta": "The 1.3 mm Ruler",
+ "costo": {
+  "v": "3 years",
+  "l": "of blurred pictures, until the repair"
+ },
+ "numeros": [
+  {
+   "v": "1.3 mm",
+   "l": "one lens out of place in the test device",
+   "rojo": true
+  },
+  {
+   "v": "2",
+   "l": "other tests showed the error and were dismissed",
+   "rojo": true
+  },
+  {
+   "v": "35+ h",
+   "l": "of spacewalks to install the fix"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Before 1981",
+   "d": "A lens in the main test device has to sit at an exact distance. A laser is aimed at the tip of a metal rod to set it."
+  },
+  {
+   "t": "The speck",
+   "d": "The coating has broken away beside the hole in the rod's cap. The light bounces off that bare metal, and the lens ends up 1.3 mm too far away.",
+   "rojo": true
+  },
+  {
+   "t": "The screws run out",
+   "d": "The lens can't reach its position. Spacers are added under it to make it fit. No record of it survives.",
+   "rojo": true
+  },
+  {
+   "t": "1981",
+   "d": "Two simpler instruments show that the finished mirror is wrong. They are considered less accurate, so both results are set aside.",
+   "rojo": true
+  },
+  {
+   "t": "June 21, 1990",
+   "d": "Hubble has been in orbit for about two months. The engineers conclude that the mirror has the wrong shape."
+  },
+  {
+   "t": "1990",
+   "d": "Investigators find the test device untouched, measure it, and find the 1.3 mm."
+  },
+  {
+   "t": "December 1993",
+   "d": "Seven astronauts make five spacewalks. A new camera and a box of tiny mirrors cancel the error."
+  }
+ ],
+ "leccion": "The good instrument was the broken one, and the cheap ones were right. When two checks disagree, the useful question is why. These seven days put a second instrument next to things you already trust.",
+ "reto": [
+  {
+   "area": "Compare",
+   "icon": "audit",
+   "txt": "Find two numbers in your life that should match, like a quote and its invoice, or your own total and the bank's. Put them in and see what explains the gap.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "Kitchen",
+   "icon": "flame",
+   "txt": "Put a cheap thermometer inside your refrigerator overnight and compare it with the display. The FDA says it should be at 40°F or below.",
+   "url": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+   "enlace": "FDA: refrigerator thermometers"
+  },
+  {
+   "area": "Credit",
+   "icon": "card",
+   "txt": "Get your free reports from all three credit bureaus and read them side by side. They describe the same person, so ask about every line that appears in only one.",
+   "url": "https://www.annualcreditreport.com",
+   "enlace": "AnnualCreditReport.com"
+  },
+  {
+   "area": "Warnings",
+   "icon": "audit",
+   "txt": "Write down the last three warnings you waved off. Give each one an owner and a date to find out why it went off.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Work",
+   "icon": "people",
+   "txt": "Map one approval you take part in, and mark which reviewers use the same source. Two people reading the same summary are one instrument.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Car",
+   "icon": "car",
+   "txt": "Check your tires with a hand gauge and compare it with the dashboard. The right pressure is on the label inside the driver's door.",
+   "url": "https://www.nhtsa.gov/vehicle-safety/tires",
+   "enlace": "NHTSA: tires"
+  },
+  {
+   "area": "Record",
+   "icon": "lock",
+   "txt": "When you force something to fit, leave a line saying what you did and why. Nobody could find the paperwork for Hubble's spacers.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive photo",
+   "para": "Blur a real galaxy with 1.3 mm",
+   "nombre": "The 1.3 mm Ruler",
+   "desc": "Move the lens and watch what Hubble saw. Both ends are real photos of the same galaxy, before and after the repair.",
+   "url": "audit/"
+  },
+  {
+   "propio": true,
+   "tipo": "Comparison",
+   "para": "Why don't these two numbers agree?",
+   "nombre": "Two Numbers",
+   "desc": "Enter two answers that should match. It looks for swapped digits, slipped decimals and mixed units, and writes the question to ask.",
+   "url": "../../tools/two-numbers/"
+  },
+  {
+   "tipo": "Official report",
+   "para": "See the speck",
+   "nombre": "Figure 7-5, the rod cap",
+   "desc": "NASA's photo of the worn spot, with a ruler in millimeters.",
+   "url": "audit/figure-7-5.jpg",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Official report",
+   "para": "What really happened",
+   "nombre": "NASA TM-103443",
+   "desc": "The full failure report by the board that found the error (1990).",
+   "url": "https://ntrs.nasa.gov/citations/19910003124",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Official",
+   "para": "How the mirror was wrong",
+   "nombre": "NASA: Hubble's mirror flaw",
+   "desc": "A short explanation with diagrams.",
+   "url": "https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/",
+   "grupo": "deeper"
+  },
+  {
+   "tipo": "Official",
+   "para": "How they fixed it in space",
+   "nombre": "NASA: Servicing Mission 1",
+   "desc": "The crew, the spacewalks and the new optics.",
+   "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1",
+   "grupo": "deeper"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "NASA TM-103443, Hubble Space Telescope Optical Systems Failure Report",
+   "url": "https://ntrs.nasa.gov/citations/19910003124"
+  },
+  {
+   "nombre": "NASA, Servicing Mission 1",
+   "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1"
+  }
+ ],
+ "youtube": "",
+ "portada": "espejo",
+ "grupo": "Space",
+ "ano": 1990
+}

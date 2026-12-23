@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Downstream List: who else uses this number? · One Small Screwup</title>
+<meta name="description" content="Say what changed, list who and what depends on it, and send each one a ready-made message until nobody is left out.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/downstream/">
+<meta property="og:type" content="website"><meta property="og:title" content="Downstream List"><meta property="og:description" content="Say what changed, list who and what depends on it, and send each one a ready-made message until nobody is left out.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/downstream.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.map{width:100%;height:auto;display:block}
+.map path{fill:none;stroke:var(--redd);stroke-width:2.5;stroke-dasharray:6 6}.map .ok path{stroke:#1E8E4E;stroke-dasharray:none}
+.map rect{fill:var(--bg);stroke:var(--redd);stroke-width:1.5}.map .ok rect{stroke:#1E8E4E}.map .c rect{fill:var(--txt);stroke:none}
+.map text{font:600 15px var(--sans);fill:var(--txt)}.map .c text{fill:var(--bg)}.map .c .s{font:400 13px var(--sans);opacity:.8}
+.dp{display:grid;grid-template-columns:minmax(0,1fr) auto auto 34px;gap:8px;align-items:center;margin:0 0 10px}
+.x{border:0;background:none;color:var(--dim);font-size:20px;cursor:pointer}.chip.ok{background:#1E8E4E;color:#fff;border-color:#1E8E4E}
+.st{font:600 22px/1.3 var(--sans);margin:0 0 14px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:520px){.dp{grid-template-columns:minmax(0,1fr) auto 34px}.dp .cp{grid-row:2;grid-column:1/-1}}
+@media print{.noprint{display:none!important}}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Downstream List</span></p>
+<h1 class="d">Who else uses this number?</h1><p>In 1965 the voltage for Apollo's oxygen tanks changed on paper, from 28 to 65. The small switch inside the tank stayed at 28, and three teams missed it. Before you change something, list everything that leans on it.</p></div><div id="priv"></div></div>
+<div class="two-col">
+<section class="panel">
+ <div class="field"><label for="n">What is changing?</label><input class="inp" id="n" maxlength="50" placeholder="e.g. our bank account, the wall height, the price"></div>
+ <div class="row2"><div class="field"><label for="f">From</label><input class="inp" id="f" maxlength="24" placeholder="28 volts"></div><div class="field"><label for="t">To</label><input class="inp" id="t" maxlength="24" placeholder="65 volts"></div></div>
+ <span class="lbl">Who or what leans on it?</span><div id="list" style="margin-top:10px"></div>
+ <form class="dp" id="nw" style="grid-template-columns:minmax(0,1fr) auto"><input class="inp" id="q" maxlength="40" placeholder="a person, a file, a machine, a company" aria-label="Who or what leans on it"><button class="btn y sm" style="margin:0">Add</button></form>
+ <span class="lbl">Common ones</span><div class="acts" id="pre" style="margin-top:8px"></div>
+</section>
+<section class="panel" aria-live="polite"><p class="st" id="st"></p><svg class="map" id="map" role="img"></svg>
+ <div class="acts noprint"><button class="btn o sm" id="ics" type="button">Remind me to tell the rest</button></div></section></div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt" target="_blank" rel="noopener">Report of the Apollo 13 Review Board</a>, NASA, June 15, 1970.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy("What you type stays in this browser. Nothing is sent anywhere.");
+const $=id=>document.getElementById(id),E=K.esc;
+const PRE={'I moved':['My address','Bank','Employer','Doctor','Car insurance','Voter registration','Whoever has my spare key'],'New bank account':['The account I get paid into','Payroll','Rent or mortgage','Electric bill','Phone bill','Tax refund'],'Changed a shared file':['A column in the shared file','The report that reads it','The person who sends the report','Last month\'s copy','The chart in the slides']};
+const S=K.store('oss-down',{n:'',f:'',t:'',d:[]}),msg=x=>{const s=S.get();return`Hi, ${s.n||'something you use'} is changing${s.f?` from ${s.f}`:''}${s.t?` to ${s.t}`:''}. I have you down as using it (${x.n}). Can you check what it affects on your side and tell me when it's done?`;};
+['n','f','t'].forEach(k=>{$(k).value=S.get()[k];$(k).oninput=()=>{S.get()[k]=$(k).value;S.set(S.get());out();};});
+$('pre').innerHTML=Object.keys(PRE).map(k=>`<button class="chip" type="button" data-p="${E(k)}">${E(k)}</button>`).join('');
+$('pre').onclick=e=>{const k=e.target.dataset.p;if(!k)return;const[n,...d]=PRE[k];S.set({n,f:'',t:'',d:d.map(n=>({n,ok:false}))});['n','f','t'].forEach(k=>$(k).value=S.get()[k]);draw();};
+$('nw').onsubmit=e=>{e.preventDefault();const v=$('q').value.trim(),s=S.get();if(!v||s.d.length>=10)return;s.d.push({n:v,ok:false});S.set(s);$('q').value='';draw();$('q').focus();};
+function draw(){const s=S.get();$('list').innerHTML=s.d.map((x,i)=>`<div class="dp"><b style="font-size:16px">${E(x.n)}</b><button class="chip cp" type="button" data-c="${i}">Copy message</button><button class="chip${x.ok?' ok':''}" type="button" data-k="${i}" aria-pressed="${x.ok}">${x.ok?'Confirmed':'Not yet'}</button><button class="x" type="button" data-del="${i}" aria-label="Remove ${E(x.n)}">×</button></div>`).join('');out();}
+$('list').onclick=async e=>{const b=e.target.dataset,s=S.get();if(b.c){try{await navigator.clipboard.writeText(msg(s.d[b.c]));toast('Message copied');}catch(x){toast(msg(s.d[b.c]));}}else if(b.k){s.d[b.k].ok=!s.d[b.k].ok;S.set(s);draw();}else if(b.del){s.d.splice(b.del,1);S.set(s);draw();}};
+function out(){const s=S.get(),n=s.d.length,f=s.d.filter(x=>!x.ok).length,H=Math.max(200,n*50+10),cy=H/2,mv=innerWidth<700,A=mv?380:640,cw=mv?140:228,bx=mv?196:372,bw=A-bx-6,cut=(t,m)=>t.length>m?t.slice(0,m-1)+'…':t;
+ $('st').textContent=!n?'List what leans on it, and the map draws itself.':f?`${f} of ${n} ${f===1?'doesn\'t':'don\'t'} know yet.`:`All ${n} confirmed. Now you can change it.`;
+ const m=$('map');m.setAttribute('viewBox',`0 0 ${A} ${H}`);m.setAttribute('aria-label',`${n} things depend on ${s.n||'this'}. ${n-f} confirmed.`);
+ m.innerHTML=s.d.map((x,i)=>{const y=H/2+(i-(n-1)/2)*50;return`<g class="${x.ok?'ok':''}"><path d="M${cw+2} ${cy}C${(cw+bx)/2+8} ${cy} ${(cw+bx)/2-8} ${y} ${bx} ${y}"/><rect x="${bx}" y="${y-19}" width="${bw}" height="38" rx="8"/><text x="${bx+14}" y="${y+5}">${E(cut(x.n,mv?20:30))}</text></g>`;}).join('')+`<g class="c"><rect x="4" y="${cy-38}" width="${cw}" height="76" rx="10"/><text x="${cw/2+4}" y="${cy+(s.f||s.t?-4:5)}" text-anchor="middle">${E(cut(s.n||'What is changing?',mv?16:26))}</text>${s.f||s.t?`<text class="s" x="${cw/2+4}" y="${cy+18}" text-anchor="middle">${E(cut(`${s.f||'?'} to ${s.t||'?'}`,mv?18:30))}</text>`:''}</g>`;}
+$('ics').onclick=()=>{const s=S.get(),f=s.d.filter(x=>!x.ok);if(!f.length)return toast('Nobody left to tell');K.calendar([{title:`Tell them about: ${s.n||'the change'}`,desc:f.map(x=>'- '+x.n).join('\n'),start:K.at9(1)}],'downstream-list.ics');};
+draw();
+</script>
+</body></html>

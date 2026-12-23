@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Built-For Check: does the old one still fit? · One Small Screwup</title>
+<meta name="description" content="List the limits, budgets and settings you inherited, compare each one with today&#x27;s number, and see which ones no longer fit.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/built-for/">
+<meta property="og:type" content="website"><meta property="og:title" content="Built-For Check"><meta property="og:description" content="List the limits, budgets and settings you inherited, compare each one with today&#x27;s number, and see which ones no longer fit.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/built-for.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.it{padding:16px 0;border-top:1px solid var(--line)}.it:first-child{border-top:0;padding-top:0}
+.it .g{display:grid;grid-template-columns:1fr 1fr 38px;gap:10px;margin-top:8px;align-items:end}
+.it .g label,.it>label{display:grid;gap:5px;font-size:13px;color:var(--mute)}
+.x{border:0;background:none;color:var(--dim);font-size:22px;cursor:pointer;height:46px}
+.gz{display:grid;gap:18px}
+.gz b{display:flex;justify-content:space-between;gap:12px;font-size:16px;font-weight:600}.gz b span{font-weight:400;color:var(--mute);white-space:nowrap}
+.gz .tr{position:relative;height:16px;border-radius:8px;background:var(--soft);margin:8px 0 6px}
+.gz .tr i{position:absolute;inset:0 auto 0 0;border-radius:8px;background:#1E8E4E;transition:width .5s var(--ease)}
+.gz .am .tr i{background:var(--amb)}.gz .no .tr i{background:var(--redd)}
+.gz .tr u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--txt)}
+.gz p{margin:0;font-size:14.5px;color:var(--mute)}.gz .no p{color:var(--red)}
+@media print{.noprint{display:none!important}}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Built-For Check</span></p>
+<h1 class="d">Does the old one still fit?</h1><p>Ariane 5 carried a piece of software made for a smaller rocket. It had always worked, for the numbers it was made for. List what you inherited, and put today's number next to the one it was built for.</p></div><div id="priv"></div></div>
+<div class="two-col">
+<section class="panel"><div id="list"></div>
+ <div class="acts"><button class="btn y sm" id="add" type="button">Add something you inherited</button><button class="btn o sm" id="ex" type="button">Try an example</button></div></section>
+<section class="panel" aria-live="polite"><div class="gz" id="out"></div><div class="acts noprint"><button class="btn o sm" id="ics" type="button">Remind me to check again in a year</button></div></section></div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf" target="_blank" rel="noopener">Ariane 501 Inquiry Board report</a>, ESA and CNES, 1996.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy("What you type stays in this browser. Nothing is sent anywhere.");
+const $=id=>document.getElementById(id),E=K.esc;
+const S=K.store('oss-built',{it:[{n:'',m:'',h:''}]}),num=s=>{const m=String(s).replace(/[\s,$€£%]/g,'').match(/^-?\d*\.?\d+/);return m?parseFloat(m[0]):NaN;};
+$('add').onclick=()=>{const s=S.get();if(s.it.length<10){s.it.push({n:'',m:'',h:''});S.set(s);draw();const L=$('list').querySelectorAll('[data-f=n]');L[L.length-1].focus();}};
+$('ex').onclick=()=>{S.set({it:[{n:'Emergency fund: monthly bills it covers',m:'$2,400',h:'$3,150'},{n:'Home insurance: cost to rebuild the house',m:'$310,000',h:'$295,000'},{n:'Backup drive: gigabytes it holds',m:'1,000',h:'640'},{n:'Shared spreadsheet: rows the formula adds up',m:'500',h:''}]});draw();};
+function draw(){const s=S.get();$('list').innerHTML=s.it.map((x,i)=>`<div class="it"><label>What is it?<input class="inp" data-i="${i}" data-f="n" value="${E(x.n)}" maxlength="70" placeholder="e.g. the insurance limit on the house"></label><div class="g"><label>Built for<input class="inp" data-i="${i}" data-f="m" value="${E(x.m)}" maxlength="20" placeholder="the old number"></label><label>Today it gets<input class="inp" data-i="${i}" data-f="h" value="${E(x.h)}" maxlength="20" placeholder="today's number"></label><button class="x" data-del="${i}" type="button" aria-label="Remove ${E(x.n||'this row')}">×</button></div></div>`).join('');
+ $('list').querySelectorAll('[data-f]').forEach(el=>el.oninput=()=>{s.it[+el.dataset.i][el.dataset.f]=el.value;S.set(s);out();});
+ $('list').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{s.it.splice(+b.dataset.del,1);if(!s.it.length)s.it.push({n:'',m:'',h:''});S.set(s);draw();});out();}
+function out(){const L=S.get().it.filter(x=>x.n||x.m||x.h);if(!L.length){$('out').innerHTML='<div class="empty"><p>Each thing you add gets a bar here. The black mark is what it was built for.</p></div>';return;}
+ $('out').innerHTML=L.map(x=>{const m=num(x.m),h=num(x.h),nm=E(x.n||'Unnamed');
+  if(isNaN(m)||isNaN(h)||m<=0)return`<div class="no"><b>${nm}</b><div class="tr"></div><p>${isNaN(m)||m<=0?'Nobody has written down what it was built for.':'Today\'s number is missing.'} Find it before you rely on this.</p></div>`;
+  const p=h/m,esc=Math.max(1.25,p),c=p>1?'no':p>=.8?'am':'';
+  return`<div class="${c}"><b>${nm}<span>${Math.round(p*100)}%</span></b><div class="tr"><i style="width:${p/esc*100}%"></i><u style="left:${100/esc}%"></u></div><p>${p>1?`Past what it was built for: ${E(x.h)} against ${E(x.m)}. Test it with today's number somewhere it can't hurt anyone.`:p>=.8?'Close to the edge. A small change takes it over.':'Fits, with room to spare.'}</p></div>`;}).join('');}
+$('ics').onclick=()=>{const L=S.get().it.filter(x=>x.n);if(!L.length)return toast('Add something first');K.calendar([{title:'Does the old one still fit?',desc:L.map(x=>`${x.n}: built for ${x.m||'?'}, was getting ${x.h||'?'}`).join('\n'),url:location.href.split('#')[0],start:K.at9(365)}],'built-for-check.ics');};
+draw();
+</script>
+</body></html>

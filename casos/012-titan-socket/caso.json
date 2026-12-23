@@ -1,0 +1,169 @@
+{
+ "num": "012",
+ "slug": "012-titan-socket",
+ "titulo": "He Dropped a Socket on a Nuclear Missile",
+ "gancho": "It weighed about eight pounds and fell about seventy feet. There was a nuclear warhead at the top of the hole.",
+ "resumen": "On September 18, 1980, an airman servicing a Titan II missile in Arkansas lost a heavy socket. It slipped through a gap in the platform, bounced and pierced the rocket's skin. The control room heard about a white cloud, and it took about half an hour before anyone said what had really fallen. The silo exploded before dawn.",
+ "fecha": "September 18, 1980",
+ "grupo": "War and false alarms",
+ "ano": 1980,
+ "temas": [
+  "Missiles",
+  "Tools"
+ ],
+ "herramienta": "Drop Room",
+ "costo": {
+  "v": "1 life",
+  "l": "and 21 people hurt"
+ },
+ "numeros": [
+  {
+   "v": "8 lb",
+   "l": "of steel, held on by one palm",
+   "rojo": true
+  },
+  {
+   "v": "70 ft",
+   "l": "of fall, a little over two seconds"
+  },
+  {
+   "v": "30 min",
+   "l": "before the control room heard the word socket",
+   "rojo": true
+  },
+  {
+   "v": "740 tons",
+   "l": "the door the blast threw 200 feet up"
+  }
+ ],
+ "linea": [
+  {
+   "t": "6:30 PM",
+   "d": "After eleven and a half hours on duty, two airmen go down to top up a tank. The new torque wrench is still in the truck.",
+   "rojo": true
+  },
+  {
+   "t": "The ratchet",
+   "d": "They use the old tool. The socket doesn't lock onto it, so one of them holds it on with his hand."
+  },
+  {
+   "t": "The gap",
+   "d": "It slips, hits the platform and rolls into the space around the missile.",
+   "rojo": true
+  },
+  {
+   "t": "The bottom",
+   "d": "It bounces off the steel ring and opens a hole in the fuel tank."
+  },
+  {
+   "t": "The radio",
+   "d": "They report a white cloud. It takes about half an hour to say that a socket fell.",
+   "rojo": true
+  },
+  {
+   "t": "3:00 AM",
+   "d": "Two men go back in to measure the vapor. Then the silo explodes. David Livingston dies that day."
+  },
+  {
+   "t": "Next day",
+   "d": "The warhead is found in a ditch near the gate. Its safety devices had worked."
+  }
+ ],
+ "leccion": "Tie the tool to your wrist, and say the real word while it is still a small word. These seven days are about gaps, cords and the first sentence of bad news.",
+ "reto": [
+  {
+   "area": "The fall",
+   "icon": "audit",
+   "txt": "Drop your phone, a hammer and the real socket from the same height. Compare what arrives at the bottom.",
+   "url": "audit/",
+   "enlace": "Open Drop Room"
+  },
+  {
+   "area": "The real word",
+   "icon": "card",
+   "txt": "Write the message you'd send if you dropped something that matters. Say what fell in the first five words.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "The gap",
+   "icon": "cloud",
+   "txt": "List the actions you repeat every week that have no net under them. Pick the one you'd hate to drop.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "The new line",
+   "icon": "people",
+   "txt": "Find a step that was added to something you've done for years. Write down why it was added, in one line.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The cord",
+   "icon": "lock",
+   "txt": "See what the US workplace safety agency asks for when people work above other people.",
+   "url": "https://www.osha.gov/fall-protection",
+   "enlace": "OSHA: fall protection"
+  },
+  {
+   "area": "The cloud",
+   "icon": "flame",
+   "txt": "Take the last problem you reported. Check whether you described the cloud or the socket.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The lists",
+   "icon": "people",
+   "txt": "The control room opened list after list and none of them fit. Check who sees the real thing in your chain.",
+   "tool": "six-eyes"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive simulator",
+   "para": "Drop it and see what arrives",
+   "nombre": "Drop Room",
+   "desc": "Let ordinary things fall from ordinary heights, with and without a cord, and see how hard they land.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The night, hour by hour",
+   "nombre": "Encyclopedia of Arkansas",
+   "desc": "The short, sourced account of the Damascus explosion.",
+   "url": "https://encyclopediaofarkansas.net/entries/titan-ii-missile-explosion-2543/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The people who were there",
+   "nombre": "PBS American Experience, transcript",
+   "desc": "The crew tells it in their own words.",
+   "url": "https://www.pbs.org/wgbh/americanexperience/films/command-and-control/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "What the Air Force changed",
+   "nombre": "Christian Science Monitor, 1981",
+   "desc": "Nets, flaps and tethered tools, months after the blast.",
+   "url": "https://www.csmonitor.com/1981/0109/010946.html"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Encyclopedia of Arkansas",
+   "url": "https://encyclopediaofarkansas.net/entries/titan-ii-missile-explosion-2543/"
+  },
+  {
+   "nombre": "PBS American Experience, Command and Control",
+   "url": "https://www.pbs.org/wgbh/americanexperience/films/command-and-control/"
+  },
+  {
+   "nombre": "Christian Science Monitor, January 9, 1981",
+   "url": "https://www.csmonitor.com/1981/0109/010946.html"
+  }
+ ],
+ "youtube": ""
+}

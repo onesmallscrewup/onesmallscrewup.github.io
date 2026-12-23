@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cover Note: put the costly number first · One Small Screwup</title>
+<meta name="description" content="Pick the one number that would hurt most if it were wrong and get a one-line note that puts it first, so your reviewer sees it before they click.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/cover-note/">
+<meta property="og:type" content="website"><meta property="og:title" content="Cover Note"><meta property="og:description" content="Pick the one number that would hurt most if it were wrong and get a one-line note that puts it first, so your reviewer sees it before they click.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/cover-note.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.chipx{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:6px 12px;font:500 14px var(--sans);cursor:pointer;color:var(--txt)}
+.chipx.on{background:var(--yel);border-color:var(--yel);color:#16161A}
+.chipx.red.on{background:var(--redd);border-color:var(--redd);color:#fff}
+.big{font:700 54px/1 var(--sans);letter-spacing:-.02em}.big.r{color:var(--red)}.big.g{color:#1E8E4E}
+.kv{display:flex;gap:28px;flex-wrap:wrap;margin:6px 0 14px}.kv small{display:block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.sel{width:100%;border:1px solid var(--line2);border-radius:10px;padding:9px 10px;background:var(--card);color:var(--txt);font:15px var(--sans)}
+.rowx{display:grid;grid-template-columns:1.2fr 1.6fr auto;gap:10px;align-items:center;margin:0 0 10px}
+.x{border:0;background:none;color:var(--dim);font-size:20px;cursor:pointer}
+@media print{.noprint{display:none!important}}
+
+.pasted{white-space:pre-wrap;font:15px/1.6 var(--sans);padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);max-height:240px;overflow:auto}
+.pasted mark{background:var(--hl);border-radius:4px;padding:0 3px;cursor:pointer}.pasted mark.on{background:var(--redd);color:#fff}
+.cover{font:600 18px/1.45 var(--sans);padding:16px;border-radius:12px;border:2px solid var(--yel);background:var(--card)}
+
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Cover Note</span></p>
+<h1 class="d">Put the costly number first</h1><p>The Revlon payment passed three reviews because each one read a note, not the payment. Put the number that matters first, so a reviewer sees it before they say "looks good".</p></div><div id="priv"></div></div>
+<div class="two-col">
+<section class="panel">
+ <span class="lbl">1 · Paste what you are about to send for review</span>
+ <div class="field"><textarea class="inp" id="t" maxlength="3000" style="min-height:150px" placeholder="Paste the email, invoice or summary here. Nothing is uploaded."></textarea></div>
+ <button class="btn o sm" id="ex" type="button">Try an example</button>
+ <span class="lbl" style="margin-top:18px">2 · Click the number that would hurt most if it were wrong</span>
+ <div class="pasted" id="p"></div>
+ <div class="field" style="margin-top:14px"><label for="w">What is that number?</label><input class="inp" id="w" maxlength="60" placeholder="e.g. total to wire, number of recipients, due date"></div>
+</section>
+<section class="panel" aria-live="polite">
+ <span class="lbl">Your cover note</span><div class="cover" id="c"></div>
+ <p class="note" style="margin:12px 0">Put this as the first line of the message, or as the subject. The reviewer then sees the number before the summary.</p>
+ <div class="acts noprint"><button class="btn y sm" id="cp" type="button">Copy the note</button><button class="btn o sm" id="ics" type="button">Add a reminder to my calendar</button><a class="btn o sm" href="../review-report/">Review report →</a></div>
+</section></div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Citibank%20Opinion.pdf" target="_blank" rel="noopener">In re Citibank August 11, 2020 Wire Transfers, 20-cv-6539 (S.D.N.Y., Feb. 16, 2021)</a>: the court record of the Revlon payment mistake.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('What you paste stays in this browser. Nothing is sent anywhere.');
+const $=id=>document.getElementById(id),E=K.esc;
+
+const S=K.store('oss-cover',{t:'',pick:'',w:''});
+$('t').value=S.get().t;$('w').value=S.get().w;
+$('ex').onclick=()=>{S.set({t:'Hi team,\nPlease approve the vendor payment run for Friday.\nTotal: $48,200 across 6 invoices.\nLargest invoice: $31,500 to Northwind Supply, due on March 14.\nAll amounts match the purchase orders.',pick:'$48,200',w:'total to wire'});$('t').value=S.get().t;$('w').value=S.get().w;draw();};
+$('t').oninput=()=>{S.set({...S.get(),t:$('t').value});draw();};$('w').oninput=()=>{S.set({...S.get(),w:$('w').value});draw();};
+const NUM=/[$€£]\s?\d[\d,]*(?:\.\d+)?(?:\s?(?:k|m|million|billion))?|\d[\d,]*(?:\.\d+)?\s?%|\b\d{1,2}[\/-]\d{1,2}(?:[\/-]\d{2,4})?\b|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s\d{1,2}\b|\b\d[\d,]{2,}(?:\.\d+)?\b/gi;
+function draw(){const s=S.get(),t=s.t||'';
+ $('p').innerHTML=t?E(t).replace(NUM,m=>`<mark data-v="${m}" class="${m===s.pick?'on':''}">${m}</mark>`):'<span class="note">Your text appears here with its numbers highlighted.</span>';
+ $('p').querySelectorAll('mark').forEach(m=>m.onclick=()=>{S.set({...S.get(),pick:m.dataset.v});draw();});
+ const n=s.pick;$('c').textContent=n?`CHECK THIS FIRST: ${n}${s.w?` (${s.w})`:''}. If it is wrong, stop here. Please check it against the source, not against my summary.`:'Click a highlighted number on the left.';}
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('c').textContent);toast('Copied');}catch(e){toast('Select the text and copy it');}};
+$('ics').onclick=()=>{const n=S.get().pick;if(!n)return toast('Pick a number first');K.calendar([{title:'Did anyone open the thing? Number to check: '+n,desc:'Before it goes out, open the source and check this number yourself: '+n+(S.get().w?' ('+S.get().w+')':''),start:K.at9(1)}],'cover-note.ics');};
+draw();
+
+</script>
+</body></html>

@@ -1,0 +1,155 @@
+{
+ "num": "002",
+ "slug": "002-hawaii-false-alarm",
+ "titulo": "This Is Not a Drill: Hawaii's 38 Minutes",
+ "gancho": "A drill nobody fully understood, a drop-down menu with live and test alerts side by side, and one \"Are you sure?\". The correction took 38 minutes.",
+ "resumen": "On January 13, 2018, a false ballistic missile alert went to phones across Hawaii. The FCC found a miscommunication at shift change, a drill that ran without enough supervision, and no rule that made a second person check before a missile alert was sent. The correction went out at 8:45, 38 minutes after the alert.",
+ "fecha": "January 13, 2018",
+ "temas": [
+  "Emergencies",
+  "Tech"
+ ],
+ "herramienta": "Button Audit",
+ "youtube": "",
+ "numeros": [
+  {
+   "v": "38 min",
+   "l": "from the false alert (8:07) to the correction (8:45)",
+   "rojo": true
+  },
+  {
+   "v": "3",
+   "l": "officers heard the drill recording"
+  },
+  {
+   "v": "0",
+   "l": "rules requiring a colleague or supervisor to check first",
+   "rojo": true
+  },
+  {
+   "v": "2",
+   "l": "credentialed officers now validate every alert and test"
+  }
+ ],
+ "linea": [
+  {
+   "t": "8:00 AM",
+   "d": "Shift change. The night supervisor mentions a drill. The day supervisor thinks the night crew will do it, and leaves the room.",
+   "rojo": true
+  },
+  {
+   "t": "8:05 AM",
+   "d": "The night supervisor calls, playing the U.S. military. The recording says \"exercise\" six times, and also \"this is not a drill\".",
+   "rojo": true
+  },
+  {
+   "t": "8:07 AM",
+   "d": "One officer hears a real attack, picks the live alert from the menu and confirms. The alert goes out.",
+   "rojo": true
+  },
+  {
+   "t": "8:10 AM",
+   "d": "The state and the military agree that nothing has been launched."
+  },
+  {
+   "t": "8:12 AM",
+   "d": "The agency cancels the alert. That stops machines from repeating it. It tells people nothing."
+  },
+  {
+   "t": "8:20 AM",
+   "d": "A correction appears on Twitter, and three minutes later on Facebook."
+  },
+  {
+   "t": "8:30 AM",
+   "d": "They call FEMA to ask which code a correction needs. No such message had ever been written.",
+   "rojo": true
+  },
+  {
+   "t": "8:45 AM",
+   "d": "The correction reaches the phones, 38 minutes after the alert."
+  }
+ ],
+ "leccion": "Hawaii's alert needed one person, one drop-down menu and one \"yes\". Each step below is one concrete barrier or one oops message you can set up today.",
+ "reto": [
+  {
+   "area": "Day 1",
+   "icon": "audit",
+   "txt": "Pick one button in your life that can't be undone: an email to a lot of people, a payment, a delete. List it in the Button Audit.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "Day 2",
+   "icon": "lock",
+   "txt": "Add one barrier to the first red button: a second person, a ten-second pause, or a line that says exactly what will happen and to whom.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "Day 3",
+   "icon": "people",
+   "txt": "Write your oops message now: what you'd say to fix it, and who you'd tell first.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "Day 4",
+   "icon": "cloud",
+   "txt": "The governor knew the alert was false but could not post a correction. Check whether a password of yours has already leaked, without sending it anywhere.",
+   "tool": "passwords"
+  },
+  {
+   "area": "Day 5",
+   "icon": "card",
+   "txt": "Paste the \"Are you sure?\" text from an app you use. It checks whether it says what, how much and to whom, and rewrites it.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Day 6",
+   "icon": "people",
+   "txt": "Hawaii now requires two officers to validate every alert. Map one of your own approvals and see how many people really look at the thing.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Day 7",
+   "icon": "audit",
+   "txt": "Give each warning in your life an owner and a date, and send them to your calendar.",
+   "tool": "alerts"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "tipo": "Diagnostic + checklist",
+   "para": "Which of my buttons have no undo?",
+   "nombre": "Button Audit",
+   "desc": "List the actions you can't take back and see which ones have no barrier.",
+   "url": "../../tools/button-audit/"
+  },
+  {
+   "propio": true,
+   "tipo": "Message template",
+   "para": "Write the correction before I need it",
+   "nombre": "Oops Message",
+   "desc": "Fill in a ready-to-send correction for the mistake you hope never happens.",
+   "url": "../../tools/oops-message/"
+  },
+  {
+   "tipo": "Official report",
+   "para": "What really happened",
+   "nombre": "FCC report on the Hawaii false alert",
+   "desc": "The FCC's findings, timeline and safeguards (January 2018).",
+   "url": "https://docs.fcc.gov/public/attachments/DOC-348923A2.pdf",
+   "grupo": "record"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "FCC Public Safety and Homeland Security Bureau, report on the false alert in Hawaii (January 2018)",
+   "url": "https://docs.fcc.gov/public/attachments/DOC-348923A2.pdf"
+  }
+ ],
+ "costo": {
+  "v": "38 min",
+  "l": "from alert to correction"
+ },
+ "grupo": "War and false alarms",
+ "ano": 2018
+}

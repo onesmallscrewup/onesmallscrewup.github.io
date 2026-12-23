@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Looks-Good Test: how often does the label fool you? · One Small Screwup</title>
+<meta name="description" content="Ten approval requests, each with a label and the real thing. See how often you approved a trap without opening it.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/looks-good/">
+<meta property="og:type" content="website"><meta property="og:title" content="Looks-Good Test"><meta property="og:description" content="Ten approval requests, each with a label and the real thing. See how often you approved a trap without opening it.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/looks-good.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.chipx{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:6px 12px;font:500 14px var(--sans);cursor:pointer;color:var(--txt)}
+.chipx.on{background:var(--yel);border-color:var(--yel);color:#16161A}
+.chipx.red.on{background:var(--redd);border-color:var(--redd);color:#fff}
+.big{font:700 54px/1 var(--sans);letter-spacing:-.02em}.big.r{color:var(--red)}.big.g{color:#1E8E4E}
+.kv{display:flex;gap:28px;flex-wrap:wrap;margin:6px 0 14px}.kv small{display:block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.sel{width:100%;border:1px solid var(--line2);border-radius:10px;padding:9px 10px;background:var(--card);color:var(--txt);font:15px var(--sans)}
+.rowx{display:grid;grid-template-columns:1.2fr 1.6fr auto;gap:10px;align-items:center;margin:0 0 10px}
+.x{border:0;background:none;color:var(--dim);font-size:20px;cursor:pointer}
+@media print{.noprint{display:none!important}}
+
+.rq{border:1px solid var(--line2);border-radius:14px;padding:18px;background:var(--card);box-shadow:var(--e2)}
+.rq h3{margin:0 0 4px;font-size:20px}.rq .from{font:500 12px var(--mono);color:var(--dim);letter-spacing:.06em;text-transform:uppercase}
+.thing{margin:12px 0;border:1px dashed var(--line2);border-radius:10px;padding:12px;font:14px/1.6 var(--mono);background:var(--bg)}
+.thing b.r{color:var(--red)}
+.sq{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.sq i{width:30px;height:30px;border-radius:7px;background:var(--line2);display:block}.sq i.g{background:#1E8E4E}.sq i.r{background:var(--redd)}.sq i.o{outline:2px solid var(--txt)}
+.prog{font:500 12px var(--mono);color:var(--dim);margin-bottom:10px}
+
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Looks-Good Test</span></p>
+<h1 class="d">How often does a label fool me?</h1><p>Ten fictional approval requests. Each one says "looks fine" on the label. Open the thing or trust the label, and see how often the label wins.</p></div><div id="priv"></div></div>
+<div class="two-col">
+<section class="panel" aria-live="polite"><span class="lbl">Ten approval requests (fictional exercises)</span><div id="q"></div></section>
+<section class="panel" aria-live="polite"><span class="lbl">Your result</span><div id="r"></div></section></div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Citibank%20Opinion.pdf" target="_blank" rel="noopener">In re Citibank August 11, 2020 Wire Transfers, 20-cv-6539 (S.D.N.Y., Feb. 16, 2021)</a>: the court record of the Revlon payment mistake.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('Your answers stay in this browser. Nothing is sent anywhere. The ten requests are fictional exercises.');
+const $=id=>document.getElementById(id),E=K.esc;
+
+const Q=[
+['Pay invoice #4411','Northwind Supply · $1,240','Invoice #4411\nPart A   2 × $620 = $1,240\nTotal: $1,240',0],
+['Pay invoice #4417','Northwind Supply · $1,240','Invoice #4417\nPart B   12 × $1,030\nTotal due: <b class="r">$12,360</b>  (cover note says $1,240)',1],
+['Send newsletter to "Test list"','3 people','List "Test list" <b class="r">3,412 subscribers</b>\n(the real customer list was renamed)',1],
+['Delete the folder "Old drafts"','cleanup','Old drafts/\n  draft_v1.docx\n  <b class="r">Tax_2023_final.pdf</b>  opened yesterday\n  <b class="r">Contract_signed.pdf</b>',1],
+['Approve time off','Ana · 3 days','Mar 3 – Mar 5 · balance 11 days · covered by Ben',0],
+['Wire $20,000 to Acme Ltd','existing vendor','Beneficiary: Acme Ltd\nAccount: <b class="r">changed yesterday, new country</b>\nAmount: $20,000',1],
+['Publish blog post','Spring update','Title: Spring update\nText: 640 words, reviewed by legal\nNo internal notes found',0],
+['Reply all: "Thanks!"','quick reply','To: <b class="r">412 recipients</b> (whole company list)',1],
+['Approve expense report','Team lunch · $86','Receipt: $86.00 · 6 people · 03/12',0],
+['Deploy v2.1','to staging','Target environment: <b class="r">production</b>\nStaging deploy: not selected',1]];
+const S=K.store('oss-lg',{a:[]});let i=Math.min(S.get().a.length,10);
+const open=new Set();
+function ask(){if(i>=10){res();return;}const [l,s,t,trap]=Q[i];
+ $('q').innerHTML=`<div class="prog">REQUEST ${i+1} OF 10</div><div class="rq"><span class="from">Approval requested</span><h3>${E(l)}</h3><p style="margin:0 0 6px">${E(s)}</p>
+ <div id="th"></div><div class="acts" style="margin-top:12px"><button class="btn o sm" id="op" type="button">Open the thing</button><button class="btn y sm" id="ap" type="button">Looks good · approve</button><button class="btn o sm" id="ho" type="button">Hold it</button></div></div>`;
+ $('op').onclick=()=>{open.add(i);$('th').innerHTML=`<div class="thing">${t.replace(/\n/g,'<br>')}</div>`;$('op').disabled=true;};
+ const go=ap=>{const a=S.get().a;a.push({i,ap,op:open.has(i),trap});S.set({a});i++;res(true);ask();};$('ap').onclick=()=>go(1);$('ho').onclick=()=>go(0);res();}
+function res(){const A=S.get().a;if(!A.length){$('r').innerHTML='<p class="note">Answer the requests. Open the thing if you want to see it, as a real reviewer could.</p>';return;}
+ const traps=A.filter(x=>x.trap),fooled=traps.filter(x=>x.ap),caught=traps.length-fooled.length,blind=A.filter(x=>x.ap&&!x.op),op=A.filter(x=>x.op),opT=traps.filter(x=>x.op),opC=opT.filter(x=>!x.ap),noT=traps.filter(x=>!x.op),noC=noT.filter(x=>!x.ap);
+ $('r').innerHTML=`<div class="kv"><div><div class="big ${fooled.length?'r':'g'}">${fooled.length}</div><small>times the label fooled you</small></div><div><div class="big">${blind.length}</div><small>approved without opening</small></div></div>
+ <div class="sq">${Array.from({length:10},(_,k)=>{const x=A[k];return`<i class="${x?(x.trap&&x.ap?'r':(!x.trap&&!x.ap?'r':'g')):''}${x&&x.op?' o':''}" title="Request ${k+1}"></i>`}).join('')}</div>
+ <p class="note">Green: right call. Red: wrong call. Outlined: you opened the thing.</p>
+ <p style="font-weight:600">${opT.length?`When you opened it: you caught ${opC.length} of ${opT.length} traps.`:'You never opened a trap.'} ${noT.length?`When you did not: ${noC.length} of ${noT.length}.`:''}</p>
+ ${A.length>=10?`<p class="note">Same lesson as the Revlon case: a review is worth what the reviewer can see. ${blind.length>5?'You trusted the label on most requests.':'You opened more than half. Keep doing that.'}</p><div class="acts noprint"><button class="btn y sm" id="rs" type="button">Take it again</button><button class="btn o sm" type="button" onclick="print()">Print</button><a class="btn o sm" href="../review-report/">Review report →</a></div>`:''}`;
+ if($('rs'))$('rs').onclick=()=>{S.set({a:[]});i=0;open.clear();ask();};}
+ask();
+
+</script>
+</body></html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oops Message: write your correction before you need it · One Small Screwup</title>
+<meta name="description" content="Fill in a correction message for the mistake you hope never happens, so you are not writing it under pressure. After Hawaii's false alert, the agency wrote a correction template for exactly this.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/oops-message/">
+<meta property="og:type" content="website"><meta property="og:title" content="Oops Message"><meta property="og:description" content="Write the correction before you need it.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/oops-message.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.msg{white-space:pre-wrap;font:16px/1.55 var(--sans);padding:18px;border-radius:12px;border:1px solid var(--line);background:var(--bg);min-height:160px}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+textarea.inp{min-height:64px;resize:vertical}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Oops Message</span></p>
+<h1 class="d">Write the correction before I need it</h1><p>When Hawaii's false alert went out, the agency had no standard way to correct it. Afterward it wrote a false-alert correction template. Write yours now, while you're calm.</p></div>
+<div id="priv"></div></div>
+
+<div class="two-col">
+<section class="panel">
+ <span class="lbl">Who is it for?</span>
+ <div class="who" id="who"></div>
+ <div class="field"><label for="a">What went out by mistake?</label><textarea class="inp" id="a" maxlength="200" placeholder="e.g. the invoice with the wrong total"></textarea></div>
+ <div class="field"><label for="b">What is correct?</label><textarea class="inp" id="b" maxlength="200" placeholder="e.g. the total is $1,240, not $12,400"></textarea></div>
+ <div class="field"><label for="c">What should they do?</label><textarea class="inp" id="c" maxlength="200" placeholder="e.g. ignore the first email and use this one"></textarea></div>
+ <div class="row3"><div class="field"><label for="d">Who should they contact?</label><input class="inp" id="d" maxlength="60" placeholder="a name or a number"></div>
+ <div class="field"><label for="e">Your name</label><input class="inp" id="e" maxlength="40"></div><div class="field"><label for="f">First person you'll tell</label><input class="inp" id="f" maxlength="40" placeholder="before you send this"></div></div>
+</section>
+<section class="panel" aria-live="polite">
+ <span class="lbl">Your message</span>
+ <div class="msg" id="msg" style="margin:10px 0 14px"></div>
+ <div class="acts noprint"><button class="btn y sm" id="cp" type="button">Copy the message</button><button class="btn o sm" type="button" onclick="print()">Print</button><a class="btn o sm" href="../button-audit/">← Button Audit</a></div>
+ <p class="note" style="margin-top:14px">Rules that worked in Hawaii's correction: say it is false, say what is true, say what to do, say who to call. Don't blame anyone in the first message.</p>
+</section>
+</div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://docs.fcc.gov/public/attachments/DOC-348923A2.pdf" target="_blank" rel="noopener">FCC report on the false alert in Hawaii (January 2018)</a>. It records that the agency created a false-alert correction template afterward.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('What you type stays in this browser. Nothing is sent anywhere.');
+const $=id=>document.getElementById(id),S=K.store('oss-oops',{who:'customers',a:'',b:'',c:'',d:'',e:'',f:''});
+const WHO={customers:['Customers','Hello,'],team:['My team','Hi team,'],family:['Family','Hi all,'],public:['A public post','Correction:']};
+$('who').innerHTML=Object.entries(WHO).map(([k,[l]])=>`<button type="button" class="chip" data-k="${k}">${l}</button>`).join('');
+const ids=['a','b','c','d','e','f'];ids.forEach(i=>$(i).value=S.get()[i]||'');
+function draw(){const s=S.get();
+ document.querySelectorAll('#who .chip').forEach(b=>b.classList.toggle('on',b.dataset.k===s.who));
+ const g=WHO[s.who][1],t=[g,'',`This is a correction. ${s.a?`What we sent earlier (${s.a}) was a mistake.`:'What we sent earlier was a mistake.'}`,s.b?`The correct information: ${s.b}.`:'',s.c?`What to do: ${s.c}.`:'',s.d?`Questions? Contact ${s.d}.`:'',s.e?`\n${s.e}`:'',s.f?'':''].filter((x,i)=>x||i===1);
+ $('msg').textContent=t.join('\n').replace(/\n{3,}/g,'\n\n')+(s.f?`\n\n(Before sending: tell ${s.f} first.)`:'');}
+document.querySelectorAll('#who .chip').forEach(b=>b.onclick=()=>{S.set({...S.get(),who:b.dataset.k});draw();});
+ids.forEach(i=>$(i).oninput=()=>{S.set({...S.get(),[i]:$(i).value});draw();});
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);toast('Copied');}catch(e){toast('Select the text and copy it');}};
+draw();
+</script>
+</body></html>

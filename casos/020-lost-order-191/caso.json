@@ -1,0 +1,170 @@
+{
+ "num": "020",
+ "slug": "020-lost-order-191",
+ "titulo": "Three Cigars Wrapped in the Enemy's Secret Plan",
+ "gancho": "Lee's battle plan was lying in a field, wrapped around three cigars. The envelope that should have come back never did, and nobody asked.",
+ "resumen": "In September 1862, General Lee split his army and sent his generals the plan by hand. One general was sent two copies. The second one disappeared and turned up four days later in the grass, wrapped around three cigars, in front of a Union soldier. The missing receipt was the alarm, and nobody at headquarters mentioned it.",
+ "fecha": "September 13, 1862",
+ "grupo": "War and false alarms",
+ "ano": 1862,
+ "temas": [
+  "Secrets",
+  "Copies"
+ ],
+ "herramienta": "Copy Map",
+ "costo": {
+  "v": "1 copy",
+  "l": "too many, and nobody was counting"
+ },
+ "numeros": [
+  {
+   "v": "3",
+   "l": "cigars inside the enemy's plan"
+  },
+  {
+   "v": "4 days",
+   "l": "lost before anybody found it",
+   "rojo": true
+  },
+  {
+   "v": "7 receipts",
+   "l": "where there should have been 8",
+   "rojo": true
+  },
+  {
+   "v": "Sept 17",
+   "l": "the bloodiest day in American history"
+  }
+ ],
+ "linea": [
+  {
+   "t": "September 9",
+   "d": "Lee splits his army. The plan is copied by hand for each general."
+  },
+  {
+   "t": "The extra copy",
+   "d": "General Hill has two bosses that week. Both send him the order, and he only knows about one.",
+   "rojo": true
+  },
+  {
+   "t": "The envelope",
+   "d": "Each envelope has to come back signed. One doesn't, and nobody says a word.",
+   "rojo": true
+  },
+  {
+   "t": "September 13",
+   "d": "Corporal Mitchell lies down in the grass near Frederick and sees three cigars."
+  },
+  {
+   "t": "The signature",
+   "d": "An officer who used to be a bank teller recognizes the handwriting. The page is real."
+  },
+  {
+   "t": "That night",
+   "d": "McClellan has the whole plan. Most of his army doesn't move until morning."
+  },
+  {
+   "t": "September 17",
+   "d": "The armies meet at Antietam. Nearly 23,000 people are killed, wounded or missing."
+  }
+ ],
+ "leccion": "The alarm was an envelope that didn't come back. Nobody hears a missing thing, so you have to go and look for it. These seven days count your copies.",
+ "reto": [
+  {
+   "area": "The map",
+   "icon": "audit",
+   "txt": "Draw the copies of your passport, your lease or your last contract. Close one today.",
+   "url": "audit/",
+   "enlace": "Open Copy Map"
+  },
+  {
+   "area": "The links",
+   "icon": "cloud",
+   "txt": "Open your file sharing settings and find who can still open your documents.",
+   "url": "https://support.google.com/drive/answer/2494893",
+   "enlace": "Google Drive: stop sharing"
+  },
+  {
+   "area": "The envelope",
+   "icon": "people",
+   "txt": "Pick something important you sent this month and get a clear answer that it arrived.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "The leak",
+   "icon": "lock",
+   "txt": "Look up which of your accounts have already been in somebody's grass.",
+   "url": "https://haveibeenpwned.com/",
+   "enlace": "Have I Been Pwned"
+  },
+  {
+   "area": "The spare",
+   "icon": "lock",
+   "txt": "Change the password that more than one person knows.",
+   "tool": "passwords"
+  },
+  {
+   "area": "Two bosses",
+   "icon": "people",
+   "txt": "Find something you receive from two different people. Make one of them the official source.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The page itself",
+   "icon": "car",
+   "txt": "See the real order, folds and all.",
+   "url": "https://www.loc.gov/exhibits/civil-war-in-america/april-1862-november-1862.html",
+   "enlace": "Library of Congress: the lost order"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive map",
+   "para": "Who has a copy?",
+   "nombre": "Copy Map",
+   "desc": "Name one sensitive document and where you've sent it. You'll see every place it lives and which ones nobody has closed.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The real page, with its folds",
+   "nombre": "Library of Congress, McClellan papers",
+   "desc": "The order that was found in the grass.",
+   "url": "https://www.loc.gov/exhibits/civil-war-in-america/april-1862-november-1862.html"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "Who lost it?",
+   "nombre": "National Park Service, The Mystery",
+   "desc": "The suspects, their letters and what nobody could prove.",
+   "url": "https://www.nps.gov/articles/the-mystery.htm"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "From the grass to the general",
+   "nombre": "American Battlefield Trust",
+   "desc": "How the paper went from tent to tent.",
+   "url": "https://www.battlefields.org/learn/articles/special-order-191-lost-and-found"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Library of Congress, Special Orders No. 191",
+   "url": "https://www.loc.gov/exhibits/civil-war-in-america/april-1862-november-1862.html"
+  },
+  {
+   "nombre": "National Park Service, The Lost Orders: The Mystery",
+   "url": "https://www.nps.gov/articles/the-mystery.htm"
+  },
+  {
+   "nombre": "American Battlefield Trust",
+   "url": "https://www.battlefields.org/learn/articles/special-order-191-lost-and-found"
+  }
+ ],
+ "youtube": ""
+}

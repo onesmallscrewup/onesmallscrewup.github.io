@@ -1,0 +1,169 @@
+{
+ "num": "019",
+ "slug": "019-norad-chip",
+ "titulo": "A 46-Cent Chip Told America It Was Under Attack",
+ "gancho": "In less than a year, the screens announced a nuclear attack more than once. One of the culprits was a chip that cost forty-six cents.",
+ "resumen": "Between November 1979 and June 1980, the US missile warning system announced attacks that didn't exist. A practice tape got into the real system, and later a chip started writing twos where there should have been zeros. Each time, someone asked another radar, another satellite or another command center, and none of them could see anything.",
+ "fecha": "June 3, 1980",
+ "grupo": "War and false alarms",
+ "ano": 1980,
+ "temas": [
+  "Alarms",
+  "Checks"
+ ],
+ "herramienta": "Alarm Room",
+ "costo": {
+  "v": "46¢",
+  "l": "the price of the chip"
+ },
+ "numeros": [
+  {
+   "v": "2,200",
+   "l": "missiles in the last call of that night",
+   "rojo": true
+  },
+  {
+   "v": "0",
+   "l": "missiles in the sky"
+  },
+  {
+   "v": "3 to 7 min",
+   "l": "to decide whether to wake the president"
+  },
+  {
+   "v": "$16M",
+   "l": "for a building to practice in, after the first alarm"
+  }
+ ],
+ "linea": [
+  {
+   "t": "November 9, 1979",
+   "d": "The screens show a full attack. Fighters take off. It was a practice war inside the real system.",
+   "rojo": true
+  },
+  {
+   "t": "The other source",
+   "d": "They call the radars and satellites directly. The sky is empty."
+  },
+  {
+   "t": "June 3, 1980",
+   "d": "The screens jump from 2 to 200 missiles. The mountain in Colorado sees nothing.",
+   "rojo": true
+  },
+  {
+   "t": "Three days later",
+   "d": "It happens again while they're watching. Every wrong digit is a two."
+  },
+  {
+   "t": "The chip",
+   "d": "A 46-cent circuit was filling in the blanks of a routine message. In the tests it never failed again.",
+   "rojo": true
+  },
+  {
+   "t": "3:00 AM",
+   "d": "One phone call says 2,200 missiles. A minute before the next one, another says the other systems see nothing."
+  },
+  {
+   "t": "After that",
+   "d": "The secretary of defense tells the president that it will happen again, and that there will be people to stop it."
+  }
+ ],
+ "leccion": "When a message wants you to act this second, put the phone down and ask a different source. These seven days build your second source.",
+ "reto": [
+  {
+   "area": "The third call",
+   "icon": "audit",
+   "txt": "Take five calls in the alarm room. See how many you get right and what you asked first.",
+   "url": "audit/",
+   "enlace": "Open Alarm Room"
+  },
+  {
+   "area": "Your second source",
+   "icon": "card",
+   "txt": "Write down the real number of your bank, from the back of the card, where you can find it in a panic.",
+   "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+   "enlace": "FTC: how to avoid a scam"
+  },
+  {
+   "area": "Family word",
+   "icon": "people",
+   "txt": "Agree with your family on a question that only you can answer, for the call that sounds like one of you.",
+   "url": "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money",
+   "enlace": "FTC: family emergency scams"
+  },
+  {
+   "area": "Two witnesses",
+   "icon": "people",
+   "txt": "Take two figures that should match and find out whether they come from the same place.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The false alarm at home",
+   "icon": "lock",
+   "txt": "Count the alerts you got this week and see how many asked you to do something.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Practice",
+   "icon": "flame",
+   "txt": "Look for a test or drill that runs on your real system: a sample order, a test email, a demo account.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The message",
+   "icon": "car",
+   "txt": "Get ten urgent approvals and find the ones that shouldn't pass.",
+   "tool": "looks-good"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive simulator",
+   "para": "Real or false?",
+   "nombre": "Alarm Room",
+   "desc": "The screen says missiles. You have three minutes and a few phones, and each call costs you time.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The declassified papers",
+   "nombre": "National Security Archive, The 3 A.M. Phone Call",
+   "desc": "Memos, handwritten notes and the message from Moscow.",
+   "url": "https://nsarchive2.gwu.edu/nukevault/ebb371/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "What went wrong, by the auditors",
+   "nombre": "GAO, MASAD-81-30",
+   "desc": "Old computers, a line with no check and a room that couldn't see it.",
+   "url": "https://www.gao.gov/products/masad-81-30"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "What the president was told",
+   "nombre": "Office of the Historian, document 209",
+   "desc": "The memo that says it will happen again.",
+   "url": "https://history.state.gov/historicaldocuments/frus1977-80v04/d209"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "National Security Archive, electronic briefing book 371",
+   "url": "https://nsarchive2.gwu.edu/nukevault/ebb371/"
+  },
+  {
+   "nombre": "GAO, NORAD's Missile Warning System: What Went Wrong?",
+   "url": "https://www.gao.gov/products/masad-81-30"
+  },
+  {
+   "nombre": "Department of State, FRUS 1977-1980, vol. IV, document 209",
+   "url": "https://history.state.gov/historicaldocuments/frus1977-80v04/d209"
+  }
+ ],
+ "youtube": ""
+}

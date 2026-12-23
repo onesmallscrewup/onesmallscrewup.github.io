@@ -1,0 +1,165 @@
+{
+ "num": "028",
+ "slug": "028-morris-worm",
+ "titulo": "One Wrong Number Took Down the Internet in a Night",
+ "gancho": "His program asked each computer if it was already infected. One time in seven it ignored the answer, and that number brought down the internet of 1988.",
+ "resumen": "On November 2, 1988, a Cornell graduate student released a program to see how far it could travel. In case a computer lied, he told it to copy itself anyway one time in seven. The machines asked each other so many times that the copies piled up and left them frozen. It didn't erase anything. The internet of those days had about sixty thousand computers.",
+ "fecha": "November 2, 1988",
+ "grupo": "Money and code",
+ "ano": 1988,
+ "temas": [
+  "Networks",
+  "Numbers"
+ ],
+ "herramienta": "Seven Net",
+ "costo": {
+  "v": "1 in 7",
+  "l": "the number that seemed small"
+ },
+ "numeros": [
+  {
+   "v": "60,000",
+   "l": "computers on the whole internet"
+  },
+  {
+   "v": "1,000 to 6,000",
+   "l": "infected, depending on who counted",
+   "rojo": true
+  },
+  {
+   "v": "4",
+   "l": "ways into a machine"
+  },
+  {
+   "v": "$10,050",
+   "l": "fine, plus 3 years of probation"
+  }
+ ],
+ "linea": [
+  {
+   "t": "9 PM",
+   "d": "Some university computers slow down until they can't show the time."
+  },
+  {
+   "t": "The patient",
+   "d": "There's a small program inside. It doesn't erase or read anything, but there are dozens of copies.",
+   "rojo": true
+  },
+  {
+   "t": "The question",
+   "d": "Before it moves in, the program asks whether there's already a copy."
+  },
+  {
+   "t": "The seven",
+   "d": "In case the computer lies, one time in seven it stays anyway.",
+   "rojo": true
+  },
+  {
+   "t": "That night",
+   "d": "It spreads much faster than expected. Two friends send out a warning with the cure, and the clogged network doesn't deliver it.",
+   "rojo": true
+  },
+  {
+   "t": "Thursday and Friday",
+   "d": "A group at Berkeley takes the program apart, and the fixes go out."
+  },
+  {
+   "t": "1990",
+   "d": "The author is convicted: probation, community service and a fine. He later becomes a professor."
+  }
+ ],
+ "leccion": "What gets you isn't the size of the number. It's how many times it comes knocking. These seven days multiply your small numbers.",
+ "reto": [
+  {
+   "area": "The number",
+   "icon": "audit",
+   "txt": "Find the number that lets the program travel without freezing anything.",
+   "url": "audit/",
+   "enlace": "Open Seven Net"
+  },
+  {
+   "area": "Your small number",
+   "icon": "card",
+   "txt": "Multiply a coffee, a meeting or a fee by all the times it happens in a year.",
+   "url": "audit/",
+   "enlace": "Open Seven Net"
+  },
+  {
+   "area": "The guessable password",
+   "icon": "lock",
+   "txt": "He got in by trying your name with a small change. Check yours.",
+   "tool": "passwords"
+  },
+  {
+   "area": "Second key",
+   "icon": "lock",
+   "txt": "Turn on two-step sign-in for the account that opens all the others.",
+   "url": "https://www.cisa.gov/secure-our-world/turn-mfa",
+   "enlace": "CISA: turn on multifactor authentication"
+  },
+  {
+   "area": "The loop",
+   "icon": "cloud",
+   "txt": "Look for an automatic rule, forward or reminder that sets off another one.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Every seventh time",
+   "icon": "card",
+   "txt": "Go through your subscriptions and see which ones charge more often than you thought.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "Sign it",
+   "icon": "people",
+   "txt": "Write the warning you'd send if your own mistake were spreading. With your name on it.",
+   "tool": "oops-message"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive simulator",
+   "para": "How rare is one in seven?",
+   "nombre": "Seven Net",
+   "desc": "Let the program loose in a small network, change the number and see when the machines freeze. Nothing gets hurt.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The auditors' report",
+   "nombre": "GAO, IMTEC-89-57",
+   "desc": "How it spread, what it cost and the two counts.",
+   "url": "https://www.gao.gov/products/imtec-89-57"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "What the court said",
+   "nombre": "United States v. Morris, 1991",
+   "desc": "The purpose, the seven and the sentence.",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F2/928/504/452673/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "The team that was born from it",
+   "nombre": "CERT, Carnegie Mellon",
+   "desc": "Who to call when something spreads.",
+   "url": "https://www.sei.cmu.edu/divisions/cert/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "GAO, Virus Highlights Need for Improved Internet Management",
+   "url": "https://www.gao.gov/products/imtec-89-57"
+  },
+  {
+   "nombre": "US Court of Appeals, United States v. Morris, 928 F.2d 504",
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F2/928/504/452673/"
+  }
+ ],
+ "youtube": ""
+}

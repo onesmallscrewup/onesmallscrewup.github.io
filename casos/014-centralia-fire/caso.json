@@ -1,0 +1,165 @@
+{
+ "num": "014",
+ "slug": "014-centralia-fire",
+ "titulo": "They Burned the Trash in 1962. The Town Is Still on Fire",
+ "gancho": "In 1962 somebody offered to dig out the fire for $175. It's still burning, and the bill has passed $48 million.",
+ "resumen": "In May 1962 the dump in Centralia, Pennsylvania, was set on fire to clean it up before a holiday, according to the most accepted account. Behind the trash there was an unsealed hole that led to the old coal mines. Every attempt to put it out was a little too small and a little too late. The town had to be moved, and the fire is still going.",
+ "fecha": "May 27, 1962",
+ "grupo": "Cities and industry",
+ "ano": 1962,
+ "temas": [
+  "Fire",
+  "Waiting"
+ ],
+ "herramienta": "Price of Waiting",
+ "costo": {
+  "v": "$48.8M",
+  "l": "spent, and it still burns"
+ },
+ "numeros": [
+  {
+   "v": "$175",
+   "l": "the first price to dig it out"
+  },
+  {
+   "v": "$663M",
+   "l": "the price in 1983",
+   "rojo": true
+  },
+  {
+   "v": "1,100",
+   "l": "people lived there"
+  },
+  {
+   "v": "545",
+   "l": "homes and businesses moved"
+  }
+ ],
+ "linea": [
+  {
+   "t": "May 1962",
+   "d": "The dump is burned to clean it up before Memorial Day. The firemen put it out that night."
+  },
+  {
+   "t": "Days later",
+   "d": "The flames return. Behind the trash there's a hole fifteen feet wide that nobody had sealed.",
+   "rojo": true
+  },
+  {
+   "t": "July 1962",
+   "d": "An engineer offers to dig out the fire for $175. There are letters to write first.",
+   "rojo": true
+  },
+  {
+   "t": "August 1962",
+   "d": "The price is $30,000. The crew works one shift a day and takes five days off for Labor Day.",
+   "rojo": true
+  },
+  {
+   "t": "1963",
+   "d": "The second attempt runs out of money. A full trench would cost $277,000, and the state lets it go."
+  },
+  {
+   "t": "1981",
+   "d": "The ground opens under a twelve-year-old. His cousin pulls him out."
+  },
+  {
+   "t": "1983 to today",
+   "d": "Putting it out would cost $663 million. Moving the town costs $42 million. The fire is still following the coal."
+  }
+ ],
+ "leccion": "When something is still burning, ask for two prices: what it costs today, and what it costs if you're wrong about waiting. These seven days find your small fire.",
+ "reto": [
+  {
+   "area": "Two prices",
+   "icon": "flame",
+   "txt": "Pick the repair you keep postponing. Get today's price and the price of waiting.",
+   "url": "audit/",
+   "enlace": "Open Price of Waiting"
+  },
+  {
+   "area": "The hole",
+   "icon": "cloud",
+   "txt": "Check your address for the risks under and around it, from the federal hazard map.",
+   "url": "https://www.fema.gov/flood-maps/products-tools/national-risk-index",
+   "enlace": "FEMA National Risk Index"
+  },
+  {
+   "area": "The small leak",
+   "icon": "cloud",
+   "txt": "Follow the EPA's list to find a leak at home with your water meter.",
+   "url": "https://www.epa.gov/watersense/fix-leak-week",
+   "enlace": "EPA: fix a leak"
+  },
+  {
+   "area": "Silent charges",
+   "icon": "card",
+   "txt": "Look for the small amounts that leave your account every month. That's a fire too.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "The owner",
+   "icon": "people",
+   "txt": "Every desk said the price was a little high. Give your problem one owner and one date.",
+   "tool": "alerts"
+  },
+  {
+   "area": "How big is it?",
+   "icon": "flame",
+   "txt": "Ask the miner's question about one problem: how big is it, really? Compare two figures from different places.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The first line",
+   "icon": "car",
+   "txt": "Write to whoever pays, with both prices in the first line.",
+   "tool": "cover-note"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Calculator",
+   "para": "What will waiting cost you?",
+   "nombre": "Price of Waiting",
+   "desc": "Put in something you've been putting off and see your curve next to Centralia's, with both prices.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The state's own timeline",
+   "nombre": "Pennsylvania DEP, chronology",
+   "desc": "Every attempt, with its date and its cost.",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/aml-program-information/centralia-mine-fire-resources/chronology"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "Questions and answers about the fire",
+   "nombre": "Pennsylvania DEP, Centralia resources",
+   "desc": "Why it isn't being put out, and why you shouldn't visit.",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/aml-program-information/centralia-mine-fire-resources"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "Other fires under other towns",
+   "nombre": "Office of Surface Mining",
+   "desc": "How the US handles abandoned mines today.",
+   "url": "https://www.osmre.gov/programs/e-amlis"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Pennsylvania DEP, Centralia chronology",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/aml-program-information/centralia-mine-fire-resources/chronology"
+  },
+  {
+   "nombre": "Pennsylvania DEP, Centralia mine fire",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/aml-program-information/centralia-mine-fire-resources"
+  }
+ ],
+ "youtube": ""
+}

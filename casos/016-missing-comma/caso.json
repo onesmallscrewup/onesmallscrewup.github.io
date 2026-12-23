@@ -1,0 +1,168 @@
+{
+ "num": "016",
+ "slug": "016-missing-comma",
+ "titulo": "One Missing Comma Cost This Company $5 Million",
+ "gancho": "A law listed the jobs that don't earn overtime. It was one comma short, and nobody could prove what it meant.",
+ "resumen": "Maine's overtime law had a list of exempt jobs that ended in \"packing for shipment or distribution\". A dairy read two jobs there. Its drivers read one, and driving wasn't it. In 2017 a federal appeals court decided the sentence really does mean both things, and that in Maine the doubt goes to the worker. The company settled for $5 million without admitting fault.",
+ "fecha": "March 13, 2017",
+ "grupo": "Money and code",
+ "ano": 2017,
+ "temas": [
+  "Contracts",
+  "Words"
+ ],
+ "herramienta": "Two Readings",
+ "costo": {
+  "v": "$5M",
+  "l": "to settle one sentence"
+ },
+ "numeros": [
+  {
+   "v": "1 comma",
+   "l": "missing before the last \"or\"",
+   "rojo": true
+  },
+  {
+   "v": "127",
+   "l": "drivers, more or less"
+  },
+  {
+   "v": "29 pages",
+   "l": "to decide what the sentence means"
+  },
+  {
+   "v": "8",
+   "l": "semicolons in the law that replaced it"
+  }
+ ],
+ "linea": [
+  {
+   "t": "For decades",
+   "d": "The law lists the jobs that don't earn overtime. The last ones run together with no comma.",
+   "rojo": true
+  },
+  {
+   "t": "2014",
+   "d": "Dairy drivers sue: they distribute, but they've never packed anything."
+  },
+  {
+   "t": "First court",
+   "d": "The judge reads \"distribution\" as a job of its own. The drivers lose."
+  },
+  {
+   "t": "The manual",
+   "d": "Maine's drafting manual tells writers to leave that comma out, and warns that it can confuse people.",
+   "rojo": true
+  },
+  {
+   "t": "March 2017",
+   "d": "The appeals court finds both readings possible. In Maine, a doubt about wages goes to the worker."
+  },
+  {
+   "t": "February 2018",
+   "d": "The company settles for $5 million without admitting fault."
+  },
+  {
+   "t": "The new law",
+   "d": "The list is rewritten with a semicolon after every job, and the last one says \"distributing\"."
+  }
+ ],
+ "leccion": "You can't hear an ambiguous sentence when you wrote it, because you already know what you meant. These seven days find the second reading before someone else does.",
+ "reto": [
+  {
+   "area": "Your sentence",
+   "icon": "audit",
+   "txt": "Paste the last instruction you sent. See whether it splits in two.",
+   "url": "audit/",
+   "enlace": "Open Two Readings"
+  },
+  {
+   "area": "Your overtime",
+   "icon": "card",
+   "txt": "Look up who is covered by overtime rules, and which exceptions are on the list.",
+   "url": "https://www.dol.gov/agencies/whd/overtime",
+   "enlace": "Department of Labor: overtime"
+  },
+  {
+   "area": "Read it cold",
+   "icon": "people",
+   "txt": "Give a sentence that costs money to someone who doesn't know what you meant. Ask them what it says.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The dates",
+   "icon": "people",
+   "txt": "Look for a date like 03/04 in your calendar or a contract. Write the month as a word.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The lease",
+   "icon": "card",
+   "txt": "Find the longest list in your lease or phone contract, and check its last two items.",
+   "url": "audit/",
+   "enlace": "Open Two Readings"
+  },
+  {
+   "area": "The warning",
+   "icon": "flame",
+   "txt": "Rewrite a sign or notice so it can only be read one way.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The approval",
+   "icon": "car",
+   "txt": "Practice spotting the message that says two things before you say yes.",
+   "tool": "looks-good"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Sentence checker",
+   "para": "Does your sentence say two things?",
+   "nombre": "Two Readings",
+   "desc": "Paste a line from a contract, a text or a to-do list. If it can split in two, you'll see both versions side by side.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The decision that starts with a joke",
+   "nombre": "O'Connor v. Oakhurst Dairy, First Circuit",
+   "desc": "The grammar, the dictionaries and the tiebreaker.",
+   "url": "https://media.ca1.uscourts.gov/pdf.opinions/16-1901P-01A.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The law, after the edit",
+   "nombre": "Maine statutes, title 26, section 664",
+   "desc": "Count the semicolons.",
+   "url": "https://legislature.maine.gov/statutes/26/title26sec664.html"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "How to write so it's read once",
+   "nombre": "Plain language guidelines",
+   "desc": "The US government's own advice on clear writing.",
+   "url": "https://digital.gov/guides/plain-language"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "US Court of Appeals, First Circuit, No. 16-1901",
+   "url": "https://media.ca1.uscourts.gov/pdf.opinions/16-1901P-01A.pdf"
+  },
+  {
+   "nombre": "Maine Revised Statutes, title 26, section 664",
+   "url": "https://legislature.maine.gov/statutes/26/title26sec664.html"
+  },
+  {
+   "nombre": "Bangor Daily News, settlement",
+   "url": "https://www.bangordailynews.com/2018/02/08/business/drivers-and-oxford-comma-come-up-big-in-dairy-lawsuit-settlement/"
+  }
+ ],
+ "youtube": ""
+}

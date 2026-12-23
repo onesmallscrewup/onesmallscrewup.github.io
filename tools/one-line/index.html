@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One-Line Note: write down what only you know · One Small Screwup</title>
+<meta name="description" content="Turn the trick only you know into one line with its reason, print it as a label, and get a reminder to check that someone else can use it.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/one-line/">
+<meta property="og:type" content="website"><meta property="og:title" content="One-Line Note"><meta property="og:description" content="Turn the trick only you know into one line with its reason, print it as a label, and get a reminder to check that someone else can use it.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/one-line.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.tag{position:relative;padding:28px 26px 24px 58px;border-radius:8px 14px 14px 8px;background:#FFF6D0;color:#16161A;border:1px solid #E4CF7A;box-shadow:var(--e2);font:600 24px/1.4 var(--sans);min-height:150px}
+.tag::before{content:"";position:absolute;left:22px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 2px #C9A93A}
+.tag small{display:block;font:400 17px/1.5 var(--sans);margin-top:10px}.tag em{display:block;font:500 13px var(--mono);margin-top:14px;color:#6B5A17}
+.ck{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}.ck li{display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:15.5px;color:var(--mute)}
+.ck svg{margin-top:2px}.ck .si{color:var(--txt)}
+@media print{body *{visibility:hidden}.tag,.tag *{visibility:visible}.tag{position:absolute;left:0;top:0;width:12cm;box-shadow:none}}
+@media print{.noprint{display:none!important}}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>One-Line Note</span></p>
+<h1 class="d">Write down what only you know</h1><p>Someone knew how to prevent the most expensive crash in Air Force history. It was one step, done in a different order, and it never reached the checklist. Get yours out of your head while you still remember it.</p></div><div id="priv"></div></div>
+<div class="two-col">
+<section class="panel">
+ <div class="field"><label for="w">When does it matter?</label><input class="inp" id="w" maxlength="90" placeholder="Before you calibrate the air sensors"></div>
+ <div class="field"><label for="d">What do you do that isn't written anywhere?</label><input class="inp" id="d" maxlength="120" placeholder="turn on the heaters first"></div>
+ <div class="field"><label for="y">Why? What goes wrong if you skip it?</label><input class="inp" id="y" maxlength="140" placeholder="rain gets in, and it gets measured as if it were air"></div>
+ <div class="field"><label for="l">Where would the next person trip over it?</label><input class="inp" id="l" maxlength="60" placeholder="on the checklist, taped to the machine, top of the file"></div>
+ <div class="field"><label for="p">Who does this job when you're out?</label><input class="inp" id="p" maxlength="40" placeholder="a name"></div>
+ <button class="btn o sm" id="ex" type="button">Try an example</button>
+</section>
+<section class="panel" aria-live="polite"><div class="tag" id="t"></div><ul class="ck" id="c"></ul>
+ <div class="acts noprint"><button class="btn y sm" id="cp" type="button">Copy the line</button><button class="btn o sm" type="button" onclick="print()">Print the label</button><button class="btn o sm" id="ics" type="button">Remind me to test it</button></div></section></div>
+</div></main>
+<footer><div class="wrap"><span>Sources: <a href="https://www.airandspaceforces.com/?p=19023" target="_blank" rel="noopener">Air &amp; Space Forces Magazine</a> and <a href="https://www.aviationpros.com/home/press-release/10404405/air-force-sensor-moisture-caused-1st-b2-crash" target="_blank" rel="noopener">Associated Press</a>, on the accident board's findings.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy("What you type stays in this browser. Nothing is sent anywhere.");
+const $=id=>document.getElementById(id),E=K.esc;
+const F=['w','d','y','l','p'],S=K.store('oss-line',{w:'',d:'',y:'',l:'',p:''}),fin=s=>s.trim().replace(/[.,;]+$/,''),low=s=>/^(I|[A-Z]{2})/.test(s)?s:s.charAt(0).toLowerCase()+s.slice(1),up=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const pon=()=>F.forEach(k=>$(k).value=S.get()[k]);pon();F.forEach(k=>$(k).oninput=()=>{S.set({...S.get(),[k]:$(k).value});draw();});
+$('ex').onclick=()=>{S.set({w:'Before the monthly export',d:'switch the date format to year first',y:'the bank reads 03/04 as April and rejects the whole file',l:'the first row of the export sheet',p:'Dana'});pon();draw();};
+const linea=()=>{const s=S.get(),w=fin(s.w),d=fin(s.d),y=fin(s.y);return{a:d?(w?`${up(w)}, ${low(d)}.`:`${up(d)}.`):'',b:y?`Because ${low(y)}.`:''};};
+const OK='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1E8E4E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 7"/></svg>',NO='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>';
+function draw(){const s=S.get(),{a,b}=linea();$('t').innerHTML=a?`${E(a)}${b?`<small>${E(b)}</small>`:''}${s.l?`<em>Lives: ${E(fin(s.l))}</em>`:''}`:'<span style="opacity:.55">Your line appears here.</span>';
+ $('c').innerHTML=[[a&&a.length<=140,'Short enough to read while doing the job.',a&&a.length>140?`It is ${a.length} characters. Cut it to 140 so people read it.`:'One line, 140 characters at most.'],[b,'It says why, so nobody drops it as a superstition.','Add the reason, or the next person will skip it.'],[s.l.trim(),'It has a place where people will run into it.','Pick a place on the way to the job. A folder doesn\'t count.'],[s.p.trim(),`${E(s.p.trim())} should try it without your help.`,'Name the person who covers for you.']].map(([k,y,n])=>`<li class="${k?'si':''}">${k?OK:NO}<span>${k?y:n}</span></li>`).join('');}
+$('cp').onclick=async()=>{const{a,b}=linea();if(!a)return toast('Write the step first');try{await navigator.clipboard.writeText([a,b].filter(Boolean).join(' '));toast('Copied');}catch(e){toast('Select the text and copy it');}};
+$('ics').onclick=()=>{const{a,b}=linea(),p=S.get().p.trim();if(!a)return toast('Write the step first');K.calendar([{title:`Can ${p||'someone else'} do this without me?`,desc:`${a} ${b}\nWatch them do it with only the note. If they ask you something, that belongs in the note.`,start:K.at9(7)}],'one-line-note.ics');};
+draw();
+</script>
+</body></html>

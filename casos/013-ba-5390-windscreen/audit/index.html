@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bolt Test: Are these two bolts the same? · One Small Screwup</title>
+<meta name="description" content="Tell the right bolt from the wrong one at real size, first in good light and then in the light of that night.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/casos/013-ba-5390-windscreen/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Bolt Test"><meta property="og:description" content="Tell the right bolt from the wrong one at real size, first in good light and then in the light of that night.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/casos/013-ba-5390-windscreen/miniatura.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Bolt Test</span></p>
+<h1 class="d">Are these two bolts the same?</h1><p>One belongs in the airplane. The other is 0.026 inches thinner. They're drawn at about their real size. Ten pairs, five in good light and five in his.</p></div><div id="priv" data-t=""></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.bz{display:flex;justify-content:center;align-items:center;gap:1.2in;min-height:300px;border-radius:14px;background:#EFEDE6;transition:background .5s;position:relative;overflow:hidden}.bz svg{height:1.1in;width:.6in;overflow:visible}.bz.n{background:#14130F}.bz.n svg{filter:brightness(.34) contrast(.8) blur(.35px)}.bz.n::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 6%,rgba(255,190,90,.22),transparent 42%)}.bg{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}</style>
+<div class="panel vivo"><div class="bz" id="z" role="img" aria-label="Two bolts side by side"></div><p class="ver" id="v" aria-live="polite"></p><div class="bg" id="b"></div><p class="note" id="n" style="font-size:17px"></p></div>
+<script>
+const $=i=>document.getElementById(i),RIGHT=.188,WRONG=.162;let r=0,L=[],bien=[0,0],fallo=0,pares=[];
+const tor=(w,g)=>{const W=w*96,H=96*.8,x=29-W/2,a=[];for(let y=14;y<H;y+=3)a.push(`M${x} ${y}l${W} 1.4`);return `<svg viewBox="0 0 58 106"><g transform="rotate(${g} 29 53)"><path d="M${29-W*.95} 2h${W*1.9}l-${W*.45} 9h-${W}z" fill="#8B8E95" stroke="#3b3d42" stroke-width=".8"/><rect x="${x}" y="11" width="${W}" height="${H-9}" rx="1" fill="#A7AAB1" stroke="#3b3d42" stroke-width=".8"/><path d="${a.join('')}" stroke="#55585f" stroke-width=".9"/></g></svg>`;};
+const nueva=()=>{r=0;bien=[0,0];fallo=0;pares=[1,0,1,1,0,1,0,1,1,0].map(d=>[d,Math.random()]).slice(0,5).sort((a,b)=>a[1]-b[1]).concat([1,0,1,1,0].map(d=>[d,Math.random()]).sort((a,b)=>a[1]-b[1]));sig();};
+const sig=()=>{const [d]=pares[r],q=Math.random()<.5,a=d?(q?RIGHT:WRONG):(q?RIGHT:WRONG),b=d?(q?WRONG:RIGHT):a;$('z').className='bz'+(r>4?' n':'');$('z').innerHTML=tor(a,Math.random()*8-4)+tor(b,Math.random()*8-4);$('v').className='ver';$('v').textContent=`Pair ${r+1} of 10${r===5?'. Now, his light.':''}`;$('n').textContent='';$('b').innerHTML='<button class="btn o" data-r="0">The same</button><button class="btn o" data-r="1">Different</button>';};
+$('b').onclick=e=>{const x=e.target.closest('button');if(!x)return;if(x.id==='s'){r++;r<10?sig():fin();return;}if(x.id==='o'){nueva();return;}const [d]=pares[r],ok=+x.dataset.r===d;if(ok)bien[r>4?1:0]++;else if(d)fallo++;$('v').className='ver '+(ok?'bien':'mal');$('v').textContent=ok?'Right.':d?'They were different. One of those would be in the window.':'They were the same.';$('b').innerHTML=`<button class="btn y" id="s">${r<9?'Next pair':'See my score'}</button>`;$('s').focus();};
+const fin=()=>{$('z').className='bz';$('z').innerHTML=tor(RIGHT,0)+tor(WRONG,0);$('v').className='ver';$('v').textContent=`${bien[0]} of 5 in good light, ${bien[1]} of 5 in his.`;$('n').textContent=(fallo?`You let ${fallo} wrong bolt${fallo>1?'s':''} into the airplane. `:'You caught every wrong bolt, and you knew there was something to look for. ')+'He had to do it eighty-four times, before dawn, believing they were the same. The part number would have settled it with no eyes at all: A211-8D.';$('b').innerHTML='<button class="btn o" id="o">Start again</button>';};
+nueva();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.gov.uk/aaib-reports/1-1992-bac-one-eleven-g-bjrt-10-june-1990" target="_blank" rel="noopener">AAIB, Aircraft Accident Report 1/92</a>. Diameters from the report: about 0.188 inches for the right bolt and 0.162 for the wrong one. The real size on your screen depends on its settings.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

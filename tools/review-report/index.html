@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review Report: one page from everything you entered · One Small Screwup</title>
+<meta name="description" content="A one-page printable report built in your browser from the Six-Eye Test, Stop-Sign Rewriter, Cover Note and Looks-Good Test.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/review-report/">
+<meta property="og:type" content="website"><meta property="og:title" content="Review Report"><meta property="og:description" content="A one-page printable report built in your browser from the Six-Eye Test, Stop-Sign Rewriter, Cover Note and Looks-Good Test.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/review-report.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.chipx{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:6px 12px;font:500 14px var(--sans);cursor:pointer;color:var(--txt)}
+.chipx.on{background:var(--yel);border-color:var(--yel);color:#16161A}
+.chipx.red.on{background:var(--redd);border-color:var(--redd);color:#fff}
+.big{font:700 54px/1 var(--sans);letter-spacing:-.02em}.big.r{color:var(--red)}.big.g{color:#1E8E4E}
+.kv{display:flex;gap:28px;flex-wrap:wrap;margin:6px 0 14px}.kv small{display:block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.sel{width:100%;border:1px solid var(--line2);border-radius:10px;padding:9px 10px;background:var(--card);color:var(--txt);font:15px var(--sans)}
+.rowx{display:grid;grid-template-columns:1.2fr 1.6fr auto;gap:10px;align-items:center;margin:0 0 10px}
+.x{border:0;background:none;color:var(--dim);font-size:20px;cursor:pointer}
+@media print{.noprint{display:none!important}}
+
+.rp{border:1px solid var(--line2);border-radius:14px;padding:18px;margin:0 0 14px;background:var(--card)}
+.rp h3{margin:0 0 6px}.rp .miss{color:var(--dim)}
+.rpt{max-width:820px;margin:0 auto}
+
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Review Report</span></p>
+<h1 class="d">My approvals on one page</h1><p>One page, built from what you entered in the other four tools. It never leaves your browser.</p></div><div id="priv"></div></div>
+<div style="display:block;width:100%"><div class="rpt" id="rep" aria-live="polite" style="border:1px solid var(--line2);border-radius:16px;padding:24px;background:var(--card)"></div>
+<div class="acts noprint" style="max-width:820px;margin:16px auto 0"><button class="btn y sm" type="button" onclick="print()">Print the report</button><a class="btn o sm" href="../six-eyes/">Six-Eye Test</a><a class="btn o sm" href="../stop-sign/">Stop-Sign Rewriter</a><a class="btn o sm" href="../cover-note/">Cover Note</a><a class="btn o sm" href="../looks-good/">Looks-Good Test</a></div></div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Citibank%20Opinion.pdf" target="_blank" rel="noopener">In re Citibank August 11, 2020 Wire Transfers, 20-cv-6539 (S.D.N.Y., Feb. 16, 2021)</a>: the court record of the Revlon payment mistake.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('The report is built from data saved in this browser. Nothing is sent anywhere.');
+const $=id=>document.getElementById(id),E=K.esc;
+
+const G=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const six=G('oss-six'),stop=G('oss-stop'),cv=G('oss-cover'),lg=G('oss-lg');
+const R=(h,ok,inner,url,what)=>`<div class="rp"><h3>${h}</h3>${ok?inner:`<p class="miss">Not done yet. <a href="${url}">${what}</a></p>`}</div>`;
+const real=six&&six.st?six.st.filter(x=>x.v==='t').length:0;
+const a=lg&&lg.a?lg.a:[],fooled=a.filter(x=>x.trap&&x.ap).length,blind=a.filter(x=>x.ap&&!x.op).length;
+$('rep').innerHTML=`<p class="mono" style="color:var(--dim);margin:0 0 6px">Review report · ${new Date().toISOString().slice(0,10)}</p><h2 style="margin:0 0 14px">My approvals, checked</h2>
+${R('Six-Eye Test: '+(six&&six.nm?E(six.nm):'my chain'),six&&six.st&&six.st.length>1,`<p><b>${six&&six.st?six.st.length:0}</b> people sign. <b>${real}</b> look at the thing itself.</p><p class="note">${six&&six.st?six.st.map(x=>E(x.r)+': '+({t:'the thing',s:'a summary',w:"someone's word"})[x.v]).join(' → '):''}</p>${six&&six.snap?`<p class="note">Saved version on ${six.snap.d}: ${six.snap.r} real look${six.snap.r===1?'':'s'}.</p>`:''}`,'../six-eyes/','Map one approval chain.')}
+${R('Stop-Sign Rewriter',stop&&stop.w,`<p class="note">Before: “${E(stop&&stop.w)}”</p><p><b>After:</b> You are about to ${E(stop&&stop.a||'…')}.${stop&&stop.n?' Amount: '+E(stop.n)+'.':''}${stop&&stop.to?' Goes to: '+E(stop.to)+'.':''}${stop&&stop.u?' '+E(stop.u):''}</p>`,'../stop-sign/','Rewrite one warning.')}
+${R('Cover Note',cv&&cv.pick,`<p><b>${E(cv&&cv.pick)}</b>${cv&&cv.w?' ('+E(cv.w)+')':''} goes first in the message.</p>`,'../cover-note/','Pick the number that matters.')}
+${R('Looks-Good Test',a.length>=10,`<p>The label fooled me <b>${fooled}</b> time${fooled===1?'':'s'} in 10. I approved <b>${blind}</b> without opening.</p>`,'../looks-good/','Take the ten-request test.')}
+<p class="note">Made in my own browser with the free tools at onesmallscrewup.github.io. Nothing was uploaded.</p>`;
+
+</script>
+</body></html>

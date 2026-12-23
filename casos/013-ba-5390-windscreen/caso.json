@@ -1,0 +1,153 @@
+{
+ "num": "013",
+ "slug": "013-ba-5390-windscreen",
+ "titulo": "Wrong Bolts, and the Pilot Was Sucked Out of the Window",
+ "gancho": "Ninety bolts held the captain's window. Eighty-four were thinner than they should have been, by about the thickness of a credit card.",
+ "resumen": "On June 10, 1990, a windscreen blew out of a BAC One-Eleven at about 17,300 feet and pulled the captain halfway outside. The bolts fitted the night before had been matched by eye against old ones. The report counts the chances to notice. The first officer landed at Southampton, and the captain survived.",
+ "fecha": "June 10, 1990",
+ "grupo": "Planes and ships",
+ "ano": 1990,
+ "temas": [
+  "Aviation",
+  "Parts"
+ ],
+ "herramienta": "Bolt Test",
+ "costo": {
+  "v": "22 min",
+  "l": "with the captain outside the airplane"
+ },
+ "numeros": [
+  {
+   "v": "84",
+   "l": "bolts too thin, out of 90",
+   "rojo": true
+  },
+  {
+   "v": "0.026 in",
+   "l": "the difference in diameter",
+   "rojo": true
+  },
+  {
+   "v": "17,300 ft",
+   "l": "when the window left"
+  },
+  {
+   "v": "41",
+   "l": "short bolts found later in other jets"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The night shift",
+   "d": "The shift manager is short of people, so he changes the windscreen himself."
+  },
+  {
+   "t": "The store room",
+   "d": "He matches an old bolt by eye. The storeman says that window takes a different one, and lets it go.",
+   "rojo": true
+  },
+  {
+   "t": "The other drawers",
+   "d": "There aren't enough, so he drives to a second store with poor light and old labels, and picks up 84 thinner bolts.",
+   "rojo": true
+  },
+  {
+   "t": "The hangar",
+   "d": "The tool slips the way it does when a bolt is tight. The heads sink too deep and leave a ring around them.",
+   "rojo": true
+  },
+  {
+   "t": "The signature",
+   "d": "The job doesn't call for a second check or a pressure test."
+  },
+  {
+   "t": "13 minutes up",
+   "d": "The window blows out. The crew holds on to the captain's legs."
+  },
+  {
+   "t": "Southampton",
+   "d": "The airplane lands 22 minutes later. Everybody comes home."
+  }
+ ],
+ "leccion": "The old part tells you what the last person did. The book tells you what is supposed to be there. These seven days go back to the book.",
+ "reto": [
+  {
+   "area": "Your eyes",
+   "icon": "audit",
+   "txt": "Take the bolt test in good light and then in his. Write down both scores.",
+   "url": "audit/",
+   "enlace": "Open Bolt Test"
+  },
+  {
+   "area": "Your car",
+   "icon": "car",
+   "txt": "Your car has a book too. Enter your VIN and see which parts the maker wants back.",
+   "tool": "recalls"
+  },
+  {
+   "area": "The storeman",
+   "icon": "people",
+   "txt": "Think of the last time you had a doubt and let it go. Send it now, with this template.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "The label",
+   "icon": "people",
+   "txt": "Write the exact part number of three things you replace at home: filter, bulb, battery. Print it as a label.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The second look",
+   "icon": "lock",
+   "txt": "Find a job of yours that nobody checks. See who would notice if it were wrong.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Fake parts",
+   "icon": "flame",
+   "txt": "See how buyers end up with parts that only look right, and how to report one.",
+   "url": "https://www.faa.gov/aircraft/safety/programs/sups",
+   "enlace": "FAA: suspected unapproved parts"
+  },
+  {
+   "area": "Good excuses",
+   "icon": "car",
+   "txt": "Ten approvals that look fine. Find out how often a reasonable explanation fools you.",
+   "tool": "looks-good"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Eye test",
+   "para": "Are these two bolts the same?",
+   "nombre": "Bolt Test",
+   "desc": "Ten pairs of bolts at their real size, first in good light and then in the light of that night.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The full investigation",
+   "nombre": "AAIB report 1/92",
+   "desc": "Bolts, light, labels and the psychologist's appendix.",
+   "url": "https://www.gov.uk/aaib-reports/1-1992-bac-one-eleven-g-bjrt-10-june-1990"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "Why good people skip the check",
+   "nombre": "SKYbrary: error in maintenance",
+   "desc": "How aviation studies slips like this one.",
+   "url": "https://skybrary.aero/articles/maintenance-error"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "AAIB, Aircraft Accident Report 1/92",
+   "url": "https://www.gov.uk/aaib-reports/1-1992-bac-one-eleven-g-bjrt-10-june-1990"
+  }
+ ],
+ "youtube": ""
+}

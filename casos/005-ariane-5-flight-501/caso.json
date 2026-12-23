@@ -1,0 +1,160 @@
+{
+ "num": "005",
+ "slug": "005-ariane-5-flight-501",
+ "titulo": "One Number Destroyed a Brand-New Rocket in 40 Seconds",
+ "gancho": "A leftover piece of software from an older rocket was still running. It wasn't needed, and one of its numbers got too big.",
+ "resumen": "On June 4, 1996, the first Ariane 5 broke up 39 seconds after its main engine lit. A function copied from Ariane 4 tried to fit a large number into a space that holds up to 32,767. The computer shut itself down, its spare had already done the same, and the rocket turned sideways trying to correct an error that didn't exist.",
+ "fecha": "June 4, 1996",
+ "temas": [
+  "Space",
+  "Software"
+ ],
+ "herramienta": "Built-For Check",
+ "costo": {
+  "v": "39 s",
+  "l": "from engine start to the end of the rocket"
+ },
+ "numeros": [
+  {
+   "v": "32,767",
+   "l": "the most that space could hold",
+   "rojo": true
+  },
+  {
+   "v": "4 of 7",
+   "l": "risky numbers were protected"
+  },
+  {
+   "v": "0.1 s",
+   "l": "the spare had failed less than that before",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "Ariane 4",
+   "d": "A function that finds which way is up keeps running for about 40 seconds after liftoff, so a paused countdown costs nothing. It works."
+  },
+  {
+   "t": "The new rocket",
+   "d": "Ariane 5 keeps the box and its software. After liftoff the function has no purpose there.",
+   "rojo": true
+  },
+  {
+   "t": "The review",
+   "d": "Seven numbers might not fit in their space. Four get protection. Three are left without it, for reasons that were true on the old rocket.",
+   "rojo": true
+  },
+  {
+   "t": "Before the flight",
+   "d": "The box is never tested with the path of the new rocket. A simulation takes its place.",
+   "rojo": true
+  },
+  {
+   "t": "0 s",
+   "d": "The main engine lights. Ariane 5 builds up sideways speed much faster than Ariane 4 did."
+  },
+  {
+   "t": "36.7 s",
+   "d": "The number no longer fits. The box shuts itself down. Its spare, running the same software, has already stopped.",
+   "rojo": true
+  },
+  {
+   "t": "39 s",
+   "d": "The main computer reads an error message as directions and swings the engines. The rocket breaks up and is destroyed."
+  }
+ ],
+ "leccion": "\"It worked before\" is true, and it is about before. What you inherited was built for someone else's numbers. These seven days run today's numbers through it while it's still cheap to find out.",
+ "reto": [
+  {
+   "area": "Inherited",
+   "icon": "audit",
+   "txt": "List three things you inherited: a budget, a formula, a limit. Put today's number next to the one each was built for.",
+   "tool": "built-for"
+  },
+  {
+   "area": "Backup",
+   "icon": "cloud",
+   "txt": "Restore one file from your backup. A backup nobody has restored is a simulation of a backup.",
+   "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf",
+   "enlace": "CISA: backup options"
+  },
+  {
+   "area": "Leftovers",
+   "icon": "card",
+   "txt": "Ariane's leftover ran for nothing. Run your bank statement through the finder and see which charges do the same.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "Spares",
+   "icon": "lock",
+   "txt": "The two computers failed together because they were identical. Check whether the same password protects two of your accounts, and whether it has leaked.",
+   "tool": "passwords"
+  },
+  {
+   "area": "Insurance",
+   "icon": "flame",
+   "txt": "Find the rebuilding cost on your home policy and compare it with today's cost. Add the row and set a yearly reminder.",
+   "tool": "built-for"
+  },
+  {
+   "area": "Change",
+   "icon": "people",
+   "txt": "Pick something that changed this year at home or at work. Map what was built around the old version.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Limits",
+   "icon": "audit",
+   "txt": "Take the one that surprised you most and write its limit on the thing itself, with the reason.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "tipo": "Check + chart",
+   "para": "Does the old one still fit?",
+   "nombre": "Built-For Check",
+   "desc": "List what you inherited, what it was built for and what it gets today. See which ones are past their limit.",
+   "url": "../../tools/built-for/"
+  },
+  {
+   "tipo": "Official report",
+   "para": "What really happened",
+   "nombre": "Inquiry Board report",
+   "desc": "Short, clear and written without blame (July 1996).",
+   "url": "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Official",
+   "para": "The findings, in one page",
+   "nombre": "ESA: presentation of the report",
+   "desc": "The press release that came with it.",
+   "url": "https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Free book chapter",
+   "para": "Learn without blaming",
+   "nombre": "Google SRE: Postmortem culture",
+   "desc": "How engineers write reports like that one.",
+   "url": "https://sre.google/sre-book/postmortem-culture/",
+   "grupo": "deeper"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Ariane 501 Inquiry Board report (1996)",
+   "url": "https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf"
+  },
+  {
+   "nombre": "ESA press release",
+   "url": "https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report"
+  }
+ ],
+ "youtube": "",
+ "grupo": "Space",
+ "ano": 1996
+}

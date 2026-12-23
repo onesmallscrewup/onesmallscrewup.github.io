@@ -1,0 +1,170 @@
+{
+ "num": "027",
+ "slug": "027-three-mile-island",
+ "titulo": "The Little Light That Melted Half a Nuclear Reactor",
+ "gancho": "The light told the truth: the order to close had been sent. Nobody told the operators that the valve was still open.",
+ "resumen": "At four in the morning on March 28, 1979, a valve jammed open at Three Mile Island. The light on the panel only knew whether it had power, not whether it had closed. With two needles that contradicted each other, the operators followed their training and turned down the water that was saving the reactor. Half the core melted. The thick walls held, and the average dose nearby was tiny.",
+ "fecha": "March 28, 1979",
+ "grupo": "Cities and industry",
+ "ano": 1979,
+ "temas": [
+  "Panels",
+  "Signals"
+ ],
+ "herramienta": "Night Board",
+ "costo": {
+  "v": "Half",
+  "l": "of the reactor core melted"
+ },
+ "numeros": [
+  {
+   "v": "2 h 22 min",
+   "l": "with the valve open and nobody aware",
+   "rojo": true
+  },
+  {
+   "v": "100",
+   "l": "alarms in the first few minutes"
+  },
+  {
+   "v": "1 wire",
+   "l": "short of telling the truth",
+   "rojo": true
+  },
+  {
+   "v": "13 months",
+   "l": "the warning memo spent going from desk to desk"
+  }
+ ],
+ "linea": [
+  {
+   "t": "4:00 AM",
+   "d": "The pumps stop. A safety valve opens to release pressure, just as it should."
+  },
+  {
+   "t": "13 seconds later",
+   "d": "The valve gets the order to close, and jams. The light on the panel says that it's closed.",
+   "rojo": true
+  },
+  {
+   "t": "The first minutes",
+   "d": "A hundred alarms go off. One needle says there's too much water and another says there's too little."
+  },
+  {
+   "t": "The pumps",
+   "d": "The emergency water comes in by itself. The operators turn it down, as they were trained to do.",
+   "rojo": true
+  },
+  {
+   "t": "The thermometer",
+   "d": "The pipe reads over 200 degrees. Someone says that it always runs hot.",
+   "rojo": true
+  },
+  {
+   "t": "6:22 AM",
+   "d": "The next shift arrives and somebody asks about the backup valve. They close it, and the leak stops."
+  },
+  {
+   "t": "The commission",
+   "d": "The White House report looks past the machine: training, panels and a warning that never arrived."
+  }
+ ],
+ "leccion": "When something important says it's done, ask what that light is wired to. Then go and feel the pipe. These seven days check your own lights.",
+ "reto": [
+  {
+   "area": "The night shift",
+   "icon": "audit",
+   "txt": "Run the board once with your instincts and once knowing what the light is wired to.",
+   "url": "audit/",
+   "enlace": "Open Night Board"
+  },
+  {
+   "area": "Your lights",
+   "icon": "people",
+   "txt": "Pick a \"sent\", \"delivered\" or \"done\" from today and find out what it really measures.",
+   "url": "audit/",
+   "enlace": "Open Night Board"
+  },
+  {
+   "area": "The dryer",
+   "icon": "flame",
+   "txt": "Clean the lint filter and check the vent. A beep doesn't tell you it's clear.",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/",
+   "enlace": "US Fire Administration: dryer safety"
+  },
+  {
+   "area": "The memo",
+   "icon": "people",
+   "txt": "Think of a warning you passed to someone else. Find out which desk it's on.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Two needles",
+   "icon": "lock",
+   "txt": "Find two figures of yours that contradict each other, and look at what each one measures.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "It always runs hot",
+   "icon": "cloud",
+   "txt": "Pick something at home that has been slightly wrong for months. Write down today's number.",
+   "tool": "one-line"
+  },
+  {
+   "area": "Fresh eyes",
+   "icon": "people",
+   "txt": "Explain a problem you've been stuck on to someone who hasn't seen it. Write down their first question.",
+   "tool": "six-eyes"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive control board",
+   "para": "What does the light know?",
+   "nombre": "Night Board",
+   "desc": "Take the night shift in the control room, make the calls and then switch on the X-ray to see what each light was measuring.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The night, minute by minute",
+   "nombre": "Kemeny Commission, March 28, 1979",
+   "desc": "The commission's account, with what each person saw.",
+   "url": "http://www.pddoc.com/tmi2/kemeny/wednesday_march_28_1979.htm"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The facts and the doses",
+   "nombre": "NRC, backgrounder",
+   "desc": "What melted, what got out and what changed.",
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "Why it happened",
+   "nombre": "Kemeny Commission, causes",
+   "desc": "Training, panels and warnings that didn't arrive.",
+   "url": "http://www.pddoc.com/tmi2/kemeny/causes_of_the_accident.htm"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "President's Commission, account of the accident",
+   "url": "http://www.pddoc.com/tmi2/kemeny/wednesday_march_28_1979.htm"
+  },
+  {
+   "nombre": "Nuclear Regulatory Commission, backgrounder",
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html"
+  },
+  {
+   "nombre": "President's Commission, causes of the accident",
+   "url": "http://www.pddoc.com/tmi2/kemeny/causes_of_the_accident.htm"
+  }
+ ],
+ "youtube": ""
+}

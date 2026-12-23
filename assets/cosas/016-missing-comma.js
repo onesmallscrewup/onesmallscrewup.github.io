@@ -1,0 +1,10 @@
+// Una línea de tipos de plomo. La coma se sale y la frase dice dos cosas.
+export default { n: 'A line of lead type losing its comma', de: 'With the comma', a: 'Without it', d: t => t < .08 ? 'and only one way to read it' : 'to settle what the gap means', v: t => t < .08 ? '$0' : '$' + (Math.round(50 * k01((t - .08) / .92)) / 10).toFixed(1) + 'M', cam: { yaw: -.3, alto: .42, dist: 6.4, y: .5 },
+  crea(k) {
+    const { T, caja, grupo, tex, cara, F, std, sm, lp, pon, ext } = k; const L = ['SHIPMENT', 'OR', 'DISTRIBUTION'], pl = std('#7E828A', .75, .42), W = .245; caja(3.5, .1, 1.75, 'madera', 0, .05, 0, .02); [[-.86], [.86]].forEach(([z]) => caja(3.5, .18, .06, 'laton', 0, .16, z, .01)); caja(.06, .18, 1.7, 'laton', -1.72, .16, 0, .01);
+    const letra = (c, x, z) => { const g = grupo(x, .1, z); caja(W - .012, .5, .46, pl, 0, .25, 0, .012, g); const q = cara(W * .94, .42, tex(120, 210, d => { d.fillStyle = '#8A8E96'; d.fillRect(0, 0, 120, 210); d.fillStyle = '#17181B'; d.font = F(150); d.textAlign = 'center'; d.fillText(c, 60, 158); }), 0, .5025, 0, g); q.rotation.x = -Math.PI / 2; return g; };
+    const A = [...'SHIPMENT'].map((c, i) => letra(c, -1.5 + i * W, -.4)); const O = [...'OR'].map((c, i) => letra(c, -1.5 + (8 + 1.6 + i) * W, -.4)); [...'DISTRIBUTION'].forEach((c, i) => letra(c, -1.5 + i * W, .38));
+    const g = grupo(0, 0, 0); caja(W - .012, .5, .46, 'rojoM', 0, .25, 0, .012, g); const s = new T.Shape(); s.absarc(0, 0, .062, -.9, Math.PI * 1.35); s.quadraticCurveTo(-.03, -.12, -.075, -.15); s.quadraticCurveTo(.045, -.15, .05, -.045); const c = ext(s, .05, 'blanco', 0, .5, .12, .006, g); c.rotation.x = -Math.PI / 2;
+    return (t, q) => { const u = sm(.05, .5, t), v = sm(.5, .85, t); O.forEach((o, i) => { o.position.x = -1.5 + (8 + 1.6 - .85 * sm(.7, 1, t) + i) * W; }); g.position.set(-1.5 + 8.05 * W + v * .75, .1 + Math.sin(u * 1.57) * .85 * (1 - v) + v * .02 * 0, -.4 + v * 1.55 + u * .1); g.rotation.set(v * 1.35, v * .5, -v * .4); g.position.y += v * .16; };
+  } };
+const k01 = x => Math.max(0, Math.min(1, x));

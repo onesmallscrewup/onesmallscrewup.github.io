@@ -1,0 +1,180 @@
+{
+ "num": "025",
+ "slug": "025-equifax-certificate",
+ "titulo": "They Robbed 148 Million People While the Camera Was Off",
+ "gancho": "For 76 days they took the data of 148 million people out the front door. The camera that should have seen them had been off for nineteen months, over an expired card.",
+ "resumen": "In 2017, intruders got into Equifax through a broken lock on a website. The company had sent out the warning, but the people in charge of that page weren't on the list. A machine that inspected everything going out had stopped working because its certificate had expired. When it was renewed, it saw the theft almost at once.",
+ "fecha": "July 29, 2017",
+ "grupo": "Money and code",
+ "ano": 2017,
+ "temas": [
+  "Expiry dates",
+  "Data"
+ ],
+ "herramienta": "Expiry Line",
+ "costo": {
+  "v": "148M",
+  "l": "people with their data taken"
+ },
+ "numeros": [
+  {
+   "v": "19 months",
+   "l": "with the camera off, according to the House report",
+   "rojo": true
+  },
+  {
+   "v": "76 days",
+   "l": "of intruders inside"
+  },
+  {
+   "v": "300+",
+   "l": "expired certificates, not just one",
+   "rojo": true
+  },
+  {
+   "v": "$575M",
+   "l": "at least, in the settlement"
+  }
+ ],
+ "linea": [
+  {
+   "t": "March 7, 2017",
+   "d": "A flaw is announced in the software of a complaints page."
+  },
+  {
+   "t": "The email",
+   "d": "The company asks 400 people to fix it within 48 hours. The ones who run that page aren't on the list.",
+   "rojo": true
+  },
+  {
+   "t": "The scan",
+   "d": "It looks for broken locks and finds none, because it only checked the hallway.",
+   "rojo": true
+  },
+  {
+   "t": "May 2017",
+   "d": "The intruders walk in, find passwords in a file and open 48 more databases."
+  },
+  {
+   "t": "The camera",
+   "d": "The machine that inspected the outgoing traffic had an expired certificate. It let everything through in silence.",
+   "rojo": true
+  },
+  {
+   "t": "July 29, 2017",
+   "d": "Someone puts in the new certificate. It sees the theft almost at once, and the page is shut down that weekend."
+  },
+  {
+   "t": "December 2018",
+   "d": "Congress calls the breach entirely preventable."
+  }
+ ],
+ "leccion": "What protects you works in silence, and it stops in silence. These seven days put a date on every guard you have.",
+ "reto": [
+  {
+   "area": "The line",
+   "icon": "audit",
+   "txt": "Add six things that run out and download the reminders to your calendar.",
+   "url": "audit/",
+   "enlace": "Open Expiry Line"
+  },
+  {
+   "area": "The drawer",
+   "icon": "lock",
+   "txt": "Freeze your credit at the three bureaus. It's free, and it's the law.",
+   "url": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts",
+   "enlace": "FTC: credit freezes and fraud alerts"
+  },
+  {
+   "area": "The smoke alarm",
+   "icon": "flame",
+   "txt": "Press the test button and read the date on the back.",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+   "enlace": "US Fire Administration: smoke alarms"
+  },
+  {
+   "area": "The keys in the drawer",
+   "icon": "lock",
+   "txt": "Find a password you've written down in plain text and move it somewhere with a lock.",
+   "tool": "passwords"
+  },
+  {
+   "area": "The list of 400",
+   "icon": "people",
+   "txt": "Look at the last group message you sent. Find who's missing from the list.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The last backup",
+   "icon": "cloud",
+   "txt": "Open your backup and look for a file from this week.",
+   "url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data",
+   "enlace": "CISA: back up your data"
+  },
+  {
+   "area": "Your report",
+   "icon": "card",
+   "txt": "Ask for your free credit reports and look for an account that isn't yours.",
+   "url": "https://www.annualcreditreport.com/",
+   "enlace": "AnnualCreditReport.com, the official site"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Timeline with reminders",
+   "para": "What expires next?",
+   "nombre": "Expiry Line",
+   "desc": "Put your passport, your smoke alarm, your domain and your backup on one line. The ones that run out in silence show up in red.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The House report",
+   "nombre": "The Equifax Data Breach, December 2018",
+   "desc": "The email, the scan, the certificate and the timeline.",
+   "url": "https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The auditors' version",
+   "nombre": "GAO-18-559",
+   "desc": "The same story, with diagrams.",
+   "url": "https://www.gao.gov/products/gao-18-559"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "Who was charged",
+   "nombre": "Department of Justice, 2020",
+   "desc": "Charges that haven't gone to trial.",
+   "url": "https://www.justice.gov/opa/pr/chinese-military-personnel-charged-computer-fraud-economic-espionage-and-wire-fraud-hacking"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "check",
+   "para": "If someone uses your identity",
+   "nombre": "IdentityTheft.gov",
+   "desc": "The government's step-by-step recovery plan.",
+   "url": "https://www.identitytheft.gov/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "House Committee on Oversight, The Equifax Data Breach",
+   "url": "https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf"
+  },
+  {
+   "nombre": "GAO-18-559",
+   "url": "https://www.gao.gov/products/gao-18-559"
+  },
+  {
+   "nombre": "Federal Trade Commission, settlement",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2019/07/equifax-pay-575-million-part-settlement-ftc-cfpb-states-related-2017-data-breach"
+  }
+ ],
+ "youtube": ""
+}

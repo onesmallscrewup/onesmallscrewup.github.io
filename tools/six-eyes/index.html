@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six-Eye Test: does your reviewer see the thing? · One Small Screwup</title>
+<meta name="description" content="Map one approval chain and mark what each reviewer really sees: the thing, a summary or someone's word. Based on the six-eye review in the Revlon wire case.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/six-eyes/">
+<meta property="og:type" content="website"><meta property="og:title" content="Six-Eye Test"><meta property="og:description" content="Map one approval chain and mark what each reviewer really sees: the thing, a summary or someone's word. Based on the six-eye review in the Revlon wire case.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/six-eyes.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.chipx{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:6px 12px;font:500 14px var(--sans);cursor:pointer;color:var(--txt)}
+.chipx.on{background:var(--yel);border-color:var(--yel);color:#16161A}
+.chipx.red.on{background:var(--redd);border-color:var(--redd);color:#fff}
+.big{font:700 54px/1 var(--sans);letter-spacing:-.02em}.big.r{color:var(--red)}.big.g{color:#1E8E4E}
+.kv{display:flex;gap:28px;flex-wrap:wrap;margin:6px 0 14px}.kv small{display:block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.sel{width:100%;border:1px solid var(--line2);border-radius:10px;padding:9px 10px;background:var(--card);color:var(--txt);font:15px var(--sans)}
+.rowx{display:grid;grid-template-columns:1.2fr 1.6fr auto;gap:10px;align-items:center;margin:0 0 10px}
+.x{border:0;background:none;color:var(--dim);font-size:20px;cursor:pointer}
+@media print{.noprint{display:none!important}}
+
+.chain{display:flex;align-items:stretch;gap:0;overflow:auto;padding:8px 2px 14px}
+.node{min-width:150px;flex:1;border:1px solid var(--line2);border-radius:14px;padding:14px;background:var(--card);text-align:center;box-shadow:var(--e1)}
+.node b{display:block;margin:6px 0 2px;font-size:15px}.node span{font:500 12px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.node.t{border-color:#1E8E4E;background:rgba(30,142,78,.07)}.node.s{border-color:var(--amb)}.node.w{border-color:var(--redd);background:rgba(229,38,31,.06)}
+.arr{align-self:center;width:28px;text-align:center;color:var(--dim);font-size:20px}
+.eye{width:54px;height:54px}
+.cmp{display:flex;gap:12px;align-items:center;margin-top:10px}.cmp .big{font-size:34px}
+
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Six-Eye Test</span></p>
+<h1 class="d">Does my reviewer see the thing?</h1><p>In the Revlon payment case, three people reviewed and approved, and the payment still went out wrong. Map one chain of your own and see how many reviewers look at the real thing.</p></div><div id="priv"></div></div>
+<div class="two-col">
+<section class="panel">
+ <span class="lbl">What are you approving?</span>
+ <div class="field"><input class="inp" id="nm" maxlength="60" placeholder="e.g. Vendor payments over $5,000"></div>
+ <span class="lbl">Who checks it, in order, and what do they see?</span>
+ <div id="steps"></div>
+ <div class="acts"><button class="btn o sm" id="add" type="button">+ Add a step</button><button class="btn o sm" id="ex" type="button">Try an example</button></div>
+ <p class="note" style="margin-top:14px"><b>The thing itself</b>: the real payment, file or screen. <b>A summary</b>: a screenshot, a report, a spreadsheet someone built. <b>Someone's word</b>: an email or a message saying it is fine.</p>
+</section>
+<section class="panel" aria-live="polite">
+ <span class="lbl">Your chain</span><div id="out"></div>
+</section></div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Citibank%20Opinion.pdf" target="_blank" rel="noopener">In re Citibank August 11, 2020 Wire Transfers, 20-cv-6539 (S.D.N.Y., Feb. 16, 2021)</a>: the court record of the Revlon payment mistake.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('What you type stays in this browser. Nothing is sent anywhere.');
+const $=id=>document.getElementById(id),E=K.esc;
+
+const S=K.store('oss-six',{nm:'',st:[{r:'Maker',v:'t'},{r:'Checker',v:'w'},{r:'Approver',v:'w'}],snap:null});
+const V={t:['The thing itself','t'],s:['A summary','s'],w:["Someone's word",'w']};
+const EYE={t:'<svg class="eye" viewBox="0 0 24 24" fill="none" stroke="#1E8E4E" stroke-width="1.6"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3.2" fill="#1E8E4E"/></svg>',
+ s:'<svg class="eye" viewBox="0 0 24 24" fill="none" stroke="#F2A900" stroke-width="1.6"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><path d="M7 12h10" stroke-dasharray="2 2"/></svg>',
+ w:'<svg class="eye" viewBox="0 0 24 24" fill="none" stroke="#E5261F" stroke-width="1.6"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" opacity=".35"/><path d="M4 20L20 4"/></svg>'};
+const save=()=>{S.set(S.get());draw();};
+$('nm').value=S.get().nm;$('nm').oninput=e=>{S.get().nm=e.target.value;S.set(S.get());};
+$('add').onclick=()=>{const s=S.get();if(s.st.length<8){s.st.push({r:'Reviewer '+(s.st.length+1),v:'w'});save();}};
+$('ex').onclick=()=>{S.set({...S.get(),nm:'Example: a large wire transfer',st:[{r:'Maker',v:'t'},{r:'Checker',v:'s'},{r:'Approver',v:'w'}]});$('nm').value=S.get().nm;draw();};
+const real=s=>s.st.filter(x=>x.v==='t').length;
+function draw(){const s=S.get();
+ $('steps').innerHTML=s.st.map((x,i)=>`<div class="rowx"><input class="inp" data-i="${i}" data-f="r" value="${E(x.r)}" maxlength="30" aria-label="Role of step ${i+1}"><select class="sel" data-i="${i}" data-f="v" aria-label="What step ${i+1} sees">${Object.entries(V).map(([k,[l]])=>`<option value="${k}"${x.v===k?' selected':''}>${l}</option>`).join('')}</select><button class="x" data-del="${i}" aria-label="Remove step ${i+1}">×</button></div>`).join('');
+ $('steps').querySelectorAll('[data-f]').forEach(el=>el.onchange=el.oninput=()=>{s.st[+el.dataset.i][el.dataset.f]=el.value;S.set(s);if(el.dataset.f==='v')draw();else out();});
+ $('steps').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{s.st.splice(+b.dataset.del,1);save();});
+ out();}
+function out(){const s=S.get(),n=s.st.length,r=real(s),bad=n>=2&&r<=1;
+ const chain=s.st.map((x,i)=>`${i?'<div class="arr">→</div>':''}<div class="node ${V[x.v][1]}">${EYE[x.v]}<b>${E(x.r||'Step '+(i+1))}</b><span>${V[x.v][0]}</span></div>`).join('');
+ const cmp=s.snap?`<div class="cmp"><span class="note">Saved version:</span><span class="big ${s.snap.r<=1?'r':'g'}">${s.snap.r}</span><span>→</span><span class="big ${bad?'r':'g'}">${r}</span><span class="note">real looks</span></div>`:'';
+ $('out').innerHTML=`<div class="kv"><div><div class="big">${n}</div><small>people sign</small></div><div><div class="big ${bad?'r':'g'}">${r}</div><small>look at the thing</small></div></div>
+ <div class="chain" role="img" aria-label="${n} reviewers, ${r} look at the thing itself">${chain}</div>
+ <p style="font-weight:600;font-size:17px;margin:8px 0">${n<2?'Add at least two steps to compare.':r===0?'Nobody opens the thing. You have signatures, not checks.':bad?`${n} people sign, but only ${r} looks at the real thing. The rest are signing a description.`:`${r} of ${n} look at the real thing. Good: each one can catch what the others miss.`}</p>
+ <p class="note">${bad?'Cheapest fix: give the last reviewer a way to open the thing, not the summary. Then save a version and compare.':'Test it: pick the step most likely to be rushed and ask what it would catch.'}</p>${cmp}
+ <div class="acts noprint" style="margin-top:12px"><button class="btn y sm" id="sv" type="button">Save this version to compare</button><button class="btn o sm" type="button" onclick="print()">Print</button><a class="btn o sm" href="../review-report/">Review report →</a></div>`;
+ $('sv').onclick=()=>{const q=S.get();q.snap={r:real(q),n:q.st.length,d:new Date().toISOString().slice(0,10)};S.set(q);toast('Version saved. Change a step to compare.');out();};}
+draw();
+
+</script>
+</body></html>

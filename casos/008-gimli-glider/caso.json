@@ -1,0 +1,150 @@
+{
+ "num": "008",
+ "slug": "008-gimli-glider",
+ "titulo": "A Boeing 767 Ran Out of Fuel at 41,000 Feet",
+ "gancho": "They measured the fuel twice, in two cities, and got the same answer. It was in pounds. The airplane counted in kilograms.",
+ "resumen": "On July 23, 1983, Air Canada Flight 143 lost both engines at 41,000 feet with 69 people on board. The gauges were out, so the crews measured the tanks by hand and turned liters into weight with 1.77, which is pounds per liter. Captain Bob Pearson, who flew gliders, landed on a closed air base in Gimli during a race weekend. Nobody was seriously hurt.",
+ "fecha": "July 23, 1983",
+ "temas": [
+  "Aviation",
+  "Units"
+ ],
+ "herramienta": "Fuel Math",
+ "costo": {
+  "v": "69 people",
+  "l": "in a jet with empty tanks"
+ },
+ "numeros": [
+  {
+   "v": "1.77",
+   "l": "pounds per liter, used as if it were kilograms",
+   "rojo": true
+  },
+  {
+   "v": "22,300 kg",
+   "l": "of fuel needed for the trip"
+  },
+  {
+   "v": "10,000 kg",
+   "l": "about what was on board",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "The night before",
+   "d": "In Edmonton, all three fuel gauges are blank. A mechanic gets them back by pulling a breaker, and leaves a tag on it."
+  },
+  {
+   "t": "Montreal",
+   "d": "The two captains talk for a minute about the gauges and walk away with different ideas of what is wrong.",
+   "rojo": true
+  },
+  {
+   "t": "Montreal",
+   "d": "Another technician pushes the breaker back in to run a test. The gauges go blank again.",
+   "rojo": true
+  },
+  {
+   "t": "Montreal",
+   "d": "With no gauges, the tanks are measured with a stick: 7,682 liters. Multiplied by 1.77, it looks like enough.",
+   "rojo": true
+  },
+  {
+   "t": "Ottawa",
+   "d": "They measure again and do the same sum with the same number. It confirms the mistake.",
+   "rojo": true
+  },
+  {
+   "t": "After 8 PM",
+   "d": "At 41,000 feet both engines stop, and the screens go dark."
+  },
+  {
+   "t": "Gimli",
+   "d": "Pearson turns the jet sideways to lose height, as you do in a glider, and lands on an old runway where families are camping."
+  }
+ ],
+ "leccion": "Doing the sum again only shows that you can multiply. A real check comes from another side, and a number without its unit is half a number. These seven days put both into practice.",
+ "reto": [
+  {
+   "area": "The sum",
+   "icon": "audit",
+   "txt": "Do the real fuel calculation from Flight 143. Try both numbers and see what ends up in the tanks.",
+   "url": "audit/",
+   "enlace": "Open Fuel Math"
+  },
+  {
+   "area": "Two answers",
+   "icon": "card",
+   "txt": "Take two figures that should match, from a quote, a recipe or a floor plan, and see whether a unit explains the gap.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "Headers",
+   "icon": "cloud",
+   "txt": "Open the spreadsheet you use most. Write the unit in the header of every column with numbers. Use the NIST guide for the ones you aren't sure about.",
+   "url": "https://www.nist.gov/pml/owm/metric-si/unit-conversion",
+   "enlace": "NIST: unit conversion"
+  },
+  {
+   "area": "Other side",
+   "icon": "people",
+   "txt": "Pick a check that is done twice at work. Map it, and see whether the second person starts from the first one's number.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Labels",
+   "icon": "lock",
+   "txt": "The airplane left with a tag nobody understood. Rewrite a label or a note at home so a stranger would know what to do.",
+   "tool": "one-line"
+  },
+  {
+   "area": "Number first",
+   "icon": "audit",
+   "txt": "Send your next request with the number that matters first, and its unit right next to it.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "Handover",
+   "icon": "people",
+   "txt": "Two captains had the same conversation and heard different things. After your next handover, ask the other person to tell you what they understood.",
+   "tool": "downstream"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive calculation",
+   "para": "Work out the fuel for Flight 143",
+   "nombre": "Fuel Math",
+   "desc": "The real sum from the inquiry, step by step. Choose the factor and see how much fuel ends up on board.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Official report",
+   "para": "What really happened",
+   "nombre": "Board of Inquiry, final report",
+   "desc": "The whole calculation, the people and the chain of small failures.",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Official guide",
+   "para": "Convert it properly",
+   "nombre": "NIST: unit conversion",
+   "desc": "The official U.S. guide to units.",
+   "url": "https://www.nist.gov/pml/owm/metric-si/unit-conversion",
+   "grupo": "check"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Board of Inquiry, Air Canada 143, final report",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf"
+  }
+ ],
+ "youtube": "",
+ "grupo": "Planes and ships",
+ "ano": 1983
+}

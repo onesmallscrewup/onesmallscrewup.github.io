@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stop-Sign Rewriter: make your warnings say how much · One Small Screwup</title>
+<meta name="description" content="Paste a warning from an app you use. It checks whether the message says what, how much, to whom and whether it can be undone, and rewrites it with the number in front.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/tools/stop-sign/">
+<meta property="og:type" content="website"><meta property="og:title" content="Stop-Sign Rewriter"><meta property="og:description" content="Paste a warning from an app you use. It checks whether the message says what, how much, to whom and whether it can be undone, and rewrites it with the number in front.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/stop-sign.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preload" href="../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../assets/fonts.css"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+.chipx{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:6px 12px;font:500 14px var(--sans);cursor:pointer;color:var(--txt)}
+.chipx.on{background:var(--yel);border-color:var(--yel);color:#16161A}
+.chipx.red.on{background:var(--redd);border-color:var(--redd);color:#fff}
+.big{font:700 54px/1 var(--sans);letter-spacing:-.02em}.big.r{color:var(--red)}.big.g{color:#1E8E4E}
+.kv{display:flex;gap:28px;flex-wrap:wrap;margin:6px 0 14px}.kv small{display:block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.sel{width:100%;border:1px solid var(--line2);border-radius:10px;padding:9px 10px;background:var(--card);color:var(--txt);font:15px var(--sans)}
+.rowx{display:grid;grid-template-columns:1.2fr 1.6fr auto;gap:10px;align-items:center;margin:0 0 10px}
+.x{border:0;background:none;color:var(--dim);font-size:20px;cursor:pointer}
+@media print{.noprint{display:none!important}}
+
+.dlg{border:2px solid var(--line2);border-radius:14px;padding:18px;background:var(--card);box-shadow:var(--e2);max-width:460px}
+.dlg.bad{border-color:var(--redd)}.dlg.ok{border-color:#1E8E4E}
+.dlg p{margin:0 0 14px;font-size:16px;line-height:1.45}.dlg .bt{display:flex;gap:10px;justify-content:flex-end}
+.dlg .bt span{padding:8px 16px;border-radius:8px;background:var(--soft);font-weight:600}.dlg .bt span.go{background:var(--yel);color:#16161A}
+.chk{list-style:none;margin:10px 0;padding:0}.chk li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.chk .dot{width:20px;height:20px;border-radius:50%;flex:none;background:var(--redd)}.chk .y .dot{background:#1E8E4E}
+.chk label{margin-left:auto;font:500 12px var(--mono);color:var(--dim);cursor:pointer}
+
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../"><img src="../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../#tools">All tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../../#tools">Free tools</a><span>Stop-Sign Rewriter</span></p>
+<h1 class="d">Is my warning clear enough?</h1><p>In the Revlon wire case, the warning said funds would leave the bank and asked "Do you want to continue?". It did not say how much. Test a warning of your own.</p></div><div id="priv"></div></div>
+<div class="two-col">
+<section class="panel">
+ <span class="lbl">1 · Paste a warning you see in an app you use</span>
+ <div class="field"><textarea class="inp" id="w" maxlength="300" style="min-height:90px" placeholder="e.g. Are you sure you want to continue?"></textarea></div>
+ <div><button class="btn o sm" id="ex" type="button">Use the example from the Revlon case</button></div>
+ <span class="lbl" style="display:block;margin-top:18px">2 · What the warning should say</span>
+ <div class="field"><label for="a">What will happen? (an action)</label><input class="inp" id="a" maxlength="80" placeholder="e.g. send a wire out of the bank"></div>
+ <div class="row3"><div class="field"><label for="n">How much? (a number)</label><input class="inp" id="n" maxlength="40" placeholder="e.g. $7.8 million"></div>
+ <div class="field"><label for="to">To whom or where?</label><input class="inp" id="to" maxlength="60" placeholder="e.g. 315 lenders"></div>
+ <div class="field"><label for="u">Can it be undone?</label><select class="sel" id="u"><option value="">Choose</option><option value="This can be undone.">Yes</option><option value="This cannot be undone.">No</option><option value="Undoing it depends on the other side.">Only if the other side agrees</option></select></div></div>
+</section>
+<section class="panel" aria-live="polite">
+ <span class="lbl">The test</span><ul class="chk" id="chk"></ul>
+ <span class="lbl" style="margin-top:12px">Your warning, rewritten</span>
+ <div id="dlg"></div>
+ <span class="lbl" style="margin-top:16px">Message to the person who owns that screen</span>
+ <div class="msg" id="msg" style="white-space:pre-wrap;font:15px/1.5 var(--sans);padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)"></div>
+ <div class="acts noprint" style="margin-top:12px"><button class="btn y sm" id="cp" type="button">Copy the message</button><button class="btn o sm" type="button" onclick="print()">Print</button><a class="btn o sm" href="../review-report/">Review report →</a></div>
+</section></div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Citibank%20Opinion.pdf" target="_blank" rel="noopener">In re Citibank August 11, 2020 Wire Transfers, 20-cv-6539 (S.D.N.Y., Feb. 16, 2021)</a>: the court record of the Revlon payment mistake.</span><a href="../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../assets/fx.js"></script><script src="../../assets/kit.js"></script>
+<script>
+document.getElementById('priv').innerHTML=K.privacy('What you type stays in this browser. Nothing is sent anywhere.');
+const $=id=>document.getElementById(id),E=K.esc;
+
+const S=K.store('oss-stop',{w:'',a:'',n:'',to:'',u:''}),F=['w','a','n','to','u'];
+F.forEach(f=>{$(f).value=S.get()[f]||'';$(f).oninput=$(f).onchange=()=>{S.set({...S.get(),[f]:$(f).value});draw();};});
+$('ex').onclick=()=>{const x={w:'Account used is Wire Account and Funds will be sent out of the bank. Do you want to continue?',a:'send a wire out of the bank',n:'$7.8 million of interest, or $894 million of principal',to:'315 lenders',u:'Undoing it depends on the other side.'};S.set(x);F.forEach(f=>$(f).value=x[f]);draw();};
+const T=[['Says what will happen',w=>/\b(send|sent|delete|remove|publish|post|pay|transfer|submit|cancel|release|wire|erase|overwrite|share)\w*/i.test(w)],['Says how much',w=>/[$€£]\s?\d|\d|\b(all|every|both|total)\b/i.test(w)],['Says to whom or where',w=>/\b(to|from)\s+(the\s+)?[A-Za-z0-9]+/i.test(w)&&/\b(to|from)\b/i.test(w)],['Says if it can be undone',w=>/\b(undo|undone|cannot|can't|permanent|irreversible|reversible|no way back)\b/i.test(w)]];
+function draw(){const s=S.get(),w=s.w||'',ok=T.map(([l,f])=>w?f(w):false),n=ok.filter(Boolean).length;
+ $('chk').innerHTML=T.map(([l],i)=>`<li class="${ok[i]?'y':''}"><span class="dot"></span><span>${l}</span><label>${ok[i]?'YES':'NO'}</label></li>`).join('')+`<li style="border:0"><b>${w?`${n} of 4`:'Paste a warning above'}</b>${w&&n<4?'<span class="note" style="margin-left:10px">A warning that leaves these out asks you to say yes blind.</span>':''}</li>`;
+ const what=s.a||'do this',num=s.n?` ${s.n}`:'',go=s.n?`Send ${s.n.length>22?'it':s.n}`:'Continue';
+ $('dlg').innerHTML=`<div class="dlg ${s.a&&s.n&&s.to&&s.u?'ok':'bad'}"><p><b>You are about to ${E(what)}.</b>${s.n?`<br>Amount: <b>${E(s.n)}</b>.`:''}${s.to?`<br>Goes to: <b>${E(s.to)}</b>.`:''}${s.u?`<br>${E(s.u)}`:''}</p><div class="bt"><span>Cancel</span><span class="go">${E(go)}</span></div></div>`;
+ $('msg').textContent=`Hi,\n\nThe warning on ${s.a?'the screen where we '+s.a:'this screen'} says: "${s.w||'…'}"\n\nIt ${ok[1]?'':'does not say how much, '}${ok[2]?'':'does not say to whom, '}${ok[3]?'':'does not say whether it can be undone, '}so whoever clicks yes cannot tell what they are approving.\n\nCould we change it to: "You are about to ${s.a||'…'}.${s.n?' Amount: '+s.n+'.':''}${s.to?' Goes to: '+s.to+'.':''}${s.u?' '+s.u:''}" and put the amount on the button?\n\nThanks.`.replace(/, so/,'; so');}
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);toast('Copied');}catch(e){toast('Select the text and copy it');}};
+draw();
+
+</script>
+</body></html>

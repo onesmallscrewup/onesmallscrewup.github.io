@@ -1,0 +1,165 @@
+{
+ "num": "006",
+ "slug": "006-lake-peigneur",
+ "titulo": "They Drilled a Hole. The Lake Disappeared.",
+ "gancho": "An oil crew drilled into a shallow lake. Fifty-one people were working in a mine right under it, and nobody had put the two maps together.",
+ "resumen": "On November 20, 1980, a drilling rig sank into Lake Peigneur, Louisiana, and the lake drained into the salt mine below in about three hours. All 51 people underground got out. Federal investigators listed three possible causes and could not prove any. The only map they found with both the well and the mine on it was drawn that same day.",
+ "fecha": "November 20, 1980",
+ "temas": [
+  "Industry",
+  "Maps"
+ ],
+ "herramienta": "Downstream List",
+ "costo": {
+  "v": "One lake",
+  "l": "and 65 acres of shoreline"
+ },
+ "numeros": [
+  {
+   "v": "50 ft",
+   "l": "the planned gap between the well and the salt",
+   "rojo": true
+  },
+  {
+   "v": "51",
+   "l": "people underground, all out by 9 AM"
+  },
+  {
+   "v": "3 h",
+   "l": "for the lake to disappear",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "Before",
+   "d": "A salt mine reaches 1,500 feet under the lake. An oil company gets a permit to drill beside the salt, from above."
+  },
+  {
+   "t": "The permit",
+   "d": "The salt company objects, but about mud getting into its boat channel. That is the only argument on record.",
+   "rojo": true
+  },
+  {
+   "t": "4:40 AM",
+   "d": "The drill pipe gets stuck a little over 1,200 feet down, and the drilling mud stops coming back up."
+  },
+  {
+   "t": "7:25 AM",
+   "d": "The crew has left the rig. The tower falls over and goes under, in a lake less than eleven feet deep."
+  },
+  {
+   "t": "8:10 AM",
+   "d": "In the mine, the electrician sees a stream of mud carrying fuel drums. He flashes the lights three times: get out.",
+   "rojo": true
+  },
+  {
+   "t": "9:00 AM",
+   "d": "All 51 people are at the surface, with no injuries."
+  },
+  {
+   "t": "About three hours",
+   "d": "The lake is gone. The canal that used to drain it runs backward for two days."
+  },
+  {
+   "t": "That same day",
+   "d": "Both companies sit down and mark the well on the mine map for the first time.",
+   "rojo": true
+  }
+ ],
+ "leccion": "Two competent teams were working on the same spot from opposite sides, and each had a good map. The first recommendation in the report is that they draw one together. These seven days do that with the people on the other side of your work.",
+ "reto": [
+  {
+   "area": "Other side",
+   "icon": "people",
+   "txt": "Name something you are working on that someone else is touching too. List everyone who leans on it, and find out who doesn't know.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Digging",
+   "icon": "flame",
+   "txt": "Planning a fence, a tree or a mailbox? Contact 811 first. They mark the buried lines for free, in every state.",
+   "url": "https://811beforeyoudig.com/",
+   "enlace": "811: before you dig"
+  },
+  {
+   "area": "One map",
+   "icon": "audit",
+   "txt": "Ask the other side for their number, whether it's a date, a budget or a measurement. Put it next to yours and see if they agree.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "Drill",
+   "icon": "people",
+   "txt": "Three days before, the miners had held a safety meeting about evacuating. Draw two ways out of every room at home and pick a meeting place.",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/",
+   "enlace": "U.S. Fire Administration: escape plans"
+  },
+  {
+   "area": "Signal",
+   "icon": "cloud",
+   "txt": "Three flashes emptied a mine. Choose the one signal that means \"stop now\" in your house or team, and say who can use it.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Objection",
+   "icon": "audit",
+   "txt": "The only complaint on record was about mud. Reread a warning you sent and check that it says the part that matters.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Place",
+   "icon": "lock",
+   "txt": "Write the one thing the next crew needs to know about your project, and put it where they start.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "tipo": "Map + messages",
+   "para": "Who else uses this number?",
+   "nombre": "Downstream List",
+   "desc": "Say what changed, map everything that leans on it, and send each one a ready-made message.",
+   "url": "../../tools/downstream/"
+  },
+  {
+   "tipo": "Official report",
+   "para": "See the map with the X",
+   "nombre": "Appendix T of the report",
+   "desc": "The well drawn on the mine, with the note \"Estimated drill hole location\".",
+   "url": "audit/map-with-the-x.jpg",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Official report",
+   "para": "What really happened",
+   "nombre": "MSHA report, 1981",
+   "desc": "The federal investigation, scanned in full.",
+   "url": "https://books.google.com/books?id=EbjC-q99VHAC",
+   "grupo": "record"
+  },
+  {
+   "tipo": "News archive",
+   "para": "How it ended",
+   "nombre": "UPI, July 7, 1983",
+   "desc": "The $32 million settlement.",
+   "url": "https://www.upi.com/Archives/1983/07/07/Settlement-reached-in-Jeff-Island-accident/4485426398400/",
+   "grupo": "deeper"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "MSHA, The Jefferson Island Mine Inundation (1981)",
+   "url": "https://books.google.com/books?id=EbjC-q99VHAC"
+  },
+  {
+   "nombre": "UPI, July 7, 1983",
+   "url": "https://www.upi.com/Archives/1983/07/07/Settlement-reached-in-Jeff-Island-accident/4485426398400/"
+  }
+ ],
+ "youtube": "",
+ "portada": "torre1",
+ "grupo": "Cities and industry",
+ "ano": 1980
+}

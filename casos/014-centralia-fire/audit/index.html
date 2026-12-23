@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price of Waiting: What will waiting cost you? · One Small Screwup</title>
+<meta name="description" content="Compare what a repair costs today with what it costs if you wait, next to the real curve of the Centralia fire.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/casos/014-centralia-fire/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Price of Waiting"><meta property="og:description" content="Compare what a repair costs today with what it costs if you wait, next to the real curve of the Centralia fire.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/casos/014-centralia-fire/miniatura.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Price of Waiting</span></p>
+<h1 class="d">What will waiting cost you?</h1><p>Pick something you keep putting off. You'll get two prices, today's and the one you pay if you're wrong about waiting, drawn next to Centralia's.</p></div><div id="priv" data-t="Your problem and your numbers are saved only in this browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<div class="two-col"><section class="panel"><div class="field"><label for="q">What are you putting off?</label><input class="inp" id="q" maxlength="60" placeholder="The stain on the ceiling"></div><div class="field"><label for="c">Price to fix it today, in dollars</label><input class="inp" id="c" type="number" min="1" inputmode="numeric" placeholder="175"></div>
+<p class="q">If you leave it alone, it</p><div id="g"></div><div id="y" style="margin-top:20px"></div></section>
+<section class="panel vivo"><div class="ancho"><svg id="m" viewBox="0 0 760 400" role="img" aria-label="Your cost and Centralia's, by year"></svg></div><p class="ver" id="v" aria-live="polite"></p><p class="note" id="n" style="font-size:17px"></p><div class="acts"><button class="btn y sm" id="cp" type="button">Copy both prices</button><button class="btn o sm" id="ca" type="button">Ask me again in 30 days</button></div></section></div>
+<script>
+const $=i=>document.getElementById(i),S=K.store('oss-wait',{q:'',c:'',g:'dos',y:5}),s=S.get(),C=[[0,175],[.2,30000],[.8,42420],[1,277490],[16,3.3e6],[21,663e6]],G={fijo:0,lento:.12,dos:1,golpe:0};
+const mio=t=>{const c=+s.c||175;return s.g==='golpe'?(t<2?c:c*20):c*(1+G[s.g])**t;},usd=n=>n>=1e6?'$'+(n/1e6).toFixed(n<1e7?1:0)+' million':K.money(n);
+const pinta=()=>{S.set(s);const A=22,x=t=>66+t*(670/A),y=v=>360-(Math.log10(Math.max(v,10))-1)*(330/8),P=f=>f.map(([t,v],i)=>(i?'L':'M')+x(t).toFixed(1)+' '+y(v).toFixed(1)).join('');const M=[];for(let t=0;t<=s.y+.001;t+=Math.min(.25,s.y/40))M.push([t,mio(t)]);const c=+s.c||175,f=mio(s.y);
+ $('m').innerHTML=[10,1000,1e5,1e7,1e9].map(v=>`<path d="M66 ${y(v)}H736" stroke="var(--line)"/><text class="m" x="58" y="${y(v)+5}" text-anchor="end" font-size="14">$${v>=1e9?'1B':v>=1e6?v/1e6+'M':v>=1e3?v/1e3+'k':v}</text>`).join('')+[0,5,10,15,20].map(t=>`<text class="m" x="${x(t)}" y="386" text-anchor="middle" font-size="14">${t?t+' years':'today'}</text>`).join('')+`<path d="${P(C)}" fill="none" stroke="var(--mute)" stroke-width="2.5"/><text class="m" x="${x(16)}" y="${y(3.3e6)-14}" text-anchor="end" font-size="15">Centralia</text><path d="${P(M)}" fill="none" stroke="var(--redd)" stroke-width="4" stroke-linecap="round"/><circle cx="${x(s.y)}" cy="${y(f)}" r="7" fill="var(--redd)"/><text x="${Math.min(690,x(s.y)+12)}" y="${y(f)+24}" font-size="17" style="fill:var(--red);font-weight:600">${usd(f)}</text>`;
+ $('v').textContent=`${usd(c)} today. ${usd(f)} if you're wrong for ${s.y} year${s.y>1?'s':''}.`;$('n').textContent=f<c*1.05?'This one can wait. Not everything is a fire, and it helps to know which is which.':`Waiting costs about ${usd((f-c)/(s.y*12))} a month. In Centralia, the price passed from $175 to $30,000 in one summer.`;};
+$('q').value=s.q;$('c').value=s.c;$('q').oninput=e=>{s.q=e.target.value;pinta();};$('c').oninput=e=>{s.c=e.target.value;pinta();};
+K.rango($('y'),{t:'And you wait',min:1,max:20,v:s.y,f:n=>n+(n>1?' years':' year')},n=>{s.y=n;pinta();});K.opts($('g'),[['fijo','Stays the same','an ugly wall'],['lento','Gets a bit worse','peeling paint, a dull blade'],['dos','Spreads','leaks, rust, debt, mold'],['golpe','Is fine until it breaks','brakes, a roof, a backup']],v=>{s.g=v;pinta();},s.g);
+$('cp').onclick=()=>navigator.clipboard.writeText(`${s.q||'This repair'}: ${$('v').textContent}`).then(()=>toast('Copied. Send it to whoever pays.'));$('ca').onclick=()=>{K.calendar([{title:`Still waiting? ${s.q||'The repair'}`,desc:$('v').textContent,url:location.href,start:K.at9(30)}],'price-of-waiting.ics');toast('Reminder downloaded');};
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/aml-program-information/centralia-mine-fire-resources/chronology" target="_blank" rel="noopener">Pennsylvania DEP, Centralia chronology</a>. The early Centralia prices come from David DeKok's book Unseen Danger. Your own curve is an estimate from the growth you choose.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

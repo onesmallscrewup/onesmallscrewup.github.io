@@ -1,0 +1,171 @@
+{
+ "num": "026",
+ "slug": "026-noaa-n-prime",
+ "titulo": "Everyone Signed for 24 Bolts. There Were None.",
+ "gancho": "Three people signed that the 24 bolts were in place. There wasn't one, and the satellite fell on the floor when they tilted it.",
+ "resumen": "On September 6, 2003, a NOAA weather satellite fell about three feet inside its own factory. The plate that held it to the cart had no bolts, because another team had taken them and said nothing. The checklist asked people to confirm them, and it got three signatures. Someone even said out loud that there were empty holes, and everybody thought of a different ring.",
+ "fecha": "September 6, 2003",
+ "grupo": "Space",
+ "ano": 2003,
+ "temas": [
+  "Checklists",
+  "Signatures"
+ ],
+ "herramienta": "List Doctor",
+ "costo": {
+  "v": "$135M",
+  "l": "to repair it, more or less"
+ },
+ "numeros": [
+  {
+   "v": "0 of 24",
+   "l": "bolts under the plate",
+   "rojo": true
+  },
+  {
+   "v": "3",
+   "l": "signatures on that line",
+   "rojo": true
+  },
+  {
+   "v": "13°",
+   "l": "of tilt before it slid"
+  },
+  {
+   "v": "44 of 88",
+   "l": "in the upper ring, empty on purpose"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Days before",
+   "d": "Another team needs the bolts from the cart. They take them and don't tell anyone.",
+   "rojo": true
+  },
+  {
+   "t": "Saturday, 6 AM",
+   "d": "The job was moved up from Wednesday. The papers have changes in red pen."
+  },
+  {
+   "t": "The line",
+   "d": "\"Cart inspected and assured.\" Three people sign without walking around it.",
+   "rojo": true
+  },
+  {
+   "t": "The warning",
+   "d": "A supervisor says that there are empty holes. The rest think of another ring, where half are always empty.",
+   "rojo": true
+  },
+  {
+   "t": "7:16 AM",
+   "d": "The tilt begins. At thirteen degrees, the plate slides and the satellite falls."
+  },
+  {
+   "t": "The report",
+   "d": "NASA finds causes on four levels, up to those who had to supervise. One word stands out: routine."
+  },
+  {
+   "t": "February 2009",
+   "d": "Once repaired, it goes into orbit and works for years."
+  }
+ ],
+ "leccion": "Nobody can bluff a number. Turn every line that asks for your word into one that asks for your eyes. These seven days rewrite your lists.",
+ "reto": [
+  {
+   "area": "The cart",
+   "icon": "audit",
+   "txt": "Count the bolts before you sign. Then do it again without rushing.",
+   "url": "audit/",
+   "enlace": "Open List Doctor"
+  },
+  {
+   "area": "Your list",
+   "icon": "card",
+   "txt": "Paste the list you use most and copy it back with questions that need a number.",
+   "url": "audit/",
+   "enlace": "Open List Doctor"
+  },
+  {
+   "area": "The car seat",
+   "icon": "car",
+   "txt": "Check your child's seat with the federal guide, or find someone near you who inspects them.",
+   "url": "https://www.nhtsa.gov/equipment/car-seats-and-booster-seats",
+   "enlace": "NHTSA: car seat inspection"
+  },
+  {
+   "area": "The shared cart",
+   "icon": "people",
+   "txt": "Find something you share with others: a car, a kitchen, a password. Agree on how you say \"I took it\".",
+   "tool": "downstream"
+  },
+  {
+   "area": "Someone who saw it",
+   "icon": "people",
+   "txt": "Find a job where the second signature only trusts the first.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The other ring",
+   "icon": "flame",
+   "txt": "The next time somebody warns you, ask them to point at it. Practice with these messages.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "What the satellite saw",
+   "icon": "cloud",
+   "txt": "Look at the weather from the satellites that took over.",
+   "url": "https://www.star.nesdis.noaa.gov/goes/index.php",
+   "enlace": "NOAA satellite imagery"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "3D check and list doctor",
+   "para": "Ticked or checked?",
+   "nombre": "List Doctor",
+   "desc": "Walk around the cart in 3D and count the bolts. Then paste your own checklist and find the lines you could sign without looking.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The accident report",
+   "nombre": "NASA, NOAA N-PRIME final report",
+   "desc": "The photos, the signatures and the four levels.",
+   "url": "https://www.nasa.gov/pdf/65776main_noaa_np_mishap.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "Who paid for it",
+   "nombre": "Space.com",
+   "desc": "The company gave up its profit on the project.",
+   "url": "https://www.space.com/417-lockheed-martin-profits-pay-noaa-prime-repairs.html"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "Where it is now",
+   "nombre": "NOAA, a legacy in orbit",
+   "desc": "The satellite they repaired worked until August 2025.",
+   "url": "https://www.nesdis.noaa.gov/news/legacy-orbit-noaa-decommissions-the-poes-satellite-constellation"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "NASA, NOAA N-PRIME Mishap Investigation, Final Report",
+   "url": "https://www.nasa.gov/pdf/65776main_noaa_np_mishap.pdf"
+  },
+  {
+   "nombre": "Space.com, repair costs",
+   "url": "https://www.space.com/417-lockheed-martin-profits-pay-noaa-prime-repairs.html"
+  },
+  {
+   "nombre": "NOAA, a legacy in orbit",
+   "url": "https://www.nesdis.noaa.gov/news/legacy-orbit-noaa-decommissions-the-poes-satellite-constellation"
+  }
+ ],
+ "youtube": ""
+}

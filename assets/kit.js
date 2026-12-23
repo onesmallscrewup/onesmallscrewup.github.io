@@ -72,5 +72,14 @@
   // Aviso de privacidad que va en cada herramienta.
   const privacy = how => `<div class="priv"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg><div><b>Your data never leaves your browser.</b><span>${how}</span></div></div>`;
 
-  window.K = { esc, money, store, download, ics, calendar, at9, card, share, privacy };
+  // Páginas de los interactivos: el aviso sale del atributo data-t de #priv; vacío, se quita.
+  const pv = document.getElementById('priv'); if (pv && 't' in pv.dataset) { if (pv.dataset.t) pv.innerHTML = privacy(esc(pv.dataset.t)); else pv.remove(); }
+  // Grupo de botones donde se elige uno: K.opts(div, [['valor','Texto','detalle'], …], alCambiar, valorInicial)
+  const opts = (el, L, f, v0) => { el.classList.add('ops'); el.setAttribute('role', 'group'); el.innerHTML = L.map(([v, t, d]) => `<button type="button" data-v="${esc(v)}">${esc(t)}${d ? `<small>${esc(d)}</small>` : ''}</button>`).join('');
+    const set = v => { [...el.children].forEach(b => b.setAttribute('aria-pressed', b.dataset.v === String(v))); f(v); }; el.onclick = e => { const b = e.target.closest('button'); if (b) set(L[[...el.children].indexOf(b)][0]); }; set(v0 ?? L[0][0]); return set; };
+  // Regla con su valor al lado: K.rango(div, {t:'Texto', min, max, step, v, f: n => 'texto'}, alCambiar)
+  const rango = (el, o, f) => { el.classList.add('rg'); el.innerHTML = `<label><span>${esc(o.t)}</span><output></output><input type="range" min="${o.min}" max="${o.max}" step="${o.step ?? 1}" value="${o.v}"></label>`; const i = el.querySelector('input'), s = el.querySelector('output');
+    const pon = () => { s.textContent = o.f ? o.f(+i.value) : i.value; i.style.setProperty('--p', (i.value - o.min) / (o.max - o.min)); i.setAttribute('aria-valuetext', s.textContent); }; i.oninput = () => { pon(); f(+i.value); }; pon(); return v => { i.value = v; pon(); f(+i.value); }; };
+
+  window.K = { opts, rango, esc, money, store, download, ics, calendar, at9, card, share, privacy };
 })();

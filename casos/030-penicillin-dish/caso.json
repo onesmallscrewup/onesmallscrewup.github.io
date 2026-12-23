@@ -1,0 +1,170 @@
+{
+ "num": "030",
+ "slug": "030-penicillin-dish",
+ "titulo": "He Didn't Do the Dishes. It Saved Millions of Lives.",
+ "gancho": "He went on vacation and left the dishes dirty. When he came back, one of them had mold, and around the mold the germs were gone.",
+ "resumen": "In 1928, Alexander Fleming found a spoiled culture dish in his London laboratory and, before throwing it away, looked closer. The mold was stopping the germs. It took more than ten years, a forgotten tube, a rotten melon and a lot of people who decided not to throw something out before penicillin reached patients. It's the only happy screwup in this series.",
+ "fecha": "September 1928",
+ "grupo": "Nature and medicine",
+ "ano": 1928,
+ "temas": [
+  "Mold",
+  "Second looks"
+ ],
+ "herramienta": "Second Look",
+ "costo": {
+  "v": "Millions",
+  "l": "of lives, thanks to an unwashed dish"
+ },
+ "numeros": [
+  {
+   "v": "2 weeks",
+   "l": "of vacation, with the dishes on the bench"
+  },
+  {
+   "v": "10 years",
+   "l": "on a shelf, almost forgotten",
+   "rojo": true
+  },
+  {
+   "v": "6×",
+   "l": "more, from a rotten melon"
+  },
+  {
+   "v": "8",
+   "l": "messes in the chain"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Summer of 1928",
+   "d": "Fleming goes on vacation and leaves his dishes on the bench, in the cool."
+  },
+  {
+   "t": "The spore",
+   "d": "A speck of mold gets in, by the window or up the stairs. Nobody knows for sure."
+  },
+  {
+   "t": "The ring",
+   "d": "Around the mold there are no germs. He stops talking and looks."
+  },
+  {
+   "t": "1929",
+   "d": "He publishes it. For ten years, almost nobody asks about it.",
+   "rojo": true
+  },
+  {
+   "t": "1941",
+   "d": "A policeman in Oxford improves in a day, and the medicine runs out.",
+   "rojo": true
+  },
+  {
+   "t": "Peoria, Illinois",
+   "d": "Corn leftovers and a rotten cantaloupe multiply the production."
+  },
+  {
+   "t": "December 1945",
+   "d": "In his Nobel lecture, Fleming warns that germs learn when too little is used."
+  }
+ ],
+ "leccion": "The mess is free, and everybody has one. The rare part is stopping to say \"that's odd\". These seven days train the second look.",
+ "reto": [
+  {
+   "area": "The dish",
+   "icon": "audit",
+   "txt": "Make the ring appear. Then find out why nobody would have seen it in a warm oven.",
+   "url": "audit/",
+   "enlace": "Open Second Look"
+  },
+  {
+   "area": "The notebook",
+   "icon": "card",
+   "txt": "Write down one odd thing from today and choose when you'll look at it again.",
+   "url": "audit/",
+   "enlace": "Open Second Look"
+  },
+  {
+   "area": "Before the trash",
+   "icon": "cloud",
+   "txt": "Take something that went wrong this week. Write down what it did, instead of what it didn't do.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The forgotten tube",
+   "icon": "people",
+   "txt": "Look for an old draft, seed or idea you kept without knowing why. Send it to someone who might use it.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "Look with others",
+   "icon": "cloud",
+   "txt": "Help scientists sort real images. Several discoveries started with somebody who asked what that was.",
+   "url": "https://www.zooniverse.org/projects",
+   "enlace": "Zooniverse: projects open now"
+  },
+  {
+   "area": "The leftovers",
+   "icon": "flame",
+   "txt": "See how the corn leftovers and the melon changed everything in Peoria.",
+   "url": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/",
+   "enlace": "USDA: opening the era of antibiotics"
+  },
+  {
+   "area": "Message number eight",
+   "icon": "flame",
+   "txt": "Read what the CDC says today about the warning he gave in 1945.",
+   "url": "https://www.cdc.gov/antimicrobial-resistance/about/index.html",
+   "enlace": "CDC: antimicrobial resistance"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive dish and notebook",
+   "para": "Wait, that's odd",
+   "nombre": "Second Look",
+   "desc": "Put germs and mold in a dish, choose the days and look for the ring. Then keep your own notebook of odd things.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "In his own words",
+   "nombre": "Fleming, Nobel lecture, 1945",
+   "desc": "The dish, the chance and the man he called Mr. X.",
+   "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The story, seventy-five years later",
+   "nombre": "CDC, Emerging Infectious Diseases",
+   "desc": "Oxford, the policeman and the trip to America.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5403050/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "The mystery of the notebook",
+   "nombre": "Science History Institute",
+   "desc": "What Fleming wrote down and what he didn't.",
+   "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Alexander Fleming, Nobel Lecture, 1945",
+   "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf"
+  },
+  {
+   "nombre": "CDC, Emerging Infectious Diseases, 2017",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5403050/"
+  },
+  {
+   "nombre": "USDA Agricultural Research Service",
+   "url": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/"
+  }
+ ],
+ "youtube": ""
+}

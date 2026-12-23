@@ -1,7 +1,7 @@
 {
  "num": "001",
  "slug": "001-knight-capital",
- "titulo": "This Company Ignored 97 Emails and Lost $460 Million",
+ "titulo": "The Ghost in Server Eight Cost $460 Million",
  "gancho": "Seven servers got the new code. The eighth didn't. 97 warning emails arrived before the open, and nobody was assigned to read them.",
  "resumen": "On August 1, 2012, one of Knight Capital's eight servers was still running nine-year-old code. For about 45 minutes it kept sending orders nobody asked for. The warning emails had started arriving at 8:01 that morning.",
  "fecha": "August 1, 2012",
@@ -209,5 +209,7 @@
  "costo": {
   "v": "$460M",
   "l": "in ~45 minutes"
- }
+ },
+ "grupo": "Money and code",
+ "ano": 2012
 }

@@ -1,0 +1,170 @@
+{
+ "num": "021",
+ "slug": "021-crowdstrike-update",
+ "titulo": "One Empty Box Crashed 8.5 Million Computers",
+ "gancho": "A small file with 21 boxes reached a program that only had 20 answers. In one minute, 8.5 million computers went blue.",
+ "resumen": "On July 19, 2024, a security company sent its daily update to every customer at once. One box in the file expected an answer the program didn't have, and the computers fell over every time they started. The company pulled the file in 78 minutes, but each machine had to be fixed by hand. It wasn't an attack.",
+ "fecha": "July 19, 2024",
+ "grupo": "Money and code",
+ "ano": 2024,
+ "temas": [
+  "Updates",
+  "Tests"
+ ],
+ "herramienta": "Ring Test",
+ "costo": {
+  "v": "8.5M",
+  "l": "computers down at once"
+ },
+ "numeros": [
+  {
+   "v": "21 vs 20",
+   "l": "boxes in the form and answers in the program",
+   "rojo": true
+  },
+  {
+   "v": "78 min",
+   "l": "until the bad file was pulled"
+  },
+  {
+   "v": "1 by 1",
+   "l": "how the computers were fixed",
+   "rojo": true
+  },
+  {
+   "v": "Under 1%",
+   "l": "of the world's Windows machines"
+  }
+ ],
+ "linea": [
+  {
+   "t": "February",
+   "d": "The form gets 21 boxes. The program still brings 20 answers.",
+   "rojo": true
+  },
+  {
+   "t": "The tests",
+   "d": "The last box always has an asterisk in it, so nobody ever looks inside.",
+   "rojo": true
+  },
+  {
+   "t": "The checker",
+   "d": "The program that checks each file expects 21 answers too, and stamps it.",
+   "rojo": true
+  },
+  {
+   "t": "July 19, 04:09 UTC",
+   "d": "For the first time, box 21 asks for something real. It goes out to everybody at once."
+  },
+  {
+   "t": "05:27 UTC",
+   "d": "The company pulls the file. The computers can't download the good one, because they never finish starting."
+  },
+  {
+   "t": "That Friday",
+   "d": "Airlines, hospitals and TV channels fix their machines one at a time, by hand."
+  },
+  {
+   "t": "The change",
+   "d": "Updates now go out in rings, a few computers first, and someone counts the boxes."
+  }
+ ],
+ "leccion": "Send it to a few first and wait. These seven days are about the size of your first group.",
+ "reto": [
+  {
+   "area": "The rings",
+   "icon": "audit",
+   "txt": "Find a plan that loses fewer than ten computers and still reaches everybody today.",
+   "url": "audit/",
+   "enlace": "Open Ring Test"
+  },
+  {
+   "area": "Your updates",
+   "icon": "lock",
+   "txt": "Check that your phone and computer update themselves, and see what's pending.",
+   "url": "https://www.cisa.gov/secure-our-world/update-software",
+   "enlace": "CISA: update your software"
+  },
+  {
+   "area": "The first reader",
+   "icon": "people",
+   "txt": "Before your next message to a group, send it to the one person who catches your mistakes.",
+   "tool": "review-report"
+  },
+  {
+   "area": "If it won't start",
+   "icon": "cloud",
+   "txt": "Write down today how you'd get into your computer if it didn't turn on tomorrow.",
+   "url": "https://support.microsoft.com/windows/recovery-options-in-windows-31ce2444-7de3-818c-d626-e3b5a3024da5",
+   "enlace": "Microsoft: Windows recovery options"
+  },
+  {
+   "area": "The asterisk",
+   "icon": "flame",
+   "txt": "Find a check that always passes. Ask what it would take for it to fail.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "Who's downstream",
+   "icon": "flame",
+   "txt": "List who's affected if your next change goes wrong.",
+   "tool": "downstream"
+  },
+  {
+   "area": "One guard",
+   "icon": "card",
+   "txt": "Four different businesses had the same guard. Find the one service that all of yours depend on.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive simulator",
+   "para": "Everyone, or a few first?",
+   "nombre": "Ring Test",
+   "desc": "A thousand computers and an update that may be bad. Choose who gets it first and how long you wait.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The company's own explanation",
+   "nombre": "CrowdStrike, root cause analysis",
+   "desc": "The 21 boxes, the 20 answers and the checker.",
+   "url": "https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "What Congress asked",
+   "nombre": "House hearing, September 24, 2024",
+   "desc": "The chess piece, the apology and the changes.",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg60030/html/CHRG-118hhrg60030.htm"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "How many computers it was",
+   "nombre": "Microsoft, July 20, 2024",
+   "desc": "The estimate of 8.5 million.",
+   "url": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "CrowdStrike, External Technical Root Cause Analysis",
+   "url": "https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf"
+  },
+  {
+   "nombre": "US House of Representatives, An Outage Strikes",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg60030/html/CHRG-118hhrg60030.htm"
+  },
+  {
+   "nombre": "Microsoft, July 20, 2024",
+   "url": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/"
+  }
+ ],
+ "youtube": ""
+}

@@ -1,0 +1,164 @@
+{
+ "num": "009",
+ "slug": "009-apollo-13",
+ "titulo": "The Tiny Switch That Almost Killed Apollo 13",
+ "gancho": "The explosion was already on board at launch. It began with a number that changed on one page, and a part that was on another.",
+ "resumen": "An oxygen tank on Apollo 13 blew up on April 13, 1970, two hundred thousand miles from home. The review board traced it to a thermostat made for 28 volts. In 1965 the ground power changed to 65, and nobody changed the switch. Two weeks before launch it welded shut, a heater ran for eight hours, and the wires inside the tank lost their insulation.",
+ "fecha": "April 13, 1970",
+ "temas": [
+  "Space",
+  "Change"
+ ],
+ "herramienta": "Downstream List",
+ "costo": {
+  "v": "The Moon",
+  "l": "a landing that never happened"
+ },
+ "numeros": [
+  {
+   "v": "28 V",
+   "l": "what the switch was made for"
+  },
+  {
+   "v": "65 V",
+   "l": "what it got at the Cape",
+   "rojo": true
+  },
+  {
+   "v": "3 teams",
+   "l": "missed the change",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "1962",
+   "d": "The first specification for the oxygen tank says 28 volts. The switch is right."
+  },
+  {
+   "t": "1965",
+   "d": "The specification changes to 65 volts for ground power. The switch stays the same, and three teams miss it.",
+   "rojo": true
+  },
+  {
+   "t": "The bump",
+   "d": "A shelf of tanks is lifted with one bolt still in. It drops about two inches. A tube inside may have come loose.",
+   "rojo": true
+  },
+  {
+   "t": "Two weeks before",
+   "d": "Tank two won't empty after a rehearsal. They use its heater to boil the oxygen off, for about eight hours."
+  },
+  {
+   "t": "That night",
+   "d": "The switch tries to open and welds shut. Parts of the metal may reach 1,000°F. The wires lose their insulation.",
+   "rojo": true
+  },
+  {
+   "t": "April 13, 1970",
+   "d": "Stirring the tanks is routine. About ninety seconds after the switch is flipped, there is a bang."
+  },
+  {
+   "t": "Hour 93",
+   "d": "The crew fits square filters into round holes with bags, cardboard and tape. The carbon dioxide drops almost to zero."
+  },
+  {
+   "t": "April 17, 1970",
+   "d": "Three parachutes. All three astronauts are home."
+  }
+ ],
+ "leccion": "Everybody who read the new number assumed that someone else had checked what it touched. When you change one, ask who is downstream, then go and tell them. These seven days are about the things leaning on yours.",
+ "reto": [
+  {
+   "area": "Your change",
+   "icon": "people",
+   "txt": "Think of the last number you changed: a price, a date, an account. List everything that used the old one and tell each of them.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Voltage",
+   "icon": "flame",
+   "txt": "A small part got more than it was made for. Check what your space heater is plugged into. It should go straight into the wall.",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/",
+   "enlace": "U.S. Fire Administration: heating"
+  },
+  {
+   "area": "Limits",
+   "icon": "audit",
+   "txt": "List three things you use every day with their limit next to today's load.",
+   "tool": "built-for"
+  },
+  {
+   "area": "Small incident",
+   "icon": "car",
+   "txt": "A two-inch drop was written down as a small incident. Pick one bump you let go this year and give it a date to be looked at.",
+   "tool": "alerts"
+  },
+  {
+   "area": "On board",
+   "icon": "cloud",
+   "txt": "The crew could only use what they already had. Go through the official list and see what's missing at your house.",
+   "url": "https://www.ready.gov/kit",
+   "enlace": "Ready.gov: build a kit"
+  },
+  {
+   "area": "By voice",
+   "icon": "lock",
+   "txt": "Houston read the instructions up by radio, with no picture. Write one fix so clearly that someone could do it over the phone.",
+   "tool": "one-line"
+  },
+  {
+   "area": "Close it",
+   "icon": "people",
+   "txt": "Go back to the list from day one. Anyone still marked \"not yet\" gets a call today.",
+   "tool": "downstream"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "tipo": "Map + messages",
+   "para": "Who else uses this number?",
+   "nombre": "Downstream List",
+   "desc": "Say what changed, map everything that leans on it, and send each one a ready-made message.",
+   "url": "../../tools/downstream/"
+  },
+  {
+   "tipo": "Official report",
+   "para": "What really happened",
+   "nombre": "Report of the Apollo 13 Review Board",
+   "desc": "The full text (June 15, 1970). It reads like a detective story.",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Official",
+   "para": "The filter, piece by piece",
+   "nombre": "NASA: the lithium hydroxide adapter",
+   "desc": "What they used and how they taped it together.",
+   "url": "https://apollojournals.org/alsj/a13/a13_LIOH_Adapter.html",
+   "grupo": "deeper"
+  },
+  {
+   "tipo": "Official",
+   "para": "The whole mission",
+   "nombre": "NASA: the successful failure",
+   "desc": "The story as NASA tells it.",
+   "url": "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/",
+   "grupo": "deeper"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Report of the Apollo 13 Review Board (1970)",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_13_review_board.txt"
+  },
+  {
+   "nombre": "NASA, Apollo 13: The Successful Failure",
+   "url": "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/"
+  }
+ ],
+ "youtube": "",
+ "grupo": "Space",
+ "ano": 1970
+}

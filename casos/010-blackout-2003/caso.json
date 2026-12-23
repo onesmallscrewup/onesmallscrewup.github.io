@@ -1,0 +1,163 @@
+{
+ "num": "010",
+ "slug": "010-blackout-2003",
+ "titulo": "The Alarm That Never Rang",
+ "gancho": "The alarm died without a sound. For almost two hours the screens in Ohio looked fine. Then fifty million people lost power in about seven minutes.",
+ "resumen": "On August 14, 2003, the alarm software in an Ohio control room froze at 2:14 PM and gave no error. Three big power lines touched trees that had grown too tall. Neighbors called to warn the operators, who trusted their screens. At 4:05:57 one more line failed, and by 4:13 more than 500 generating units had shut down.",
+ "fecha": "August 14, 2003",
+ "temas": [
+  "Energy",
+  "Alarms"
+ ],
+ "herramienta": "Warning Owner Board",
+ "costo": {
+  "v": "50 million",
+  "l": "people without power"
+ },
+ "numeros": [
+  {
+   "v": "2:14 PM",
+   "l": "the alarm stopped, in silence",
+   "rojo": true
+  },
+  {
+   "v": "3 trees",
+   "l": "took out the first three big lines",
+   "rojo": true
+  },
+  {
+   "v": "$4–10B",
+   "l": "estimated cost in the United States"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1:07 PM",
+   "d": "An analyst at the regional center switches off an automatic check to fix a glitch and forgets to turn it back on. Nobody notices until about 2:40.",
+   "rojo": true
+  },
+  {
+   "t": "2:14 PM",
+   "d": "The alarm software in FirstEnergy's control room freezes. No error message.",
+   "rojo": true
+  },
+  {
+   "t": "2:41 PM",
+   "d": "The computer that hosts it goes down. The technical staff know, and don't tell the operators.",
+   "rojo": true
+  },
+  {
+   "t": "3:05 PM",
+   "d": "The first big line touches a tree. It was carrying less than half its limit."
+  },
+  {
+   "t": "3:32 PM",
+   "d": "A second line, a second tree. Other companies are calling. The operators trust their screens.",
+   "rojo": true
+  },
+  {
+   "t": "3:41 PM",
+   "d": "A third line, a third tree. Smaller lines start to drop."
+  },
+  {
+   "t": "4:05:57 PM",
+   "d": "The last big line fails, and the wave leaves Ohio. From here on, no person is involved."
+  },
+  {
+   "t": "4:13 PM",
+   "d": "More than 500 generating units at 265 plants are off."
+  }
+ ],
+ "leccion": "An alarm tells you when something is wrong. It can't tell you when it's dead. Silence looks the same in both cases, so make the quiet ones ring once, on purpose.",
+ "reto": [
+  {
+   "area": "Smoke",
+   "icon": "flame",
+   "txt": "Press the test button on every smoke alarm at home. Look at the date on the back: they last ten years.",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+   "enlace": "U.S. Fire Administration: smoke alarms"
+  },
+  {
+   "area": "Bank",
+   "icon": "card",
+   "txt": "Set your bank's spending alert to one dollar, buy something small and wait for it to arrive. Then put it back and write down the date.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Recovery",
+   "icon": "lock",
+   "txt": "Open the backup email of your main account and send it a message. If you can't get in, that alarm has been dead for a while. Check its password too.",
+   "tool": "passwords"
+  },
+  {
+   "area": "Owners",
+   "icon": "people",
+   "txt": "List every alarm that hasn't gone off this year. Give each one an owner and a day to test it.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Who gets told",
+   "icon": "people",
+   "txt": "The technicians knew and the operators didn't. Pick one system you look after and list who has to hear when it breaks.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Outage",
+   "icon": "cloud",
+   "txt": "Some places waited four days. Go through the official list for a power outage and fix the first thing you are missing.",
+   "url": "https://www.ready.gov/power-outages",
+   "enlace": "Ready.gov: power outages"
+  },
+  {
+   "area": "The caller",
+   "icon": "audit",
+   "txt": "When someone says your screen is wrong, put your number and theirs side by side before you answer.",
+   "tool": "two-numbers"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive map",
+   "para": "The blackout, minute by minute",
+   "nombre": "Blackout Map",
+   "desc": "Move through the afternoon on a real night map: the frozen alarm, the three trees and the wave.",
+   "url": "audit/"
+  },
+  {
+   "propio": true,
+   "tipo": "Board + calendar",
+   "para": "Never miss a warning again",
+   "nombre": "Warning Owner Board",
+   "desc": "Give every warning in your life an owner and a test date, and send them to your calendar.",
+   "url": "../../tools/alerts/"
+  },
+  {
+   "tipo": "Official report",
+   "para": "What really happened",
+   "nombre": "U.S.-Canada Task Force, final report",
+   "desc": "Every phone call and every line, minute by minute (April 2004).",
+   "url": "https://www.energy.gov/sites/prod/files/oeprod/DocumentsandMedia/BlackoutFinal-Web.pdf",
+   "grupo": "record"
+  },
+  {
+   "tipo": "Free book chapter",
+   "para": "Alerts people act on",
+   "nombre": "Google SRE: Monitoring",
+   "desc": "How engineers design alarms, and check that they are alive.",
+   "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+   "grupo": "deeper"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "U.S.-Canada Power System Outage Task Force, final report (2004)",
+   "url": "https://www.energy.gov/sites/prod/files/oeprod/DocumentsandMedia/BlackoutFinal-Web.pdf"
+  }
+ ],
+ "youtube": "",
+ "portada": "noche",
+ "grupo": "Cities and industry",
+ "ano": 2003
+}

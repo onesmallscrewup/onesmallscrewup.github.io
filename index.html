@@ -7,6 +7,7 @@
 <meta property="og:image" content="https://onesmallscrewup.github.io/assets/og/home.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preload" href="assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="assets/stage.js"><link rel="modulepreload" href="assets/three.module.min.js">
 <script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
 <link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"One Small Screwup","url":"https://onesmallscrewup.github.io/","sameAs":["https://www.youtube.com/@OneSmallScrewup"]}</script>
@@ -16,53 +17,62 @@
 <button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
 <a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
 
-<header class="hero"><div class="wrap"><div>
-<h1 class="d">Tiny mistakes.<br><em>Giant consequences.</em></h1>
-<p>Real stories from official records. Then free tools that check your own money, accounts, car and home for the same mistake.</p>
-<div class="count" aria-live="off"><span class="mono">Since you opened this page, Knight Capital would have lost</span><b id="cnt">$0</b>
-<small>$460 million in about 45 minutes, because 97 warnings had no owner. <a href="https://www.sec.gov/litigation/admin/2013/34-70694.pdf" target="_blank" rel="noopener">SEC record ↗</a></small></div>
-<div><a class="btn y" href="#tools">Check yourself, free</a> <a class="btn o" href="#cases">Open the case files</a></div>
-<div class="hstats" id="hstats"></div>
-</div><div class="dom" aria-hidden="true"><div class="sc"><div class="dm a"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div><div class="dm b"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div><div class="dm c"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div><div class="dm e"><i class="sh"></i><i class="s"></i><i class="t"></i><i class="f"></i></div></div></div></div></header>
-
 <main>
-<section id="tools"><div class="wrap">
-<div class="sh"><div><h2 class="d">Free tools that check you, not quiz you</h2><p>They work on your real data, in your browser. No sign-up, nothing uploaded.</p></div>
-<div id="privh"></div></div>
-<div class="tgrid" id="tgrid"></div>
+<!-- Portada: el objeto que falló en cada caso, en 3D. La regla lo lleva de como debía ser a lo que pasó. -->
+<header class="hero"><div class="wrap hg">
+ <div class="tx"><div><h1 class="d">Tiny mistakes. Giant consequences.</h1>
+  <p class="in">True stories from official records. The red part is the one that failed. Slide it and see what it did.</p></div>
+  <div class="cur" id="cur" aria-live="polite"></div></div>
+ <div class="st" id="st"><img src="assets/obj/004-hubble-mirror.webp" width="640" height="400" alt="The lens that was 1.3 millimeters out of place in the device used to test Hubble's mirror."></div>
+</div>
+<div class="wrap tray" style="padding:0"><ul id="tray" role="radiogroup" aria-label="Pick what failed"></ul></div></header>
+
+<section id="cases"><div class="wrap">
+<div class="sh"><h2 class="d">What went wrong, and what it cost</h2></div>
+<div class="bar" id="bar"></div>
+<ol class="led" id="led"><li class="note">Loading cases…</li></ol>
+<p class="more" id="more" hidden><button class="btn o" type="button"></button></p>
 </div></section>
 
-<section id="cases" class="alt"><div class="wrap">
-<div class="sh"><div><h2 class="d">The case files</h2><p>Each one opens the full file: the chain of events, the numbers, the sources and its tools.</p></div>
-<div class="chips" id="chips" role="group" aria-label="Filter by topic"></div></div>
-<div class="grid" id="grid"><p>Loading cases…</p></div>
+<section id="tools" class="alt"><div class="wrap">
+<div class="sh"><div><h2 class="d">Find yours before it costs you</h2><p>Free, with no sign-up. What you type stays in your browser.</p></div></div>
+<div class="tb"><div role="tablist" aria-orientation="vertical" aria-label="What are you worried about?" id="tt"></div><div><div class="tg" role="tabpanel" id="tg" tabindex="-1"></div><p class="more" id="tmas" hidden><button class="btn o" type="button"></button></p></div></div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>© One Small Screwup · Educational content, not financial, legal or medical advice.</span><a href="https://www.youtube.com/@OneSmallScrewup" target="_blank" rel="noopener">youtube.com/@OneSmallScrewup</a></div></footer>
+<footer><div class="wrap"><span>© One Small Screwup. Educational content, not financial, legal or medical advice.</span><a href="https://www.youtube.com/@OneSmallScrewup" target="_blank" rel="noopener">youtube.com/@OneSmallScrewup</a></div></footer>
 
 <script src="assets/fx.js"></script><script src="assets/kit.js"></script>
-<script>
-// Las tarjetas salen de data/casos.json (las arma sitio.py) y las herramientas de data/tools.json.
-const esc=K.esc,ico=(p,s=26)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-document.getElementById('privh').innerHTML=K.privacy('Every tool runs on your device. Close the tab and your data is gone.');
-Promise.all(['data/casos.json','data/tools.json'].map(u=>fetch(u).then(r=>r.json()))).then(([{casos,proximos},{tools}])=>{
- const audits=casos.flatMap(c=>c.recursos.filter(r=>r.propio&&!/\.pdf$/i.test(r.url)).map(r=>({...r,c})));
- document.getElementById('hstats').innerHTML=`<div><b>${casos.length}</b><span>case ${casos.length===1?'file':'files'}</span></div><div><b>${tools.length+audits.length}</b><span>free tools</span></div><div><b>0</b><span>sign-ups</span></div>`;
- document.getElementById('tgrid').innerHTML=tools.map(t=>`<a class="tool-t tilt" href="${esc(t.url)}"><span class="ic">${ico(t.icon)}</span><span class="mono">${esc(t.name)}</span><b>${esc(t.use||t.name)}</b><p>${esc(t.desc)}</p><span class="go">Open it →</span></a>`).join('')
-  +audits.map(r=>`<a class="tool-t tilt audit" href="casos/${esc(r.c.slug)}/${esc(r.url)}"><span class="ic">${ico("<rect x='5' y='4' width='14' height='17' rx='2'/><path d='M9 4h6v3H9zM8.5 13.5l2.5 2.5 4.5-5'/>")}</span><span class="mono">Case ${esc(r.c.num)} · ${esc(r.nombre)}</span><b>${esc(r.para||r.nombre)}</b><p>${esc(r.desc)}</p><span class="go">Start →</span></a>`).join('');
- const byTool=Object.fromEntries(tools.map(t=>[t.slug,t]));
- const tags=[...new Set(casos.flatMap(c=>c.temas))];let on='All';
- const chips=document.getElementById('chips');
- const draw=()=>{chips.innerHTML=['All',...tags].map(t=>`<button class="chip" aria-pressed="${t===on}">${esc(t)}</button>`).join('');
-  chips.querySelectorAll('button').forEach(b=>b.onclick=()=>{on=b.textContent;draw();});
-  document.getElementById('grid').innerHTML=casos.filter(c=>on==='All'||c.temas.includes(on)).map(c=>`
-  <a class="card case-f" data-tab="CASE ${esc(c.num)}" href="casos/${esc(c.slug)}/">
-  <div class="th" style="background-image:url('casos/${esc(c.slug)}/miniatura.jpg')">${c.youtube?'':'<span class="st mono">Premieres soon</span>'}</div>
-  <div class="bd">${c.costo?`<span class="stamp">${esc(c.costo.v)}<small>${esc(c.costo.l)}</small></span>`:''}<h3 class="d">${esc(c.titulo)}</h3><p>${esc(c.gancho)}</p>
-  ${(c.tools||[]).length?`<div class="tools"><span class="lbl">${c.tools.length} free tools</span>${c.tools.filter(k=>byTool[k]).map(k=>`<i title="${esc(byTool[k].name)}">${ico(byTool[k].icon,16)}</i>`).join('')}</div>`:''}
-  <div class="ft">${c.temas.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div></a>`).join('')
-  +(on==='All'?proximos.map(p=>`<div class="card soon case-f" data-tab="NEXT"><div class="th"><span>?</span></div><div class="bd"><h3 class="d">${esc(p)}</h3><p>Coming soon. Tell us which story you want next in the comments.</p></div></div>`).join(''):'');};
- draw();fx();
-}).catch(()=>{document.getElementById('grid').textContent='Could not load the cases.';});
+<script type="module">
+// Los casos salen de data/casos.json (lo arma sitio.py), las herramientas de data/tools.json y los objetos de assets/cosas/.
+const esc=K.esc,$=id=>document.getElementById(id),img=(s,w=640,h=400)=>`<img src="assets/obj/${esc(s)}.webp" width="${w}" height="${h}" alt="" loading="lazy">`;
+const ico=(p,s=26)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const [{casos},{tools,grupos}]=await Promise.all(['data/casos.json','data/tools.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).catch(()=>{$('led').innerHTML='<li class="note">The cases did not load. Refresh the page, or watch them on <a href="https://www.youtube.com/@OneSmallScrewup">YouTube</a>.</li>';return [{casos:[]},{tools:[],grupos:{}}];});
+
+// 1. El escenario
+let st=null,k=0,turno=0;const u=c=>`casos/${esc(c.slug)}/`,kit=c=>c.recursos.find(r=>/^audit/.test(r.url));
+const pick=async(i,foco)=>{k=(i+casos.length)%casos.length;const c=casos[k],q=kit(c),yo=++turno;
+ $('cur').innerHTML=`<h2>${esc(c.titulo)}</h2><p>${esc(c.gancho)}</p><div class="bt"><a class="btn y" href="${u(c)}">Open the case</a>${q?`<a class="btn o" href="${u(c)}${esc(q.url)}">${esc(q.nombre)}</a>`:''}</div>`;
+ $('tray').querySelectorAll('button').forEach((b,j)=>{b.setAttribute('aria-checked',j===k);b.tabIndex=j===k?0:-1;if(j===k){if(foco)b.focus({preventScroll:true});const p=$('tray');p.scrollTo({left:b.parentElement.offsetLeft-p.clientWidth/2+58,behavior:foco===undefined?'auto':'smooth'});}});
+ try{st??=(await import('./assets/stage.js')).stage;if(yo===turno)await st($('st'),c.slug);}catch(e){console.warn('3D off:',e.message);const g=$('st').querySelector('img');if(g)g.src=`assets/obj/${c.slug}.webp`;}};
+if(casos.length){$('tray').innerHTML=casos.map((c,i)=>`<li role="presentation"><button class="ti" role="radio" type="button" data-i="${i}" aria-label="${esc(c.titulo)}" title="${esc(c.titulo)}">${img(c.slug)}</button></li>`).join('');
+ $('tray').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i,true);};
+ $('tray').onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();pick(k+d,true);}};
+ pick(Math.max(0,casos.findIndex(c=>c.slug==='004-hubble-mirror')));}
+
+// 2. La lista de casos, con filtro por tema y orden
+const G=['Space','Planes and ships','Money and code','War and false alarms','Cities and industry','Nature and medicine'].filter(g=>casos.some(c=>c.grupo===g));let g='',orden='new',todo=false;const TOPE=12;
+$('bar').innerHTML=['',...G].map(x=>`<button class="chip" type="button" data-g="${esc(x)}">${x||'All'}<span>${x?casos.filter(c=>c.grupo===x).length:casos.length}</span></button>`).join('')+'<select class="inp" aria-label="Sort the cases"><option value="new">Latest cases</option><option value="old">Oldest story first</option><option value="recent">Newest story first</option></select>';
+const lista=()=>{const L=casos.filter(c=>!g||c.grupo===g);if(orden!=='new')L.sort((a,b)=>(a.ano-b.ano)*(orden==='old'?1:-1));const V=todo||g?L:L.slice(0,TOPE);
+ $('bar').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g));
+ $('led').innerHTML=V.map(c=>`<li><a class="c" href="${u(c)}">${img(c.slug)}<div><h3>${esc(c.titulo)}</h3><p>${esc(c.gancho)}</p></div><div class="co"><b>${esc(c.costo.v)}</b><span>${esc(c.costo.l)}, ${c.ano}</span></div></a></li>`).join('');
+ $('more').hidden=V.length===L.length;$('more').firstElementChild.textContent=`Show all ${L.length} cases`;};
+$('bar').onclick=e=>{const b=e.target.closest('button');if(b){g=b.dataset.g;lista();}};$('bar').querySelector('select').onchange=e=>{orden=e.target.value;lista();};$('more').firstElementChild.onclick=()=>{todo=true;lista();$('led').children[TOPE].querySelector('a').focus();};
+if(casos.length)lista();
+
+// 3. Las herramientas por lo que te preocupa. Los interactivos de cada caso van primero.
+const T=[['play','Try the mistake yourself',casos.filter(kit).map(c=>{const r=kit(c);return {url:u(c)+r.url,use:r.para,name:r.desc,slug:c.slug};})],...Object.entries(grupos).map(([x,t])=>[x,t,tools.filter(y=>y.group===x)])].filter(x=>x[2].length);
+const ver=(x,todas)=>{const [,t,L]=T.find(y=>y[0]===x),V=todas?L:L.slice(0,10);$('tmas').hidden=V.length===L.length;$('tmas').firstElementChild.textContent=`Show all ${L.length}`;$('tmas').firstElementChild.onclick=()=>{ver(x,true);$('tg').children[10].focus();};$('tt').querySelectorAll('button').forEach(b=>{const s=b.dataset.x===x;b.setAttribute('aria-selected',s);b.tabIndex=s?0:-1;});$('tg').setAttribute('aria-label',t);
+ $('tg').innerHTML=V.map(y=>`<a href="${esc(y.url)}"${y.slug&&!y.icon?'':' class="i"'}>${y.icon?ico(y.icon):img(y.slug)}<span><b>${esc(y.use||y.name)}</b><small>${esc(y.icon?y.desc:y.name)}</small></span></a>`).join('');};
+$('tt').innerHTML=T.map(([x,t,L])=>`<button role="tab" type="button" data-x="${x}" aria-controls="tg">${esc(t)}<span>${L.length}</span></button>`).join('');$('tt').onclick=e=>{const b=e.target.closest('button');if(b)ver(b.dataset.x);};if(T.length)ver(T[0][0]);
 </script>
 </body></html>

@@ -1,0 +1,10 @@
+// Dos puentes colgados: con una varilla cada tuerca carga su piso; con dos, la de arriba carga ambos.
+export default { n: 'Two walkways hanging from a ceiling', de: 'One long rod', a: 'Two shorter rods', d: t => t < .5 ? 'the weight of one walkway on the red nut' : 'the weight of one walkway, on the same red nut', v: t => (1 + k01(t)).toFixed(1) + '×', cam: { yaw: -.52, alto: .12, dist: 7.4, y: 1.32 },
+  crea(k) {
+    const { T, caja, cil, grupo, std, sm, lp, pon } = k; caja(3.1, .14, 1.35, 'gris', 0, 2.66, 0, .01);
+    const puente = y => { const g = grupo(0, y, 0); caja(2.9, .09, .86, 'hueso', 0, .11, 0, .008, g); [-1, 0, 1].forEach(x => { caja(.12, .14, 1.16, 'oscuro', x, 0, 0, .006, g); }); [-1, 1].forEach(z => { const v = caja(2.9, .34, .012, 'vidrio', 0, .33, z * .42, .002, g); v.castShadow = false; caja(2.9, .03, .05, 'laton', 0, .515, z * .42, .008, g); }); return g; };
+    const U = puente(1.55), D = puente(.5); const P = []; [-1, 0, 1].forEach(x => [-.52, .52].forEach(z => { cil(.019, .019, 1.15, 'acero', x, 2.04, z); const b = cil(.019, .019, 1.12, 'acero', x, .97, z), tu = cil(.062, .062, .05, 'rojoM', x, 1.45, z, k.g, 6), ar = cil(.075, .075, .014, 'acero', x, 1.477, z), t2 = cil(.055, .055, .045, 'acero', x, .4, z, k.g, 6), t3 = cil(.05, .05, .045, 'acero', x, 1.655, z, k.g, 6); P.push({ x, z, b, tu, ar, t2, t3 }); }));
+    const fl = (x, y, z, m) => { const g = grupo(x, y, z); cil(.022, .022, .2, m, 0, .13, 0, g); const c = pon(new T.ConeGeometry(.065, .12, 24), m, 0, -.02, 0, g); c.rotation.x = Math.PI; return g; }; const luzA = k.luz('#FFB020', 1.6), F1 = fl(1.25, 1.32, .75, luzA), F2 = fl(1.42, 1.32, .75, luzA);
+    return (t, s) => { const u = sm(.08, .62, t), c = sm(.55, .95, t); P.forEach(p => { const dx = u * .16; p.b.position.x = p.x + dx; p.t2.position.x = p.x + dx; p.t3.position.x = p.x + dx; p.t3.visible = u > .5; p.tu.scale.setScalar(1 + c * .75); p.b.position.y = .97 + u * .06; p.b.scale.y = 1 + u * .04; }); D.position.y = .5; const q = 1 + Math.sin(s * 3) * .04; F1.scale.setScalar(q); F2.scale.setScalar(c * q + .0001); U.position.y = 1.55 - c * .012; };
+  } };
+const k01 = x => Math.max(0, Math.min(1, x));

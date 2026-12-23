@@ -1,0 +1,171 @@
+{
+ "num": "029",
+ "slug": "029-genesis-capsule",
+ "titulo": "A Piece of the Sun Crashed Because 1 Part Was Upside Down",
+ "gancho": "The capsule was bringing back a piece of the sun. The sensors that had to open the parachute were drawn upside down.",
+ "resumen": "In September 2004, the Genesis capsule came back from space with samples of the solar wind. Two helicopters were waiting to catch it in the air, but the parachute never opened. The switches that had to feel the braking were drawn backwards. The test that would have shown it was cancelled with one line on a slide. The scientists saved almost all the science, piece by piece.",
+ "fecha": "September 8, 2004",
+ "grupo": "Space",
+ "ano": 2004,
+ "temas": [
+  "Drawings",
+  "Tests"
+ ],
+ "herramienta": "Spin Test",
+ "costo": {
+  "v": "193 mph",
+  "l": "into the desert, with no parachute"
+ },
+ "numeros": [
+  {
+   "v": "All of them",
+   "l": "the switches, installed upside down",
+   "rojo": true
+  },
+  {
+   "v": "3 g",
+   "l": "the push they needed to feel"
+  },
+  {
+   "v": "1 line",
+   "l": "on a slide cancelled the test",
+   "rojo": true
+  },
+  {
+   "v": "2 years",
+   "l": "collecting solar wind"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The loan",
+   "d": "The design comes from another ship, Stardust, which was good. People call it heritage and stop checking it."
+  },
+  {
+   "t": "The new card",
+   "d": "The parts are drawn again for a different box. The switches end up the other way around.",
+   "rojo": true
+  },
+  {
+   "t": "The slide",
+   "d": "\"Separate test not required.\" The centrifuge test is dropped, and nobody remembers discussing it.",
+   "rojo": true
+  },
+  {
+   "t": "The comparison",
+   "d": "An electrical engineer compares two mechanical drawings and says that they match.",
+   "rojo": true
+  },
+  {
+   "t": "September 8, 9:58 AM",
+   "d": "The capsule comes in over Oregon and falls toward Utah. The parachute doesn't open."
+  },
+  {
+   "t": "The mud",
+   "d": "It hits the ground at 193 miles an hour. The scientists come out with tweezers."
+  },
+  {
+   "t": "January 2006",
+   "d": "Stardust, which did get the test, lands under its parachute in the same desert."
+  }
+ ],
+ "leccion": "If it only works one way around, draw the arrow. It's obvious only to you. These seven days look for the arrows around you.",
+ "reto": [
+  {
+   "area": "The centrifuge",
+   "icon": "audit",
+   "txt": "Test both directions at 3 g and find the one that opens the parachute.",
+   "url": "audit/",
+   "enlace": "Open Spin Test"
+  },
+  {
+   "area": "The filter",
+   "icon": "cloud",
+   "txt": "Take out your furnace or air conditioner filter and look at the arrow on the frame.",
+   "url": "https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently",
+   "enlace": "ENERGY STAR: keep your system working"
+  },
+  {
+   "area": "The tires",
+   "icon": "car",
+   "txt": "Look for the rotation arrow on your tires, and check the date and the pressure.",
+   "url": "https://www.nhtsa.gov/equipment/tires",
+   "enlace": "NHTSA: tire safety"
+  },
+  {
+   "area": "The borrowed recipe",
+   "icon": "flame",
+   "txt": "Find something you copied because it worked for somebody else. Write down what's different in your case.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The missing arrow",
+   "icon": "people",
+   "txt": "Write the obvious instruction you've never written down, in one line.",
+   "tool": "one-line"
+  },
+  {
+   "area": "In another language",
+   "icon": "people",
+   "txt": "Think of the last thing you approved that was outside your field. Pass it to someone who speaks that language.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "See the splinters",
+   "icon": "car",
+   "txt": "Look at what they rescued from the mud, and what it taught us about the sun.",
+   "url": "https://science.nasa.gov/mission/genesis/",
+   "enlace": "NASA: Genesis"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "3D centrifuge",
+   "para": "Which way is up?",
+   "nombre": "Spin Test",
+   "desc": "Put the switch in the centrifuge, turn up the force and see if the circuit closes. Then find the arrows in your own house.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The accident report",
+   "nombre": "NASA, Genesis Mishap Report, volume I",
+   "desc": "The drawings, the slide and the four reviews.",
+   "url": "https://www.nasa.gov/wp-content/uploads/2015/01/149414main_Genesis_MIB.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The plan with the hook",
+   "nombre": "NASA/JPL, 2004",
+   "desc": "Hollywood pilots, helicopters and a five-meter hook.",
+   "url": "https://www.jpl.nasa.gov/news/nasa-a-go-for-midair-capture-of-samples-from-the-sun/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "The day of the crash",
+   "nombre": "Spaceflight Now, September 8, 2004",
+   "desc": "What was said that same afternoon.",
+   "url": "https://spaceflightnow.com/genesis/040908postimpact.html"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "NASA, Genesis Mishap Report, Volume I",
+   "url": "https://www.nasa.gov/wp-content/uploads/2015/01/149414main_Genesis_MIB.pdf"
+  },
+  {
+   "nombre": "NASA/JPL, midair capture",
+   "url": "https://www.jpl.nasa.gov/news/nasa-a-go-for-midair-capture-of-samples-from-the-sun/"
+  },
+  {
+   "nombre": "Spaceflight Now, post-impact report",
+   "url": "https://spaceflightnow.com/genesis/040908postimpact.html"
+  }
+ ],
+ "youtube": ""
+}

@@ -1,0 +1,170 @@
+{
+ "num": "024",
+ "slug": "024-sarajevo-wrong-turn",
+ "titulo": "The Wrong Turn That Put a Prince in Front of His Killer",
+ "gancho": "Six men failed that morning. Then a driver took the old route, because nobody had told him the plan had changed.",
+ "resumen": "On June 28, 1914, Archduke Franz Ferdinand survived a bomb in Sarajevo. His hosts agreed on a new route, straight along the river with no turns. Everybody in the room knew it, and nobody told the drivers. The car turned right and stopped to back up in front of Gavrilo Princip, who was still waiting on the old route. The wrong turn didn't cause the war on its own.",
+ "fecha": "June 28, 1914",
+ "grupo": "War and false alarms",
+ "ano": 1914,
+ "temas": [
+  "Plans",
+  "Messages"
+ ],
+ "herramienta": "Wheel Map",
+ "costo": {
+  "v": "1 sentence",
+  "l": "that nobody said to a driver"
+ },
+ "numeros": [
+  {
+   "v": "6 of 6",
+   "l": "attackers had failed by 10:15"
+  },
+  {
+   "v": "9 words",
+   "l": "would have been enough",
+   "rojo": true
+  },
+  {
+   "v": "0",
+   "l": "drivers told about the new route",
+   "rojo": true
+  },
+  {
+   "v": "1 month",
+   "l": "until the first declaration of war"
+  }
+ ],
+ "linea": [
+  {
+   "t": "10:05",
+   "d": "The cars enter the avenue by the river. Six men are waiting along it."
+  },
+  {
+   "t": "10:10",
+   "d": "A bomb bounces off the car and goes off under the next one. The rest of the men do nothing."
+  },
+  {
+   "t": "At the town hall",
+   "d": "They agree on a new route: straight along the river, no turns."
+  },
+  {
+   "t": "The message",
+   "d": "The police chief is asked to tell the drivers, and it slips by him. The man who usually passes on orders is in the hospital.",
+   "rojo": true
+  },
+  {
+   "t": "10:45",
+   "d": "The cars leave. The first one turns right, the second follows, and so does the prince's.",
+   "rojo": true
+  },
+  {
+   "t": "The corner",
+   "d": "The governor shouts that it's the wrong way. The driver stops, and the engine stalls in front of Princip."
+  },
+  {
+   "t": "One month later",
+   "d": "Austria-Hungary declares war on Serbia, and the alliances pull in the rest."
+  }
+ ],
+ "leccion": "When a plan changes, ask who has their hands on the wheel, tell them yourself, and have them say it back. These seven days practice that last step.",
+ "reto": [
+  {
+   "area": "The five minutes",
+   "icon": "audit",
+   "txt": "Get the car to the hospital by telling as few people as you can.",
+   "url": "audit/",
+   "enlace": "Open Wheel Map"
+  },
+  {
+   "area": "Your last change",
+   "icon": "people",
+   "txt": "Put in a plan that changed this week and find who's still working from the old one.",
+   "url": "audit/",
+   "enlace": "Open Wheel Map"
+  },
+  {
+   "area": "Say it back",
+   "icon": "cloud",
+   "txt": "Ask for a change to be repeated back to you, the way doctors and nurses do.",
+   "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/index.html",
+   "enlace": "AHRQ: closing the loop"
+  },
+  {
+   "area": "The pickup",
+   "icon": "car",
+   "txt": "Agree on who may pick up your child from school, and check the list the school has.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Old signs",
+   "icon": "cloud",
+   "txt": "Find an old address, phone number or schedule of yours that's still posted somewhere. Fix it.",
+   "tool": "one-line"
+  },
+  {
+   "area": "One order",
+   "icon": "flame",
+   "txt": "Rewrite a group message so it starts with what each person has to do.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The meeting point",
+   "icon": "flame",
+   "txt": "Make a family plan with a meeting place, in case the phones don't work.",
+   "url": "https://www.ready.gov/plan",
+   "enlace": "Ready.gov: make a plan"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive map",
+   "para": "Who hasn't heard?",
+   "nombre": "Wheel Map",
+   "desc": "Replay the five minutes in Sarajevo and choose who to tell. Then do it with a plan of your own that just changed.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The day, as told by those who were there",
+   "nombre": "World War I Document Archive, BYU",
+   "desc": "Accounts of the morning and the trial.",
+   "url": "https://wwi.lib.byu.edu/index.php/Sarajevo,_June_28,_1914"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The front pages of that week",
+   "nombre": "Library of Congress, Chronicling America",
+   "desc": "How American newspapers told it.",
+   "url": "https://guides.loc.gov/chronicling-america-assassination-franz-ferdinand"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "About the sandwich",
+   "nombre": "Smithsonian Magazine",
+   "desc": "Where the most repeated detail of the story came from.",
+   "url": "https://www.smithsonianmag.com/history/gavrilo-princips-sandwich-79480741/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Brigham Young University, World War I Document Archive",
+   "url": "https://wwi.lib.byu.edu/index.php/Sarajevo,_June_28,_1914"
+  },
+  {
+   "nombre": "Library of Congress, research guide",
+   "url": "https://guides.loc.gov/chronicling-america-assassination-franz-ferdinand"
+  },
+  {
+   "nombre": "Wikipedia, with its sources",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+  }
+ ],
+ "youtube": ""
+}

@@ -1,0 +1,166 @@
+{
+ "num": "018",
+ "slug": "018-australia-rabbits",
+ "titulo": "He Released 24 Rabbits. Australia Got 600 Million.",
+ "gancho": "Twenty-four rabbits came to Australia for Christmas in 1859. Ninety years later there were 600 million.",
+ "resumen": "Thomas Austin missed the English countryside and asked his family for some rabbits to hunt. Tame ones had lived in Australia for seventy years without much trouble, but some of these were wild. They moved about sixty miles a year, and the west built a fence of more than two thousand miles that they had already passed. A genetic study in 2022 traced the invasion back to that shipment.",
+ "fecha": "December 25, 1859",
+ "grupo": "Nature and medicine",
+ "ano": 1859,
+ "temas": [
+  "Animals",
+  "Growth"
+ ],
+ "herramienta": "Rabbit Map",
+ "costo": {
+  "v": "$200M",
+  "l": "a year in damage, more or less"
+ },
+ "numeros": [
+  {
+   "v": "24",
+   "l": "rabbits on board"
+  },
+  {
+   "v": "60 mi",
+   "l": "a year, a record for a mammal in a new land",
+   "rojo": true
+  },
+  {
+   "v": "2,000+ mi",
+   "l": "of fence, finished too late"
+  },
+  {
+   "v": "600M",
+   "l": "rabbits by 1949",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "Since 1788",
+   "d": "Tame rabbits live in Australia. In the bush, they don't last."
+  },
+  {
+   "t": "Christmas 1859",
+   "d": "Twenty-four arrive on the Lightning for Thomas Austin's estate. Some of them were caught in the wild.",
+   "rojo": true
+  },
+  {
+   "t": "1865",
+   "d": "He says proudly that he has shot twenty thousand on his own land."
+  },
+  {
+   "t": "1880 to 1894",
+   "d": "They cross the river, reach Queensland and come out of the desert in the west."
+  },
+  {
+   "t": "1901 to 1907",
+   "d": "Western Australia builds a fence from ocean to ocean. The tracks are already on the other side.",
+   "rojo": true
+  },
+  {
+   "t": "1950",
+   "d": "A virus carried by mosquitoes almost wipes them out. The few that survive have the children."
+  },
+  {
+   "t": "2022",
+   "d": "The genes of 187 rabbits lead back to that estate and to one corner of Somerset."
+  }
+ ],
+ "leccion": "Something can be harmless every time, until somebody brings the version that isn't. These seven days look at small things that multiply.",
+ "reto": [
+  {
+   "area": "The fence",
+   "icon": "audit",
+   "txt": "Find the latest year you can start the fence and still save the west.",
+   "url": "audit/",
+   "enlace": "Open Rabbit Map"
+  },
+  {
+   "area": "Your yard",
+   "icon": "cloud",
+   "txt": "Look up which invasive species are spreading where you live, by county.",
+   "url": "https://www.invasivespeciesinfo.gov/us",
+   "enlace": "USDA: invasive species by state"
+  },
+  {
+   "area": "The suitcase",
+   "icon": "cloud",
+   "txt": "Check what you can't bring home from a trip, and why.",
+   "url": "https://www.aphis.usda.gov/traveling-with-ag-products",
+   "enlace": "USDA: traveling with food and plants"
+  },
+  {
+   "area": "Small charges",
+   "icon": "card",
+   "txt": "Find something small on your card that has been multiplying since last year.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "The first copy",
+   "icon": "people",
+   "txt": "Before you share a file or a template, see everywhere it ends up.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Harmless so far",
+   "icon": "flame",
+   "txt": "Pick a shortcut that has always worked for you. Write down the one condition that made it work.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The first report",
+   "icon": "car",
+   "txt": "Seen something that doesn't belong? Report it with a photo and a place.",
+   "url": "https://www.eddmaps.org/distribution/",
+   "enlace": "EDDMapS: report a sighting"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive map",
+   "para": "Can you stop the rabbits?",
+   "nombre": "Rabbit Map",
+   "desc": "Open the crate, choose the year you build the fence and watch the continent fill up. Then try to save the west.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The study that found the crate",
+   "nombre": "Alves and others, PNAS 2022",
+   "desc": "187 rabbits, one estate and one English county.",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436340/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "Rabbits introduced",
+   "nombre": "National Museum of Australia",
+   "desc": "The story with paintings, photos and the fence.",
+   "url": "https://www.nma.gov.au/defining-moments/resources/rabbits-introduced"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "Follow the fence on a map",
+   "nombre": "State Barrier Fence, Western Australia",
+   "desc": "It's still there, and it's still being mended.",
+   "url": "https://www.dpird.wa.gov.au/businesses/pests-weeds-and-diseases/control-methods/state-barrier-fence/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Alves and others, PNAS 2022",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436340/"
+  },
+  {
+   "nombre": "National Museum of Australia, Rabbits introduced",
+   "url": "https://www.nma.gov.au/defining-moments/resources/rabbits-introduced"
+  }
+ ],
+ "youtube": ""
+}

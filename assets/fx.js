@@ -1,6 +1,4 @@
-// Efectos y piezas comunes de todas las páginas: tema claro/oscuro, inclinación 3D de tarjetas, dominós del hero
-// (siguen el cursor y caen con el scroll), contador del costo, paleta de búsqueda (Ctrl+K), aviso flotante y aparición al hacer scroll.
-// Las páginas llaman fx() después de pintar su contenido.
+// Piezas comunes de todas las páginas: tema claro/oscuro, inclinación 3D, paleta de búsqueda (Ctrl+K) y aviso flotante.
 (() => {
   const ROOT = new URL('..', document.currentScript.src).href; // raíz del sitio, sin importar la profundidad de la página
   const de = document.documentElement, label = () => document.querySelectorAll('.theme').forEach(b => b.textContent = de.dataset.theme === 'dark' ? 'Light mode' : 'Dark mode');
@@ -12,43 +10,16 @@
   if (!calm && fine) {
     let last = null;
     document.addEventListener('pointermove', e => {
-      const el = e.target.closest && e.target.closest('.card:not(.soon),.tilt');
+      const el = e.target.closest && e.target.closest('.tilt');
       if (last && last !== el) { last.style.removeProperty('--tx'); last.style.removeProperty('--ty'); }
       last = el;
       if (el) {
         const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
         el.style.setProperty('--ty', ((x - .5) * 8).toFixed(2) + 'deg');
         el.style.setProperty('--tx', ((.5 - y) * 8).toFixed(2) + 'deg');
-        el.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
-        el.style.setProperty('--my', (y * 100).toFixed(1) + '%');
-      }
-      const sc = document.querySelector('.sc');
-      if (sc) {
-        sc.style.setProperty('--ry', ((e.clientX / innerWidth - .5) * 24).toFixed(2) + 'deg');
-        sc.style.setProperty('--rx', ((.5 - e.clientY / innerHeight) * 12).toFixed(2) + 'deg');
       }
     }, { passive: true });
   }
-
-  // Dominós del hero: al bajar, el rojo empuja y caen en cadena (cada uno espera al anterior).
-  const heroFall = () => {
-    const sc = document.querySelector('.sc'); if (!sc || calm) return;
-    const dms = [...sc.querySelectorAll('.dm')], to = [62, 58, 54, 50];
-    const upd = () => {
-      const p = Math.min(1, Math.max(0, scrollY / (sc.closest('.hero').offsetHeight * .55)));
-      dms.forEach((d, i) => d.style.setProperty('--fall', (Math.min(1, Math.max(0, p * dms.length - i)) * to[i]).toFixed(1) + 'deg'));
-    };
-    addEventListener('scroll', upd, { passive: true }); upd();
-  };
-
-  // Contador: lo que Knight perdía por segundo ($460M en ~45 min, SEC 34-70694) desde que se abrió la página.
-  const counter = () => {
-    const el = document.getElementById('cnt'); if (!el) return;
-    const rate = 460e6 / (45 * 60), t0 = performance.now();
-    const fmt = n => '$' + Math.floor(n).toLocaleString('en-US');
-    const tick = () => { el.textContent = fmt(Math.min(460e6, (performance.now() - t0) / 1000 * rate)); };
-    if (calm) setInterval(tick, 1000); else (function loop() { tick(); requestAnimationFrame(loop); })();
-  };
 
   // Aviso flotante: toast('Saved').
   let tt; window.toast = msg => {
@@ -114,13 +85,5 @@
     if (nav) { const b = Object.assign(document.createElement('button'), { className: 'kbtn', type: 'button', innerHTML: '<span>Search</span><kbd>Ctrl K</kbd>' }); b.setAttribute('aria-label', 'Search cases and tools'); b.onclick = openPal; nav.before(b); }
     const main = document.querySelector('main');
     if (main) { main.id = main.id || 'main'; document.body.insertAdjacentHTML('afterbegin', `<a class="skip" href="#${main.id}">Skip to content</a>`); }
-    heroFall(); counter();
   });
-
-  window.fx = () => {
-    const els = document.querySelectorAll('main .sh, main .grid, main .res, main .tgrid, main .stats, main .two, main details');
-    if (calm || !('IntersectionObserver' in window)) return;
-    const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px' });
-    els.forEach(el => { el.classList.add('rv'); io.observe(el); });
-  };
 })();
