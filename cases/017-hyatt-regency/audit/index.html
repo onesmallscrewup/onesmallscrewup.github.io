@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rod Test: One rod or two? · One Small Screwup</title>
+<meta name="description" content="Hang two walkways on one rod or on two and see how much each nut has to carry.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/017-hyatt-regency/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Rod Test"><meta property="og:description" content="Hang two walkways on one rod or on two and see how much each nut has to carry.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/017-hyatt-regency/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Rod Test</span></p>
+<h1 class="d">One rod or two?</h1><p>Same walkways, same steel, same nuts. Change how they hang, add people, and watch the red nut.</p></div><div id="priv" data-t=""></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.hy{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:center}.hy svg{width:100%;height:auto}@media(max-width:760px){.hy{grid-template-columns:1fr}}</style>
+<div class="two-col"><section class="panel"><p class="q">How do they hang?</p><div id="r"></div><div id="u" style="margin-top:22px"></div><div id="d"></div></section>
+<section class="panel vivo"><div class="hy"><svg id="m" viewBox="0 0 460 480" role="img" aria-label="The two walkways and the load on each nut"></svg><div><p class="ver" id="v" aria-live="polite"></p><ul class="lista" id="l"></ul><p class="note" id="n" style="font-size:17px"></p></div></div></section></div>
+<script>
+const $=i=>document.getElementById(i);let r='1',u=20,d=20;const P=100,PER=1,LIM=190; // un puente pesa 100 partes; cada persona, una
+const pinta=()=>{const U=P+u*PER,D=P+d*PER,dos=r==='2',N=dos?U+D:U,cae=N>LIM,c=Math.min(1,N/LIM),yU=cae?300:170,yD=cae?372:340,g=n=>Array.from({length:Math.ceil(n/6)},(_,i)=>i);
+ const br=(y,n,t)=>`<g transform="translate(0 ${y})${t}"><rect x="60" y="0" width="340" height="14" fill="var(--txt)"/><path d="M60-44H400" stroke="var(--mute)" stroke-width="3"/><path d="M60-44V0M400-44V0M230-44V0" stroke="var(--line2)" stroke-width="2"/>${g(n).map(i=>`<g transform="translate(${84+i*26} 0)"><circle cy="-31" r="6" fill="var(--amb)"/><path d="M0-24V-4" stroke="var(--amb)" stroke-width="8" stroke-linecap="round"/></g>`).join('')}</g>`;
+ const x2=dos?300:276;$('m').innerHTML=`<rect x="40" y="20" width="380" height="18" fill="var(--mute)"/><path d="M276 38V${dos||cae?200:366}" stroke="var(--dim)" stroke-width="7"/>${dos&&!cae?`<path d="M${x2} 158V366" stroke="var(--dim)" stroke-width="7"/><rect x="${x2-11}" y="152" width="22" height="11" fill="var(--dim)"/>`:''}
+ ${br(yU,u,cae?' rotate(-5 230 0)':'')}${br(yD,d,cae?' rotate(3 230 0)':'')}
+ <rect x="${276-13-c*7}" y="186" width="${26+c*14}" height="${15+c*7}" rx="3" fill="var(--redd)"/>${cae?'':`<rect x="${x2-13}" y="356" width="26" height="14" rx="3" fill="var(--dim)"/>`}
+ <text x="306" y="${dos?222:212}" font-size="20" style="fill:var(--red);font-weight:600">${cae?'':(N/P).toFixed(1)+'×'}</text>${cae?'':`<text class="m" x="${x2+22}" y="374" font-size="18">${(D/P).toFixed(1)}×</text>`}`;
+ $('v').className='ver '+(cae?'mal':N>LIM*.85?'mal':'bien');$('v').textContent=cae?'The beam opens around the nut.':N>LIM*.85?'It holds, with nothing to spare.':'It holds.';
+ $('l').innerHTML=[['Upper nut carries',dos?'both walkways':'its own walkway'],['Load on it',(N/P).toFixed(1)+'× one empty walkway'],['Lower nut',(D/P).toFixed(1)+'×, same either way']].map(([a,b])=>`<li><span>${a}</span><b>${b}</b></li>`).join('');
+ $('n').textContent=dos?cae&&!u&&!d?'Nobody is up there. It fails under its own weight, which is close to what the lab said about the real one.':'The lower walkway is no longer holding on to the rod. It is holding on to the upper walkway.':'Each walkway grips the rod with its own nut, like two people on one rope.';};
+K.opts($('r'),[['1','One long rod','as drawn'],['2','Two shorter rods','as built']],v=>{r=v;pinta();},'1');K.rango($('u'),{t:'People on the upper one',min:0,max:66,v:20,f:n=>n},n=>{u=n;pinta();});K.rango($('d'),{t:'People on the lower one',min:0,max:66,v:20,f:n=>n},n=>{d=n;pinta();});
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience143.pdf" target="_blank" rel="noopener">National Bureau of Standards, BSS 143</a>. A simplified model: each walkway weighs the same, and people are spread evenly. The nut's limit is set so that one rod holds with some margin, as the report says the first design probably would have.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

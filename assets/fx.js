@@ -31,10 +31,10 @@
   let pal, items = null, sel = 0;
   const loadItems = async () => {
     if (items) return items;
-    const [c, t] = await Promise.all(['data/casos.json', 'data/tools.json'].map(u => fetch(ROOT + u).then(r => r.json()).catch(() => null)));
+    const [c, t] = await Promise.all(['data/cases.json', 'data/tools.json'].map(u => fetch(ROOT + u).then(r => r.json()).catch(() => null)));
     items = [
       ...(t ? t.tools.map(x => ({ k: 'Tool', t: x.name, d: x.use || x.desc, u: ROOT + x.url })) : []),
-      ...(c ? c.casos.map(x => ({ k: 'Case ' + x.num, t: x.titulo, d: x.gancho, u: ROOT + 'casos/' + x.slug + '/' })) : []),
+      ...(c ? c.casos.map(x => ({ k: 'Case ' + x.num, t: x.titulo, d: x.gancho, u: ROOT + 'cases/' + x.slug + '/' })) : []),
       { k: 'Page', t: 'All case files', d: 'Every story on the channel', u: ROOT + '#cases' },
       { k: 'Page', t: 'Subscribe on YouTube', d: 'New case every week', u: 'https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1' }];
     return items;

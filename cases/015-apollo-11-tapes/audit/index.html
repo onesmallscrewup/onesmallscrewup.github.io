@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Label Test: Would anyone know what this is? · One Small Screwup</title>
+<meta name="description" content="Test the name of a folder or box the way a stranger would read it in ten years, and get a label that works.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/015-apollo-11-tapes/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Label Test"><meta property="og:description" content="Test the name of a folder or box the way a stranger would read it in ten years, and get a label that works.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/015-apollo-11-tapes/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Label Test</span></p>
+<h1 class="d">Would anyone know what this is?</h1><p>Type the real name of a folder, a box or a file of yours. You'll see what it says to someone who opens it ten years from now, and then you'll fix it.</p></div><div id="priv" data-t="What you type stays in this browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.cj{position:relative;background:#C9A06B;border-radius:6px;padding:56px 34px 34px;box-shadow:inset 0 14px 0 #B98E58,inset 0 -30px 60px rgba(80,45,10,.25)}.cj::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:#D8B27F;border-radius:6px 6px 0 0}.et{background:#FFFDF6;color:#1b1b19;padding:22px 24px;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.25);min-height:170px}.et b{display:block;font:700 26px/1.25 var(--sans);overflow-wrap:anywhere}.et p{margin:8px 0 0;font:500 16px/1.5 var(--sans);color:#3a3a36}@media print{body *{visibility:hidden}.et,.et *{visibility:visible}.et{position:fixed;left:0;top:0;box-shadow:none;border:2px solid #000}}</style>
+<div class="two-col"><section class="panel"><div class="field"><label for="n">The name it has now</label><input class="inp" id="n" maxlength="90" placeholder="new new final"></div><p class="ver" id="v" aria-live="polite"></p><ul class="lista" id="l"></ul></section>
+<section class="panel vivo"><div class="cj"><div class="et" id="e"></div></div><div class="acts"><button class="btn y sm" id="cp" type="button">Copy as a file name</button><button class="btn o sm" id="im" type="button">Print the label</button></div></section></div>
+<section class="panel" style="margin-top:22px"><p class="q">Now write it for the stranger</p><div class="two-col" style="grid-template-columns:1fr 1fr"><div><div class="field"><label for="q">What is it, exactly?</label><input class="inp" id="q" maxlength="80" placeholder="Moonwalk TV signal, original quality"></div><div class="field"><label for="d">When is it from?</label><input class="inp" id="d" type="date"></div></div><div><div class="field"><label for="w">Who can explain it?</label><input class="inp" id="w" maxlength="60" placeholder="A name, and a second name"></div><div class="field"><label for="k">What happens to it?</label><select class="inp" id="k"><option value="Never erase">Never erase. It's the only one</option><option value="Ask before erasing">Ask before erasing</option><option value="Fine to erase after 7 years">Fine to erase after 7 years</option><option value="Copy. The original is somewhere else">It's a copy</option></select></div></div></div></section>
+<script>
+const $=i=>document.getElementById(i),S=K.store('oss-label',{n:'',q:'',d:'',w:'',k:'Never erase'}),s=S.get();
+const VAGO=/\b(new|final|finals|misc|stuff|things|various|old|temp|tmp|backup|copy|untitled|folder|documents?|files?|tapes?|magnetic|data|important|other|random|photos?|pictures?|img|dsc|scan|draft|version|v\d+|latest|good|ok|test|box)\b/gi,FECHA=/\b(19|20)\d{2}\b|\b\d{1,2}[-/.]\d{1,2}[-/.]\d{2,4}\b|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b/i;
+const pinta=()=>{S.set(s);const n=s.n.trim(),util=n.replace(VAGO,' ').replace(FECHA,' ').replace(/[\d_().-]+/g,' ').split(/\s+/).filter(x=>x.length>2),f=FECHA.test(n),keep=/keep|erase|delete|permanent|only copy|original/i.test(n),who=/\bby\b|\bask\b|@|'s\b/i.test(n);
+ const R=[['What is it?',util.length>1?util.slice(0,4).join(' '):util.length?util[0]+', maybe':'No idea',util.length>1],['When is it from?',f?n.match(FECHA)[0]:'It doesn\'t say',f],['Who do I ask?',who?'It says':'Nobody',who],['Can I erase it?',keep?'It says':'I guess so?',keep]];
+ const ok=R.filter(x=>x[2]).length;$('l').innerHTML=(n?R:[]).map(([a,b,c])=>`<li><span>${a}</span><b style="color:var(--${c?'grn':'red'})">${esc(b)}</b></li>`).join('');$('v').className='ver '+(!n?'':ok>2?'bien':'mal');$('v').textContent=!n?'The Apollo boxes said "magnetic tapes". Try yours.':ok>2?'A stranger would think twice before touching it.':ok>1?'A stranger gets half of it.':'In a hurry, this gets erased.';
+ const q=s.q.trim();$('e').innerHTML=q?`<b>${esc(q)}</b><p>${s.d?new Date(s.d+'T12:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'}):'Date unknown'}<br>${s.w.trim()?'Ask: '+esc(s.w.trim()):'Ask: nobody yet'}<br><strong style="color:#B3150F">${esc(s.k)}</strong></p>`:`<b>${esc(n||'MAGNETIC TAPES')}</b>`;};
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+['n','q','d','w','k'].forEach(i=>{$(i).value=s[i];$(i).oninput=e=>{s[i]=e.target.value;pinta();};});
+$('cp').onclick=()=>{const t=[s.d||'undated',s.q||s.n||'magnetic tapes',s.k].join('_').toLowerCase().replace(/[^a-z0-9_-]+/g,'-').replace(/-+/g,'-');navigator.clipboard.writeText(t).then(()=>toast('Copied: '+t));};$('im').onclick=()=>print();pinta();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.nasa.gov/pdf/398311main_Apollo_11_Report.pdf" target="_blank" rel="noopener">NASA, The Apollo 11 Telemetry Data Recordings: A Final Report</a>. The five questions are the ones the searchers in the Apollo 11 report couldn't answer from the boxes.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

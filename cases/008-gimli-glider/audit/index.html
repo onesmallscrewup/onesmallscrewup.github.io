@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fuel Math: work out the fuel for Flight 143 · One Small Screwup</title>
+<meta name="description" content="The real fuel calculation from Air Canada Flight 143. Choose the factor and see how much fuel ends up on board.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/008-gimli-glider/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Fuel Math"><meta property="og:description" content="The real fuel calculation from Air Canada Flight 143. Choose the factor and see how much fuel ends up on board.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/008-gimli-glider/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+<style>
+.op{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.op button{font:inherit;text-align:left;padding:18px;border-radius:14px;border:1.5px solid var(--line2);background:var(--bg);color:var(--txt);cursor:pointer}
+.op button b{display:block;font-size:38px;line-height:1.1;letter-spacing:-.02em}.op button span{color:var(--mute);font-size:14.5px}
+.op button[aria-pressed=true]{border-color:var(--txt);background:var(--card);box-shadow:inset 0 0 0 1px var(--txt)}
+.cu{list-style:none;margin:0;padding:0}.cu li{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line);font-size:16px;color:var(--mute)}
+.cu b{color:var(--txt);font-size:20px;white-space:nowrap;text-align:right}.cu small{display:block;font:400 13px var(--mono);color:var(--dim)}
+.tank{width:100%;height:auto;display:block}.tank .f{transition:all .7s var(--ease)}.tank text{font:600 17px var(--sans);fill:var(--txt)}.tank .m{font:400 14px var(--sans);fill:var(--mute)}
+.ver{font:600 23px/1.35 var(--sans);margin:18px 0 6px}
+@media print{.noprint{display:none!important}}
+</style>
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../">Back to the case</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Fuel Math</span></p>
+<h1 class="d">Work out the fuel for Flight 143</h1><p>The sticks under the wings said 7,682 liters. The trip needed 22,300 kilograms. Pick the number that turns liters into weight, and see what ends up in the tanks.</p></div><div id="priv"></div></div>
+<div class="two-col">
+<section class="panel"><div class="op"><button type="button" data-k="1.77" aria-pressed="false"><b>1.77</b><span>The number printed on the paperwork</span></button><button type="button" data-k="0.8" aria-pressed="false"><b>0.8</b><span>The other number in use</span></button></div><ol class="cu" id="cu"></ol></section>
+<section class="panel" aria-live="polite"><svg class="tank" viewBox="0 0 640 250" role="img" aria-label="Fuel gauge" id="tk"></svg><p class="ver" id="ver"></p><p class="note" id="nt"></p></section></div>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf" target="_blank" rel="noopener">Final report of the Board of Inquiry, Air Canada 143</a>. The correct factor is rounded to 0.8, so results are rounded too.</span><a href="../../../">onesmallscrewup.github.io</a></div></footer>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<script>
+
+const $=id=>document.getElementById(id),E=K.esc;
+const N=22300,L=7682,V=.8,f=n=>Math.round(n).toLocaleString('en-US');let k=null;const u=()=>k===V?'kg':'“kg”';
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;document.querySelectorAll('[data-k]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});
+function draw(){const cree=k?L*k:0,pone=k?(N-cree)/k:0,real=k?(L+pone)*V:0,w=q=>q/N*520,mal=k&&real<N*.98;
+ $('cu').innerHTML=k?[['Already in the tanks',`${f(L)} L × ${k}`,`${f(cree)} ${u()}`],['Still missing',`${f(N)} − ${f(cree)}`,`${f(N-cree)} ${u()}`],['So the truck adds',`${f(N-cree)} ÷ ${k}`,`${f(pone)} L`],['What is really on board',`${f(L+pone)} L × 0.8`,`${f(real)} kg`]].map(([t,s,v])=>`<li><span>${t}<small>${s}</small></span><b>${v}</b></li>`).join(''):'<li>Pick a number to see the sum, step by step.</li>';
+ $('tk').innerHTML=`<rect x="60" y="66" width="520" height="70" rx="12" fill="var(--soft)" stroke="var(--line2)"/><rect class="f" x="60" y="66" width="${w(real)}" height="70" rx="12" fill="${mal?'var(--redd)':'var(--yel)'}"/><path d="M580 48v106" stroke="var(--txt)" stroke-width="2"/><text x="580" y="38" text-anchor="end">${f(N)} kg needed</text>${k?`<text x="60" y="172">${f(real)} kg on board</text><text class="m" x="60" y="196">${Math.round(real/N*100)}% of what the trip needs</text>`:'<text class="m" x="60" y="172">The tanks are waiting for your number.</text>'}`;
+ $('ver').textContent=!k?'':mal?'Both engines stop at 41,000 feet.':'They land in Edmonton and nobody ever hears about Flight 143.';
+ $('nt').textContent=!k?'':mal?'1.77 is pounds per liter. The airplane was new, and it counted in kilograms. The sum was checked twice, in two cities, with this same number, so it came out the same both times.':'About 0.8 is kilograms per liter. The arithmetic was never the problem. The unit was, and nobody had written it next to the number.';}
+draw();
+</script>
+</body></html>

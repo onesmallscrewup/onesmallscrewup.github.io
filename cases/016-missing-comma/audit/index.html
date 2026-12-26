@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Readings: Does your sentence say two things? · One Small Screwup</title>
+<meta name="description" content="Paste a sentence and see if it can be read two ways, with both versions side by side and a clear rewrite of each.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/016-missing-comma/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Two Readings"><meta property="og:description" content="Paste a sentence and see if it can be read two ways, with both versions side by side and a clear rewrite of each.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/016-missing-comma/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Two Readings</span></p>
+<h1 class="d">Does your sentence say two things?</h1><p>Paste one line from a contract, a message or a to-do list. It looks for the places where a sentence splits, and shows you both versions.</p></div><div id="priv" data-t="The sentence is checked in your browser and never leaves it."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fr{font:500 24px/1.6 var(--sans);margin:0}.fr mark{background:none;color:var(--red);border-bottom:3px solid var(--redd)}.dos{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}.dos ol{margin:12px 0 0;padding-left:26px;font-size:18px;line-height:1.6}.dos h3{margin:0;font-size:19px}.dos>div{border-top:4px solid var(--amb);padding-top:16px}.dos>div+div{border-color:var(--redd)}@media(max-width:760px){.dos{grid-template-columns:1fr}.fr{font-size:20px}}</style>
+<section class="panel"><p class="q">Start with one of these, or write your own</p><div id="o"></div><div class="field" style="margin-top:20px"><label for="t">Your sentence</label><textarea class="inp" id="t" rows="3" maxlength="400"></textarea></div></section>
+<section class="panel vivo" style="margin-top:22px"><p class="ver" id="v" aria-live="polite"></p><div id="r"></div></section>
+<script>
+const $=i=>document.getElementById(i),esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),E={ley:'The canning, processing, preserving, freezing, drying, marketing, storing, packing for shipment or distribution of food.',casa:'Clean the kitchen, paint the hall and bathroom doors.',fecha:'The deposit is refundable until 03/04, and we meet biweekly.',cena:'Bring water, chips, macaroni and cheese.'};
+const MES='January February March April May June July August September October November December'.split(' '),LEX=[[/\bbi-?weekly\b/i,'twice a week','every two weeks'],[/\bbi-?monthly\b/i,'twice a month','every two months'],[/\bnext (monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/i,(m)=>'the '+m[1]+' that comes first',(m)=>'the '+m[1]+' of next week'],[/\bmidnight on (\w+)/i,m=>'as '+m[1]+' begins',m=>'as '+m[1]+' ends'],[/\bmoved? (?:it |the \w+ )?(?:forward|up) (?:by )?(\w+ \w+)/i,m=>m[1]+' earlier',m=>m[1]+' later'],[/\bwithin (\d+) days\b/i,m=>m[1]+' calendar days',m=>m[1]+' working days'],[/\bwill not (\w+) because\b/i,m=>'it won\'t '+m[1]+', and here is why',m=>'it will '+m[1]+', for some other reason']];
+const mira=t=>{const F=[];t.split(/(?<=[.;!?])\s+/).forEach(f=>{const x=f.replace(/[.;!?]+$/,'').trim(),I=x.split(/,\s*/),u=I[I.length-1],m=u.match(/^(?!and |or )(.+?)\s+(and|or)\s+(.+)$/i);
+ if(I.length>1&&m){const a=I.slice(0,-1);F.push({t:'The end of the list can split in two.',m:[u,m[1]+' <mark>&#8203;'+m[2]+'</mark> '+m[3]],A:['Separate things',[...a,m[1],m[3]],[...a,m[1]].join(', ')+', '+m[2]+' '+m[3]+'.'],B:['One thing, with two halves',[...a,m[1]+' '+m[2]+' '+m[3]],a.join(', ')+', and also '+m[1]+' '+m[2]+' '+m[3]+' as one item.']});}
+ const h=x.match(/\b([a-z]+[^s\s])\s+(and|or)\s+([a-z]+[^s\s])\s+([a-z]+s)\b/i);if(h&&!/^(the|a|an|it|you|we|is|not|for|to)$/i.test(h[1])&&!/^(the|a|an|it|you|we|is|not|for|to|your|my|our)$/i.test(h[3]))F.push({t:`"${h[4]}" may belong to one word or to both.`,m:[h[0],h[1]+' '+h[2]+' '+h[3]+' <mark>'+h[4]+'</mark>'],A:['It belongs to the last word',[h[1],h[3]+' '+h[4]],x.replace(h[0],h[3]+' '+h[4]+' '+h[2]+' the '+h[1])+'.'],B:['It belongs to both',[h[1]+' '+h[4],h[3]+' '+h[4]],x.replace(h[0],h[1]+' '+h[4]+' '+h[2]+' '+h[3]+' '+h[4])+'.']});
+ const d=x.match(/\b(0?[1-9]|1[0-2])\/(0?[1-9]|1[0-2])\b/);if(d&&+d[1]!==+d[2]){const p=MES[d[1]-1]+' '+ +d[2],q=MES[d[2]-1]+' '+ +d[1];F.push({t:'That date is two different days.',m:[d[0],'<mark>'+d[0]+'</mark>'],A:['Read in the US',[p],x.replace(d[0],p)+'.'],B:['Read almost anywhere else',[q],x.replace(d[0],q)+'.']});}
+ LEX.forEach(([r,a,b])=>{const k=x.match(r);if(k){const g=z=>typeof z==='function'?z(k):z;F.push({t:`People read "${k[0]}" two ways.`,m:[k[0],'<mark>'+k[0]+'</mark>'],A:['Some read',[g(a)],x.replace(k[0],k[0]+' ('+g(a)+')')+'.'],B:['Others read',[g(b)],x.replace(k[0],k[0]+' ('+g(b)+')')+'.']});}});});return F;};
+let F=[];const pinta=()=>{const t=$('t').value.trim();F=mira(t);$('v').className='ver '+(!t?'':F.length?'mal':'bien');$('v').textContent=!t?'Waiting for a sentence.':F.length?F.length===1?'It says two things.':`It splits in ${F.length} places.`:'I can\'t find a second reading. Ask someone who doesn\'t know what you meant.';
+ $('r').innerHTML=F.map((f,i)=>`<div style="margin-top:${i?44:18}px"><p class="fr">${esc(t).replace(esc(f.m[0]),f.m[1])}</p><p class="note" style="font-size:17px;margin:10px 0 0">${esc(f.t)}</p><div class="dos">${['A','B'].map(z=>`<div><h3>${f[z][0]}</h3><ol>${f[z][1].map(y=>`<li>${esc(y)}</li>`).join('')}</ol><button class="btn o sm" style="margin-top:14px" data-i="${i}" data-z="${z}" type="button">Copy this version</button></div>`).join('')}</div></div>`).join('');};
+$('r').onclick=e=>{const b=e.target.closest('button');if(b)navigator.clipboard.writeText(F[b.dataset.i][b.dataset.z][2]).then(()=>toast('Copied. This one says one thing.'));};
+$('t').oninput=pinta;K.opts($('o'),[['ley','The $5 million sentence','Maine, before 2018'],['casa','The two doors','or is it one?'],['fecha','The deposit','a date and a habit'],['cena','The dinner','how many dishes?']],v=>{$('t').value=E[v];pinta();},'ley');
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://media.ca1.uscourts.gov/pdf.opinions/16-1901P-01A.pdf" target="_blank" rel="noopener">US Court of Appeals, First Circuit, No. 16-1901</a>. It finds lists without a last comma, shared nouns, numeric dates and a few words that people read two ways. It can miss others, and it isn't legal advice.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

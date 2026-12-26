@@ -43,13 +43,13 @@
 
 <script src="assets/fx.js"></script><script src="assets/kit.js"></script>
 <script type="module">
-// Los casos salen de data/casos.json (lo arma sitio.py), las herramientas de data/tools.json y los objetos de assets/cosas/.
+// Los casos salen de data/cases.json (lo arma sitio.py), las herramientas de data/tools.json y los objetos de assets/objects/.
 const esc=K.esc,$=id=>document.getElementById(id),img=(s,w=640,h=400)=>`<img src="assets/obj/${esc(s)}.webp" width="${w}" height="${h}" alt="" loading="lazy">`;
 const ico=(p,s=26)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-const [{casos},{tools,grupos}]=await Promise.all(['data/casos.json','data/tools.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).catch(()=>{$('led').innerHTML='<li class="note">The cases did not load. Refresh the page, or watch them on <a href="https://www.youtube.com/@OneSmallScrewup">YouTube</a>.</li>';return [{casos:[]},{tools:[],grupos:{}}];});
+const [{casos},{tools,grupos}]=await Promise.all(['data/cases.json','data/tools.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).catch(()=>{$('led').innerHTML='<li class="note">The cases did not load. Refresh the page, or watch them on <a href="https://www.youtube.com/@OneSmallScrewup">YouTube</a>.</li>';return [{casos:[]},{tools:[],grupos:{}}];});
 
 // 1. El escenario
-let st=null,k=0,turno=0;const u=c=>`casos/${esc(c.slug)}/`,kit=c=>c.recursos.find(r=>/^audit/.test(r.url));
+let st=null,k=0,turno=0;const u=c=>`cases/${esc(c.slug)}/`,kit=c=>c.recursos.find(r=>/^audit/.test(r.url));
 const pick=async(i,foco)=>{k=(i+casos.length)%casos.length;const c=casos[k],q=kit(c),yo=++turno;
  $('cur').innerHTML=`<h2>${esc(c.titulo)}</h2><p>${esc(c.gancho)}</p><div class="bt"><a class="btn y" href="${u(c)}">Open the case</a>${q?`<a class="btn o" href="${u(c)}${esc(q.url)}">${esc(q.nombre)}</a>`:''}</div>`;
  $('tray').querySelectorAll('button').forEach((b,j)=>{b.setAttribute('aria-checked',j===k);b.tabIndex=j===k?0:-1;if(j===k){if(foco)b.focus({preventScroll:true});const p=$('tray');p.scrollTo({left:b.parentElement.offsetLeft-p.clientWidth/2+58,behavior:foco===undefined?'auto':'smooth'});}});

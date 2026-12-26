@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mars Flight: Can you fly it to Mars? · One Small Screwup</title>
+<meta name="description" content="Make the decisions of the Mars Climate Orbiter&#x27;s nine months and see how high above Mars you arrive.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/023-mars-climate-orbiter/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Mars Flight"><meta property="og:description" content="Make the decisions of the Mars Climate Orbiter&#x27;s nine months and see how high above Mars you arrive.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/023-mars-climate-orbiter/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Mars Flight</span></p>
+<h1 class="d">Can you fly it to Mars?</h1><p>The plan is to pass 226 kilometers above Mars. Below 80, the ship is lost. You have nine months, and one file that might be lying to you.</p></div><div id="priv" data-t=""></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.vu svg{width:100%;height:auto;display:block;border-radius:12px;background:#080A10}.pasos{display:grid;gap:14px}.bare{font:500 21px/1.7 var(--sans);margin:14px 0 0}.bare mark{background:none;color:var(--red);border-bottom:3px solid var(--redd);font-weight:600}</style>
+<div class="two-col"><section class="panel"><p class="ver" id="h">December. You have a ship.</p><p id="tx" style="font-size:19px;line-height:1.55"></p><div class="acts" id="b"></div></section>
+<section class="panel vivo vu"><svg id="m" viewBox="0 0 760 430" role="img" aria-label="Height above Mars"></svg></section></div>
+<section class="panel" style="margin-top:22px"><p class="q">Now your own numbers</p><div class="field"><label for="t">A message with figures in it</label><textarea class="inp" id="t" rows="2" maxlength="300">It's 10 away. Dinner is at 7, and the shelf has to be 60 wide.</textarea></div><p class="bare" id="r"></p><p class="note" id="rn" style="font-size:17px"></p></section>
+<script>
+const $=i=>document.getElementById(i);let st={arch:0,q:0,b5:0},dial=226,real=57,ver=false;
+const Y=k=>330-k*1.05,mapa=()=>{const l=(k,c,t,w=2,d='')=>`<path d="M0 ${Y(k)+34}Q380 ${Y(k)-34} 760 ${Y(k)+34}" stroke="${c}" stroke-width="${w}" ${d?`stroke-dasharray="${d}"`:''} fill="none"/><text x="14" y="${Y(k)+54}" font-size="18" style="fill:${c}">${t}</text>`;
+ $('m').innerHTML=`<defs><radialGradient id="g" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#C5633A"/><stop offset="1" stop-color="#5C2413"/></radialGradient></defs>${Array.from({length:50},(_,i)=>`<circle cx="${(i*197)%760}" cy="${(i*89)%250}" r="${i%3?1:1.7}" fill="#fff" opacity=".55"/>`).join('')}<path d="M0 ${Y(80)+34}Q380 ${Y(80)-34} 760 ${Y(80)+34}V${Y(0)+34}Q380 ${Y(0)-34} 0 ${Y(0)+34}z" fill="#E5261F" opacity=".17"/><path d="M0 430V${Y(0)+34}Q380 ${Y(0)-34} 760 ${Y(0)+34}V430z" fill="url(#g)"/>${l(226,'#8FB6E8','226 km, the plan',2,'6 8')}${l(80,'#FF6A5C','80 km, below this it burns')}
+ <g transform="translate(400 ${Y(dial)-14})"><rect x="-16" y="-12" width="32" height="26" rx="3" fill="#E8BE55"/><rect x="18" y="-9" width="66" height="18" fill="#3E6FC2" stroke="#C9D6EA"/><circle cx="-4" cy="-19" r="10" fill="none" stroke="#fff" stroke-width="3"/><text x="0" y="-40" text-anchor="middle" font-size="24" style="fill:#fff;font-weight:600">${Math.round(dial)} km${ver?'':' ?'}</text></g>${ver?'':'<text x="746" y="34" text-anchor="end" font-size="18" style="fill:#fff">where you think you are</text>'}`;};
+const mueve=(a)=>new Promise(r=>{const d0=dial,t0=performance.now(),T=matchMedia('(prefers-reduced-motion: reduce)').matches?1:1100;const f=n=>{const u=Math.min(1,(n-t0)/T),e=u*u*(3-2*u);dial=d0+(a-d0)*e;mapa();u<1?requestAnimationFrame(f):r();};requestAnimationFrame(f);});
+const P=[
+()=>paso('December. The first puffs.','The ship fires a tiny jet to stay steady, and one team writes down how hard. The file says 1.00. The unit is missing.',[['Read the agreement and ask which unit','arch',1],['It says 1.00. That\'s clear enough','arch',0]]),
+()=>paso('April. Something looks odd.',st.arch?'You asked. The builder had written pounds. The file is fixed, and every puff now counts for what it really was.':'The ship is a little out of place, and nobody knows why. You mention it over coffee.',st.arch?[['Carry on','q',st.q]]:[['File it, so somebody has to answer','q',1],['Keep an eye on it','q',0]]),
+()=>paso('September 15. The last small burn.',st.arch||st.q?(st.q&&!st.arch?'Your form reached the builders. It took them an afternoon: pounds. ':'')+'The dial says 226, and this time the dial knows.':'The dial says 226. Perfect.',[['Keep measuring','',0]]),
+async()=>{if(bien())return P[++i]();await mueve(170);await mueve(150);paso('One week to go.','The number is falling: 226, then 170, then 150. That\'s still above 80. There\'s a fifth burn that would lift you 100 kilometers, and nobody has rehearsed it.',[['Use the fifth burn now','b5',1],['Wait for the next number','b5',0]]);},
+async()=>{if(!bien()&&!st.b5){await mueve(110);paso('One hour to go.','A hundred and ten. The number has dropped three times, always the same way.',[['Burn now, rehearsed or not','b5',1],['Trust the plan','b5',0]]);}else P[++i]();},
+async()=>{ver=true;real=(bien()?226:57)+(st.b5?100:0);await mueve(real);const ok=real>=80;paso(ok?'She\'s alive.':'The signal cuts out 49 seconds early.',ok?bien()?'You came in at 226 kilometers, right on the line. One question about a unit was worth nine months of flight.':'You came in at 157 kilometers. It isn\'t where you wanted to be, and the file is still wrong, but you have a ship and time to find out why.':'You were at 57 kilometers all along. The other numbers were only what you believed.',[['Fly it again','otra',0]]);}];
+let i=0;const bien=()=>st.arch||st.q,paso=(h,t,B)=>{$('h').textContent=h;$('h').className='ver '+(ver?real>=80?'bien':'mal':'');$('tx').textContent=t;$('b').innerHTML=B.map(([x,k,v],j)=>`<button class="btn ${j?'o':'y'}" data-k="${k}" data-v="${v}" type="button">${x}</button>`).join('');};
+$('b').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;$('b').innerHTML='';if(k==='otra'){st={arch:0,q:0,b5:0};dial=226;ver=false;i=0;mapa();P[0]();return;}if(k)st[k]=+b.dataset.v;P[++i]();};mapa();P[0]();
+const UN=/^\s*(%|°|º|st\b|nd\b|rd\b|th\b|[ap]\.?m\b|o'clock|min|minutes?|hours?|hrs?|h\b|days?|weeks?|months?|years?|sec|seconds?|s\b|miles?|mi\b|km|kilomet|met|m\b|cm|mm|feet|foot|ft|in\b|inch|yards?|blocks?|stops?|lbs?|pounds?|kg|kilos?|grams?|g\b|oz|ounces?|tons?|gallons?|liters?|ml|cups?|tbsp|tsp|dollars?|bucks|cents|usd|eur|people|kids|guests|boxes|pieces|pages|items|degrees|mph|psi|volts?|watts?|gb|mb|x\b|times)/i;
+const rev=()=>{const t=$('t').value;let n=0,tot=0;const h=t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])).replace(/([$€£]\s?)?\b\d[\d,.:/]*\d|([$€£]\s?)?\b\d/g,(m,a,b,p,s)=>{const o=typeof p==='number'?p:arguments[2];return '\u0001'+m+'\u0002';});const out=h.replace(/\u0001([^\u0002]*)\u0002([^\u0001]{0,14})/g,(z,m,d)=>{tot++;const ok=/[$€£]/.test(m)||UN.test(d)||/\d\/\d/.test(m)&&m.split('/').length>2;if(!ok)n++;return (ok?m:`<mark>${m}</mark>`)+d;});
+ $('r').innerHTML=out;$('rn').textContent=!tot?'There are no figures here.':n?`${n} of ${tot} ${tot>1?'numbers are':'number is'} missing a unit. Ten what? Seven whose time? Sixty of which?`:'Every number says what it is. The other side can\'t get it wrong.';};
+$('t').oninput=rev;rev();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf" target="_blank" rel="noopener">NASA, Mars Climate Orbiter Mishap Investigation Board, Phase I Report</a>. The altitudes on the dial and the real one come from NASA's report. The size of the fifth burn is ours, because it was never used.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

@@ -1,5 +1,5 @@
 // Escenario 3D del sitio: el objeto culpable de cada caso. La pieza roja es la que falló.
-// La regla lo lleva de "como debía" (0) a "lo que pasó" (1). Cada objeto vive en assets/cosas/<slug>.js.
+// La regla lo lleva de "como debía" (0) a "lo que pasó" (1). Cada objeto vive en assets/objects/<slug>.js.
 //   import { stage } from '../../assets/stage.js';  const s = await stage(div, '004-hubble-mirror');  s.set(.5)
 // Opciones: slider (true) dibuja la regla; auto (true) la recorre sola una vez; foto (false) deja el fondo limpio para las miniaturas.
 import * as T from './three.module.min.js';
@@ -52,7 +52,7 @@ function entorno(r) {
 
 let gl = null; // un solo WebGL por página: se comparte entre objetos
 export async function stage(box, slug, { slider = true, auto = true, foto = false, onset } = {}) {
-  const cosa = (await import(`./cosas/${slug}.js`)).default;
+  const cosa = (await import(`./objects/${slug}.js`)).default;
   await document.fonts?.ready;
   if (!box.st) {
     const canvas = document.createElement('canvas'); canvas.className = 'st-c'; canvas.setAttribute('role', 'img');
