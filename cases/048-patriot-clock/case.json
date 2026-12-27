@@ -1,0 +1,161 @@
+{
+ "num": "048",
+ "slug": "048-patriot-clock",
+ "titulo": "This Computer Can't Write One Tenth",
+ "gancho": "It gets really, really close. And twenty-eight people die in the gap.",
+ "resumen": "The Patriot's clock counted in tenths of a second, and a computer can't write one tenth exactly. It dropped a crumb on every tick. After a hundred hours without a restart the clock was off by a third of a second, so the radar looked for an incoming Scud in the wrong piece of sky. Two weeks earlier, a warning had said not to run it for \"very long\". It didn't say how long.",
+ "fecha": "February 25, 1991",
+ "grupo": "War and false alarms",
+ "ano": 1991,
+ "temas": [
+  "Computers",
+  "Warnings"
+ ],
+ "herramienta": "The Drifting Clock",
+ "costo": {
+  "v": "28",
+  "l": "people killed in one barracks"
+ },
+ "numeros": [
+  {
+   "v": "20 hours",
+   "l": "until the radar goes blind. Nobody wrote that down",
+   "rojo": true
+  },
+  {
+   "v": "100 hours",
+   "l": "it had been running"
+  },
+  {
+   "v": "⅓ second",
+   "l": "the clock was off"
+  },
+  {
+   "v": "1 day",
+   "l": "the fix arrived late"
+  }
+ ],
+ "linea": [
+  {
+   "t": "February 11",
+   "d": "The Israelis report it: after eight hours, the radar's box has slipped by a fifth."
+  },
+  {
+   "t": "February 16",
+   "d": "The new software is ready. It still has to be carried to every truck."
+  },
+  {
+   "t": "February 21",
+   "d": "A message warns about \"very long run times\". It gives no number.",
+   "rojo": true
+  },
+  {
+   "t": "February 25, evening",
+   "d": "One battery at Dhahran has been on for a hundred hours. It sees the Scud, looks in the wrong place and drops it."
+  },
+  {
+   "t": "February 26",
+   "d": "The new software lands in Dhahran."
+  }
+ ],
+ "leccion": "\"Turn it off every eight hours\" would've done it. These seven days are about putting the number in.",
+ "reto": [
+  {
+   "area": "Your last warning",
+   "icon": "audit",
+   "txt": "Paste a note you wrote and see which words should've been numbers.",
+   "url": "audit/#note",
+   "enlace": "Check your note"
+  },
+  {
+   "area": "The clock",
+   "icon": "cloud",
+   "txt": "Leave it running and watch the box slide off the missile.",
+   "url": "audit/",
+   "enlace": "Run the clock"
+  },
+  {
+   "area": "The recall you missed",
+   "icon": "card",
+   "txt": "See if there's a fix waiting for something you own.",
+   "tool": "recalls"
+  },
+  {
+   "area": "The new place",
+   "icon": "cloud",
+   "txt": "Check what a thing was built for before you use it for something else.",
+   "tool": "built-for"
+  },
+  {
+   "area": "The alarm",
+   "icon": "audit",
+   "txt": "Look at which warnings you skim.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Two numbers",
+   "icon": "card",
+   "txt": "Check that the two numbers you're counting on agree.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The one line",
+   "icon": "people",
+   "txt": "Rewrite the warning so a tired stranger gets it.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Simulator",
+   "para": "Watch a tiny error grow up",
+   "nombre": "The Drifting Clock",
+   "desc": "Leave the radar on and see how far off it looks. Then turn it off and on again.",
+   "url": "audit/"
+  },
+  {
+   "propio": true,
+   "tipo": "Note checker",
+   "para": "Does your warning say how long?",
+   "nombre": "Put the Number In",
+   "desc": "Paste a note. It marks every word that ought to be a number.",
+   "url": "audit/#note"
+  },
+  {
+   "tipo": "Official report",
+   "grupo": "record",
+   "para": "Read how it was found",
+   "nombre": "GAO report IMTEC-92-26",
+   "desc": "The table of hours and errors is at the end.",
+   "url": "https://cs.nyu.edu/exact/resource/mirror/patriot.htm"
+  },
+  {
+   "tipo": "University",
+   "grupo": "deeper",
+   "para": "See the arithmetic",
+   "nombre": "Douglas Arnold, The Patriot Missile Failure",
+   "desc": "One tenth in 24 bits, worked out by a math professor.",
+   "url": "https://www-users.cse.umn.edu/~arnold/disasters/patriot.html"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "GAO/IMTEC-92-26, Patriot Missile Defense (copy at NYU)",
+   "url": "https://cs.nyu.edu/exact/resource/mirror/patriot.htm"
+  },
+  {
+   "nombre": "Douglas Arnold, University of Minnesota",
+   "url": "https://www-users.cse.umn.edu/~arnold/disasters/patriot.html"
+  },
+  {
+   "nombre": "14th Quartermaster Detachment, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/14th_Quartermaster_Detachment"
+  },
+  {
+   "nombre": "MIM-104 Patriot, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot"
+  }
+ ]
+}

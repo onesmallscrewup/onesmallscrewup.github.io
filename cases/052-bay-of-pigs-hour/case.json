@@ -1,0 +1,169 @@
+{
+ "num": "052",
+ "slug": "052-bay-of-pigs-hour",
+ "titulo": "They Missed the War by an Hour",
+ "gancho": "It's the exact same moment on both clocks. And that's how you lose an hour.",
+ "resumen": "In April 1961 the White House allowed six Navy jets to protect American bombers over the Bay of Pigs for one hour, by \"local time\". Nicaragua, where the bombers took off, was an hour behind Cuba. The bombers got there with no jets, and four Americans died. Three official papers give three different reasons, and they can't all be true.",
+ "fecha": "April 19, 1961",
+ "grupo": "War and false alarms",
+ "ano": 1961,
+ "temas": [
+  "Handoffs",
+  "Warnings"
+ ],
+ "herramienta": "Whose Three O'Clock?",
+ "costo": {
+  "v": "1 hour",
+  "l": "between two clocks that were both right"
+ },
+ "numeros": [
+  {
+   "v": "1 hour",
+   "l": "apart, and nobody wrote down which city",
+   "rojo": true
+  },
+  {
+   "v": "4",
+   "l": "Americans killed that morning"
+  },
+  {
+   "v": "3",
+   "l": "official versions of why"
+  },
+  {
+   "v": "18 years",
+   "l": "until Pete Ray's body came home"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Past midnight",
+   "d": "The president says yes to six jets, for one hour, with no markings."
+  },
+  {
+   "t": "The order",
+   "d": "It says the bombers will arrive at 6:30, \"local time\".",
+   "rojo": true
+  },
+  {
+   "t": "Before dawn",
+   "d": "Six bombers leave Nicaragua, where it's an hour earlier than in Cuba."
+  },
+  {
+   "t": "At the beach",
+   "d": "No jets. Two bombers are shot down."
+  },
+  {
+   "t": "On the way home",
+   "d": "Somebody looks back, and there are the jets."
+  },
+  {
+   "t": "1961 to today",
+   "d": "Three papers blame three different things."
+  }
+ ],
+ "leccion": "\"Three o'clock\" isn't a time. \"Three o'clock in Denver\" is a time. These seven days are about saying the part everybody assumes.",
+ "reto": [
+  {
+   "area": "Your next call",
+   "icon": "cloud",
+   "txt": "Put in the cities and the time, and see everybody's clock.",
+   "url": "audit/",
+   "enlace": "Check the clocks"
+  },
+  {
+   "area": "The three papers",
+   "icon": "audit",
+   "txt": "Read all three and pick the one you believe.",
+   "url": "audit/#papers",
+   "enlace": "Read them"
+  },
+  {
+   "area": "The one word",
+   "icon": "people",
+   "txt": "Rewrite your last instruction so it can't be read two ways.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The other end",
+   "icon": "people",
+   "txt": "Ask someone in another place to read it back to you.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Two numbers",
+   "icon": "card",
+   "txt": "Check that you and they mean the same number.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The handoff",
+   "icon": "people",
+   "txt": "Leave a note that says the thing you'd forget to say.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "The reminder",
+   "icon": "audit",
+   "txt": "Clean up the alerts that go off at the wrong time.",
+   "tool": "alerts"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Clock checker",
+   "para": "Whose three o'clock is it?",
+   "nombre": "Whose Three O'Clock?",
+   "desc": "See everyone's clock for one call, and the weeks when the usual time breaks.",
+   "url": "audit/"
+  },
+  {
+   "propio": true,
+   "tipo": "You decide",
+   "para": "Which paper do you believe?",
+   "nombre": "Three Papers",
+   "desc": "The president's inquiry, the CIA and Alabama, side by side.",
+   "url": "audit/#papers"
+  },
+  {
+   "tipo": "State Department",
+   "grupo": "record",
+   "para": "Read the order itself",
+   "nombre": "The order of April 19, 1961",
+   "desc": "Document 140, with \"local time\" in it.",
+   "url": "https://www.globalsecurity.org/intell/library/reports/1997/frusX/136_150.html"
+  },
+  {
+   "tipo": "CIA history",
+   "grupo": "deeper",
+   "para": "See the CIA argue its side",
+   "nombre": "Jack Pfeiffer's history, volume IV",
+   "desc": "Secret for decades, and posted by the National Security Archive.",
+   "url": "https://nsarchive.gwu.edu/media/22205/ocr"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Taylor Committee report, 1961 (document 233)",
+   "url": "https://www.globalsecurity.org/intell/library/reports/1997/frusX/226_235.html"
+  },
+  {
+   "nombre": "Joint Chiefs order, April 19, 1961 (document 140)",
+   "url": "https://www.globalsecurity.org/intell/library/reports/1997/frusX/136_150.html"
+  },
+  {
+   "nombre": "CIA, Official History of the Bay of Pigs, volume IV",
+   "url": "https://nsarchive.gwu.edu/media/22205/ocr"
+  },
+  {
+   "nombre": "Encyclopedia of Alabama",
+   "url": "https://encyclopediaofalabama.org/article/bay-of-pigs-invasion-and-the-alabama-air-national-guard/"
+  },
+  {
+   "nombre": "Bay of Pigs Invasion, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+  }
+ ]
+}

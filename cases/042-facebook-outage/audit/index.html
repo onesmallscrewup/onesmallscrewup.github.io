@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Falls With It: What falls if you lose one key? · One Small Screwup</title>
+<meta name="description" content="A map of which of your accounts depends on which. Knock one out and see what falls. It never asks for a password.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/042-facebook-outage/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="What Falls With It"><meta property="og:description" content="A map of which of your accounts depends on which. Knock one out and see what falls. It never asks for a password.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/042-facebook-outage/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>What Falls With It</span></p>
+<h1 class="d">What falls if you lose one key?</h1><p>Mark what you use and how you get back in. Then tap one box to knock it out, and see everything that goes with it.</p></div><div id="priv" data-t="It never asks for a password, a name or an address. What you mark stays in this browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.mp{width:100%;height:auto;display:block;touch-action:manipulation}.mp g[role=button]{cursor:pointer}.mp g[role=button]:focus-visible rect{stroke-width:5}.ops{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.ops label{border:1px solid var(--line2);border-radius:999px;padding:9px 14px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}.ops label:has(input:checked){background:var(--yel);color:#111;border-color:var(--yel)}.ops label:focus-within{outline:2px solid currentColor;outline-offset:2px}.ops input{accent-color:#111}.dos{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:32px;align-items:start}@media(max-width:860px){.dos{grid-template-columns:1fr}}.dos h3{margin:0 0 4px}</style>
+<section class="panel"><div class="dos"><div><h3>What do you use?</h3><div class="ops" id="u"></div><h3>Where does the code go when you sign in to your email?</h3><div class="ops" id="c"></div><h3>How do you log in to the rest?</h3><div class="ops" id="l"></div><h3>Where are your passwords and spare codes?</h3><div class="ops" id="r"></div></div>
+<div><svg class="mp" id="m" viewBox="0 0 720 560" role="group" aria-label="Your accounts and what each one hangs from"></svg><p class="ver" id="v" aria-live="polite"></p><p id="k"></p><button type="button" class="btn o" id="z">Put everything back</button></div></div></section>
+<script>
+/*motor*/
+const CU={bank:'Bank',photos:'Photos',work:'Work or school',shop:'Shopping',chat:'Messages',social:'Social media',home:'Smart home',money:'Payment apps'};
+// red(e): e={u:[cuentas],c:'phone'|'app'|'paper'|'none',l:'email'|'google'|'manager',r:'email'|'phone'|'manager'|'paper'} -> {nodo:[de qué cuelga]}. Cae si cae cualquiera de los que necesita.
+function red(e){const n={phone:[],email:[]};if(e.r==='manager'||e.l==='manager')n.manager=['phone'];
+ if((e.c==='phone'||e.c==='app')&&e.r!=='paper')n.email.push('phone');
+ for(const k of e.u){n[k]=e.l==='manager'?['manager']:['email'];if(k==='chat')n[k]=['phone'];if((k==='bank'||k==='money')&&!n[k].includes('phone'))n[k].push('phone');}
+ if(e.r==='paper'){n.paper=[];if(n.manager)n.manager=[];}return n;}
+function cae(n,x){const f=new Set([x]);let c=1;while(c){c=0;for(const k in n)if(!f.has(k)&&n[k].some(d=>f.has(d))){f.add(k);c=1;}}return f;}
+const peor=n=>Object.keys(n).filter(k=>k!=='paper').map(k=>[k,cae(n,k).size-1]).sort((a,b)=>b[1]-a[1])[0];
+/*fin*/
+const $=i=>document.getElementById(i),NM={...CU,phone:'Phone',email:'Main email',manager:'Password app',paper:'Paper in a drawer'};
+const E=K.store?.get?.('falls')||{u:['bank','photos','shop','chat','social'],c:'phone',l:'email',r:'email'};let roto=null;
+const op=(id,t,o,m)=>{$(id).innerHTML=Object.entries(o).map(([k,v])=>`<label><input type="${m?'checkbox':'radio'}" name="${id}" value="${k}" ${(m?E[id].includes(k):E[id]===k)?'checked':''}>${v}</label>`).join('');$(id).onchange=()=>{const s=[...$(id).querySelectorAll('input:checked')].map(i=>i.value);E[id]=m?s:s[0];try{K.store.set('falls',E);}catch{}roto=null;pinta();};};
+op('u','',CU,1);op('c','',{phone:'A text to my phone',app:'An app on my phone',none:'I only use a password'});op('l','',{email:'A password for each one, reset by email',google:'The "log in with" button',manager:'A password app'});op('r','',{email:'In my email',phone:'On my phone',manager:'In a password app',paper:'On paper, in a drawer'});
+function pinta(){const n=red(E),ks=Object.keys(n),B=['paper','phone','email','manager'].filter(k=>k in n),A=ks.filter(k=>k in CU),p={},f=roto&&roto in n?cae(n,roto):new Set();
+if(!(roto in n))roto=null;B.forEach((k,i)=>p[k]=[720*(i+.5)/B.length,470]);const c=Math.min(4,A.length)||1;A.forEach((k,i)=>{const fi=Math.floor(i/4),en=Math.min(4,A.length-fi*4);p[k]=[720*((i%4)+.5)/en,70+fi*130];});void c;
+let s='';for(const k in n)for(const d of n[k]){const [x,y]=p[k],[a,b]=p[d],r=f.has(k)&&f.has(d),mis=y===b;s+=`<path d="M${a} ${b-30}${mis?`C${a} ${b-100} ${x} ${b-100} ${x} ${y-30}`:`C${a} ${b-130} ${x} ${y+130} ${x} ${y+30}`}" fill="none" stroke="${r?'#E5261F':'currentColor'}" stroke-opacity="${r?1:.35}" stroke-width="${r?4:2.5}" ${r?'stroke-dasharray="4 9"':''}/>`;}
+for(const k of ks){const [x,y]=p[k],r=f.has(k),w=164;s+=`<g role="button" tabindex="0" data-k="${k}" aria-label="Knock out ${NM[k]}${r?', fallen':''}" transform="translate(${x} ${y+(r?10:0)}) rotate(${r?(k===roto?0:5):0})"><rect x="${-w/2}" y="-30" width="${w}" height="60" rx="10" fill="${r?'#E5261F':'var(--bg)'}" stroke="${r?'#E5261F':'currentColor'}" stroke-width="2.5"/><text y="7" text-anchor="middle" font-size="19" font-weight="600" fill="${r?'#fff':'currentColor'}">${NM[k]}</text></g>`;}
+$('m').innerHTML=s;const w=peor(n),t=f.size-1;
+$('v').textContent=roto?(t?`Without your ${NM[roto].toLowerCase()}, ${t} other ${t===1?'thing goes':'things go'}: ${[...f].filter(k=>k!==roto).map(k=>NM[k].toLowerCase()).join(', ')}.`:`Only that one goes. Nothing else hangs from it.`):w[1]?`Your heaviest box is your ${NM[w[0]].toLowerCase()}. Tap it.`:'Nothing you marked hangs from anything else.';
+$('k').textContent=E.r==='email'?'Your spare codes are in your email. If the email is what you lose, the spare key is inside the locked house.':E.r==='phone'?'Your spare codes are on the phone that also gets the codes. Losing it takes both.':E.r==='paper'?'Paper keeps working when the phone is gone. Tell one person which drawer.':'Check how you would open that app from a new phone.';}
+$('m').onclick=e=>{const g=e.target.closest('g[data-k]');if(!g)return;roto=roto===g.dataset.k?null:g.dataset.k;pinta();};
+$('m').onkeydown=e=>{if(e.key!=='Enter'&&e.key!==' ')return;const g=e.target.closest('g[data-k]');if(!g)return;e.preventDefault();const k=g.dataset.k;roto=roto===k?null:k;pinta();$('m').querySelector(`[data-k="${k}"]`)?.focus();};
+$('z').onclick=()=>{roto=null;pinta();};pinta();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/" target="_blank" rel="noopener">Meta Engineering, More details about the October 4 outage (2021)</a>. The map only knows what you marked. A site may offer other ways back in, so check the recovery page of the accounts that matter most.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

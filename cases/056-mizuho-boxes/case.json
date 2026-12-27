@@ -1,0 +1,164 @@
+{
+ "num": "056",
+ "slug": "056-mizuho-boxes",
+ "titulo": "He Typed the Price in the Wrong Box",
+ "gancho": "Two boxes on a screen, and he mixed them up. It cost more than three hundred million dollars.",
+ "resumen": "In December 2005 a trader at Mizuho Securities meant to sell one share for 610,000 yen. He sold 610,000 shares for one yen each, forty-one times the whole company. A warning came up, and he clicked past it like every other day. He tried to cancel 85 seconds later, and a bug at the Tokyo exchange wouldn't let him.",
+ "fecha": "December 8, 2005",
+ "grupo": "Money and code",
+ "ano": 2005,
+ "temas": [
+  "Money",
+  "Computers"
+ ],
+ "herramienta": "The Two-Box Test",
+ "costo": {
+  "v": "40 billion yen",
+  "l": "more than $300 million, mostly in sixteen minutes"
+ },
+ "numeros": [
+  {
+   "v": "2",
+   "l": "boxes mixed up",
+   "rojo": true
+  },
+  {
+   "v": "41 times",
+   "l": "every share the company had"
+  },
+  {
+   "v": "1 min 25 s",
+   "l": "until he hit cancel"
+  },
+  {
+   "v": "0",
+   "l": "times the cancel button worked"
+  }
+ ],
+ "linea": [
+  {
+   "t": "9:27:56",
+   "d": "The order goes in with the price and the number swapped. A warning shows up, and he presses OK.",
+   "rojo": true
+  },
+  {
+   "t": "One second later",
+   "d": "Traders notice and start buying."
+  },
+  {
+   "t": "9:29",
+   "d": "He hits cancel. Nothing happens."
+  },
+  {
+   "t": "9:30",
+   "d": "The price hits the bottom for the day."
+  },
+  {
+   "t": "The same morning",
+   "d": "His own company buys back what it can."
+  },
+  {
+   "t": "Days later",
+   "d": "The exchange admits the cancel button had a bug."
+  }
+ ],
+ "leccion": "A warning that always looks the same is a door you've learned to walk through. These seven days are about fixing the screen, since you can't fix the person.",
+ "reto": [
+  {
+   "area": "Two boxes",
+   "icon": "card",
+   "txt": "Type a few orders fast and see what you'd have lost.",
+   "url": "audit/",
+   "enlace": "Take the test"
+  },
+  {
+   "area": "The OK button",
+   "icon": "audit",
+   "txt": "Rewrite the warning so it says what's about to happen.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "Same warning, every day",
+   "icon": "audit",
+   "txt": "Find the alerts you close without reading.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The cancel button",
+   "icon": "flame",
+   "txt": "Check that undo really works before you need it.",
+   "tool": "built-for"
+  },
+  {
+   "area": "Two numbers",
+   "icon": "card",
+   "txt": "Say both numbers out loud with their units.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The second pair of eyes",
+   "icon": "people",
+   "txt": "Choose who checks the big ones.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "\"Please cancel this\"",
+   "icon": "people",
+   "txt": "Write the message for the next time you slip.",
+   "tool": "oops-message"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Would you have read the warning?",
+   "nombre": "The Two-Box Test",
+   "desc": "Eight orders against the clock, and a screen that isn't on your side.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "News report",
+   "grupo": "record",
+   "para": "How it looked the next day",
+   "nombre": "Associated Press, December 9, 2005",
+   "desc": "What the company and the exchange said at first.",
+   "url": "https://www.nbcnews.com/news/amp/wbna10394551"
+  },
+  {
+   "tipo": "News report",
+   "grupo": "record",
+   "para": "See who said sorry",
+   "nombre": "BBC News, December 9, 2005",
+   "desc": "The apology and the early numbers.",
+   "url": "http://news.bbc.co.uk/2/hi/business/4512962.stm"
+  },
+  {
+   "tipo": "In Japanese",
+   "grupo": "deeper",
+   "para": "Follow it second by second",
+   "nombre": "The J-Com order, Japanese Wikipedia",
+   "desc": "The timeline, the bug and the court case. Your browser can translate it.",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%82%A4%E3%82%B3%E3%83%A0%E6%A0%AA%E5%A4%A7%E9%87%8F%E8%AA%A4%E7%99%BA%E6%B3%A8%E4%BA%8B%E4%BB%B6"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Associated Press, December 9, 2005",
+   "url": "https://www.nbcnews.com/news/amp/wbna10394551"
+  },
+  {
+   "nombre": "BBC News, December 9, 2005",
+   "url": "http://news.bbc.co.uk/2/hi/business/4512962.stm"
+  },
+  {
+   "nombre": "J-Com order, summary with sources (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%82%A4%E3%82%B3%E3%83%A0%E6%A0%AA%E5%A4%A7%E9%87%8F%E8%AA%A4%E7%99%BA%E6%B3%A8%E4%BA%8B%E4%BB%B6"
+  },
+  {
+   "nombre": "Mizuho Securities, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Mizuho_Securities"
+  }
+ ]
+}

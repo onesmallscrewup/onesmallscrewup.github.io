@@ -1,0 +1,157 @@
+{
+ "num": "051",
+ "slug": "051-citicorp-bolts",
+ "titulo": "The Skyscraper Nobody Warned You About",
+ "gancho": "One storm could knock over a brand-new skyscraper, and the people inside weren't told.",
+ "resumen": "In 1978 a student's question made the engineer of New York's Citicorp tower check the wind from the corner. With bolts where he'd planned welds, his numbers said a big enough storm could bring down 59 floors. Welders fixed it at night for weeks while the offices filled up every morning. The bank said there was no danger, and the newspapers were on strike.",
+ "fecha": "Summer 1978",
+ "grupo": "Cities and industry",
+ "ano": 1978,
+ "temas": [
+  "Building",
+  "Warnings"
+ ],
+ "herramienta": "Push the Building",
+ "costo": {
+  "v": "1 in 16",
+  "l": "the chance each year, by his own numbers"
+ },
+ "numeros": [
+  {
+   "v": "160%",
+   "l": "more pull on the bolts, with wind from the corner",
+   "rojo": true
+  },
+  {
+   "v": "200+",
+   "l": "joints welded at night"
+  },
+  {
+   "v": "400 tons",
+   "l": "of concrete floating in the roof"
+  },
+  {
+   "v": "0",
+   "l": "newspapers printing that week"
+  }
+ ],
+ "linea": [
+  {
+   "t": "June 1978",
+   "d": "A student asks about the legs. The engineer explains, then sits down to check the corner."
+  },
+  {
+   "t": "The bolts",
+   "d": "He finds out the joints were bolted to save money.",
+   "rojo": true
+  },
+  {
+   "t": "August",
+   "d": "He tells the bank. Welding starts, at night."
+  },
+  {
+   "t": "September 1",
+   "d": "Hurricane Ella heads for New York with the job half done. She turns away."
+  },
+  {
+   "t": "1995",
+   "d": "A magazine tells the story. The people who worked there read it for the first time."
+  },
+  {
+   "t": "Years later",
+   "d": "Government engineers run it again. The corner may not have been that bad."
+  }
+ ],
+ "leccion": "A dumb question made him say it out loud, and he heard it. These seven days are about explaining the thing you're surest of.",
+ "reto": [
+  {
+   "area": "Your plan",
+   "icon": "people",
+   "txt": "Answer six dumb questions about it. Watch for the one that slows you down.",
+   "url": "audit/#ask",
+   "enlace": "Get the questions"
+  },
+  {
+   "area": "The tower",
+   "icon": "flame",
+   "txt": "Move the legs, swap the bolts, cut the power and push.",
+   "url": "audit/",
+   "enlace": "Push the building"
+  },
+  {
+   "area": "The phone call",
+   "icon": "people",
+   "txt": "Explain it to someone who doesn't know anything about it.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The swap",
+   "icon": "audit",
+   "txt": "Find the small change nobody told you about.",
+   "tool": "downstream"
+  },
+  {
+   "area": "\"Looks good\"",
+   "icon": "audit",
+   "txt": "See what you approved without reading.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "When the power's out",
+   "icon": "cloud",
+   "txt": "Check whether your safety net needs electricity.",
+   "tool": "built-for"
+  },
+  {
+   "area": "The people at the desks",
+   "icon": "people",
+   "txt": "Write the message you'd want to get.",
+   "tool": "oops-message"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Push it yourself",
+   "para": "Would your tower stand up to the corner wind?",
+   "nombre": "Push the Building",
+   "desc": "Legs, bolts, power and wind. Find the storm that breaks it.",
+   "url": "audit/"
+  },
+  {
+   "propio": true,
+   "tipo": "Six questions",
+   "para": "Where's the weak spot in your plan?",
+   "nombre": "Dumb Questions",
+   "desc": "It asks. You answer. It marks the ones where you guessed.",
+   "url": "audit/#ask"
+  },
+  {
+   "tipo": "Magazine",
+   "grupo": "record",
+   "para": "Read the story as it came out",
+   "nombre": "The Fifty-Nine-Story Crisis",
+   "desc": "Joe Morgenstern in The New Yorker, 1995, kept online by Duke University.",
+   "url": "https://people.duke.edu/~hpgavin/cee421/citicorp1.htm"
+  },
+  {
+   "tipo": "Summary",
+   "grupo": "deeper",
+   "para": "See what changed since",
+   "nombre": "Citicorp Center engineering crisis",
+   "desc": "The student, the later study and the open questions.",
+   "url": "https://en.wikipedia.org/wiki/Citicorp_Center_engineering_crisis"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Joe Morgenstern, The New Yorker, May 29, 1995 (copy at Duke University)",
+   "url": "https://people.duke.edu/~hpgavin/cee421/citicorp1.htm"
+  },
+  {
+   "nombre": "Citicorp Center engineering crisis, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Citicorp_Center_engineering_crisis"
+  }
+ ]
+}

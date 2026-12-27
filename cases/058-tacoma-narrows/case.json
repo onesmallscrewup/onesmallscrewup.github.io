@@ -1,0 +1,164 @@
+{
+ "num": "058",
+ "slug": "058-tacoma-narrows",
+ "titulo": "They Made the Bridge Too Thin",
+ "gancho": "This bridge is waving like a flag. There's a dog on it.",
+ "resumen": "The first Tacoma Narrows Bridge was meant to have a deep open frame under the road. A cheaper plan swapped it for a solid beam eight feet tall. The bridge bounced from the day it opened, and people paid to ride it. On November 7, 1940, in a 42-mile-an-hour wind, it began to twist, and an hour later it fell. Three people had tried to save a dog named Tubby.",
+ "fecha": "November 7, 1940",
+ "grupo": "Cities and industry",
+ "ano": 1940,
+ "temas": [
+  "Building",
+  "Money"
+ ],
+ "herramienta": "Pick the Beam",
+ "costo": {
+  "v": "One bridge",
+  "l": "four months old, and a dog named Tubby"
+ },
+ "numeros": [
+  {
+   "v": "8 feet",
+   "l": "of solid beam instead of a deep open frame",
+   "rojo": true
+  },
+  {
+   "v": "42 mph",
+   "l": "wind on the last morning"
+  },
+  {
+   "v": "28 feet",
+   "l": "up and down at the edges"
+  },
+  {
+   "v": "5 days",
+   "l": "from the professor's report to the fall"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1938",
+   "d": "The state draws a deep open frame. A cheaper design with a thin solid beam wins.",
+   "rojo": true
+  },
+  {
+   "t": "July 1940",
+   "d": "It opens, bouncing. People call it Galloping Gertie."
+  },
+  {
+   "t": "November 2",
+   "d": "A professor's report says cut holes in it or curve the front."
+  },
+  {
+   "t": "November 7, 10:03 a.m.",
+   "d": "Something lets go, and the bounce turns into a twist."
+  },
+  {
+   "t": "About 11:00",
+   "d": "The middle falls into the water."
+  },
+  {
+   "t": "1950",
+   "d": "The new bridge opens with a deep frame full of holes."
+  }
+ ],
+ "leccion": "Somebody asked if they really needed all that. It's a good question, as long as you stay for the answer. These seven days are about the part you took out.",
+ "reto": [
+  {
+   "area": "The beam",
+   "icon": "flame",
+   "txt": "Pick one and turn up the wind. The dog gets off in time.",
+   "url": "audit/",
+   "enlace": "Open the bridge"
+  },
+  {
+   "area": "Built for what?",
+   "icon": "audit",
+   "txt": "Check what your own shortcut was made to carry.",
+   "tool": "built-for"
+  },
+  {
+   "area": "It always does that",
+   "icon": "audit",
+   "txt": "Write down the odd thing everybody's used to.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The report",
+   "icon": "people",
+   "txt": "Make sure bad news has a date on it, too.",
+   "tool": "review-report"
+  },
+  {
+   "area": "Close it or not",
+   "icon": "people",
+   "txt": "Decide now what would make you stop.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The policy",
+   "icon": "card",
+   "txt": "Look at what you pay for every month, and what it really covers.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "Looks good",
+   "icon": "cloud",
+   "txt": "Ask for a real check, instead of a nod.",
+   "tool": "looks-good"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Which beam would you buy?",
+   "nombre": "Pick the Beam",
+   "desc": "Three beams, one wind dial, and a dog who gets off in time.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "State history",
+   "grupo": "record",
+   "para": "Read how it fell",
+   "nombre": "WSDOT: The collapse",
+   "desc": "The last morning, from the people who own the bridge now.",
+   "url": "https://wsdot.wa.gov/tnbhistory/collapse.htm"
+  },
+  {
+   "tipo": "State history",
+   "grupo": "deeper",
+   "para": "Meet the dog",
+   "nombre": "WSDOT: Tubby trivia",
+   "desc": "Who went out for him, and what the state paid.",
+   "url": "https://wsdot.wa.gov/tnbhistory/tubby-trivia.htm"
+  },
+  {
+   "tipo": "State history",
+   "grupo": "deeper",
+   "para": "Meet the man who kept the insurance money",
+   "nombre": "WSDOT: Stories of the aftermath",
+   "desc": "He never told his company about the policy.",
+   "url": "https://wsdot.wa.gov/tnbhistory/stories-aftermath.htm"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "WSDOT, Tacoma Narrows Bridge history: Collapse",
+   "url": "https://wsdot.wa.gov/tnbhistory/collapse.htm"
+  },
+  {
+   "nombre": "WSDOT, Tubby trivia",
+   "url": "https://wsdot.wa.gov/tnbhistory/tubby-trivia.htm"
+  },
+  {
+   "nombre": "WSDOT, Stories of the aftermath",
+   "url": "https://wsdot.wa.gov/tnbhistory/stories-aftermath.htm"
+  },
+  {
+   "nombre": "Tacoma Narrows Bridge (1940), summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+  }
+ ]
+}

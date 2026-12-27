@@ -1,0 +1,10 @@
+// Dos cables en su bloque: en el rojo, la funda con el nombre bajó de más y la punta ya no entra completa.
+export default { n: 'Two wires in a terminal block', de: 'Pushed all the way in', a: 'The one that let go', d: 'from the outside it looks the same', v: t => t < .3 ? 'seated' : t < .8 ? 'sleeve too low' : 'loose', cam: { yaw: -.55, alto: .42, dist: 6.9, y: .72 },
+  crea(k) {
+    const { T, std, cil, caja, grupo, tubo, sm, lp, forma, ext } = k, R = Math.PI / 2, bl = std('#D9D4C6', 0, .5);
+    const rot = t => { const c = document.createElement('canvas'); c.width = 1024; c.height = 620; const g = c.getContext('2d'); g.fillStyle = '#FBF8EF'; g.fillRect(0, 0, 1024, 620); g.fillStyle = '#16181D'; g.font = '700 150px "IBM Plex Mono",monospace'; g.textAlign = 'center'; g.textBaseline = 'middle'; for (const x of [128, 384, 640, 896]) { g.save(); g.translate(x, 310); g.rotate(R); g.fillText(t, 0, 0); g.restore(); } const x = new T.CanvasTexture(c); x.colorSpace = T.SRGBColorSpace; x.anisotropy = 4; return x; };
+    for (let i = -2; i <= 2; i++) { const f = forma(.86, 1.9, .06), h = new T.Path(); h.absarc(0, -.18, .3, 0, 6.2832, true); f.holes.push(h); ext(f, .9, bl, i * .9, .98, -.5, .02); caja(.4, .14, .04, 'negro', i * .9, 1.58, -.04, .01); caja(.7, 1.2, .05, 'negro', i * .9, .8, -.7, .01); }
+    const hilo = (x, txt, capa) => { const g = grupo(x, .8, 0), f = grupo(0, 0, 0, g); const a = cil(.1, .1, .7, 'cobre', 0, 0, -.36, g); a.rotation.x = R; const c = cil(.2, .15, .24, 'azul', 0, 0, .04, g); c.rotation.x = R; const m = std('#FFFFFF', 0, .55, { map: rot(txt) }), s = cil(.265, .265, 1, m, 0, 0, 0, f); s.rotation.set(R, 0, 0); s.rotation.order = 'ZYX'; tubo([[0, 0, .1], [0, 0, 1.1], [0, -.12, 1.7], [0, -.76, 2.1]], .2, capa, g); return { g, f }; };
+    const b = hilo(.9, 'WIRE 2', 'goma'), m = hilo(-.9, 'WIRE 1', 'rojo');
+    return t => { const u = sm(0, .5, t), v = sm(.6, 1, t); b.f.position.z = .72; m.f.position.z = lp(.72, .5, u); m.g.position.z = .22 * u + .3 * v; m.g.position.y = .8 - .05 * v; m.g.rotation.x = .07 * v; };
+  } };

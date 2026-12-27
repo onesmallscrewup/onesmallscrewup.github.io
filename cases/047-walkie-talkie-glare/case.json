@@ -1,0 +1,169 @@
+{
+ "num": "047",
+ "slug": "047-walkie-talkie-glare",
+ "titulo": "The Building That Melted a Jaguar",
+ "gancho": "A parked Jaguar melted in London, and the weapon was thirty-seven floors tall.",
+ "resumen": "In the summer of 2013 a curved glass tower in London, 20 Fenchurch Street, bounced the sun onto one spot of the street below. It warped a parked Jaguar and fried an egg on the sidewalk. The architect had seen it coming and drew long fins to break up the light. Somewhere along the line the fins were cut from the job.",
+ "fecha": "August 2013",
+ "grupo": "Cities and industry",
+ "ano": 2013,
+ "temas": [
+  "Money",
+  "Handoffs"
+ ],
+ "herramienta": "Cook the Street",
+ "costo": {
+  "v": "£946",
+  "l": "paid for one melted Jaguar"
+ },
+ "numeros": [
+  {
+   "v": "196 °F",
+   "l": "measured on the street",
+   "rojo": true
+  },
+  {
+   "v": "97 °F",
+   "l": "what the drawings had predicted"
+  },
+  {
+   "v": "37",
+   "l": "floors of glass, bent inward"
+  },
+  {
+   "v": "3",
+   "l": "parking spots closed"
+  }
+ ],
+ "linea": [
+  {
+   "t": "2010",
+   "d": "Another curved hotel by the same architect, in Las Vegas, burns guests by the pool."
+  },
+  {
+   "t": "The drawings",
+   "d": "The team spots the glare and adds long fins across the glass."
+  },
+  {
+   "t": "The cut",
+   "d": "The fins come off the job. The architect believed it was to save money.",
+   "rojo": true
+  },
+  {
+   "t": "August 2013",
+   "d": "Martin Lindsay parks his Jaguar for two hours and finds it warped."
+  },
+  {
+   "t": "September 2013",
+   "d": "Three parking spots close and a net goes up."
+  },
+  {
+   "t": "2014",
+   "d": "A permanent sunshade goes on. It's fins, basically."
+  }
+ ],
+ "leccion": "The list said \"fins\". It didn't say what they were stopping. These seven days are about finishing that sentence before you cut something.",
+ "reto": [
+  {
+   "area": "The street",
+   "icon": "flame",
+   "txt": "Bend the building, move the sun and try to miss the Jaguar.",
+   "url": "audit/",
+   "enlace": "Cook the street"
+  },
+  {
+   "area": "The thing you want to cut",
+   "icon": "card",
+   "txt": "See what you pay for each month before you pick what goes.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "What it's holding back",
+   "icon": "audit",
+   "txt": "Follow the cut and see what it touches further on.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The next person's list",
+   "icon": "people",
+   "txt": "Write down why it's there, so nobody cuts it by mistake.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "Same trick, new place",
+   "icon": "cloud",
+   "txt": "Check what your plan was built for.",
+   "tool": "built-for"
+  },
+  {
+   "area": "A second pair of eyes",
+   "icon": "people",
+   "txt": "Ask someone to stand where the car was.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The man who said it",
+   "icon": "audit",
+   "txt": "Read how the architect owned up to it.",
+   "url": "https://www.theguardian.com/artanddesign/2013/sep/06/walkie-talkie-architect-predicted-reflection-sun-rays",
+   "enlace": "Read the interview"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Toy model",
+   "para": "Can you bend the tower and miss the Jaguar?",
+   "nombre": "Cook the Street",
+   "desc": "Change the curve, move the sun and see where the light lands.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Interview",
+   "grupo": "record",
+   "para": "Hear it from the architect",
+   "nombre": "The Guardian, Rafael Viñoly",
+   "desc": "\"We made a lot of mistakes with this building.\"",
+   "url": "https://www.theguardian.com/artanddesign/2013/sep/06/walkie-talkie-architect-predicted-reflection-sun-rays"
+  },
+  {
+   "tipo": "News report",
+   "grupo": "record",
+   "para": "See the car",
+   "nombre": "New Atlas: skyscraper melts Jaguar",
+   "desc": "What the owner found when he came back.",
+   "url": "https://newatlas.com/walkie-talkie-skyscraper-melts-jaguar/28917/"
+  },
+  {
+   "tipo": "Science",
+   "grupo": "deeper",
+   "para": "How engineers worked it out later",
+   "nombre": "Discover Magazine",
+   "desc": "A computer model finds the car and the doormat.",
+   "url": "https://www.discovermagazine.com/cars-started-to-melt-on-the-street-underneath-a-skyscraper-because-of-this-design-flaw-49970"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "The Guardian, September 6, 2013",
+   "url": "https://www.theguardian.com/artanddesign/2013/sep/06/walkie-talkie-architect-predicted-reflection-sun-rays"
+  },
+  {
+   "nombre": "20 Fenchurch Street, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/20_Fenchurch_Street"
+  },
+  {
+   "nombre": "New Atlas, on Martin Lindsay's Jaguar",
+   "url": "https://newatlas.com/walkie-talkie-skyscraper-melts-jaguar/28917/"
+  },
+  {
+   "nombre": "Channel 4 News",
+   "url": "https://channel4.com/news/walkie-talkie-melt-car-london-skyscraper-building"
+  },
+  {
+   "nombre": "Discover Magazine",
+   "url": "https://www.discovermagazine.com/cars-started-to-melt-on-the-street-underneath-a-skyscraper-because-of-this-design-flaw-49970"
+  }
+ ]
+}

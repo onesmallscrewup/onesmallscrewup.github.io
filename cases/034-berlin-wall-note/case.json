@@ -1,0 +1,169 @@
+{
+ "num": "034",
+ "slug": "034-berlin-wall-note",
+ "titulo": "He Opened the Berlin Wall by Accident",
+ "gancho": "A tired spokesman read a sheet of paper on live television. It didn't say when the rule started, so he guessed.",
+ "resumen": "On November 9, 1989, East Germany had a new travel rule. People could apply for a visa and get it quickly. The spokesman, Günter Schabowski, hadn't been in the room when it was discussed. Asked when it took effect, he looked at his papers and said: immediately, without delay. The evening news carried it, and crowds walked to the crossings. At Bornholmer Street the officer in charge of passport control, Harald Jäger, called his superiors all evening, got no order, and opened the barrier.",
+ "fecha": "November 9, 1989",
+ "grupo": "War and false alarms",
+ "ano": 1989,
+ "temas": [
+  "Missing information",
+  "Pressure"
+ ],
+ "herramienta": "The Missing Line",
+ "costo": {
+  "v": "28 years",
+  "l": "of a closed wall, opened in one evening"
+ },
+ "numeros": [
+  {
+   "v": "1 page",
+   "l": "with no start time on it",
+   "rojo": true
+  },
+  {
+   "v": "80",
+   "l": "people at three crossings, early in the evening"
+  },
+  {
+   "v": "500 to 1,000",
+   "l": "at one crossing by 9:30"
+  },
+  {
+   "v": "0",
+   "l": "orders to open the gate"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The rule",
+   "d": "The government types up a fix: apply to travel, and the office says yes quickly."
+  },
+  {
+   "t": "6:00 p.m.",
+   "d": "The spokesman sits down in front of the press with a sheet he has barely seen."
+  },
+  {
+   "t": "6:53 p.m.",
+   "d": "Near the end, he announces the new travel rule."
+  },
+  {
+   "t": "The question",
+   "d": "When does it take effect? He checks the page and says: immediately, without delay.",
+   "rojo": true
+  },
+  {
+   "t": "Bornholmer Street",
+   "d": "People arrive and ask to cross. The guards know nothing about it."
+  },
+  {
+   "t": "9:30 p.m.",
+   "d": "Between five hundred and a thousand people are at the gate. The loudest are let out, and the rest push."
+  },
+  {
+   "t": "Before midnight",
+   "d": "With no order from anybody, Harald Jäger has the barrier opened."
+  }
+ ],
+ "leccion": "Everybody who wrote the page knew when it started, so nobody typed it. These seven days are about finding the line you left out.",
+ "reto": [
+  {
+   "area": "The message",
+   "icon": "card",
+   "txt": "Paste the last thing you sent to a group. See what a stranger would have to guess.",
+   "url": "audit/",
+   "enlace": "Check your message"
+  },
+  {
+   "area": "The handoff",
+   "icon": "people",
+   "txt": "Schabowski got a sheet and no explanation. Write the note that goes on top of yours.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "The one line",
+   "icon": "card",
+   "txt": "Say the whole announcement in one line. If the date falls out, put it back.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The next desk",
+   "icon": "audit",
+   "txt": "The guards found out from the news. List who gets hit by your next change.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The second reader",
+   "icon": "people",
+   "txt": "Hand it to somebody who wasn't in the meeting, before it goes out.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The correction",
+   "icon": "flame",
+   "txt": "Get the three sentences ready for the day you announce the wrong thing.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "The transcript",
+   "icon": "cloud",
+   "txt": "Read the real press conference and find the man who quietly tried to stop it.",
+   "url": "https://1989.rrchnm.org/items/show/449.html",
+   "enlace": "Read the transcript"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Checker",
+   "para": "What would a stranger have to guess?",
+   "nombre": "The Missing Line",
+   "desc": "Paste a message. It looks for the start time, the people it's for and the next step, and marks the words only insiders understand.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "What he really said",
+   "nombre": "Press conference transcript, November 9, 1989",
+   "desc": "George Mason University, Making the History of 1989. The mumbling is in there.",
+   "url": "https://1989.rrchnm.org/items/show/449.html"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "The man at the gate",
+   "nombre": "DER SPIEGEL International: interview with Harald Jäger",
+   "desc": "He tells the night phone call by phone call.",
+   "url": "https://www.spiegel.de/international/germany/spiegel-interview-with-border-guard-who-opened-berlin-wall-a-660128.html"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "The month, day by day",
+   "nombre": "Chronik der Mauer: November 1989",
+   "desc": "Dates, crossings and crowd counts, kept by historians in Berlin.",
+   "url": "https://www.chronik-der-mauer.de/en/chronicle/_year1989/_month11/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Press conference transcript, Making the History of 1989, George Mason University",
+   "url": "https://1989.rrchnm.org/items/show/449.html"
+  },
+  {
+   "nombre": "DER SPIEGEL International, interview with Harald Jäger",
+   "url": "https://www.spiegel.de/international/germany/spiegel-interview-with-border-guard-who-opened-berlin-wall-a-660128.html"
+  },
+  {
+   "nombre": "Chronik der Mauer",
+   "url": "https://www.chronik-der-mauer.de/en/chronicle/_year1989/_month11/"
+  },
+  {
+   "nombre": "German Federal Government: 9 November",
+   "url": "https://www.bundesregierung.de/breg-en/service/archive/archive/9-november-a-historically-signficant-date-411370"
+  }
+ ]
+}

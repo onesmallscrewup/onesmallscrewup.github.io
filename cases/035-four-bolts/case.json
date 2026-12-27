@@ -1,0 +1,165 @@
+{
+ "num": "035",
+ "slug": "035-four-bolts",
+ "titulo": "Four Bolts Nobody Put Back",
+ "gancho": "A piece of a new airplane flew off at 14,830 feet. The four bolts that held it had never been put back, and there was no record that anybody had taken them out.",
+ "resumen": "On January 5, 2024, a door plug left the side of Alaska Airlines Flight 1282 minutes after takeoff from Portland, Oregon. Investigators found that the plug had been opened at the factory in September 2023 so that some rivets could be fixed. The rules asked for a written removal record. Nobody wrote one, so nothing reminded anybody to put the four bolts back or to inspect them. The airplane made 154 flights that way. Everybody lived.",
+ "fecha": "January 5, 2024",
+ "grupo": "Planes and ships",
+ "ano": 2024,
+ "temas": [
+  "Missing information",
+  "Maintenance"
+ ],
+ "herramienta": "The Open Tag",
+ "costo": {
+  "v": "8 people",
+  "l": "with minor injuries, and a hole in a new airplane"
+ },
+ "numeros": [
+  {
+   "v": "4",
+   "l": "bolts, and one of the lower two would have been enough"
+  },
+  {
+   "v": "0",
+   "l": "removal records written",
+   "rojo": true
+  },
+  {
+   "v": "154",
+   "l": "flights before it let go"
+  },
+  {
+   "v": "14,830 ft",
+   "l": "when it did"
+  }
+ ],
+ "linea": [
+  {
+   "t": "July 2023",
+   "d": "The plug goes on in Kansas, with its four bolts."
+  },
+  {
+   "t": "September 18",
+   "d": "In the Renton factory, somebody opens the plug to reach some bad rivets. No record is written.",
+   "rojo": true
+  },
+  {
+   "t": "September 19, 6:39 p.m.",
+   "d": "The rivets are fixed and the plug is closed. A phone photo shows three empty bolt places. The fourth can't be seen."
+  },
+  {
+   "t": "The covering",
+   "d": "Insulation, a wall panel and three seats go over it."
+  },
+  {
+   "t": "154 flights",
+   "d": "The plug sits on its stops and moves up a little at a time."
+  },
+  {
+   "t": "January 5, 2024",
+   "d": "It clears the last stop at 14,830 feet and leaves. The two seats beside it are empty."
+  },
+  {
+   "t": "The backyard",
+   "d": "A physics teacher finds it under his trees. In the lab, the bolt holes are clean."
+  }
+ ],
+ "leccion": "The bolts were the second thing to go missing. The first was the line that said the door had been opened. These seven days are about writing that line.",
+ "reto": [
+  {
+   "area": "The tag",
+   "icon": "card",
+   "txt": "Print a tag for the next thing you take apart, with a box for every piece.",
+   "url": "audit/",
+   "enlace": "Make the tag"
+  },
+  {
+   "area": "The handoff",
+   "icon": "people",
+   "txt": "Leave something half done today, with a note the next person can finish from.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "The second look",
+   "icon": "audit",
+   "txt": "Have somebody count the pieces with you before you close it.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The quick yes",
+   "icon": "flame",
+   "txt": "Find out how often you say it looks fine without looking.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "The recall",
+   "icon": "cloud",
+   "txt": "Check if something you already own has a part that comes loose.",
+   "tool": "recalls"
+  },
+  {
+   "area": "What it touches",
+   "icon": "people",
+   "txt": "Opening one thing changed three others. List yours before you start.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The report",
+   "icon": "card",
+   "txt": "Read pages 62 to 65 of the real report. That's the whole mistake, hour by hour.",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2504.pdf",
+   "enlace": "Open the report"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Printable tag",
+   "para": "What has to go back in?",
+   "nombre": "The Open Tag",
+   "desc": "Say what you're about to open. It gives you a tag to print, with a box for every piece.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Report",
+   "grupo": "record",
+   "para": "The whole investigation",
+   "nombre": "NTSB: AIR-25-04, In-Flight Separation of Left Mid Exit Door Plug",
+   "desc": "The photos, the timeline and the lab. The sock is in there too.",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2504.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "The man who found it",
+   "nombre": "KOMO News: Portland man finds the missing piece",
+   "desc": "He teaches physics, and he knew what he was looking at.",
+   "url": "https://komonews.com/news/nation-world/it-was-a-surprise-portland-man-says-after-finding-missing-piece-from-alaska-flight"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "Pictures of the backyard and the plane",
+   "nombre": "OPB, January 8, 2024",
+   "desc": "A gallery from the days after the flight.",
+   "url": "https://www.opb.org/gallery/2024/01/08/alaska-airlines-flight-1282/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "NTSB, Aviation Investigation Report AIR-25-04",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2504.pdf"
+  },
+  {
+   "nombre": "KOMO News",
+   "url": "https://komonews.com/news/nation-world/it-was-a-surprise-portland-man-says-after-finding-missing-piece-from-alaska-flight"
+  },
+  {
+   "nombre": "Oregon Public Broadcasting, January 8, 2024",
+   "url": "https://www.opb.org/gallery/2024/01/08/alaska-airlines-flight-1282/"
+  }
+ ]
+}

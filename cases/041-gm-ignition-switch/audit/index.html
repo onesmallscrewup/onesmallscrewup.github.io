@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Key Ring Scale: How hard do your keys pull? · One Small Screwup</title>
+<meta name="description" content="Add up the weight of your key ring, compare a slot with a round hole, and write the note that should go with a quiet repair.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/041-gm-ignition-switch/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Key Ring Scale"><meta property="og:description" content="Add up the weight of your key ring, compare a slot with a round hole, and write the note that should go with a quiet repair.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/041-gm-ignition-switch/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Key Ring Scale</span></p>
+<h1 class="d">How hard do your keys pull?</h1><p>Add what hangs from your car key. Then see what a bump does when the ring sits in a slot, and when it sits in a round hole.</p></div><div id="priv" data-t="What you choose stays on this page. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.pes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}@media(max-width:820px){.pes{grid-template-columns:1fr}}.it{list-style:none;margin:0 0 18px;padding:0}.it li{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:8px 0}.it span{flex:1}.it small{opacity:.7}.it button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:var(--bg);color:var(--txt);font-size:20px;cursor:pointer}.it output{width:24px;text-align:center;font-weight:600}.dib{width:100%;height:auto;display:block}.tot{font-size:40px;font-weight:700;margin:0}</style>
+<section class="panel"><div class="pes"><div><ul class="it" id="l"></ul><div class="field"><label for="g">Or weigh it on a kitchen scale, in grams</label><input class="inp" id="g" type="number" inputmode="numeric" min="0" max="2000" step="1"></div><div class="field" style="margin-top:14px"><label for="b">How rough is the road? <output id="bo"></output></label><input type="range" id="b" min="1" max="5" step=".5" value="2" style="width:100%"></div></div>
+<div><p class="tot" id="t"></p><svg class="dib" id="s" viewBox="0 0 640 420" role="img" aria-label="The same key ring pulling on a slot and on a round hole"></svg><p class="ver" id="v" aria-live="polite"></p></div></div></section>
+<section class="panel"><h2>The note that goes with a quiet repair</h2><p>You fixed something and nobody noticed. Now tell the next person.</p><div class="two-col"><div class="field"><label for="q1">What was broken</label><input class="inp" id="q1" maxlength="80" placeholder="the spring was too weak"></div><div class="field"><label for="q2">What I changed, and when</label><input class="inp" id="q2" maxlength="80" placeholder="a longer pin, in April"></div><div class="field"><label for="q3">How to tell the old one</label><input class="inp" id="q3" maxlength="80" placeholder="the old one has no letter after the number"></div><div class="field"><label for="q4">Who may still have the old one</label><input class="inp" id="q4" maxlength="80" placeholder="every dealer with spare parts"></div></div><p class="ver" id="n"></p><button type="button" class="btn o" id="c">Copy the note</button></section>
+<script>
+/*motor*/
+const COSAS=[['Car key',25,1],['Remote',45,1],['House key',10,3],['Padlock or mailbox key',6,1],['Store tag',4,2],['Bottle opener',30,0],['Leather or metal tag',35,0],['Flashlight',40,0],['Pocket tool',120,0],['Lanyard',30,0]];
+const REGLA=15;
+// fuerza de giro en N·cm: masa en gramos, distancia al centro en cm, y cuánto multiplica el golpe
+const giro=(g,cm,golpe)=>g/1000*9.81*cm*golpe;
+const suma=n=>COSAS.reduce((s,c,i)=>s+c[1]*n[i],0);
+/*fin*/
+const $=i=>document.getElementById(i);let N=COSAS.map(c=>c[2]);
+$('l').innerHTML=COSAS.map((c,i)=>`<li><span>${c[0]} <small>${c[1]} g</small></span><button type="button" data-i="${i}" data-d="-1" aria-label="One less: ${c[0]}">−</button><output id="n${i}">${c[2]}</output><button type="button" data-i="${i}" data-d="1" aria-label="One more: ${c[0]}">+</button></li>`).join('');
+const S=1.2,H=.25;
+function pinta(){const m=+$('g').value,g=m>0?Math.min(m,2000):suma(N),k=+$('b').value,a=giro(g,S,k),b=giro(g,H,k);N.forEach((n,i)=>$('n'+i).textContent=n);
+$('bo').textContent=k<2?'parked':k<3?'a normal street':k<4.5?'a pothole':'a hard bump';$('t').textContent=`${g} grams, ${(g/28.35).toFixed(1)} ounces`;
+const L=(x,t,v,r)=>{const h=Math.min(190,v/30*190);return `<g transform="translate(${x} 0)"><text x="120" y="30" text-anchor="middle" font-size="22" font-weight="600" fill="currentColor">${t}</text><ellipse cx="120" cy="100" rx="74" ry="52" fill="none" stroke="currentColor" stroke-width="5"/>${r?'<circle cx="120" cy="78" r="12" fill="none" stroke="currentColor" stroke-width="4"/>':'<rect x="78" y="68" width="84" height="20" rx="10" fill="none" stroke="currentColor" stroke-width="4"/>'}<path d="M${r?124:154} 80V${190+h}" stroke="#E5261F" stroke-width="7"/><path d="M${(r?124:154)-14} ${184+h}h28l-14 24z" fill="#E5261F"/><text x="120" y="412" text-anchor="middle" font-size="24" font-weight="700" fill="currentColor">${v.toFixed(1)} N·cm</text></g>`;};
+$('s').innerHTML=L(40,'Slot',a,0)+L(360,'Round hole',b,1);
+$('v').textContent=a>=REGLA?`With a slot, that passes ${REGLA} N·cm, the least GM's own rule asked the switch to hold. With a round hole it's ${b.toFixed(1)}.`:`GM's rule asked the switch to hold at least ${REGLA} N·cm. Your ring in a slot pulls ${a.toFixed(1)}, and a round hole cuts that to ${b.toFixed(1)}. The switches in this story were weaker than the rule.`;}
+$('l').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;N[i]=Math.max(0,Math.min(12,N[i]+ +b.dataset.d));$('g').value='';pinta();};
+$('g').oninput=$('b').oninput=pinta;
+const nota=()=>{const g=(i,d)=>$(i).value.trim().replace(/\.$/,'')||d;return `This was broken: ${g('q1','the spring was too weak')}. I changed ${g('q2','a longer pin, in April').replace(/^a /,'it: a ')}. To tell them apart: ${g('q3','the old one has no letter after the number')}. The old one may still be with ${g('q4','every dealer with spare parts')}.`;};
+const pn=()=>$('n').textContent=nota();for(const i of ['q1','q2','q3','q4'])$(i).oninput=pn;pn();
+$('c').onclick=async()=>{try{await navigator.clipboard.writeText(nota());toast('Copied');}catch{toast('Select the note and copy it');}};
+pinta();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.justice.gov/usao-sdny/file/772311/download" target="_blank" rel="noopener">U.S. Department of Justice, Deferred Prosecution Agreement and Statement of Facts, General Motors (2015)</a>. Weights are typical ones and the pull is a simple estimate: weight times how far the ring slides from the center. It can't tell you whether your car is safe. For that, search your car on the NHTSA recall page.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

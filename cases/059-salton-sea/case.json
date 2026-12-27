@@ -1,0 +1,148 @@
+{
+ "num": "059",
+ "slug": "059-salton-sea",
+ "titulo": "The Shortcut That Made a Sea",
+ "gancho": "They dug a ditch, and it swallowed a river.",
+ "resumen": "In 1904 a company in the California desert cut a temporary ditch from the Colorado River, without a gate, to get around four miles of mud. It was for a few months. Then the floods came, and for almost two years the whole river ran into the desert. Closing it took three thousand cars of rock. The sea it left is still there.",
+ "fecha": "Fall 1904 to February 1907",
+ "grupo": "Cities and industry",
+ "ano": 1904,
+ "temas": [
+  "Building",
+  "Nature"
+ ],
+ "herramienta": "Which One's Your River?",
+ "costo": {
+  "v": "A whole river",
+  "l": "in the desert for almost two years"
+ },
+ "numeros": [
+  {
+   "v": "No gate",
+   "l": "on the new ditch",
+   "rojo": true
+  },
+  {
+   "v": "60 feet",
+   "l": "wide in March 1905"
+  },
+  {
+   "v": "Half a mile",
+   "l": "wide by the summer of 1906"
+  },
+  {
+   "v": "3,000 cars",
+   "l": "of rock in fifteen days and nights"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1904",
+   "d": "Mud plugs four miles of the canal. The crops are dying."
+  },
+  {
+   "t": "That fall",
+   "d": "They cut a new ditch around it, with no gate. It's just for a few months.",
+   "rojo": true
+  },
+  {
+   "t": "February 1905",
+   "d": "The floods start, and they keep coming."
+  },
+  {
+   "t": "Summer 1906",
+   "d": "The ditch is half a mile wide. A town is under water."
+  },
+  {
+   "t": "December 7, 1906",
+   "d": "It breaks again, a month after they closed it."
+  },
+  {
+   "t": "February 1907",
+   "d": "Trains dump rock faster than the river can carry it off."
+  }
+ ],
+ "leccion": "He had one more thing to finish, and he knew which one. These seven days are about the things you set up for a few months.",
+ "reto": [
+  {
+   "area": "Everything temporary",
+   "icon": "audit",
+   "txt": "List it, with the day it started, and see which one's your river.",
+   "url": "audit/",
+   "enlace": "Make the list"
+  },
+  {
+   "area": "The gate",
+   "icon": "flame",
+   "txt": "Work out how you'd shut it off in one minute.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Built for a few months",
+   "icon": "audit",
+   "txt": "Check what it was made to carry, and what it carries now.",
+   "tool": "built-for"
+  },
+  {
+   "area": "Downhill",
+   "icon": "cloud",
+   "txt": "Follow where it goes if it gets loose.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The free trial",
+   "icon": "card",
+   "txt": "Look for the one-month thing you still pay for.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "The yes that comes late",
+   "icon": "people",
+   "txt": "Write a report that gets an answer by a date.",
+   "tool": "review-report"
+  },
+  {
+   "area": "Leave a note",
+   "icon": "people",
+   "txt": "Tell the next person what's temporary, and why.",
+   "tool": "cover-note"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "For your list",
+   "para": "Which of your temporary things is a river?",
+   "nombre": "Which One's Your River?",
+   "desc": "List them, and get the one to finish first.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Book, 1917",
+   "grupo": "record",
+   "para": "Read the whole fight with the river",
+   "nombre": "George Kennan: The Salton Sea",
+   "desc": "With the letters between Harriman and Roosevelt. Free to read.",
+   "url": "https://gutenberg.org/cache/epub/68463/pg68463-images.html"
+  },
+  {
+   "tipo": "Summary",
+   "grupo": "deeper",
+   "para": "See what it's like now",
+   "nombre": "Salton Sea",
+   "desc": "The resort years, the fish, the birds and the dust.",
+   "url": "https://en.wikipedia.org/wiki/Salton_Sea"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "George Kennan, The Salton Sea: An Account of Harriman's Fight with the Colorado River (1917)",
+   "url": "https://gutenberg.org/cache/epub/68463/pg68463-images.html"
+  },
+  {
+   "nombre": "Salton Sea, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Salton_Sea"
+  }
+ ]
+}

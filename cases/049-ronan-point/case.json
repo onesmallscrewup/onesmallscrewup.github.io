@@ -1,0 +1,157 @@
+{
+ "num": "049",
+ "slug": "049-ronan-point",
+ "titulo": "She Lit the Stove. The Corner Fell.",
+ "gancho": "She lit the stove for a cup of tea, and the corner of the building fell off.",
+ "resumen": "Ronan Point was a new 22-floor tower in East London, put together from factory-made concrete walls stacked like cards. In May 1968 a gas leak on the 18th floor pushed out one wall. The floors above it had nothing under them, so they fell, and took the whole corner down with them. Four people died. When the tower was taken apart years later, some of the joints were stuffed with old newspaper.",
+ "fecha": "May 16, 1968",
+ "grupo": "Cities and industry",
+ "ano": 1968,
+ "temas": [
+  "Building",
+  "Fire and gas"
+ ],
+ "herramienta": "Pull a Card",
+ "costo": {
+  "v": "1 wall",
+  "l": "was holding up a corner of 22 floors"
+ },
+ "numeros": [
+  {
+   "v": "1",
+   "l": "cracked brass nut on a gas hose",
+   "rojo": true
+  },
+  {
+   "v": "22",
+   "l": "floors, two months old"
+  },
+  {
+   "v": "4",
+   "l": "people killed, of the 260 who lived there"
+  },
+  {
+   "v": "16 years",
+   "l": "until it was emptied for good"
+  }
+ ],
+ "linea": [
+  {
+   "t": "March 1968",
+   "d": "The tower opens. The walls hold up the floors, and the floors hold the walls."
+  },
+  {
+   "t": "May 16, 5:45 a.m.",
+   "d": "Ivy Hodge strikes a match on the 18th floor. Gas had leaked in the night.",
+   "rojo": true
+  },
+  {
+   "t": "Seconds later",
+   "d": "One wall goes out. The floors above fall, then every floor below in that corner."
+  },
+  {
+   "t": "November 1968",
+   "d": "The inquiry blames the building, and the rules get a new line: no collapse out of proportion."
+  },
+  {
+   "t": "1984 to 1986",
+   "d": "The city empties the tower and takes it apart by hand. There's newspaper in the joints."
+  }
+ ],
+ "leccion": "There's always going to be a gas leak. The question is how much falls when it comes. These seven days are about finding the card that's holding up the rest.",
+ "reto": [
+  {
+   "area": "Your household",
+   "icon": "people",
+   "txt": "List who does what, and see who's holding up everybody else.",
+   "url": "audit/#home",
+   "enlace": "Find your card"
+  },
+  {
+   "area": "The tower",
+   "icon": "flame",
+   "txt": "Pull one wall and see how far it goes.",
+   "url": "audit/",
+   "enlace": "Pull a card"
+  },
+  {
+   "area": "The one password",
+   "icon": "card",
+   "txt": "See how a password like yours would hold up.",
+   "tool": "passwords"
+  },
+  {
+   "area": "The next person",
+   "icon": "people",
+   "txt": "Write down how to do the job only you know.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "What falls next",
+   "icon": "audit",
+   "txt": "Follow one problem and see what's under it.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The thing in the wall",
+   "icon": "cloud",
+   "txt": "Check for recalls on what's plugged in at home.",
+   "tool": "recalls"
+  },
+  {
+   "area": "Behind the plaster",
+   "icon": "audit",
+   "txt": "Ask someone to look at the part you smoothed over.",
+   "tool": "six-eyes"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive tower",
+   "para": "Which wall brings down the corner?",
+   "nombre": "Pull a Card",
+   "desc": "Take out one wall on any floor. Then fix the joints and try again.",
+   "url": "audit/"
+  },
+  {
+   "propio": true,
+   "tipo": "For your home",
+   "para": "Who's holding up everybody else?",
+   "nombre": "Your House of Cards",
+   "desc": "List who does what. It shows what falls if one person's away.",
+   "url": "audit/#home"
+  },
+  {
+   "tipo": "Parliament",
+   "grupo": "record",
+   "para": "Read what the inquiry said",
+   "nombre": "Hansard, November 6, 1968",
+   "desc": "The report on Ronan Point, debated in the House of Commons.",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1968/nov/06/ronan-point-flats-report"
+  },
+  {
+   "tipo": "University",
+   "grupo": "deeper",
+   "para": "See why it fell, step by step",
+   "nombre": "UNC Charlotte, Failure Case Studies",
+   "desc": "The nut, the wall and the change in the rules.",
+   "url": "https://eng-resources.charlotte.edu/failurecasestudies/?p=168"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "House of Commons, Ronan Point Flats (Report), November 6, 1968",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1968/nov/06/ronan-point-flats-report"
+  },
+  {
+   "nombre": "UNC Charlotte, Failure Case Studies: Ronan Point",
+   "url": "https://eng-resources.charlotte.edu/failurecasestudies/?p=168"
+  },
+  {
+   "nombre": "Ronan Point, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Ronan_Point"
+  }
+ ]
+}

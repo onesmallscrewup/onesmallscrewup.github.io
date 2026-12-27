@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Two-Box Test: Would you have read the warning? · One Small Screwup</title>
+<meta name="description" content="Type eight orders against the clock on a badly made screen, and see how much you would have lost.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/056-mizuho-boxes/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Two-Box Test"><meta property="og:description" content="Type eight orders against the clock on a badly made screen, and see how much you would have lost.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/056-mizuho-boxes/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Two-Box Test</span></p>
+<h1 class="d">Would you have read the warning?</h1><p>Eight orders to sell. Type each one and send it, as fast as you can without getting it wrong.</p></div><div id="priv" data-t="What you type stays in this browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fo{max-width:620px;display:grid;gap:18px}.fo h2{margin:0}.or{font-size:1.35rem;font-weight:600;margin:0}.dos{display:grid;grid-template-columns:1fr 1fr;gap:14px}.dos .inp{width:100%}.av{border:1px solid var(--line);border-radius:10px;padding:16px}.av p{margin:0 0 12px}.ta{width:100%;border-collapse:collapse}.ta th,.ta td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}.ta .no{color:var(--red);font-weight:600}.sc{overflow-x:auto}@media(max-width:520px){.dos{grid-template-columns:1fr}}</style>
+<section class="panel"><div class="fo" id="z"><p class="ver">Ready?</p><p>The clock starts with the first order.</p><div><button type="button" class="btn y" id="g">Start</button></div></div></section>
+<script>
+/*motor*/
+// lo que cuesta cada orden: vender q acciones a p cuando valen P
+function juzga(o,p,q){if(p===o.p&&q===o.q)return{ok:true,l:0};return{ok:false,l:Math.max(0,o.p-p)*q};}
+const OR=[['Harbor Coffee',4,310],['Pine Motors',12,85],['Bluebird Air',2,640],['Northgate Phone',7,190],['Cedar Foods',25,48],['Atlas Steel',3,415],['Juniper Toys',16,72],['Lantern Power',5,228]].map(([n,q,p])=>({n,q,p}));
+const CAMBIO=[3,4,6],FALSA=[0,2,5];
+const CAR=o=>o.n+': sell '+o.q+' shares at $'+o.p;
+/*fin*/
+const $=i=>document.getElementById(i),z=$('z'),din=n=>'$'+n.toLocaleString('en-US');let k=0,R=[],t0=0;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+function orden(){z.textContent='';if(k>=OR.length)return fin();const o=OR[k],f=el('form','fo'),d=el('div','dos'),cv=CAMBIO.includes(k)?['q','p']:['p','q'],E={};f.noValidate=true;f.append(el('p','note',`Order ${k+1} of ${OR.length}`),el('p','or',CAR(o)),d);for(const c of cv){const w=el('div','q'),l=el('label','',c==='p'?'Price':'Shares'),i=el('input','inp');i.id='i'+c;i.inputMode='numeric';i.autocomplete='off';i.maxLength=7;l.htmlFor=i.id;w.append(l,i);d.append(w);E[c]=i;}
+ const b=el('button','btn y','Send'),bb=el('div'),m=el('p','note');bb.append(b);m.setAttribute('role','alert');f.append(bb,m);z.append(f);d.querySelector('input').focus();t0=performance.now();let av=false;
+ f.onsubmit=e=>{e.preventDefault();if(av)return;const n=c=>E[c].value.replace(/[$,\s]/g,''),p=n('p'),q=n('q');if(!/^\d+$/.test(p)||!/^\d+$/.test(q)){m.textContent='Both boxes need a whole number.';return;}m.textContent='';const J=juzga(o,+p,+q),sale=w=>{R.push({o,p:+p,q:+q,...J,t:(performance.now()-t0)/1000,w});k++;orden();};
+  if(!J.ok||FALSA.includes(k)){av=true;b.hidden=true;for(const c in E)E[c].disabled=true;const a=el('div','av'),t=el('p','','This order may not look right. Continue?'),r=el('div','dos'),ok=el('button','btn y','OK'),no=el('button','btn sm','Go back');a.setAttribute('role','alertdialog');ok.type=no.type='button';ok.onclick=()=>sale(true);no.onclick=()=>{a.remove();av=false;b.hidden=false;for(const c in E)E[c].disabled=false;d.querySelector('input').focus();};r.append(ok,no);a.append(t,r);f.append(a);ok.focus();}else sale(false);};}
+function fin(){const mal=R.filter(r=>!r.ok),l=R.reduce((a,r)=>a+r.l,0),t=R.reduce((a,r)=>a+r.t,0),w=mal.filter(r=>r.w).length;z.append(el('p','ver',l?`You lost ${din(l)}.`:mal.length?'You lost nothing, but not every order was right.':'Not one mistake.'));
+ z.append(el('p','',`${t.toFixed(0)} seconds in all. ${mal.length?`${mal.length} wrong order${mal.length>1?'s':''}, and ${w>1?'each time':'that time'} a warning came up and you pressed OK.`:'The warning came up on good orders, too. Did you read it?'}`),el('p','','The boxes traded places three times: on orders 4, 5 and 7.'));
+ const s=el('div','sc'),T=el('table','ta'),h=el('tr');for(const x of['Order','You typed','Cost'])h.append(el('th','',x));T.append(h);for(const r of R){const f=el('tr');f.append(el('td','',CAR(r.o)),el('td',r.ok?'':'no',r.ok?'Right':`${r.q.toLocaleString('en-US')} at ${din(r.p)}`),el('td',r.l?'no':'',r.l?din(r.l):r.ok?'':'Nobody bought'));T.append(f);}s.append(T);z.append(s);
+ const p=el('p','or','A better warning says what is about to happen:');const x=mal[0]||{o:OR[2],p:2,q:640};z.append(p,el('p','av',`You're about to sell ${x.q.toLocaleString('en-US')} shares of ${x.o.n} for ${din(x.p)} each. Today's price is ${din(x.o.p)}. Type "yes" to go on.`));const b=el('button','btn o','Try again'),bb=el('div');b.type='button';b.onclick=()=>{k=0;R=[];orden();};bb.append(b);z.append(bb);}
+$('g').onclick=orden;
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.nbcnews.com/news/amp/wbna10394551" target="_blank" rel="noopener">Associated Press, December 9, 2005</a>. The companies and the money are made up.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

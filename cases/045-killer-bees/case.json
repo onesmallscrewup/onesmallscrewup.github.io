@@ -1,0 +1,189 @@
+{
+ "num": "045",
+ "slug": "045-killer-bees",
+ "titulo": "He Let the Killer Bees Out",
+ "gancho": "He took a little screen off a beehive, because it was in the way.",
+ "resumen": "In 1957, in Brazil, 26 hives of African bees had a metal screen on the door to keep the queens in. Someone saw the workers jammed up behind it and took the screens off. The queens left. Their descendants went north a couple hundred miles a year and reached Texas in October 1990.",
+ "fecha": "October 1957",
+ "grupo": "Nature and medicine",
+ "ano": 1957,
+ "temas": [
+  "Handoffs",
+  "Nature"
+ ],
+ "herramienta": "The Bee Map",
+ "costo": {
+  "v": "26 hives",
+  "l": "one screen at a time"
+ },
+ "numeros": [
+  {
+   "v": "26",
+   "l": "hives lost their screen",
+   "rojo": true
+  },
+  {
+   "v": "35",
+   "l": "hives in the experiment"
+  },
+  {
+   "v": "33 years",
+   "l": "from Brazil to Texas"
+  },
+  {
+   "v": "110 million",
+   "l": "pounds of honey a year in Brazil later, up from 15 million"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1956",
+   "d": "Brazil asks geneticist Warwick Kerr for a bee that likes the heat."
+  },
+  {
+   "t": "The screens",
+   "d": "He puts a metal screen on each hive. Workers fit through it and the queen doesn't."
+  },
+  {
+   "t": "October 1957",
+   "d": "Someone sees the workers jammed at the door and takes off 26 screens.",
+   "rojo": true
+  },
+  {
+   "t": "1982",
+   "d": "The bees reach Central America."
+  },
+  {
+   "t": "1985",
+   "d": "They reach Mexico. One nest turns up in California, in a load of pipe."
+  },
+  {
+   "t": "October 15, 1990",
+   "d": "A trap near Hidalgo, Texas, catches them."
+  }
+ ],
+ "leccion": "The screen looked dumb, and for every other hive he'd ever kept, it was. These seven days are about asking what something keeps in before you take it off.",
+ "reto": [
+  {
+   "area": "Your state",
+   "icon": "cloud",
+   "txt": "See if the bees made it to you, and when.",
+   "url": "audit/",
+   "enlace": "Open the map"
+  },
+  {
+   "area": "The step nobody needs",
+   "icon": "people",
+   "txt": "Leave a note that says why it's there, for whoever comes after you.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "The annoying alarm",
+   "icon": "audit",
+   "txt": "Check which warning you're about to turn off for good.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The button",
+   "icon": "audit",
+   "txt": "See if it says what it really does.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "What it touches",
+   "icon": "flame",
+   "txt": "Follow one change and see what it moves further on.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Your yard",
+   "icon": "cloud",
+   "txt": "Find a plant for the bees you do want.",
+   "url": "https://xerces.org/pollinator-conservation/pollinator-friendly-plant-lists",
+   "enlace": "See the plant lists"
+  },
+  {
+   "area": "One line",
+   "icon": "people",
+   "txt": "Say the important part in one line, so nobody has to guess.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Map",
+   "para": "Did the killer bees make it to your state?",
+   "nombre": "The Bee Map",
+   "desc": "Tap your state and get the first date on record. Drag the year and watch them come in.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "University",
+   "grupo": "record",
+   "para": "Tell them from ordinary honey bees",
+   "nombre": "UC Riverside: Africanized honey bees",
+   "desc": "First finds by state, and why you can't tell by looking.",
+   "url": "https://bees.ucr.edu/africanized-honeybees"
+  },
+  {
+   "tipo": "Extension office",
+   "grupo": "deeper",
+   "para": "What to do if a swarm comes at you",
+   "nombre": "University of Georgia Extension, B1290",
+   "desc": "How to get away, and how to keep bees out of your walls.",
+   "url": "https://fieldreport.caes.uga.edu/publications/B1290/"
+  },
+  {
+   "tipo": "Plant lists",
+   "grupo": "deeper",
+   "para": "What to plant for bees where you live",
+   "nombre": "Xerces Society plant lists",
+   "desc": "Native plants by region.",
+   "url": "https://xerces.org/pollinator-conservation/pollinator-friendly-plant-lists"
+  },
+  {
+   "tipo": "Beekeeper's essay",
+   "grupo": "record",
+   "para": "The other half of the story",
+   "nombre": "The Man Who Made Killer Bees",
+   "desc": "Ron Miksha on Kerr, the army and the headlines.",
+   "url": "https://badbeekeepingblog.com/2016/09/09/the-man-who-made-killer-bees/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Africanized bee, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Africanized_bee"
+  },
+  {
+   "nombre": "Killer Bees Invade the United States (EBSCO Research Starters)",
+   "url": "https://www.ebsco.com/research-starters/history/killer-bees-invade-united-states"
+  },
+  {
+   "nombre": "Ron Miksha, The Man Who Made Killer Bees",
+   "url": "https://badbeekeepingblog.com/2016/09/09/the-man-who-made-killer-bees/"
+  },
+  {
+   "nombre": "USDA, What's Buzzing with Africanized Honey Bees",
+   "url": "https://agresearchmag.ars.usda.gov/2004/mar/bees"
+  },
+  {
+   "nombre": "USDA, 2006: first finds in Louisiana, Arkansas and Florida",
+   "url": "https://www.ars.usda.gov/is/pr/2006/060306.htm"
+  },
+  {
+   "nombre": "Oklahoma State University Extension, 2004",
+   "url": "https://extension.okstate.edu/e-pest-alerts/site-files/documents/2004/pecan-weevil-season-in-full-swing-august-30-2004.pdf"
+  },
+  {
+   "nombre": "Utah State University Extension",
+   "url": "https://extension.usu.edu/pests/research/africanized-honey-bee"
+  },
+  {
+   "nombre": "UC Riverside, first finds by state",
+   "url": "https://bees.ucr.edu/africanized-honeybees"
+  }
+ ]
+}

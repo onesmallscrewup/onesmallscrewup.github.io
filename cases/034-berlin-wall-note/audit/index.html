@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Missing Line: What would a stranger have to guess? · One Small Screwup</title>
+<meta name="description" content="Paste an announcement and see if it says when it starts, who it is for and what to do next.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/034-berlin-wall-note/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Missing Line"><meta property="og:description" content="Paste an announcement and see if it says when it starts, who it is for and what to do next.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/034-berlin-wall-note/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Missing Line</span></p>
+<h1 class="d">What would a stranger have to guess?</h1><p>Paste a message you are about to send to a group. It looks for the three lines people forget, and for the words only insiders understand.</p></div><div id="priv" data-t="Your text stays in this browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.ml textarea{width:100%;box-sizing:border-box;min-height:190px;font:inherit;font-size:18px;line-height:1.55;resize:vertical}.ml .fila{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}.ml .tres{list-style:none;margin:0;padding:0}.ml .tres li{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:34px 1fr;gap:12px}.ml .tres li:first-child{border-top:0;padding-top:0}.ml .tres i{font:700 22px/1.2 "IBM Plex Mono",monospace;font-style:normal}.ml .tres b{display:block}.ml .hoja{font:500 18px/1.8 "IBM Plex Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere;border-top:1px solid var(--line);margin:20px 0 0;padding:18px 0 0}.ml mark{background:var(--yel);color:#111;padding:1px 4px;border-radius:3px}</style>
+<section class="panel two-col ml"><div class="field"><label for="x">Your message</label><textarea id="x" class="inp" spellcheck="false"></textarea><div class="fila"><button type="button" class="btn y" id="e">Try the 1989 rule</button><button type="button" class="btn o" id="c">Clear</button></div></div>
+<div aria-live="polite"><p class="ver" id="v"></p><ul class="tres" id="t"></ul></div></section>
+<section class="panel ml"><h2>The words to look at again</h2><p id="n"></p><div class="hoja" id="h"></div></section>
+<script>
+/*motor*/
+const MES='jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?';
+const DIA=new RegExp(`\\b(?:${MES})\\.? \\d{1,2}\\b|\\b\\d{1,2}(?:st|nd|rd|th)? (?:of )?(?:${MES})\\b|\\b\\d{1,2}[/.]\\d{1,2}(?:[/.]\\d{2,4})?\\b|\\b\\d{4}-\\d{2}-\\d{2}\\b`,'i');
+const SEM=/\b(?:mon|tues|wednes|thurs|fri|satur|sun)day\b/i, HORA=/\b\d{1,2}(?::\d{2})? ?[ap]\.?m\b|\b\d{1,2}:\d{2}\b|\b(?:noon|midnight)\b/i;
+const QUIEN=/\b(?:everyone|everybody|anyone|all (?:staff|teams?|parents|students|residents|customers|members|guests|citizens|drivers|tenants|employees|volunteers|players)|(?:parents|students|residents|customers|members|guests|citizens|drivers|tenants|employees|volunteers|players|neighbors|visitors|families) (?:of|in|on|who|with|can|must|may|should|need|will)|if you(?:'re| are| have| live| work| park| use)|this is for|for (?:all|the) [a-z]+|only (?:for|applies)|dear [a-z]+|hi (?:all|team|everyone|everybody|parents|neighbors))\b/i;
+const HACER=/\b(?:please|you (?:need|have|must|should|can|may)|must|apply|sign(?: up)?|reply|bring|send|call|email|register|click|fill|submit|pay|return|move|leave|update|book|ask|nothing (?:to do|changes)|no action|you don't (?:need|have) to)\b/i;
+const VAGO=[[/\b(?:immediately|without delay|right away|asap|as soon as possible|soon|shortly|at short notice|effective immediately|in due course|for now|until further notice|temporarily)\b/gi,'when, exactly?'],[/\b(?:today|tonight|tomorrow|yesterday|next week|this week|next month|this weekend|end of (?:the )?(?:day|week|month)|eod|eow)\b/gi,'which date?'],[/\b(?:as (?:discussed|agreed|usual|before|you know|mentioned)|the usual|you know the drill|same as last time|per our (?:chat|call|meeting)|the new (?:process|system|rule|policy|form|link)|the (?:thing|issue|situation|change))\b/gi,'a stranger has no idea'],[/\b(?!OK\b|AM\b|PM\b|USA?\b|TV\b|ID\b|PDF\b|I\b)[A-Z]{2,5}\b/g,'spell it out'],[/\b(?:someone|somebody|the relevant (?:people|office|person)|the responsible (?:office|person)|whoever|the authorities)\b/gi,'who?']];
+function revisa(s){const dia=DIA.test(s),sem=SEM.test(s),hora=HORA.test(s),m=[];VAGO.forEach(([r,q])=>{for(const k of s.matchAll(r))m.push([k.index,k[0].length,q]);});m.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);const L=[];let f=0;for(const k of m)if(k[0]>=f){L.push(k);f=k[0]+k[1];}return {cuando:dia?2:sem||hora?1:0,quien:QUIEN.test(s)?2:0,hacer:HACER.test(s)?2:0,marcas:L};}
+/*fin*/
+const $=i=>document.getElementById(i),EJ="Requests for private trips abroad can be made without the old conditions. Permits will be issued at short notice.\n\nThe responsible offices have been told to issue visas for permanent exit without delay.\n\nPermanent exits can take place through all border crossings.",Q=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function pinta(){const s=$('x').value.trim();if(!s){$('v').textContent='Nothing to read yet.';$('t').innerHTML='';$('n').textContent='Paste a message above.';$('h').textContent='';return;}const r=revisa(s),F=[['When does it start?',r.cuando,'There is a date.','There is a day or an hour. Add the full date.','No date and no hour. People will pick one.'],['Who is it for?',r.quien,'It says who.','','It never says who. Everybody will think it means them, or nobody will.'],['What do they do next?',r.hacer,'There is something to do.','','No next step. Write one, or write that there is nothing to do.']],f=F.filter(x=>x[1]<2).length;
+$('v').textContent=f?`${f} of 3 lines ${f>1?'need':'needs'} work.`:'All three lines are there.';$('t').innerHTML=F.map(x=>`<li><i aria-hidden="true">${x[1]===2?'✓':x[1]?'~':'?'}</i><span><b>${x[0]}</b>${x[1]===2?x[2]:x[1]?x[3]:x[4]}</span></li>`).join('');
+$('n').textContent=r.marcas.length?'Each marked word makes sense to you. The question after it is what a stranger would ask.':'Nothing stood out. Read it once more as if you had just arrived.';let o='',p=0;for(const [i,l,q] of r.marcas){o+=Q(s.slice(p,i))+`<mark>${Q(s.slice(i,i+l))}</mark> (${q})`;p=i+l;}$('h').innerHTML=o+Q(s.slice(p));}
+$('x').value=EJ;$('x').oninput=pinta;$('e').onclick=()=>{$('x').value=EJ;pinta();};$('c').onclick=()=>{$('x').value='';pinta();$('x').focus();};pinta();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://1989.rrchnm.org/items/show/449.html" target="_blank" rel="noopener">Press conference transcript, Making the History of 1989, George Mason University</a>. It looks for words and dates, so it can miss things. The last check is a person who wasn't in the meeting. The 1989 example is a summary of the rule, written for this page.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

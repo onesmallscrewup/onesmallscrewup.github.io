@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Push the Building: Would your tower stand up to the corner wind? · One Small Screwup</title>
+<meta name="description" content="A toy skyscraper on stilts. Move the legs, swap the bolts, cut the power, and find the storm that breaks it.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/051-citicorp-bolts/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Push the Building"><meta property="og:description" content="A toy skyscraper on stilts. Move the legs, swap the bolts, cut the power, and find the storm that breaks it.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/051-citicorp-bolts/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Push the Building</span></p>
+<h1 class="d">Would your tower stand up to the corner wind?</h1><p>Pick the legs and the joints, choose where the wind comes from, and push.</p></div><div id="priv" data-t="What you write stays in this browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}@media(max-width:860px){.ed{grid-template-columns:1fr}}.ed svg{width:100%;max-height:600px;display:block}.op{display:grid;gap:14px}.op fieldset{border:0;padding:0;margin:0}.op legend{font-weight:600;margin:0 0 6px;padding:0}.op label{display:inline-flex;gap:8px;align-items:center;margin-right:20px}.op input[type=range]{width:100%}#q{max-width:680px}#q textarea{width:100%;min-height:76px;resize:vertical;font:inherit}.rs{display:grid;gap:12px;margin:0;padding:0;list-style:none}.rs li{border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow-wrap:anywhere}.rs .no{border:2px solid var(--red)}.rs b{display:block}</style>
+<section class="panel"><div class="ed"><svg viewBox="0 0 460 620" id="g" role="img" aria-label="A tower on four legs, from the front and from above"></svg><div class="op">
+<fieldset><legend>Legs</legend><label><input type="radio" name="p" value="m" checked> Middle of each side</label><label><input type="radio" name="p" value="e"> Corners</label></fieldset>
+<fieldset><legend>Joints</legend><label><input type="radio" name="j" value="b" checked> Bolted</label><label><input type="radio" name="j" value="w"> Welded</label></fieldset>
+<fieldset><legend>Wind</legend><label><input type="radio" name="w" value="f" checked> Flat side</label><label><input type="radio" name="w" value="c"> Corner</label></fieldset>
+<fieldset><legend>Power to the block in the roof</legend><label><input type="radio" name="e" value="1" checked> On</label><label><input type="radio" name="e" value="0"> Out</label></fieldset>
+<div><label for="s">Storm</label><input type="range" id="s" min="0" max="100" value="60"></div><p class="ver" id="v" aria-live="polite"></p><p class="note" id="n"></p></div></div></section>
+<section class="panel" id="ask"><h2>Dumb questions about your plan</h2><div id="q"></div></section>
+<script>
+/*motor*/
+// carga = tormenta × esquina × bloque apagado; la esquina solo castiga con las patas al medio
+const CAP={b:182,w:400},ESQ={b:2.6,w:1.4};
+function aguanta({p,j,w,e},s){const c=s*(p==='m'&&w==='c'?ESQ[j]:1)*(e==='0'?1.27:1);return{r:c/CAP[j],ok:c<CAP[j]};}
+const DUDA=/\b(probably|maybe|i think|i guess|should be|i assume|assume|supposed to|not sure|don'?t know|no idea|hopefully|pretty sure|always has|always have|somebody|someone|they said)\b/i;
+const floja=t=>!t.trim()||DUDA.test(t)||t.trim().split(/\s+/).length<3;
+const PR=['What are you surest about in this plan?','How do you know that? What did you look at?','When did somebody last check it?','What got swapped along the way, to save money or time?','What does it need that could go out? Power, a person, a signal?','What if trouble comes from the side nobody checks?'];
+/*fin*/
+const $=i=>document.getElementById(i),val=n=>document.querySelector(`input[name=${n}]:checked`).value;
+function pinta(){const o={p:val('p'),j:val('j'),w:val('w'),e:val('e')},s=+$('s').value,A=aguanta(o,s),d=s*(o.e==='0'?.34:.16),r=Math.min(1,A.r),c=!A.ok?'var(--red)':'var(--txt)';let t='';
+ t+='<rect x="20" y="452" width="270" height="6" fill="var(--line2)"/>';const X=o.p==='m'?[148]:[68,228];for(const x of X)t+=`<rect x="${x}" y="370" width="16" height="82" fill="var(--txt)"/>`;if(o.p==='m')t+='<rect x="66" y="374" width="10" height="78" fill="var(--line2)"/><rect x="236" y="374" width="10" height="78" fill="var(--line2)"/>';t+='<path d="M196 452V424L222 408L244 420V452Z" fill="var(--line2)"/>';
+ t+=`<g transform="translate(0 370) skewX(${-d*.28}) translate(0 -370)"><path d="M66 370V90L246 40V370Z" fill="var(--bg)" stroke="var(--txt)" stroke-width="3"/>`;for(let i=0;i<5;i++){const y=106+i*53,f=!A.ok&&i===2;t+=o.p==='m'?`<path d="M68 ${y}L156 ${y+50}L244 ${y}" fill="none" stroke="${f?'var(--red)':c}" stroke-width="${f?9:4+r*3}" ${f?'stroke-dasharray="78 14"':''}/>`:`<path d="M68 ${y}L244 ${y+50}M244 ${y}L68 ${y+50}" fill="none" stroke="${c}" stroke-width="3"/>`;}
+ t+=`<rect x="${146-(o.e==='1'?d*1.4:0)}" y="78" width="40" height="16" rx="2" fill="${o.e==='1'?'var(--yel)':'var(--line2)'}"/></g>`;
+ t+='<text x="375" y="190" text-anchor="middle" font-size="17" fill="var(--txt)">from above</text>';const P=o.p==='m'?[[375,212],[375,308],[327,260],[423,260]]:[[327,212],[423,212],[327,308],[423,308]];t+='<rect x="327" y="212" width="96" height="96" fill="var(--bg)" stroke="var(--txt)" stroke-width="3"/>';for(const [x,y]of P)t+=`<rect x="${x-8}" y="${y-8}" width="16" height="16" fill="var(--txt)"/>`;
+ const R=o.w==='c'?-45:0;t+=`<g transform="rotate(${R} 375 260)" stroke="var(--red)" stroke-width="${2+s/16}" fill="none"><path d="M${375-26} 390V${346}M375 390V336M${375+26} 390V346"/><path d="M365 346L375 332L385 346"/></g>`;$('g').innerHTML=t;
+ $('v').textContent=!s?'No wind. Push it.':A.ok?(A.r>.8?'It\'s holding, barely.':'It holds.'):'A joint on the thirtieth floor lets go.';
+ $('n').textContent=o.p==='m'&&o.j==='b'&&o.w==='c'?(o.e==='1'?'This is how it was built. By his numbers, the storm that breaks it comes once in 55 years.':'This is what scared him. With the power out, once in 16 years.'):o.j==='w'?'This is what he thought they\'d built.':'';}
+document.querySelectorAll('.op input').forEach(i=>i.oninput=pinta);pinta();
+let k=0,Q=[];
+function otra(){const q=$('q');q.textContent='';if(k<PR.length){const l=document.createElement('label'),a=document.createElement('textarea'),b=document.createElement('button');l.textContent=PR[k];l.htmlFor='ta';l.className='ver';a.id='ta';a.className='inp';a.maxLength=300;b.type='button';b.className='btn y';b.textContent=k<PR.length-1?'Next question':'Show me the weak spot';b.onclick=()=>{Q.push(a.value);k++;otra();};q.append(l,a,b);if(k)a.focus();return;}
+ const n=Q.filter(floja).length,p=document.createElement('p'),u=document.createElement('ul'),b=document.createElement('button');p.className='ver';p.textContent=n?`You guessed on ${n} of ${PR.length}. Check ${n>1?'those':'that one'} first.`:'You had an answer for all of it. Now try it on a person.';u.className='rs';PR.forEach((x,i)=>{const e=document.createElement('li'),t=document.createElement('b');if(floja(Q[i]))e.className='no';t.textContent=x;e.append(t,Q[i].trim()||'(you left it blank)');u.append(e);});b.type='button';b.className='btn o';b.textContent='Start over';b.onclick=()=>{k=0;Q=[];otra();};q.append(p,u,b);}
+otra();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://people.duke.edu/~hpgavin/cee421/citicorp1.htm" target="_blank" rel="noopener">Joe Morgenstern, The New Yorker, May 29, 1995 (copy at Duke University)</a>. A toy built on the engineer's own 1978 numbers: 40% more in the braces and 160% more on the bolts with a corner wind. A later government study found the corner wasn't that bad.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

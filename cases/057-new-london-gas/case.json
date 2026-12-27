@@ -1,0 +1,176 @@
+{
+ "num": "057",
+ "slug": "057-new-london-gas",
+ "titulo": "This School Is Full of Gas",
+ "gancho": "This school is full of gas, and nobody can smell it.",
+ "resumen": "In 1937 a rich school in East Texas stopped paying for heating gas and tapped a pipe of free waste gas from the oil fields. It had no smell. It leaked into the crawl space under the building, and on March 18 a spark set it off with about five hundred children inside. Almost three hundred people died. The bad smell in gas today comes from that afternoon.",
+ "fecha": "March 18, 1937",
+ "grupo": "Cities and industry",
+ "ano": 1937,
+ "temas": [
+  "Building",
+  "Alarms"
+ ],
+ "herramienta": "What Your House Can't Tell You",
+ "costo": {
+  "v": "Almost 300",
+  "l": "people killed, most of them children"
+ },
+ "numeros": [
+  {
+   "v": "$300 a month",
+   "l": "is what the free gas saved"
+  },
+  {
+   "v": "0",
+   "l": "people could smell it",
+   "rojo": true
+  },
+  {
+   "v": "1",
+   "l": "clue: everybody had headaches"
+  },
+  {
+   "v": "17 minutes",
+   "l": "left in the school day"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Early 1937",
+   "d": "The school cancels its gas bill and taps a waste-gas pipe nearby."
+  },
+  {
+   "t": "The leak",
+   "d": "A joint lets gas into the crawl space. It has no smell.",
+   "rojo": true
+  },
+  {
+   "t": "For weeks",
+   "d": "Kids go home with headaches."
+  },
+  {
+   "t": "March 18, 3:17 p.m.",
+   "d": "Somebody plugs in a sander in the shop, and it sparks."
+  },
+  {
+   "t": "That night",
+   "d": "Oil workers, parents and neighbors dig in the rain."
+  },
+  {
+   "t": "Within months",
+   "d": "Texas makes companies add a bad smell to gas."
+  }
+ ],
+ "leccion": "A bad smell and a walk outside is the whole fix. These seven days are about giving the quiet things a way to make noise.",
+ "reto": [
+  {
+   "area": "Your house",
+   "icon": "flame",
+   "txt": "See what could hurt you there without a sound, and which alarm would hear it.",
+   "url": "audit/",
+   "enlace": "Open the map"
+  },
+  {
+   "area": "Same headache",
+   "icon": "people",
+   "txt": "Agree on what you'd do if two of you had it at once.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The free pipe",
+   "icon": "card",
+   "txt": "Look at what you got for free and never checked.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "Recalled",
+   "icon": "audit",
+   "txt": "Check your heater and your alarms by name.",
+   "tool": "recalls"
+  },
+  {
+   "area": "The alarm you ignore",
+   "icon": "audit",
+   "txt": "Find the one that beeps too much, and fix that one first.",
+   "tool": "alerts"
+  },
+  {
+   "area": "One spark",
+   "icon": "cloud",
+   "txt": "Follow what's downstream of one small leak.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Tell them",
+   "icon": "people",
+   "txt": "Write one line for the fridge about what to do if it smells.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "For your house",
+   "para": "What can hurt you there without a sound?",
+   "nombre": "What Your House Can't Tell You",
+   "desc": "Build your house, and see which alarms go where.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "State archive",
+   "grupo": "record",
+   "para": "See the papers from that week",
+   "nombre": "Texas State Library: The New London School Explosion",
+   "desc": "From the state's own exhibit.",
+   "url": "https://www.tsl.texas.gov/lobbyexhibits/extraextra/newlondonschoolexplosion"
+  },
+  {
+   "tipo": "The rule today",
+   "grupo": "record",
+   "para": "Read why gas has to smell",
+   "nombre": "49 CFR 192.625",
+   "desc": "Strong enough to notice at a fifth of the level that can explode.",
+   "url": "https://www.ecfr.gov/current/title-49/section-192.625"
+  },
+  {
+   "tipo": "Encyclopedia",
+   "grupo": "deeper",
+   "para": "See how the law changed",
+   "nombre": "EBSCO Research Starters",
+   "desc": "The gas bill, the court case and the smell laws.",
+   "url": "https://www.ebsco.com/research-starters/history/texas-school-explosion-1937"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Texas State Library, The New London School Explosion",
+   "url": "https://www.tsl.texas.gov/lobbyexhibits/extraextra/newlondonschoolexplosion"
+  },
+  {
+   "nombre": "49 CFR 192.625, Odorization of gas",
+   "url": "https://www.ecfr.gov/current/title-49/section-192.625"
+  },
+  {
+   "nombre": "EBSCO Research Starters, Texas school explosion",
+   "url": "https://www.ebsco.com/research-starters/history/texas-school-explosion-1937"
+  },
+  {
+   "nombre": "New London School explosion, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/New_London_School_explosion"
+  },
+  {
+   "nombre": "U.S. Fire Administration, smoke alarms",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"
+  },
+  {
+   "nombre": "U.S. Fire Administration, carbon monoxide",
+   "url": "https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/"
+  },
+  {
+   "nombre": "EPA, radon in homes",
+   "url": "https://www.epa.gov/radtown/radon-homes-schools-and-buildings"
+  }
+ ]
+}

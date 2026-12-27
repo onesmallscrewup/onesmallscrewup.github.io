@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Off by One Degree: Where would one degree take you? · One Small Screwup</title>
+<meta name="description" content="Fly from your town to anywhere, one degree off, and see where you land.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/055-kal-007-knob/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Off by One Degree"><meta property="og:description" content="Fly from your town to anywhere, one degree off, and see where you land.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/055-kal-007-knob/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Off by One Degree</span></p>
+<h1 class="d">Where would one degree take you?</h1><p>Pick a start and a finish. Aim a little wrong, fly the same distance, and look down.</p></div><div id="priv" data-t="Your towns stay in this browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.vu{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:center}@media(max-width:860px){.vu{grid-template-columns:1fr}}.vu canvas{width:100%;height:auto;display:block}.dt{display:grid;gap:16px}.dt .inp,.dt input[type=range]{width:100%}.dt label b{float:right;font-family:'IBM Plex Mono',monospace}.bt{display:flex;gap:10px;flex-wrap:wrap}</style>
+<section class="panel"><div class="vu"><canvas id="c" width="1000" height="1000" role="img" aria-label="A globe with two routes: the plan and where you really went"></canvas><div class="dt"><p class="ver" id="v" aria-live="polite">Loading the map.</p><p id="n"></p><div class="q"><label for="a">From</label><input class="inp" id="a" list="ci" autocomplete="off"></div><div class="q"><label for="b">To</label><input class="inp" id="b" list="ci" autocomplete="off"></div><datalist id="ci"></datalist><label for="d">Off by <b id="db"></b><input type="range" id="d" min="-10" max="10" step=".5" value="1"></label><div class="bt"><button type="button" class="btn y" id="p">Fly it</button><button type="button" class="btn sm" id="s">Surprise me</button><button type="button" class="btn sm" id="k">Anchorage to Seoul</button></div></div></div></section>
+<script>
+/*motor*/
+const RT=3959,ra=Math.PI/180;
+const dist=(a,b)=>{const p=a[1]*ra,q=b[1]*ra,x=Math.sin((q-p)/2)**2+Math.cos(p)*Math.cos(q)*Math.sin((b[0]-a[0])*ra/2)**2;return 2*RT*Math.asin(Math.min(1,Math.sqrt(x)));};
+const rumbo=(a,b)=>{const p=a[1]*ra,q=b[1]*ra,l=(b[0]-a[0])*ra;return Math.atan2(Math.sin(l)*Math.cos(q),Math.cos(p)*Math.sin(q)-Math.sin(p)*Math.cos(q)*Math.cos(l))/ra;};
+const llega=(a,r,d)=>{const p=a[1]*ra,t=r*ra,s=d/RT,q=Math.asin(Math.sin(p)*Math.cos(s)+Math.cos(p)*Math.sin(s)*Math.cos(t));return[((a[0]+Math.atan2(Math.sin(t)*Math.sin(s)*Math.cos(p),Math.cos(s)-Math.sin(p)*Math.sin(q))/ra)+540)%360-180,q/ra];};
+const en=(p,A)=>{let k=false;for(let i=0,j=A.length-1;i<A.length;j=i++){const [x,y]=A[i],[u,v]=A[j];if((y>p[1])!==(v>p[1])&&p[0]<(u-x)*(p[1]-y)/(v-y)+x)k=!k;}return k;};
+const suelo=(p,M)=>M.l.some(A=>en(p,A))?'in a lake':M.t.some(A=>en(p,A))?'on land':'in the ocean';
+const cerca=(p,C,no)=>{let m=null;for(const c of C){if(no.includes(c[0]))continue;const d=dist(p,[c[1],c[2]]);if(!m||d<m.d)m={n:c[0],d};}return m;};
+/*fin*/
+const $=i=>document.getElementById(i),g=$('c').getContext('2d'),S=K.store('grado055',{a:'New York, New York',b:'Los Angeles, California',d:1}),E=S.get();let M=null,raf=0,V=null;const mi=n=>n>=10?Math.round(n).toLocaleString('en-US'):n.toFixed(1),cs=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const busca=t=>{t=t.trim().toLowerCase();if(!t)return null;return M.c.find(c=>c[0].toLowerCase()===t)||M.c.find(c=>c[0].toLowerCase().startsWith(t))||null;};
+function globo(k){const {a,r0,r1,d}=V,me=llega(a,(r0+r1)/2,d/2),z=Math.min(3.4,1/Math.max(.22,Math.sin(Math.min(1.45,d/RT*.62)))),Rr=470*z,la=me[1]*ra,lo=me[0]*ra,P=(x,y)=>{const q=y*ra,l=x*ra-lo,c=Math.sin(la)*Math.sin(q)+Math.cos(la)*Math.cos(q)*Math.cos(l);return[500+Rr*Math.cos(q)*Math.sin(l),500-Rr*(Math.cos(la)*Math.sin(q)-Math.sin(la)*Math.cos(q)*Math.cos(l)),c];};
+ g.clearRect(0,0,1000,1000);g.save();g.beginPath();g.arc(500,500,470,0,7);g.clip();g.fillStyle='#17394a';g.fillRect(0,0,1000,1000);
+ const pol=(A,c)=>{let on=0;const Q=A.map(p=>{const q=P(...p);if(q[2]>0)on++;else{const m=Math.hypot(q[0]-500,q[1]-500)||1;q[0]=500+(q[0]-500)/m*Rr;q[1]=500+(q[1]-500)/m*Rr;}return q;});if(!on)return;g.fillStyle=c;g.beginPath();Q.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.fill();};
+ M.t.forEach(A=>pol(A,'#e7e0cd'));M.l.forEach(A=>pol(A,'#17394a'));
+ const ruta=(r,c,w,f)=>{g.strokeStyle=c;g.lineWidth=w;g.lineCap='round';g.beginPath();let u=0;for(let i=0;i<=120;i++){const q=P(...llega(a,r,d*f*i/120));if(q[2]<0){u=0;continue;}u?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]);u=1;}g.stroke();return P(...llega(a,r,d*f));};
+ const q0=ruta(r0,'#2f7fd0',9,k),q1=ruta(r1,'#e5261f',9,k),pu=(q,c,r)=>{g.fillStyle='#fff';g.beginPath();g.arc(q[0],q[1],r+4,0,7);g.fill();g.fillStyle=c;g.beginPath();g.arc(q[0],q[1],r,0,7);g.fill();};pu(P(...a),'#17181a',9);pu(q0,'#2f7fd0',10);pu(q1,'#e5261f',12);
+ const rot=(t,q,dy)=>{g.font='600 30px IBM Plex Sans, sans-serif';const w=g.measureText(t).width+24,x=Math.max(60,Math.min(940-w,q[0]-w/2)),y=q[1]+dy;g.fillStyle='#fff';g.beginPath();g.roundRect(x,y-31,w,44,8);g.fill();g.fillStyle='#17181a';g.fillText(t,x+12,y);};if(k===1){const s=q1[1]>q0[1]?1:-1;rot('the plan',q0,s>0?-34:58);rot('you',q1,s>0?60:-34);}
+ g.restore();}
+function calcula(vuela){if(!M)return;$('db').textContent=Math.abs(+$('d').value)+'°'+(+$('d').value<0?' left':+$('d').value>0?' right':'');const A=busca($('a').value),B=busca($('b').value);if(!A||!B||A===B){$('v').textContent=A&&B?'Pick two different places.':`I don't know ${!A?($('a').value||'that start'):($('b').value||'that finish')}.`;$('n').textContent='Try the nearest big city.';return;}
+ E.a=A[0];E.b=B[0];E.d=+$('d').value;S.set(E);const a=[A[1],A[2]],b=[B[1],B[2]],d=dist(a,b),r=rumbo(a,b),f=llega(a,r+E.d,d);V={a,r0:r,r1:r+E.d,d};const m=dist(b,f),c=cerca(f,M.c,[B[0]]),h=d/500,w=suelo(f,M);cancelAnimationFrame(raf);const fin=()=>{$('v').textContent=E.d?`You're ${mi(m)} miles off, ${w}.`:'You\'re there.';$('n').textContent=E.d?(c.d<m*1.5||c.d<60?`The closest city on this map is ${c.n}, ${mi(c.d)} miles away. `:'')+`It took about ${h<1.5?'an hour':Math.round(h)+' hours'} by jet, and it never felt like a turn.`:'Move the slider.';};
+ if(!vuela||matchMedia('(prefers-reduced-motion: reduce)').matches){globo(1);fin();return;}const t0=performance.now(),paso=t=>{const u=Math.min(1,(t-t0)/2800);globo(Math.max(.001,u));if(u<1)raf=requestAnimationFrame(paso);else{globo(1);fin();}};$('v').textContent='On your way.';$('n').textContent='';raf=requestAnimationFrame(paso);}
+$('p').onclick=()=>calcula(true);$('d').oninput=()=>calcula(false);$('a').onchange=$('b').onchange=()=>calcula(false);$('s').onclick=()=>{const c=M.c.slice(0,400);$('b').value=c[Math.floor(Math.random()*c.length)][0];calcula(true);};$('k').onclick=()=>{$('a').value='Anchorage, Alaska';$('b').value='Seoul, South Korea';calcula(true);};
+fetch('map.json').then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{M=d;$('ci').innerHTML=d.c.map(c=>`<option value="${c[0].replace(/"/g,'&quot;')}">`).join('');$('a').value=E.a;$('b').value=E.b;$('d').value=E.d;calcula(false);}).catch(()=>{$('v').textContent='The map didn\'t load.';$('n').textContent='Check your connection and reload the page.';});
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://hkintexts.histsyn.com/page/1545697" target="_blank" rel="noopener">ICAO report, 1993 (copied text)</a>. The plane flies a straight line over the globe with no wind. Coastlines and cities come from Natural Earth and are rounded, so don't navigate with this.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

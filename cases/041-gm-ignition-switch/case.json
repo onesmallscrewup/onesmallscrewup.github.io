@@ -1,0 +1,163 @@
+{
+ "num": "041",
+ "slug": "041-gm-ignition-switch",
+ "titulo": "Your Keys Can Turn Off Your Car",
+ "gancho": "A weak spring let heavy keys switch off the engine and the airbags. Somebody fixed it, and told nobody.",
+ "resumen": "In the early 2000s, General Motors approved an ignition switch with a spring too weak to hold the key in place. A knee or a heavy key ring could turn the car off on the road, and with it the power steering and the airbags. In 2006 the engineer in charge quietly fixed the part and left the old part number on it. For years, investigators couldn't work out why only some of the cars failed. The recall came in 2014.",
+ "fecha": "February 2014",
+ "grupo": "Cities and industry",
+ "ano": 2014,
+ "temas": [
+  "Hidden changes",
+  "Cars"
+ ],
+ "herramienta": "The Key Ring Scale",
+ "costo": {
+  "v": "124 deaths",
+  "l": "accepted by the fund that paid the families"
+ },
+ "numeros": [
+  {
+   "v": "57 cents",
+   "l": "the extra cost per car of a fix inside the switch"
+  },
+  {
+   "v": "1 number",
+   "l": "on the part, and nobody changed it when the part changed",
+   "rojo": true
+  },
+  {
+   "v": "About 430",
+   "l": "people who got the plastic insert for their key in nine years"
+  },
+  {
+   "v": "$900 million",
+   "l": "what the company agreed to pay the government"
+  }
+ ],
+ "linea": [
+  {
+   "t": "2001",
+   "d": "A test sheet for the new switch says Not OK, more than once."
+  },
+  {
+   "t": "2002",
+   "d": "The switch goes into production anyway."
+  },
+  {
+   "t": "2005",
+   "d": "Two safety managers turn a car off with a knee. The fix is turned down, and dealers get a bulletin."
+  },
+  {
+   "t": "April 2006",
+   "d": "The engineer approves a longer pin and leaves the part number alone.",
+   "rojo": true
+  },
+  {
+   "t": "2013",
+   "d": "An engineer hired by a family opens an old switch and a new one, and sees the difference."
+  },
+  {
+   "t": "February 2014",
+   "d": "The recall begins. It grows to more than two million cars."
+  }
+ ],
+ "leccion": "The repair was good. What hurt people was that nobody else knew there had been one. These seven days are about saying out loud what was broken, and checking the car you drive.",
+ "reto": [
+  {
+   "area": "Your key ring",
+   "icon": "audit",
+   "txt": "Add up what hangs from your car key, and see how hard it pulls.",
+   "url": "audit/",
+   "enlace": "Weigh your keys"
+  },
+  {
+   "area": "Your own car",
+   "icon": "card",
+   "txt": "Put in the number from your windshield and look for open recalls.",
+   "url": "https://www.nhtsa.gov/recalls",
+   "enlace": "Check for recalls"
+  },
+  {
+   "area": "Everything else you own",
+   "icon": "cloud",
+   "txt": "Search the products at home that were recalled after you bought them.",
+   "tool": "recalls"
+  },
+  {
+   "area": "The quiet fix",
+   "icon": "people",
+   "txt": "Tell somebody about a thing you repaired without mentioning it was broken.",
+   "url": "audit/",
+   "enlace": "Write the change note"
+  },
+  {
+   "area": "The missing word",
+   "icon": "card",
+   "txt": "Reread an old message and look for the word you left out on purpose.",
+   "tool": "one-line"
+  },
+  {
+   "area": "What else is on that switch",
+   "icon": "flame",
+   "txt": "Follow what stops working when one small thing stops.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The record",
+   "icon": "audit",
+   "txt": "Read what the company admitted, paragraph by paragraph.",
+   "url": "https://www.justice.gov/usao-sdny/file/772311/download",
+   "enlace": "Open the statement of facts"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Scale and note",
+   "para": "How hard do your keys pull?",
+   "nombre": "The Key Ring Scale",
+   "desc": "Add up what's on your key ring, compare a slot with a round hole, and write the note that should go with any quiet repair.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Government agreement",
+   "grupo": "record",
+   "para": "What the company admitted",
+   "nombre": "Statement of Facts, U.S. v. General Motors",
+   "desc": "The switch, the missing word and the hidden change, in numbered paragraphs.",
+   "url": "https://www.justice.gov/usao-sdny/file/772311/download"
+  },
+  {
+   "tipo": "House hearing",
+   "grupo": "record",
+   "para": "The 57 cents and the business case",
+   "nombre": "House hearing: Why Did It Take So Long?",
+   "desc": "Questions and documents from April 2014.",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-113hhrg89888/html/CHRG-113hhrg89888.htm"
+  },
+  {
+   "tipo": "Official lookup",
+   "grupo": "deeper",
+   "para": "Is your car waiting for a repair?",
+   "nombre": "NHTSA recall search",
+   "desc": "Search by license plate or by the number on your windshield.",
+   "url": "https://www.nhtsa.gov/recalls"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "U.S. Department of Justice, Deferred Prosecution Agreement and Statement of Facts, General Motors (2015)",
+   "url": "https://www.justice.gov/usao-sdny/file/772311/download"
+  },
+  {
+   "nombre": "U.S. House of Representatives, The GM Ignition Switch Recall: Why Did It Take So Long? (2014)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-113hhrg89888/html/CHRG-113hhrg89888.htm"
+  },
+  {
+   "nombre": "House committee memorandum, June 18, 2014",
+   "url": "https://docs.house.gov/meetings/IF/IF02/20140618/102345/HHRG-113-IF02-20140618-SD002.pdf"
+  }
+ ]
+}

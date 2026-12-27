@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wire Number One: What takes everything else down? · One Small Screwup</title>
+<meta name="description" content="Wire up the things your day hangs on, pull one, and see which single plug takes down the most.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/031-key-bridge-label/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Wire Number One"><meta property="og:description" content="Wire up the things your day hangs on, pull one, and see which single plug takes down the most.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/031-key-bridge-label/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Wire Number One</span></p>
+<h1 class="d">What takes everything else down?</h1><p>This is an ordinary morning, wired up. Pull any plug and see what goes dark. Then change it until it's your morning.</p></div><div id="priv" data-t="Your list is saved only in this browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>#c{width:100%;height:auto;display:block;touch-action:manipulation}#c g[data-i]{cursor:pointer}#c g[data-i]:focus-visible{outline:3px solid var(--yel);outline-offset:4px;border-radius:12px}.w1 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}.w1 .chip[aria-pressed=true]{background:var(--yel);color:#111;border-color:#C98A00}.w1 .fila{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}</style>
+<section class="panel vivo"><svg id="c" viewBox="0 0 1200 620" role="group" aria-label="Your day as a wiring map"></svg><p class="ver" id="v" aria-live="polite" style="margin-top:8px"></p><p class="note" id="x" style="font-size:17px"></p></section>
+<div class="two-col w1" style="margin-top:22px"><section class="panel"><p class="q">Which plug are you wiring?</p><div class="chips" id="s"></div><div class="field"><label for="n">Add something your day hangs on</label><input class="inp" id="n" maxlength="22" placeholder="The one house key"></div><div class="fila"><button class="btn y" id="a" type="button">Add it</button><button class="btn o" id="r" type="button">Start over</button></div></section>
+<section class="panel"><p class="q" id="t1"></p><div class="chips" id="u"></div><p class="q" id="t2"></p><div class="fila"><button class="btn o sm" id="b" type="button"></button><button class="btn o sm" id="d" type="button">Take it off the map</button><button class="btn o sm" id="k" type="button">Remind me to tug it</button></div></section></div>
+<script>
+const $=i=>document.getElementById(i),esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const BASE=()=>({s:0,n:[{t:'Bedroom outlet',a:[1]},{t:'Charger',a:[2]},{t:'Phone',a:[6,7,8,9]},{t:'Router',a:[8]},{t:'Car key',a:[7]},{t:'Coffee maker',a:[]},{t:'Wake up on time',f:1},{t:'Get to work',f:1},{t:'Do the job',f:1},{t:'Pay for lunch',f:1}]});
+const S=K.store('oss-wire-one',BASE());let D=S.get(),off=-1;if(!D.n||!D.n.length)D=BASE();
+// lo que cae si se suelta i: sigue los cables, salvo por lo que tiene repuesto
+const cae=i=>{const o=new Set([i]);for(const k of o)for(const j of D.n[k].a||[])if(!D.n[j].b)o.add(j);return o;};
+const daño=i=>D.n[i].b?0:[...cae(i)].filter(j=>j!==i).length;
+const nivel=()=>{const L=D.n.map(()=>0);for(let v=0;v<D.n.length;v++)D.n.forEach((q,i)=>(q.a||[]).forEach(j=>{if(L[j]<=L[i]&&L[i]<3&&!cae(j).has(i))L[j]=L[i]+1;}));const m=Math.max(1,...D.n.map((q,i)=>q.f?0:L[i]))+1;return D.n.map((q,i)=>q.f?m:Math.min(L[i],m-1));};
+const pinta=()=>{const L=nivel(),C=Math.max(...L)+1,muertos=off<0?new Set():cae(off),P=[];for(let c=0;c<C;c++){const I=D.n.map((_,i)=>i).filter(i=>L[i]===c);I.forEach((i,k)=>P[i]=[120+c*(960/(C-1)),(k+.5)*620/I.length]);}
+ let h='';D.n.forEach((q,i)=>(q.a||[]).forEach(j=>{const [x,y]=P[i],[X,Y]=P[j],m=muertos.has(i)&&muertos.has(j),z=Math.max(70,(X-x-172)/2),p=`M${x+86} ${y}C${x+86+z} ${y} ${X-86-z} ${Y} ${X-86} ${Y}`;h+=`<path d="${p}" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="13" transform="translate(0 4)"/><path d="${p}" fill="none" stroke="${m?'#8B8D94':'#F2A900'}" stroke-width="11"/><path d="${p}" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2.5" transform="translate(0 -2.5)"/>`;}));
+ D.n.forEach((q,i)=>{const [x,y]=P[i],m=muertos.has(i),r=i===off,F=q.t.length>12?(e=>[q.t.slice(0,e),q.t.slice(e+1)])(q.t.lastIndexOf(' ',13)>0?q.t.lastIndexOf(' ',13):12):[q.t];h+=`<g data-i="${i}" ${q.f?'':'role="button" tabindex="0"'} aria-label="${esc(q.t)}${m?', dark':''}"><rect x="${x-94+(r?-14:0)}" y="${y-36}" width="188" height="72" rx="${q.f?36:12}" fill="${r?'#E5261F':m?'#3A3C43':q.f?'#FFD21F':'#FFFDF6'}" stroke="${i===D.s&&!q.f?'#111':'rgba(0,0,0,.25)'}" stroke-width="${i===D.s&&!q.f?4:2}"/>${F.map((f,k)=>`<text x="${x+(r?-14:0)}" y="${y+7+(k-(F.length-1)/2)*24}" text-anchor="middle" font-size="22" font-weight="600" fill="${r||m?'#fff':'#111'}">${esc(f)}</text>`).join('')}${q.b?`<circle cx="${x+96}" cy="${y-32}" r="15" fill="#1E8E4E"/><text x="${x+96}" y="${y-25}" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text>`:''}</g>`;});$('c').innerHTML=h;
+ const O=D.n.map((q,i)=>i).filter(i=>!D.n[i].f).sort((a,b)=>daño(b)-daño(a)),w=O[0],N=daño(w);
+ if(off<0){$('v').className='ver';$('v').textContent=N?`Your wire number one: ${D.n[w].t}.`:'Nothing here takes anything else down.';$('x').textContent=N?`Pull it and ${N} other ${N===1?'thing goes':'things go'} dark. Tap a plug to try it.`:'Everything has a second one, or nothing is wired yet.';}
+ else{const n=daño(off);$('v').className='ver '+(n?'':'bien');$('v').textContent=D.n[off].b?`${D.n[off].t} came loose. The second one took over.`:n?`${D.n[off].t} came loose. ${n} other ${n===1?'thing':'things'} went dark.`:`${D.n[off].t} came loose, and the day goes on.`;$('x').textContent=n&&off===w?'Nothing else on this map does more damage. Get a second one, or give this one a tug tonight.':'Tap it again to plug it back in.';}
+ const q=D.n[D.s];$('s').innerHTML=D.n.map((e,i)=>e.f?'':`<button class="chip" type="button" data-s="${i}" aria-pressed="${i===D.s}">${esc(e.t)}</button>`).join('');$('t1').textContent=`Without "${q.t}", what stops?`;const mal=D.n.map((_,j)=>j!==D.s&&cae(j).has(D.s));$('u').innerHTML=D.n.map((e,j)=>j===D.s||mal[j]&&!(q.a||[]).includes(j)?'':`<button class="chip" type="button" data-u="${j}" aria-pressed="${(q.a||[]).includes(j)}">${esc(e.t)}</button>`).join('');$('t2').textContent=q.b?'There is a second one, ready to go.':'There is only one of these.';$('b').textContent=q.b?'No, there is only one':'I have a second one';S.set(D);};
+const suelta=i=>{if(D.n[i].f)return;off=off===i?-1:i;D.s=i;pinta();};$('c').onclick=e=>{const g=e.target.closest('g[data-i]');if(g)suelta(+g.dataset.i);};$('c').onkeydown=e=>{const g=e.target.closest('g[data-i]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();const i=g.dataset.i;suelta(+i);$('c').querySelector(`g[data-i="${i}"]`).focus();}};
+$('s').onclick=e=>{const b=e.target.closest('button');if(b){D.s=+b.dataset.s;pinta();}};$('u').onclick=e=>{const b=e.target.closest('button');if(!b)return;const q=D.n[D.s],j=+b.dataset.u;q.a=q.a||[];q.a.includes(j)?q.a.splice(q.a.indexOf(j),1):q.a.push(j);pinta();};
+$('b').onclick=()=>{D.n[D.s].b=D.n[D.s].b?0:1;pinta();};
+const quita=i=>{D.n.splice(i,1);D.n.forEach(q=>{if(q.a)q.a=q.a.filter(j=>j!==i).map(j=>j>i?j-1:j);});off=-1;D.s=Math.max(0,D.n.findIndex(q=>!q.f));};
+$('d').onclick=()=>{if(D.n.filter(q=>!q.f).length<2)return toast('Leave at least one plug on the map.');quita(D.s);pinta();};
+const mas=()=>{const t=$('n').value.trim();if(!t)return $('n').focus();if(D.n.filter(q=>!q.f).length>=11)return toast('The map is full. Take one off first.');D.n.push({t,a:[]});D.s=D.n.length-1;off=-1;$('n').value='';pinta();toast('Added. Now say what stops without it.');};$('a').onclick=mas;$('n').onkeydown=e=>{if(e.key==='Enter')mas();};
+$('r').onclick=()=>{D=BASE();off=-1;pinta();};$('k').onclick=()=>{const t=D.n[D.s].t;K.calendar([{title:'Tug it: '+t,desc:'Is it really all the way in? Looking does not count.',url:location.href,start:K.at9(1)}],'tug-it.ics');toast('Reminder downloaded');};pinta();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.ntsb.gov/investigations/Documents/Board%20Summary%20Contact%20of%20Containership%20Dali%20with%20Francis%20Scott%20Key%20Bridge.pdf" target="_blank" rel="noopener">NTSB, board meeting summary, November 18, 2025</a>. The map follows only the links you draw. It shows where one failure spreads, not how likely that failure is.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

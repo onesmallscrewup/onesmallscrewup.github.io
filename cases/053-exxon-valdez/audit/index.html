@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steer the Ship: Could you miss the reef? · One Small Screwup</title>
+<meta name="description" content="Steer a tanker that takes its time to turn. Then put in your own week and see how tired you are.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/053-exxon-valdez/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Steer the Ship"><meta property="og:description" content="Steer a tanker that takes its time to turn. Then put in your own week and see how tired you are.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/053-exxon-valdez/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Steer the Ship</span></p>
+<h1 class="d">Could you miss the reef?</h1><p>You're headed south, outside your lane, to miss the ice. Get back into the lane past the light, without hitting the reef. The ship answers late.</p></div><div id="priv" data-t="Your nights stay in this browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.ba{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center}@media(max-width:860px){.ba{grid-template-columns:1fr}}.ba canvas{width:100%;height:auto;border-radius:12px;display:block;touch-action:manipulation}.ti{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.ti .btn{flex:1;justify-content:center;min-width:110px}.no{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin:18px 0}@media(max-width:760px){.no{grid-template-columns:repeat(2,minmax(0,1fr))}}.no label{display:block;font-weight:600}.no input{width:100%}.no b{display:block;font:600 1.2rem 'IBM Plex Mono',monospace}</style>
+<section class="panel"><div class="ba"><canvas id="c" width="1000" height="860" role="img" aria-label="The bay from above, with ice, the lane, a light and a reef"></canvas><div><p class="ver" id="v" aria-live="polite">Midnight's close. You've got the wheel.</p><p id="t">Hold a button, or use the left and right arrow keys.</p><div class="ti"><button type="button" class="btn o" id="iz">Left</button><button type="button" class="btn o" id="de">Right</button></div><p><b>Wheel:</b> <span id="w">middle</span>. <b>Ship:</b> <span id="s">going straight</span>.</p><button type="button" class="btn y" id="g">Take the wheel</button></div></div></section>
+<section class="panel" id="tired"><h2>How much sleep do you owe?</h2><p>Your last seven nights. Guess if you have to.</p><div class="no" id="n"></div><p class="ver" id="x" aria-live="polite"></p><p id="y"></p><div class="q"><label for="k">What time did you get up today?</label><input class="inp" type="time" id="k" value="07:00"></div><p class="ver" id="z" aria-live="polite"></p></section>
+<script>
+/*motor*/
+// el barco responde tarde: el timón mueve la velocidad de giro, no el rumbo
+const B0=()=>({x:560,y:60,r:0,g:0,w:0});
+const ARR={x:478,y:640,r:86};
+function paso(b,dt){b.g+=(b.w*.36-b.g)*(1-Math.exp(-dt/2.6));b.r+=b.g*dt;b.x-=Math.sin(b.r)*52*dt;b.y+=Math.cos(b.r)*52*dt;return b;}
+const HI=[[330,250,70],[395,205,52],[300,335,62],[410,290,48],[362,360,40]];
+const choca=b=>Math.hypot((b.x-ARR.x)/1.5,b.y-ARR.y)<ARR.r?'reef':HI.some(([x,y,r])=>Math.hypot(b.x-x,b.y-y)<r+6)?'ice':b.x<20||b.x>980||b.y<-60?'land':b.y>850?(b.x<330&&b.x>90?'home':'lost'):'';
+const falta=(N,m=7)=>N.reduce((a,n)=>a+Math.max(0,m-n),0);
+/*fin*/
+const $=i=>document.getElementById(i),g=$('c').getContext('2d');let b=B0(),on=false,u=0,te=0,giro=0;
+function mapa(){g.fillStyle='#0f2a38';g.fillRect(0,0,1000,860);g.strokeStyle='rgba(255,255,255,.07)';g.lineWidth=2;for(let i=0;i<9;i++){g.beginPath();g.moveTo(0,60+i*100);g.lineTo(1000,60+i*100);g.stroke();}
+ g.setLineDash([18,14]);g.strokeStyle='rgba(255,210,31,.75)';g.lineWidth=3;for(const x of[90,330]){g.beginPath();g.moveTo(x+90,0);g.quadraticCurveTo(x+60,430,x,860);g.stroke();}g.setLineDash([]);g.fillStyle='rgba(255,210,31,.85)';g.font='600 24px IBM Plex Sans, sans-serif';g.textAlign='center';g.fillText('your lane',212,835);
+ for(const [x,y,r]of HI){g.fillStyle='#dfeef2';g.beginPath();for(let i=0;i<9;i++){const a=i*.698+x,q=r*(.72+.28*Math.sin(i*2.4+y));g.lineTo(x+Math.cos(a)*q,y+Math.sin(a)*q);}g.fill();}g.fillStyle='#dfeef2';g.fillText('ice',228,300);
+ g.fillStyle='rgba(229,38,31,.9)';g.beginPath();g.ellipse(ARR.x,ARR.y,ARR.r*1.5-10,ARR.r-10,0,0,7);g.fill();g.fillStyle='#fff';g.fillText('reef',ARR.x,ARR.y+8);g.fillStyle='#3a4a3f';g.beginPath();g.moveTo(1000,330);g.quadraticCurveTo(850,360,860,440);g.quadraticCurveTo(880,520,1000,540);g.fill();g.fillStyle='#ffd21f';g.beginPath();g.arc(868,430,9+3*Math.sin(performance.now()/300),0,7);g.fill();g.fillText('island light',860,400);
+ g.save();g.translate(b.x,b.y);g.rotate(b.r);g.fillStyle='#e9ecec';g.beginPath();g.moveTo(-13,-54);g.lineTo(13,-54);g.lineTo(14,34);g.quadraticCurveTo(10,52,0,62);g.quadraticCurveTo(-10,52,-14,34);g.fill();g.fillStyle='#17181a';g.fillRect(-10,-48,20,16);g.restore();}
+const FIN={reef:['You\'re on the reef.','The wheel was over in time. The ship wasn\'t.'],ice:['You hit the ice.','That\'s what they were trying to go around.'],land:['You ran out of bay.','You turned, and then she wouldn\'t stop turning.'],home:['You\'re back in the lane.',''],lost:['You missed the reef, but you\'re outside the lane.','Good enough. Try to bring her back in.']};
+function bucle(z){if(!on)return;const dt=Math.min(.05,(z-u)/1000);u=z;te+=dt;b.w=Math.max(-1,Math.min(1,b.w+giro*dt*1.6));if(!giro)b.w*=Math.exp(-dt*.5);if(b.w&&Math.abs(b.w)<.02)b.w=0;paso(b,dt);mapa();$('w').textContent=Math.abs(b.w)<.05?'middle':(b.w>0?'right ':'left ')+Math.round(Math.abs(b.w)*35)+'°';$('s').textContent=Math.abs(b.g)<.02?'going straight':b.g>0?'turning right':'turning left';const c=choca(b);if(c){on=false;$('v').textContent=FIN[c][0];$('t').textContent=FIN[c][1]||'You turned before it felt like you had to. That\'s the trick.';$('g').hidden=false;$('g').textContent='Again';return;}requestAnimationFrame(bucle);}
+$('g').onclick=()=>{b=B0();te=0;giro=0;on=true;$('g').hidden=true;$('v').textContent='Heading south.';$('t').textContent='Hold a button, or use the left and right arrow keys.';u=performance.now();requestAnimationFrame(bucle);};
+// a la derecha del barco que baja, la pantalla va a la izquierda
+for(const [i,d]of[['iz',-1],['de',1]]){$(i).onpointerdown=()=>{giro=d;};for(const e of['pointerup','pointerleave','pointercancel'])$(i).addEventListener(e,()=>{giro=0;});$(i).onkeydown=e=>{if(e.key===' '||e.key==='Enter')giro=d;};$(i).onkeyup=()=>{giro=0;};}
+addEventListener('keydown',e=>{if(!on||!/^Arrow(Left|Right)$/.test(e.key))return;e.preventDefault();giro=e.key==='ArrowRight'?1:-1;});addEventListener('keyup',e=>{if(/^Arrow/.test(e.key))giro=0;});
+mapa();
+const S=K.store('sueno053',[7,6.5,6,7,5.5,8,7]),N=S.get(),DI=['7 nights ago','6 nights ago','5 nights ago','4 nights ago','3 nights ago','Night before last','Last night'];
+$('n').innerHTML=DI.map((d,i)=>`<div><label for="n${i}">${d}</label><input type="range" id="n${i}" data-i="${i}" min="0" max="11" step=".5" value="${N[i]}"><b id="b${i}"></b></div>`).join('');
+const hh=v=>v===1?'1 hour':v+' hours';
+function cansa(){S.set(N);N.forEach((v,i)=>$('b'+i).textContent=v+' h');const f=falta(N),k=$('k').value;$('x').textContent=f?`You owe yourself ${hh(f)}.`:'You don\'t owe anything. Nice week.';$('y').innerHTML='Counted against seven hours a night, which is what the <a href="https://www.cdc.gov/sleep/about/index.html" target="_blank" rel="noopener">CDC</a> gives as the least for most adults.';if(k){const [h,m]=k.split(':').map(Number),t=(h+17)%24;$('z').textContent=`At ${(t%12)||12}:${String(m).padStart(2,'0')} ${t<12?'a.m.':'p.m.'} you'll have been up 17 hours. Pick a time before that and say it out loud: after this, I don't drive, and you wake me up.`;}}
+$('n').oninput=e=>{N[+e.target.dataset.i]=+e.target.value;cansa();};$('k').oninput=cansa;cansa();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://web.archive.org/web/2015/http://www.evostc.state.ak.us/index.cfm?FA=facts.details" target="_blank" rel="noopener">Alaska Oil Spill Commission, Details about the Accident (archived copy)</a>. The bay is a sketch and time runs fast. The lag is made up to feel like a loaded ship this size. The sleep part is arithmetic, not medical advice.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

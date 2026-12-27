@@ -1,0 +1,165 @@
+{
+ "num": "044",
+ "slug": "044-enigma-no-l",
+ "titulo": "The Secret Message With No L",
+ "gancho": "One letter was missing from a page of nonsense. A nineteen-year-old noticed.",
+ "resumen": "An Italian operator had to send a fake message, so he pressed one key over and over. The Enigma machine can never turn a letter into itself, so the coded page had every letter except the one he pressed. Mavis Lever, a young codebreaker at Bletchley Park, saw that there was no L. That page gave away the wiring of a new wheel, and in March 1941 her section read the plan behind the Battle of Cape Matapan.",
+ "fecha": "1940 and 1941",
+ "grupo": "War and false alarms",
+ "ano": 1941,
+ "temas": [
+  "Habits",
+  "Codes"
+ ],
+ "herramienta": "The Lazy Finger",
+ "costo": {
+  "v": "1 letter",
+  "l": "missing from the page gave the machine away"
+ },
+ "numeros": [
+  {
+   "v": "0",
+   "l": "times the letter L showed up in the message",
+   "rojo": true
+  },
+  {
+   "v": "19",
+   "l": "years old: the codebreaker who saw it"
+  },
+  {
+   "v": "26 wires",
+   "l": "in the new wheel, worked out from that page"
+  },
+  {
+   "v": "3 days",
+   "l": "of warning before the Italian fleet sailed"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1940",
+   "d": "Mavis Lever joins Dilly Knox's section at Bletchley Park."
+  },
+  {
+   "t": "The dull message",
+   "d": "An operator is told to send a dummy. He leans on one key until the page is full.",
+   "rojo": true
+  },
+  {
+   "t": "The missing letter",
+   "d": "Lever sees there's no L in it. An Enigma never gives back the letter you press, so he must have pressed only L."
+  },
+  {
+   "t": "The wheel",
+   "d": "With a page of answers to one known question, the section works out the wiring."
+  },
+  {
+   "t": "March 25, 1941",
+   "d": "A message arrives: today is the day minus three."
+  },
+  {
+   "t": "March 28 and 29",
+   "d": "The British fleet surprises the Italians off Cape Matapan."
+  }
+ ],
+ "leccion": "He picked the easy key because he was bored and thought nobody would ever look. These seven days are about finding your own L.",
+ "reto": [
+  {
+   "area": "Your turn",
+   "icon": "audit",
+   "txt": "Lean on one key and send the page to a friend. See if they can tell which.",
+   "url": "audit/",
+   "enlace": "Open the machine"
+  },
+  {
+   "area": "The door that matters",
+   "icon": "card",
+   "txt": "See how long a password like yours would hold, without typing the real one.",
+   "tool": "passwords"
+  },
+  {
+   "area": "The button you press without looking",
+   "icon": "cloud",
+   "txt": "Check what a button really does before you press it again.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "The payment on autopilot",
+   "icon": "card",
+   "txt": "Find the charge you stopped noticing.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "The thing you stopped seeing",
+   "icon": "flame",
+   "txt": "Check which warning you now swipe away without reading.",
+   "tool": "alerts"
+  },
+  {
+   "area": "A second pair of eyes",
+   "icon": "people",
+   "txt": "Let someone who doesn't know what you meant look for what's missing.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Under the hood",
+   "icon": "audit",
+   "txt": "See why a letter could never turn into itself.",
+   "url": "https://www.cryptomuseum.com/crypto/enigma/working.htm",
+   "enlace": "See how it worked"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Little Enigma",
+   "para": "Can a friend tell which key you leaned on?",
+   "nombre": "The Lazy Finger",
+   "desc": "Press one key, get a page of nonsense and share it. The answer is in what's missing.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Museum",
+   "grupo": "record",
+   "para": "See why no letter turned into itself",
+   "nombre": "Crypto Museum: how the Enigma works",
+   "desc": "The path of the current through the wheels and back.",
+   "url": "https://www.cryptomuseum.com/crypto/enigma/working.htm"
+  },
+  {
+   "tipo": "Obituary",
+   "grupo": "record",
+   "para": "Meet the woman who saw it",
+   "nombre": "The Guardian on Mavis Batey",
+   "desc": "From Bletchley Park to historic gardens.",
+   "url": "https://www.theguardian.com/world/2013/nov/20/mavis-batey"
+  },
+  {
+   "tipo": "Official guide",
+   "grupo": "deeper",
+   "para": "What makes a password hard to guess",
+   "nombre": "NIST digital identity guidelines",
+   "desc": "Why length matters more than odd symbols.",
+   "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Mavis Batey, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Mavis_Batey"
+  },
+  {
+   "nombre": "The Guardian, obituary (November 20, 2013)",
+   "url": "https://www.theguardian.com/world/2013/nov/20/mavis-batey"
+  },
+  {
+   "nombre": "Crypto Museum, Working principle of the Enigma",
+   "url": "https://www.cryptomuseum.com/crypto/enigma/working.htm"
+  },
+  {
+   "nombre": "Battle of Cape Matapan, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cape_Matapan"
+  }
+ ]
+}

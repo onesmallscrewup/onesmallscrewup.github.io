@@ -1,0 +1,169 @@
+{
+ "num": "033",
+ "slug": "033-mars-bluff-bomb",
+ "titulo": "He Grabbed the Wrong Handle",
+ "gancho": "A man in a dark bomb bay needed something to hold on to. The handle he found let go of an atomic bomb.",
+ "resumen": "In March 1958, a bomber left Georgia for a practice run to England. A light said the bomb wasn't locked in, so the navigator crawled back to check. He reached for a handhold and pulled the emergency release. The bomb fell 15,000 feet onto Mars Bluff, South Carolina, about a hundred yards from a house where three girls were playing. Its ordinary explosive went off. The Pentagon says the nuclear part wasn't on the plane. Everybody lived.",
+ "fecha": "March 11, 1958",
+ "grupo": "War and false alarms",
+ "ano": 1958,
+ "temas": [
+  "Controls",
+  "Near misses"
+ ],
+ "herramienta": "Closest One To You",
+ "costo": {
+  "v": "6 people",
+  "l": "hurt, and a house destroyed. Nobody died"
+ },
+ "numeros": [
+  {
+   "v": "7,600 lb",
+   "l": "hanging from one hook"
+  },
+  {
+   "v": "15,000 ft",
+   "l": "straight down, onto the woods",
+   "rojo": true
+  },
+  {
+   "v": "100 yards",
+   "l": "from the hole to the house"
+  },
+  {
+   "v": "$54,000",
+   "l": "what the Air Force paid the family"
+  }
+ ],
+ "linea": [
+  {
+   "t": "3:53 p.m.",
+   "d": "A B-47 leaves Hunter Air Force Base, Georgia, third in a group of four."
+  },
+  {
+   "t": "In the cockpit",
+   "d": "A light says the pin that locks the bomb hasn't gone in."
+  },
+  {
+   "t": "In the bomb bay",
+   "d": "The navigator feels along the top of the bomb, looking for the pin."
+  },
+  {
+   "t": "The handle",
+   "d": "He grabs the emergency release to pull himself up. The bomb drops onto the doors, and the doors give way.",
+   "rojo": true
+  },
+  {
+   "t": "Mars Bluff",
+   "d": "The ordinary explosive goes off in the woods behind the Gregg family's house."
+  },
+  {
+   "t": "That evening",
+   "d": "Six people are hurt. Ella, nine, has a hole in her forehead from a brick."
+  },
+  {
+   "t": "Afterward",
+   "d": "The Air Force changes the rule: bombs get locked in before the plane leaves the ground."
+  }
+ ],
+ "leccion": "Two controls that feel the same in the dark will get mixed up one day. These seven days are about making the dangerous one feel different.",
+ "reto": [
+  {
+   "area": "The distance",
+   "icon": "flame",
+   "txt": "Click your town on the map and see how close one fell.",
+   "url": "audit/",
+   "enlace": "Open the map"
+  },
+  {
+   "area": "The twin buttons",
+   "icon": "audit",
+   "txt": "Find the two controls at home or at work that look alike, and see which one bites.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "The label",
+   "icon": "card",
+   "txt": "Write a sign for the dangerous one that a stranger gets in one look.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The warning light",
+   "icon": "cloud",
+   "txt": "Pick the warning you've been ignoring and decide who hears about it.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The second look",
+   "icon": "people",
+   "txt": "Before you trust it's locked, get another pair of eyes on it.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The apology",
+   "icon": "people",
+   "txt": "The crew wrote to the family. Get your own three sentences ready.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "The official list",
+   "icon": "card",
+   "txt": "Read the Pentagon's own pages on the 32 accidents. They're short, and very strange.",
+   "url": "https://archive.org/details/DODNarrativeSummariesofAccidentsInvolvingUSNuclearWeapons19501980",
+   "enlace": "Read the list"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Map",
+   "para": "How close did one fall to you?",
+   "nombre": "Closest One To You",
+   "desc": "The 32 accidents on the Pentagon's list. Click where you live and it sorts them by distance.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "What the Pentagon admits",
+   "nombre": "Department of Defense: accidents involving U.S. nuclear weapons, 1950-1980",
+   "desc": "The full list, with a paragraph for each accident. This one is under Florence, South Carolina.",
+   "url": "https://archive.org/details/DODNarrativeSummariesofAccidentsInvolvingUSNuclearWeapons19501980"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "The girls, sixty years later",
+   "nombre": "Military Times / The Post and Courier, 2018",
+   "desc": "Two of the cousins tell what they remember.",
+   "url": "https://www.militarytimes.com/news/your-military/2018/03/31/the-atomic-bomb-that-faded-into-south-carolina-history/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "How the handle got pulled",
+   "nombre": "Smithsonian Magazine",
+   "desc": "The story of the light, the pin and the crew.",
+   "url": "https://www.smithsonianmag.com/smart-news/during-cold-war-air-force-dropped-an-unarmed-nuke-on-south-carolina-180959078/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Department of Defense, Narrative Summaries of Accidents Involving U.S. Nuclear Weapons, 1950-1980",
+   "url": "https://archive.org/details/DODNarrativeSummariesofAccidentsInvolvingUSNuclearWeapons19501980"
+  },
+  {
+   "nombre": "Broken Arrow Project, University of Southern California",
+   "url": "https://scalar.usc.edu/works/brokenarrowproject/mark-6-nuclear-bomb"
+  },
+  {
+   "nombre": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/during-cold-war-air-force-dropped-an-unarmed-nuke-on-south-carolina-180959078/"
+  },
+  {
+   "nombre": "Military Times / The Post and Courier, March 31, 2018",
+   "url": "https://www.militarytimes.com/news/your-military/2018/03/31/the-atomic-bomb-that-faded-into-south-carolina-history/"
+  }
+ ]
+}

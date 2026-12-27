@@ -1,0 +1,166 @@
+{
+ "num": "037",
+ "slug": "037-johnstown-fish-screen",
+ "titulo": "The Dam That Saved the Fish",
+ "gancho": "A club put a screen across the only way out of its lake, so the fish wouldn't leave. Then it rained all night.",
+ "resumen": "The South Fork Dam in Pennsylvania was built for a canal, with five pipes at the bottom and a wide spillway at the side. A later owner pulled the pipes out. In 1881 a fishing club lowered the top of the dam to fit a road, and put iron screens across the spillway to keep its fish. On May 31, 1889, after a night of heavy rain, the screens clogged and the lake went over the top. The dam broke, and 2,209 people died in the valley below.",
+ "fecha": "May 31, 1889",
+ "grupo": "Cities and industry",
+ "ano": 1889,
+ "temas": [
+  "Water",
+  "Backups"
+ ],
+ "herramienta": "The Last Way Out",
+ "costo": {
+  "v": "2,209 lives",
+  "l": "the official count in the valley below"
+ },
+ "numeros": [
+  {
+   "v": "3",
+   "l": "ways out of the lake, closed or cut one at a time",
+   "rojo": true
+  },
+  {
+   "v": "20 million tons",
+   "l": "of water behind an earth dam"
+  },
+  {
+   "v": "14 miles",
+   "l": "from the dam to Johnstown"
+  },
+  {
+   "v": "over 2 times",
+   "l": "the water the original dam could have let out, by a 2016 study"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1853",
+   "d": "The dam is finished, with five iron pipes at the bottom and a spillway at the side."
+  },
+  {
+   "t": "1875",
+   "d": "A new owner pulls out the pipes. They are never put back."
+  },
+  {
+   "t": "1881",
+   "d": "A fishing club lowers the top to fit a road, and puts screens across the spillway.",
+   "rojo": true
+  },
+  {
+   "t": "May 30, 1889",
+   "d": "It starts to rain in the night."
+  },
+  {
+   "t": "The next morning, 6:30",
+   "d": "The lake has come up two feet. Workers try to clear the screens and raise the dam."
+  },
+  {
+   "t": "About 11:30",
+   "d": "Water starts running over the top."
+  },
+  {
+   "t": "Around 3 p.m.",
+   "d": "The dam breaks. The water reaches Johnstown at 4:07."
+  }
+ ],
+ "leccion": "Every change looked fine on a sunny day. The dam needed all of its ways out at once, on one night. These seven days are about finding yours before it rains.",
+ "reto": [
+  {
+   "area": "The way out",
+   "icon": "flame",
+   "txt": "Pick a sink, a stairwell or a roof, and close its exits one by one.",
+   "url": "audit/",
+   "enlace": "Close them"
+  },
+  {
+   "area": "The dam upstream",
+   "icon": "audit",
+   "txt": "Look up the dams near you, and see how each one is rated.",
+   "url": "https://nid.sec.usace.army.mil",
+   "enlace": "Open the dam inventory"
+  },
+  {
+   "area": "The warning",
+   "icon": "cloud",
+   "txt": "Three telegrams went out that day. Check that yours would reach you.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The clogged screen",
+   "icon": "card",
+   "txt": "Pick one check that everybody skips because nothing ever happens, and test it.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "The small change",
+   "icon": "people",
+   "txt": "Write down what your last fix took away, and who depends on it.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The stop",
+   "icon": "flame",
+   "txt": "Decide now what would make you stop and leave, before the morning you need it.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Before and after",
+   "icon": "audit",
+   "txt": "Compare the dam in 1853 and in 1881, on the Park Service page.",
+   "url": "https://www.nps.gov/jofl/learn/historyculture/the-south-fork-dam.htm",
+   "enlace": "See the changes"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Simulator",
+   "para": "Where would the water go?",
+   "nombre": "The Last Way Out",
+   "desc": "Clog the exits of a sink, a stairwell, a flat roof or your own place, turn up the rain, and see where the water ends up.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Official history",
+   "grupo": "record",
+   "para": "How the dam changed over the years",
+   "nombre": "National Park Service: The South Fork Dam",
+   "desc": "The pipes, the road and the screens, with drawings of the dam before and after.",
+   "url": "https://www.nps.gov/jofl/learn/historyculture/the-south-fork-dam.htm"
+  },
+  {
+   "tipo": "Study",
+   "grupo": "record",
+   "para": "Would it have held?",
+   "nombre": "Dam-breach hydrology of the Johnstown flood of 1889",
+   "desc": "The 2016 study that measured what is left of the dam and did the math again.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4946313"
+  },
+  {
+   "tipo": "Database",
+   "grupo": "deeper",
+   "para": "Which dams are near you?",
+   "nombre": "National Inventory of Dams",
+   "desc": "The Army Corps of Engineers' map of dams across the country, with what each one could reach.",
+   "url": "https://nid.sec.usace.army.mil"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "National Park Service, The South Fork Dam",
+   "url": "https://www.nps.gov/jofl/learn/historyculture/the-south-fork-dam.htm"
+  },
+  {
+   "nombre": "National Park Service, Johnstown Flood: frequently asked questions",
+   "url": "https://www.nps.gov/jofl/faqs.htm"
+  },
+  {
+   "nombre": "Coleman, Kaktins and Wojno, Dam-breach hydrology of the Johnstown flood of 1889, Heliyon (2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4946313"
+  }
+ ]
+}

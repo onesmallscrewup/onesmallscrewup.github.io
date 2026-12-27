@@ -1,0 +1,152 @@
+{
+ "num": "060",
+ "slug": "060-skylab-parasol",
+ "titulo": "NASA Fixed It With Fishing Rods",
+ "gancho": "The space station's cooking, and NASA's got a fishing rod.",
+ "resumen": "Skylab lost its sunshade sixty-three seconds after launch in May 1973, because air stayed trapped in a tunnel under it. The station began to overheat with the crew due up the next day. Jack Kinzler, who ran the shop, built an umbrella out of a parachute, fishing rods and springs, and it went out through a small hole in the wall. The crew stayed twenty-eight days.",
+ "fecha": "May 14, 1973",
+ "grupo": "Space",
+ "ano": 1973,
+ "temas": [
+  "Space",
+  "Building"
+ ],
+ "herramienta": "The Junk Drawer Test",
+ "costo": {
+  "v": "1 sunshade",
+  "l": "and one of the two big solar wings"
+ },
+ "numeros": [
+  {
+   "v": "63 s",
+   "l": "from launch to the shade coming off",
+   "rojo": true
+  },
+  {
+   "v": "6 years",
+   "l": "when two teams could have talked"
+  },
+  {
+   "v": "1 morning",
+   "l": "for one guy to go around it"
+  },
+  {
+   "v": "28 days",
+   "l": "the crew stayed"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Before launch",
+   "d": "The tunnel team and the wind team never talk. Air stays trapped under the shade.",
+   "rojo": true
+  },
+  {
+   "t": "May 14, 1973",
+   "d": "The shade tears off, and takes a solar wing with it."
+  },
+  {
+   "t": "The next morning",
+   "d": "Jack Kinzler looks around his shop for something to use."
+  },
+  {
+   "t": "May 25",
+   "d": "The crew launches with the umbrella on board."
+  },
+  {
+   "t": "The day after",
+   "d": "It opens, a bit wrinkled, and the station starts to cool."
+  },
+  {
+   "t": "June 7",
+   "d": "Conrad and Kerwin cut the strap, and the stuck wing opens."
+  }
+ ],
+ "leccion": "The people doing the tunnel and the people doing the wind never talked. These seven days are about that talk, and about what's in the drawer.",
+ "reto": [
+  {
+   "area": "The drawer",
+   "icon": "flame",
+   "txt": "Say what's in it. Then something breaks, and you've got ten minutes.",
+   "url": "audit/",
+   "enlace": "Open the drawer"
+  },
+  {
+   "area": "Two teams",
+   "icon": "people",
+   "txt": "Find the check that each side thinks the other one did.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The tunnel",
+   "icon": "audit",
+   "txt": "Ask what your part was built for, and what changed.",
+   "tool": "built-for"
+  },
+  {
+   "area": "Before it goes up",
+   "icon": "audit",
+   "txt": "Get a real look at it, instead of a nod.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "One strap",
+   "icon": "cloud",
+   "txt": "See what one small stuck thing is holding back.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Tell the boss",
+   "icon": "people",
+   "txt": "Write the message for when your part comes off.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "One line",
+   "icon": "card",
+   "txt": "Write the one line the next crew needs.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Play it",
+   "para": "Could you fix it with your junk drawer?",
+   "nombre": "The Junk Drawer Test",
+   "desc": "Your drawer, one broken thing, ten minutes and three items.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "NASA history",
+   "grupo": "record",
+   "para": "Read the eleven days",
+   "nombre": "Living and Working in Space, chapter 14",
+   "desc": "The official history: the heat, the ideas and the umbrella.",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch14.htm"
+  },
+  {
+   "tipo": "NASA story",
+   "grupo": "deeper",
+   "para": "See the crew fix it",
+   "nombre": "Skylab 2: We Can Fix Anything",
+   "desc": "With photos of the umbrella in place.",
+   "url": "https://www.nasa.gov/feature/skylab-2-we-can-fix-anything"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "NASA SP-4208, Living and Working in Space, chapter 14",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch14.htm"
+  },
+  {
+   "nombre": "NASA, Skylab 2: We Can Fix Anything",
+   "url": "https://www.nasa.gov/feature/skylab-2-we-can-fix-anything"
+  },
+  {
+   "nombre": "Skylab, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Skylab"
+  }
+ ]
+}

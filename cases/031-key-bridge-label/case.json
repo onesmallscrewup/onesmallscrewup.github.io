@@ -1,0 +1,170 @@
+{
+ "num": "031",
+ "slug": "031-key-bridge-label",
+ "titulo": "A Label Brought Down This Bridge",
+ "gancho": "A sleeve with a few printed letters sat a hair too low on one wire. A ship the length of the Eiffel Tower went dark in front of a bridge.",
+ "resumen": "In March 2024 the container ship Dali lost power twice on its way out of Baltimore and hit the Francis Scott Key Bridge. Six road workers died. Investigators traced the first blackout to a single wire: its label had been pushed too far down, so the tip never went all the way into its block. The second came from a pump doing a job it wasn't made for. And nobody had ever done the sum that showed how exposed the bridge was.",
+ "fecha": "March 26, 2024",
+ "grupo": "Planes and ships",
+ "ano": 2024,
+ "temas": [
+  "Loose wires",
+  "Single points of failure"
+ ],
+ "herramienta": "Wire Number One",
+ "costo": {
+  "v": "$4 billion+",
+  "l": "for the new bridge. Six people never came home."
+ },
+ "numeros": [
+  {
+   "v": "58 seconds",
+   "l": "in the dark, the first time"
+  },
+  {
+   "v": "29 seconds",
+   "l": "from the order to an empty roadway"
+  },
+  {
+   "v": "6",
+   "l": "road workers who were never warned",
+   "rojo": true
+  },
+  {
+   "v": "Almost 30×",
+   "l": "over the accepted risk line for the bridge",
+   "rojo": true
+  }
+ ],
+ "linea": [
+  {
+   "t": "The day before",
+   "d": "Still at the dock, the Dali loses power twice, for other reasons. It gets fixed."
+  },
+  {
+   "t": "1:25 a.m.",
+   "d": "About three ship lengths from the bridge, one wire lets go and every light goes out.",
+   "rojo": true
+  },
+  {
+   "t": "58 seconds later",
+   "d": "The lights return. The engine doesn't, and the bow starts to swing."
+  },
+  {
+   "t": "The call",
+   "d": "The pilots ask for the bridge to be closed. Police stop the traffic at both ends."
+  },
+  {
+   "t": "The second blackout",
+   "d": "A pump made for rinsing pipes was feeding the generators. It doesn't restart by itself.",
+   "rojo": true
+  },
+  {
+   "t": "1:29 a.m.",
+   "d": "The ship touches pier 17 at six and a half knots. Nobody had told the road crew.",
+   "rojo": true
+  },
+  {
+   "t": "November 2025",
+   "d": "The NTSB shows the wire, the label, and a risk sum recommended since 1991 that was never done."
+  }
+ ],
+ "leccion": "A thing can look plugged in, work most nights, and still be holding on by the edge. Looking doesn't find it. These seven days are for tugging.",
+ "reto": [
+  {
+   "area": "The map",
+   "icon": "audit",
+   "txt": "Wire up your morning, pull one plug at a time and find the one that takes the rest down.",
+   "url": "audit/",
+   "enlace": "Open Wire Number One"
+  },
+  {
+   "area": "The tug",
+   "icon": "flame",
+   "txt": "Go to that plug, key, hose or cable. Don't look at it. Give it a gentle pull.",
+   "url": "audit/",
+   "enlace": "Set a reminder for it"
+  },
+  {
+   "area": "The second one",
+   "icon": "card",
+   "txt": "Choose the one thing on your map that deserves a spare, and mark it when it has one.",
+   "url": "audit/",
+   "enlace": "Mark it on your map"
+  },
+  {
+   "area": "The borrowed pump",
+   "icon": "cloud",
+   "txt": "The Dali used a rinsing pump for something else because it worked. Check what you're using for a job it wasn't made for.",
+   "tool": "built-for"
+  },
+  {
+   "area": "Who isn't on the call",
+   "icon": "people",
+   "txt": "The police were told. The crew wasn't. Write the warning you'd send, and who has to get it.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "The sum nobody did",
+   "icon": "card",
+   "txt": "Look up a bridge you use and see the year of its last inspection.",
+   "url": "https://infobridge.fhwa.dot.gov/Data",
+   "enlace": "FHWA: every bridge in the U.S."
+  },
+  {
+   "area": "The note on the wire",
+   "icon": "cloud",
+   "txt": "Write down which cable, valve or account is which, for the person who comes after you.",
+   "tool": "one-line"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Interactive map",
+   "para": "What takes everything else down?",
+   "nombre": "Wire Number One",
+   "desc": "Wire up the things your day hangs on. Pull one and watch what goes dark.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "The wire, the label and the sum",
+   "nombre": "NTSB, final report MIR-25-40",
+   "desc": "The full investigation, with photos of the terminal block.",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2540.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "That night, minute by minute",
+   "nombre": "NTSB, preliminary report",
+   "desc": "Both blackouts, the calls and the times, as they were known in May 2024.",
+   "url": "https://www.ntsb.gov/investigations/Documents/DCA24MM031_PreliminaryReport%203.pdf"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "What has to change now",
+   "nombre": "NTSB, press release, November 2025",
+   "desc": "The findings in one page.",
+   "url": "https://www.ntsb.gov/news/press-releases/Pages/NR20251118.aspx"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "NTSB, board meeting summary, November 18, 2025",
+   "url": "https://www.ntsb.gov/investigations/Documents/Board%20Summary%20Contact%20of%20Containership%20Dali%20with%20Francis%20Scott%20Key%20Bridge.pdf"
+  },
+  {
+   "nombre": "NTSB, preliminary report DCA24MM031",
+   "url": "https://www.ntsb.gov/investigations/Documents/DCA24MM031_PreliminaryReport%203.pdf"
+  },
+  {
+   "nombre": "NTSB, final report MIR-25-40",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2540.pdf"
+  }
+ ]
+}

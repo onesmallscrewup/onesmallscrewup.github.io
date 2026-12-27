@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Drifting Clock: How long can you leave it on? · One Small Screwup</title>
+<meta name="description" content="Watch a ten-millionth of a second grow until the radar looks at empty sky. Then check your own warnings for the word that should be a number.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/048-patriot-clock/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Drifting Clock"><meta property="og:description" content="Watch a ten-millionth of a second grow until the radar looks at empty sky. Then check your own warnings for the word that should be a number.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/048-patriot-clock/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Drifting Clock</span></p>
+<h1 class="d">How long can you leave it on?</h1><p>The radar draws a box where the missile should be. Every hour, the box slips a little. Leave it on and see.</p></div><div id="priv" data-t="Your note stays in this browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.re{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center}@media(max-width:860px){.re{grid-template-columns:1fr}}.re svg{width:100%;height:auto;border-radius:12px;display:block;background:#0f1a17}.re input{width:100%}.bt{display:flex;gap:10px;flex-wrap:wrap}.gr{font:600 clamp(2rem,5vw,3rem)/1 'IBM Plex Mono',monospace;margin:0}.dn{display:grid;grid-template-columns:1fr auto;gap:6px 18px;margin:16px 0;max-width:360px}.dn dd{margin:0;text-align:right;font:500 1rem 'IBM Plex Mono',monospace}.no textarea{width:100%;min-height:120px;resize:vertical;font:inherit}.no .sa{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1.15rem;line-height:1.9;margin:14px 0}.no mark{background:none;color:inherit;border:2px solid var(--red);border-radius:999px;padding:1px 8px}.no ul{margin:0;padding-left:1.1em}</style>
+<section class="panel"><div class="re"><svg viewBox="0 0 800 520" role="img" aria-label="A radar box and an incoming missile"><g stroke="#1f4a3c" fill="none"><circle cx="400" cy="560" r="180"/><circle cx="400" cy="560" r="340"/><circle cx="400" cy="560" r="500"/><path d="M400 560L60 60M400 560L740 60M400 560V20"/></g><path id="mi" d="M0 -26C8 -14 8 0 7 22L14 34H-14L-7 22C-8 0 -8 -14 0 -26Z" fill="#fff"/><g id="ca"><rect x="-64" y="-64" width="128" height="128" fill="none" stroke-width="5"/><text y="92" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="20">looking here</text></g></svg>
+<div><p class="gr"><span id="h">0</span> h</p><p class="note">since it was last turned off</p><input type="range" id="t" min="0" max="100" value="0" aria-label="Hours since the last restart"><dl class="dn"><dt>The clock is off by</dt><dd id="s"></dd><dt>The box is off by</dt><dd id="m"></dd></dl><p class="ver" id="v" aria-live="polite"></p><div class="bt"><button type="button" class="btn y" id="p">Leave it on</button><button type="button" class="btn o" id="z">Turn it off and on</button></div></div></div></section>
+<section class="panel no" id="note"><h2>Now your warning. Does it say how long?</h2><div class="q"><label for="n">A note for the babysitter, the house sitter or the new guy</label><textarea class="inp" id="n" maxlength="1500">Don't leave the heater on too long. Water the plants often, and call me if his fever gets high.</textarea></div><p class="sa" id="o"></p><p class="ver" id="w" aria-live="polite"></p><ul id="l"></ul></section>
+<script>
+/*motor*/
+const seg=h=>h*.003433,met=h=>h*6.87,VE=20;
+const PA={long:'How long?',longer:'How much longer?',soon:'By when?',later:'When?',late:'After what time?',early:'Before what time?',often:'How many times a day, or a week?',regularly:'How many times a day, or a week?',periodically:'How many times a day, or a week?',occasionally:'How many times a month?',sometimes:'When, exactly?',frequently:'How many times a day, or a week?',high:'What number is high?',low:'What number is low?',hot:'How many degrees?',warm:'How many degrees?',cold:'How many degrees?',few:'How many?',several:'How many?',some:'How much, or how many?',many:'How many?',much:'How much?','a lot':'How much?','a bit':'How much?','a little':'How much?','a while':'How many minutes?',big:'How big?',heavy:'How many pounds?',large:'How big?',fast:'How fast?',slowly:'How many minutes?',quickly:'In how many minutes?',asap:'By what time?','as soon as possible':'By what time?',recently:'On what date?',nearby:'How far?',far:'How far?',full:'Full to what line?',extended:'How long?',excessive:'How much?',loud:'Heard from how far?'};
+const RX=new RegExp('\\b('+Object.keys(PA).sort((a,b)=>b.length-a.length).join('|')+')\\b','gi');
+// "2 times too long" ya trae número cerca: se perdona si hay una cifra en las tres palabras de al lado
+function revisa(t){const R=[];for(const m of t.matchAll(RX)){const v=t.slice(0,m.index).split(/[.!?\n]/).pop().trim().split(/\s+/).slice(-4).join(' ')+' '+t.slice(m.index+m[0].length).split(/[.!?\n]/)[0].trim().split(/\s+/).slice(0,4).join(' ');if(!/\d/.test(v))R.push({i:m.index,w:m[0],q:PA[m[0].toLowerCase()]});}return R;}
+/*fin*/
+const $=i=>document.getElementById(i);let h=0,on=false,ul=0;
+function pinta(){const d=met(h),q=d/(VE*6.87)*64,b=h>=VE;$('t').value=h;$('h').textContent=Math.floor(h);$('s').textContent=seg(h).toFixed(3)+' s';$('m').textContent=Math.round(d)+' m';const x=400,y=240;$('mi').setAttribute('transform',`translate(${x} ${y}) rotate(195)`);$('ca').setAttribute('transform',`translate(${x-q*.62} ${y-q*.38})`);const c=b?'#ff5a4f':'#7dffb0';$('ca').firstChild.setAttribute('stroke',c);$('ca').lastChild.setAttribute('fill',c);$('v').textContent=b?'The box is empty. It decides there was nothing there.':h>=8?'Still catching it. It\'s slipping.':'It\'s in the box.';}
+function corre(z){if(!on)return;h=Math.min(100,h+(z-ul)/1000*9);ul=z;pinta();if(h>=100){on=false;$('p').textContent='Leave it on';}else requestAnimationFrame(corre);}
+$('p').onclick=()=>{on=!on;$('p').textContent=on?'Pause':'Leave it on';if(on){if(h>=100)h=0;ul=performance.now();requestAnimationFrame(corre);}};$('z').onclick=()=>{h=0;pinta();};$('t').oninput=e=>{on=false;$('p').textContent='Leave it on';h=+e.target.value;pinta();};
+function nota(){const t=$('n').value,R=revisa(t),o=$('o');o.textContent='';let i=0;for(const r of R){o.append(t.slice(i,r.i));const m=document.createElement('mark');m.textContent=r.w;o.append(m);i=r.i+r.w.length;}o.append(t.slice(i));$('l').innerHTML='';for(const r of R){const l=document.createElement('li');l.textContent=`"${r.w}": ${r.q}`;$('l').append(l);}$('w').textContent=!t.trim()?'Write your note above.':R.length?`${R.length} word${R.length>1?'s':''} that ought to be a number.`:'Every amount has a number, or there\'s nothing to count.';}
+$('n').oninput=nota;pinta();nota();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://cs.nyu.edu/exact/resource/mirror/patriot.htm" target="_blank" rel="noopener">GAO/IMTEC-92-26, Patriot Missile Defense (copy at NYU)</a>. The clock uses the table in the GAO report: 7 meters off after one hour, 687 after a hundred, and out of the box from hour 20. The picture is a sketch, not the radar's screen.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

@@ -1,0 +1,162 @@
+{
+ "num": "042",
+ "slug": "042-facebook-outage",
+ "titulo": "One Command Deleted Facebook",
+ "gancho": "A question about spare room disconnected every building. Then the tools to fix it went down too.",
+ "resumen": "On October 4, 2021, a routine command disconnected Facebook's data centers from each other. The checker that should have refused it had a bug. The company's address book went quiet, and Facebook, Instagram and WhatsApp vanished. The tools engineers use to fix outages ran on the same network, so people had to go to the machines in person. It took close to six hours.",
+ "fecha": "October 4, 2021",
+ "grupo": "Money and code",
+ "ano": 2021,
+ "temas": [
+  "Hidden dependencies",
+  "Internet"
+ ],
+ "herramienta": "What Falls With It",
+ "costo": {
+  "v": "Close to 6 hours",
+  "l": "without Facebook, Instagram and WhatsApp"
+ },
+ "numeros": [
+  {
+   "v": "1 command",
+   "l": "meant to measure spare capacity"
+  },
+  {
+   "v": "1 bug",
+   "l": "in the checker that should have said no",
+   "rojo": true
+  },
+  {
+   "v": "30 times",
+   "l": "the usual questions reached one public phone book of the internet"
+  },
+  {
+   "v": "Tens of megawatts",
+   "l": "of power use vanished with the visitors"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Before noon",
+   "d": "Someone runs a command to see how much room the network has. It takes down every connection between data centers.",
+   "rojo": true
+  },
+  {
+   "t": "Seconds later",
+   "d": "The small buildings that answer for facebook.com lose touch with headquarters and go quiet, as designed."
+  },
+  {
+   "t": "The next hour",
+   "d": "Internal tools and the emergency network don't work either."
+  },
+  {
+   "t": "The afternoon",
+   "d": "Engineers go to the data centers. Getting in, and getting into the machines, takes time."
+  },
+  {
+   "t": "The return",
+   "d": "They bring the load back little by little, as they had practiced in storm drills."
+  },
+  {
+   "t": "5:20 p.m. in New York",
+   "d": "Facebook is reachable again."
+  }
+ ],
+ "leccion": "The spare key was locked inside the house. These seven days are about finding which of your accounts hangs from which, and taking one key outside.",
+ "reto": [
+  {
+   "area": "Your accounts",
+   "icon": "audit",
+   "txt": "Mark what you use, and see everything that falls when one piece goes.",
+   "url": "audit/",
+   "enlace": "Draw your map"
+  },
+  {
+   "area": "The spare key",
+   "icon": "card",
+   "txt": "Print the backup codes for your main email and take them off the computer.",
+   "url": "https://support.google.com/accounts/answer/1187538",
+   "enlace": "How to get the codes"
+  },
+  {
+   "area": "One password, many doors",
+   "icon": "cloud",
+   "txt": "See how long the password on your most important door would hold.",
+   "tool": "passwords"
+  },
+  {
+   "area": "The button that logs you in",
+   "icon": "people",
+   "txt": "Check what a button really does before you press it.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "The back road",
+   "icon": "flame",
+   "txt": "Follow what stops working when one thing in your day stops.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The checker",
+   "icon": "card",
+   "txt": "Give a second pair of eyes something real to check.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The report",
+   "icon": "audit",
+   "txt": "Read how the company explained it the next day.",
+   "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+   "enlace": "Open the report"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Dependency map",
+   "para": "What falls if you lose one key?",
+   "nombre": "What Falls With It",
+   "desc": "Mark your accounts and how you'd get back in. Then knock one out and see what goes with it.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Company report",
+   "grupo": "record",
+   "para": "The command, the bug and the way back",
+   "nombre": "More details about the October 4 outage",
+   "desc": "Written by Meta's infrastructure team the next day.",
+   "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+  },
+  {
+   "tipo": "Outside view",
+   "grupo": "record",
+   "para": "How it looked from the rest of the internet",
+   "nombre": "Cloudflare: how Facebook disappeared",
+   "desc": "Minute by minute, from a company that runs part of the phone book.",
+   "url": "https://blog.cloudflare.com/october-2021-facebook-outage/"
+  },
+  {
+   "tipo": "Official guide",
+   "grupo": "deeper",
+   "para": "Get codes that work without your phone",
+   "nombre": "Google: sign in with backup codes",
+   "desc": "How to create and print them for a Google account.",
+   "url": "https://support.google.com/accounts/answer/1187538"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Meta Engineering, More details about the October 4 outage (2021)",
+   "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+  },
+  {
+   "nombre": "Cloudflare, Understanding how Facebook disappeared from the Internet (2021)",
+   "url": "https://blog.cloudflare.com/october-2021-facebook-outage/"
+  },
+  {
+   "nombre": "PBS NewsHour and AP, October 4, 2021",
+   "url": "https://www.pbs.org/newshour/economy/facebook-whatsapp-instagram-suffer-worldwide-outage"
+  }
+ ]
+}

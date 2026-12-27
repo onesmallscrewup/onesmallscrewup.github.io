@@ -1,0 +1,162 @@
+{
+ "num": "043",
+ "slug": "043-eastland-lifeboats",
+ "titulo": "The Lifeboats That Helped Sink a Ship",
+ "gancho": "They added boats to make it safer. It rolled over while it was still tied to the dock.",
+ "resumen": "On July 24, 1915, the Eastland took on about 2,500 people for a company picnic in Chicago. After the Titanic it had been given more lifeboats and rafts, nearly all of them up high, and nobody tested how it floated with them. It leaned, came back, leaned again and rolled onto its side in about two minutes, twenty feet from the dock. 844 people died.",
+ "fecha": "July 24, 1915",
+ "grupo": "Planes and ships",
+ "ano": 1915,
+ "temas": [
+  "Side effects",
+  "Ships"
+ ],
+ "herramienta": "Load the Ship",
+ "costo": {
+  "v": "844",
+  "l": "people died, twenty feet from the dock"
+ },
+ "numeros": [
+  {
+   "v": "6 to 11",
+   "l": "lifeboats, from its design to that July"
+  },
+  {
+   "v": "37 rafts",
+   "l": "of about 1,100 pounds each, nearly all up high"
+  },
+  {
+   "v": "4 inches",
+   "l": "was the number that says how hard it pushed back. It needed 2 to 4 feet",
+   "rojo": true
+  },
+  {
+   "v": "0 tests",
+   "l": "after the new weight went on"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1904 and 1906",
+   "d": "The ship nearly tips with thousands of people on board. It keeps sailing."
+  },
+  {
+   "t": "After the Titanic",
+   "d": "A new law asks for more lifeboats. A Great Lakes shipping manager warns that some shallow ships could turn over with that weight on top."
+  },
+  {
+   "t": "July 1915",
+   "d": "The Eastland now has eleven lifeboats and 37 rafts. Nobody tests it.",
+   "rojo": true
+  },
+  {
+   "t": "7:10 a.m., July 24",
+   "d": "With people still getting on, it leans away from the dock. The crew fills tanks and it straightens."
+  },
+  {
+   "t": "7:23 a.m.",
+   "d": "It leans again, further. Water comes in through the side doors."
+  },
+  {
+   "t": "7:28 a.m.",
+   "d": "It rolls onto its side in about two minutes, still tied up."
+  }
+ ],
+ "leccion": "The fix was good. Nobody checked what it did to the rest of the ship. These seven days are about testing the whole thing again after you add one good idea.",
+ "reto": [
+  {
+   "area": "Feel it first",
+   "icon": "audit",
+   "txt": "Load a small ship, push it, and watch how long it takes to come back.",
+   "url": "audit/",
+   "enlace": "Load the ship"
+  },
+  {
+   "area": "The tallest thing at home",
+   "icon": "flame",
+   "txt": "Push the dresser or the TV lightly. If it rocks, see how to fix it to the wall.",
+   "url": "https://www.anchorit.gov/",
+   "enlace": "See the official guide"
+  },
+  {
+   "area": "The back door of a good fix",
+   "icon": "cloud",
+   "txt": "Follow what else changes when you change one thing.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Made for something else",
+   "icon": "card",
+   "txt": "Check something you use every day against what it was built for.",
+   "tool": "built-for"
+  },
+  {
+   "area": "The person with something to lose",
+   "icon": "people",
+   "txt": "Get a real answer from someone who sounds like they're complaining.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "The stop",
+   "icon": "card",
+   "txt": "Write down now what would make you stop everything.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The story in full",
+   "icon": "audit",
+   "txt": "Read what happened to the people on the picnic.",
+   "url": "https://www.smithsonianmag.com/history/eastland-disaster-killed-more-passengers-titanic-and-lusitania-why-has-it-been-forgotten-180953146/",
+   "enlace": "Open the article"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Balance simulator",
+   "para": "Would your ship come back up?",
+   "nombre": "Load the Ship",
+   "desc": "Choose where each thing goes, give it a push and see if it straightens.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Official guide",
+   "grupo": "deeper",
+   "para": "Keep furniture and TVs from falling on a child",
+   "nombre": "Anchor It!",
+   "desc": "The U.S. Consumer Product Safety Commission shows how to fix them to the wall.",
+   "url": "https://www.anchorit.gov/"
+  },
+  {
+   "tipo": "Article",
+   "grupo": "record",
+   "para": "The picnic, the ship and the warnings",
+   "nombre": "Smithsonian Magazine on the Eastland",
+   "desc": "With the numbers from George Hilton's book about the ship.",
+   "url": "https://www.smithsonianmag.com/history/eastland-disaster-killed-more-passengers-titanic-and-lusitania-why-has-it-been-forgotten-180953146/"
+  },
+  {
+   "tipo": "Historical society",
+   "grupo": "record",
+   "para": "Who was on board",
+   "nombre": "Eastland Disaster Historical Society",
+   "desc": "Names, families and photographs.",
+   "url": "https://www.eastlanddisaster.org/history/what-happened"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Smithsonian Magazine, The Eastland Disaster (2014)",
+   "url": "https://www.smithsonianmag.com/history/eastland-disaster-killed-more-passengers-titanic-and-lusitania-why-has-it-been-forgotten-180953146/"
+  },
+  {
+   "nombre": "Eastland Disaster Historical Society, What Happened",
+   "url": "https://www.eastlanddisaster.org/history/what-happened"
+  },
+  {
+   "nombre": "SS Eastland, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/SS_Eastland"
+  }
+ ]
+}

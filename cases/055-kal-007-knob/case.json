@@ -1,0 +1,156 @@
+{
+ "num": "055",
+ "slug": "055-kal-007-knob",
+ "titulo": "The One Click That Gave You GPS",
+ "gancho": "They had five and a half hours to find it, and it was lit up right in front of them.",
+ "resumen": "In 1983 a Korean airliner left Alaska with its autopilot still holding a compass heading instead of following the route. Nobody noticed. The two lines came apart a little at a time, until the plane was hundreds of miles off, over Soviet territory, and a fighter shot it down. All 269 people died. Two weeks later the White House promised GPS to everybody, for free.",
+ "fecha": "September 1, 1983",
+ "grupo": "Planes and ships",
+ "ano": 1983,
+ "temas": [
+  "Planes",
+  "Alarms"
+ ],
+ "herramienta": "Off by One Degree",
+ "costo": {
+  "v": "269",
+  "l": "people on board, and nobody lived"
+ },
+ "numeros": [
+  {
+   "v": "1 click",
+   "l": "on the autopilot knob",
+   "rojo": true
+  },
+  {
+   "v": "7 miles",
+   "l": "off after twenty-seven minutes"
+  },
+  {
+   "v": "185 miles",
+   "l": "off a few hours later"
+  },
+  {
+   "v": "5½ hours",
+   "l": "with the word HEADING lit up"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Takeoff",
+   "d": "The plane leaves Anchorage holding a compass direction. That's normal."
+  },
+  {
+   "t": "The click",
+   "d": "The knob never gets it onto the route. Nobody notices.",
+   "rojo": true
+  },
+  {
+   "t": "49 minutes",
+   "d": "They report they're over Bethel. They're fourteen miles north of it."
+  },
+  {
+   "t": "Hours later",
+   "d": "Another plane on the same route has different wind. Nobody stops to ask why."
+  },
+  {
+   "t": "3:26 a.m.",
+   "d": "A Soviet fighter shoots it down."
+  },
+  {
+   "t": "That September",
+   "d": "Reagan says GPS will be free for everyone when it's done."
+  }
+ ],
+ "leccion": "Don't ask if it's on. Ask it where you are. These seven days are about checking the things you set once.",
+ "reto": [
+  {
+   "area": "One degree",
+   "icon": "cloud",
+   "txt": "Start in your own town, aim a little wrong, and see where you end up.",
+   "url": "audit/",
+   "enlace": "Take off"
+  },
+  {
+   "area": "Set once",
+   "icon": "card",
+   "txt": "List what's been running since you set it and never looked.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "The quiet alarm",
+   "icon": "audit",
+   "txt": "Find the light that's on all the time.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The other plane",
+   "icon": "people",
+   "txt": "Ask somebody on the same road what they see.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The label",
+   "icon": "audit",
+   "txt": "Rename the button that means \"ready\" and reads like \"on\".",
+   "tool": "button-audit"
+  },
+  {
+   "area": "Small drift",
+   "icon": "flame",
+   "txt": "Follow what a tiny change does further down.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Turn around",
+   "icon": "people",
+   "txt": "Decide now what would make you go back.",
+   "tool": "stop-sign"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "On the globe",
+   "para": "Where would one degree take you?",
+   "nombre": "Off by One Degree",
+   "desc": "Pick two cities, aim a little wrong and fly the same distance.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "UN aviation report",
+   "grupo": "record",
+   "para": "Read what the crew could've noticed",
+   "nombre": "ICAO report, 1993",
+   "desc": "The part about the wind and the cockpit talk, in a copied text.",
+   "url": "https://hkintexts.histsyn.com/page/1545697"
+  },
+  {
+   "tipo": "Court case",
+   "grupo": "deeper",
+   "para": "See what the families took to court",
+   "nombre": "In re Korean Air Lines Disaster",
+   "desc": "The opinion, on CourtListener.",
+   "url": "https://www.courtlistener.com/opinion/9045653/in-re-korean-air-lines-disaster-of-september-1-1983/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "ICAO report, 1993 (copied text)",
+   "url": "https://hkintexts.histsyn.com/page/1545697"
+  },
+  {
+   "nombre": "In re Korean Air Lines Disaster",
+   "url": "https://www.courtlistener.com/opinion/9045653/in-re-korean-air-lines-disaster-of-september-1-1983/"
+  },
+  {
+   "nombre": "Korean Air Lines Flight 007, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Korean_Air_Lines_Flight_007"
+  },
+  {
+   "nombre": "Natural Earth, map outlines and cities (public domain)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ]
+}

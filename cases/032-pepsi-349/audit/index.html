@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>All Of Them: What if they all say yes? · One Small Screwup</title>
+<meta name="description" content="Find out how many yeses it takes to empty your budget, before you promise anything to a crowd.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/032-pepsi-349/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="All Of Them"><meta property="og:description" content="Find out how many yeses it takes to empty your budget, before you promise anything to a crowd.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/032-pepsi-349/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>All Of Them</span></p>
+<h1 class="d">What if they all say yes?</h1><p>Put in what you're promising, how many are out there and what you can afford. Then slide until it breaks you.</p></div><div id="priv" data-t="Your numbers stay in this browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>#c{width:100%;height:auto;display:block}.pr .fila{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.pr output{display:block}#h{list-style:none;padding:0;margin:10px 0 18px}#h label{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);cursor:pointer;font-size:18px}#h input{width:22px;height:22px;margin-top:2px;accent-color:#111;flex:none}#o{background:var(--bg);border:1px solid var(--line2);border-radius:12px;padding:16px;font-size:18px;line-height:1.5;margin:0 0 16px}[data-theme=dark] #h input{accent-color:var(--yel)}</style>
+<div class="two-col pr"><section class="panel"><p class="q">Start from</p><div class="fila" id="e"></div><div class="field"><label for="p">What does one yes cost you? ($)</label><input class="inp" id="p" type="number" min="0.01" step="any" inputmode="decimal"></div><div class="field"><label for="n">How many tickets, coupons or invitations are out there?</label><input class="inp" id="n" type="number" min="1" step="1" inputmode="numeric"></div><div class="field"><label for="b">What have you set aside? ($)</label><input class="inp" id="b" type="number" min="0" step="any" inputmode="decimal"></div></section>
+<section class="panel vivo"><canvas id="c" width="1200" height="520" role="img" aria-label="Every ticket out there, drawn as bottle caps"></canvas><div id="s" style="margin-top:14px"></div><p class="ver" id="v" aria-live="polite"></p><p class="note" id="x" style="font-size:17px"></p></section></div>
+<section class="panel" style="margin-top:22px"><p class="q">Can they see it on the part they'll read?</p><ul id="h"></ul><p class="q">What to print, in the same size as the prize</p><p id="o"></p><button class="btn y" id="k" type="button">Copy it</button></section>
+<script>
+const $=i=>document.getElementById(i),g=$('c').getContext('2d'),E={a:['Pepsi, 1992',40000,800000,2e6],b:['Free coffee coupon',4,3000,600],c:['Party invitation',25,120,900]},S=K.store('oss-all-of-them',{p:40000,n:800000,b:2e6,h:[]}),D=S.get();let f=62;
+const H=[['an end date','Ends on: ____.'],['a limit on how many','First ____ only. After that, it is over.'],['one per person','One per person.'],['what else has to match','It only counts if the ____ matches too.'],['what happens if we make a mistake','If we print too many by mistake, this is what you get: ____.']];
+const $$=n=>n>=1e9?'$'+(n/1e9).toLocaleString('en-US',{maximumFractionDigits:1})+' billion':n>=1e6?'$'+(n/1e6).toLocaleString('en-US',{maximumFractionDigits:1})+' million':'$'+n.toLocaleString('en-US',{maximumFractionDigits:n<100?2:0}),N=n=>Math.round(n).toLocaleString('en-US');
+// cada tapa vale n/600 papeletas; amarilla si la alcanza el presupuesto, roja si no
+const pinta=()=>{const {p,n,b}=D,ok=p>0&&n>=1&&b>=0,Q=Math.min(600,Math.max(1,Math.round(n)||1)),si=ok?Math.max(f>0?1:0,Math.round(n*Math.pow(f/100,2.2))):0,top=ok?Math.min(n,Math.floor(b/p)):0,C=Math.ceil(Math.sqrt(Q*1200/520)),R=Math.ceil(Q/C),z=Math.min(1200/C,520/R),x0=(1200-C*z)/2,y0=(520-R*z)/2;g.clearRect(0,0,1200,520);
+ for(let i=0;i<Q;i++){const u=(i+1)/Q*n,on=si>0&&(u<=si||i===0),mal=on&&(u>top&&!(i===0&&top>=1)),X=x0+(i%C+.5)*z,Y=y0+((i/C|0)+.5)*z,r=z*.42;g.fillStyle='rgba(0,0,0,.18)';g.beginPath();g.arc(X,Y+r*.14,r,0,7);g.fill();g.fillStyle=mal?'#E5261F':on?'#FFD21F':'#C9CBD0';g.beginPath();for(let q=0;q<=63;q++){const a=q/63*6.283,k=r*(1+.05*Math.cos(a*21));g[q?'lineTo':'moveTo'](X+Math.cos(a)*k,Y+Math.sin(a)*k);}g.fill();g.fillStyle='rgba(255,255,255,.45)';g.beginPath();g.arc(X,Y,r*.72,0,7);g.fill();g.fillStyle=mal?'#E5261F':on?'#FFD21F':'#C9CBD0';g.beginPath();g.arc(X,Y+r*.04,r*.68,0,7);g.fill();}
+ $('v').className='ver '+(ok&&si<=top&&f>0?'bien':'');if(!ok){$('v').textContent='Fill in the three numbers.';$('x').textContent='';return;}const cta=si*p;
+ $('v').textContent=!f?(top>=n?`You're covered, even if all ${N(n)} say yes.`:`Your money runs out at yes number ${N(top+1)}.`):`${N(si)} ${si===1?'yes':'yeses'}: ${$$(cta)}.`;
+ $('x').textContent=!f?`There are ${N(n)} out there. Slide to let them answer.`:si<=top?`You still have ${$$(b-cta)} left.`:f>=100?`That's everybody. You set aside ${$$(b)}, so you're ${$$(cta-b)} short.`:`You're ${$$(cta-b)} over. It broke at number ${N(top+1)}, which is ${((top+1)/n*100).toLocaleString('en-US',{maximumSignificantDigits:2})}% of them.`;S.set(D);};
+const lee=()=>{D.p=+$('p').value;D.n=Math.floor(+$('n').value);D.b=+$('b').value;pinta();},pon=()=>{$('p').value=D.p;$('n').value=D.n;$('b').value=D.b;};for(const i of 'pnb')$(i).oninput=lee;
+$('e').innerHTML=Object.entries(E).map(([k,e])=>`<button class="btn o sm" type="button" data-e="${k}">${e[0]}</button>`).join('');$('e').onclick=e=>{const b=e.target.closest('button');if(!b)return;[,D.p,D.n,D.b]=E[b.dataset.e];pon();pinta();};
+K.rango($('s'),{t:'How many say yes',min:0,max:100,step:1,v:62,f:n=>n==0?'nobody yet':n==100?'all of them':N(Math.max(1,D.n*Math.pow(n/100,2.2)))},n=>{f=+n;pinta();});
+const regla=()=>{$('o').textContent=D.h.length?D.h.slice().sort().map(i=>H[i][1]).join(' '):'Nothing yet. Tick what your ticket says out loud.';S.set(D);};$('h').innerHTML=H.map((h,i)=>`<li><label><input type="checkbox" data-i="${i}" ${D.h.includes(i)?'checked':''}>It says ${h[0]}</label></li>`).join('');$('h').onchange=e=>{const i=+e.target.dataset.i;D.h=e.target.checked?[...D.h,i]:D.h.filter(j=>j!==i);regla();};
+$('k').onclick=async()=>{if(!D.h.length)return toast('Tick at least one first.');try{await navigator.clipboard.writeText($('o').textContent);toast('Copied');}catch{toast('Select the text and copy it.');}};pon();pinta();regla();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://lawphil.net/judjuris/juri2006/oct2006/gr_167866_2006.html" target="_blank" rel="noopener">Supreme Court of the Philippines, G.R. No. 167866, October 12, 2006</a>. The Pepsi example uses round numbers from the 1993 Los Angeles Times report: about $40,000 a prize, up to 800,000 caps and $2 million set aside. This is arithmetic, not legal advice about contests.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

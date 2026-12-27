@@ -1,0 +1,162 @@
+{
+ "num": "040",
+ "slug": "040-wrong-resistor",
+ "titulo": "He Grabbed the Wrong Part and It Began to Beat",
+ "gancho": "One stripe of paint was the wrong color. The machine he ruined turned into the pacemaker.",
+ "resumen": "In the middle of the 1950s, an engineer in Buffalo named Wilson Greatbatch was building a gadget to record heart sounds. He reached into a box of parts and soldered in a resistor a hundred times too strong. The circuit didn't record anything. It pulsed, once a second, like a heart. He didn't throw it out. On May 7, 1958, a version of it kept a dog's heart beating, and in 1960 people began to live with one inside.",
+ "fecha": "May 7, 1958",
+ "grupo": "Nature and medicine",
+ "ano": 1958,
+ "temas": [
+  "Lucky mistakes",
+  "Medicine"
+ ],
+ "herramienta": "The Wrong Stripe",
+ "costo": {
+  "v": "One wrong resistor",
+  "l": "and he kept it in the circuit"
+ },
+ "numeros": [
+  {
+   "v": "100 times",
+   "l": "how much stronger the part he picked was than the one he wanted",
+   "rojo": true
+  },
+  {
+   "v": "4 hours",
+   "l": "how long the first one lasted inside a dog"
+  },
+  {
+   "v": "18 months",
+   "l": "how long the first patient lived with it"
+  },
+  {
+   "v": "10 years",
+   "l": "what a battery could last after he changed it, up from about two"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Mid-1950s",
+   "d": "The wrong resistor goes into a heart-sound recorder. The circuit starts to pulse.",
+   "rojo": true
+  },
+  {
+   "t": "May 7, 1958",
+   "d": "At the veterans hospital in Buffalo, a dog's heart follows the box."
+  },
+  {
+   "t": "Later that year",
+   "d": "A Swedish team puts a pacemaker in a man. It runs for three hours."
+  },
+  {
+   "t": "Then",
+   "d": "Greatbatch quits his job and builds fifty by hand in the barn behind his house."
+  },
+  {
+   "t": "1960",
+   "d": "The first patients in Buffalo go home with one inside."
+  },
+  {
+   "t": "1970s",
+   "d": "A lithium battery nobody wanted takes the pacemaker from about two years to ten."
+  }
+ ],
+ "leccion": "He made an ordinary mistake, and then he watched it for a minute before he fixed it. These seven days are for that minute, and for telling a useful surprise from one that only needs fixing.",
+ "reto": [
+  {
+   "area": "The stripes",
+   "icon": "audit",
+   "txt": "Swap the colors on the resistor and hear what one wrong stripe does.",
+   "url": "audit/",
+   "enlace": "Play with the circuit"
+  },
+  {
+   "area": "Your last odd result",
+   "icon": "card",
+   "txt": "Write down what it did, before you write down what it should have done.",
+   "url": "audit/",
+   "enlace": "Fill in the note"
+  },
+  {
+   "area": "Look-alikes",
+   "icon": "people",
+   "txt": "Find two things at home that look the same and aren't, and mark one.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "What it was made for",
+   "icon": "cloud",
+   "txt": "Take a tool that's failing at its job and ask what job would suit it.",
+   "tool": "built-for"
+  },
+  {
+   "area": "The size of a slip",
+   "icon": "audit",
+   "txt": "Put a hundred times more next to the real number and look at both.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The battery",
+   "icon": "flame",
+   "txt": "Look for what will fail next in something that works today.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The inventor's life",
+   "icon": "card",
+   "txt": "Read how a doctor who knew the field tells the story.",
+   "url": "https://journals.viamedica.pl/cardiology_journal/article/download/21189/16793",
+   "enlace": "Read the article"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Sound toy",
+   "para": "Hear what one stripe changes",
+   "nombre": "The Wrong Stripe",
+   "desc": "Change the color stripes on a resistor and listen: one combination hums, and the wrong one beats like a heart.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Medical journal",
+   "grupo": "record",
+   "para": "The story, told by a cardiologist",
+   "nombre": "S. S. Barold: Wilson Greatbatch (1919-2011)",
+   "desc": "The dates, the dog, the first patients and the battery, with references.",
+   "url": "https://journals.viamedica.pl/cardiology_journal/article/download/21189/16793"
+  },
+  {
+   "tipo": "Medical society",
+   "grupo": "record",
+   "para": "Which part he picked up",
+   "nombre": "Heart Rhythm Society: Wilson Greatbatch",
+   "desc": "A short account with the values of the two resistors.",
+   "url": "https://hrsonline.org/40th-Anniversary/Wilson-Greatbatch"
+  },
+  {
+   "tipo": "Profile",
+   "grupo": "deeper",
+   "para": "Everything else he made",
+   "nombre": "Lemelson-MIT: Wilson Greatbatch",
+   "desc": "His other patents and what he did after the pacemaker.",
+   "url": "https://lemelson.mit.edu/resources/wilson-greatbatch"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "S. S. Barold, Wilson Greatbatch (1919-2011), Cardiology Journal, 2011",
+   "url": "https://journals.viamedica.pl/cardiology_journal/article/download/21189/16793"
+  },
+  {
+   "nombre": "Heart Rhythm Society, Wilson Greatbatch",
+   "url": "https://hrsonline.org/40th-Anniversary/Wilson-Greatbatch"
+  },
+  {
+   "nombre": "Lemelson-MIT, Wilson Greatbatch",
+   "url": "https://lemelson.mit.edu/resources/wilson-greatbatch"
+  }
+ ]
+}

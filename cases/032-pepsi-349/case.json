@@ -1,0 +1,156 @@
+{
+ "num": "032",
+ "slug": "032-pepsi-349",
+ "titulo": "Pepsi Printed Too Many Winners",
+ "gancho": "The TV said 349. Pepsi thought it had one big winner. It had printed that number on as many as eight hundred thousand caps.",
+ "resumen": "In May 1992, a Pepsi contest in the Philippines announced its million-peso number on the evening news. The same three digits were already inside hundreds of thousands of losing caps, told apart only by a tiny security code. People lined up to be paid, then to protest, and the case went all the way to the Supreme Court.",
+ "fecha": "May 25, 1992",
+ "grupo": "Money and code",
+ "ano": 1992,
+ "temas": [
+  "Fine print",
+  "Promises"
+ ],
+ "herramienta": "All Of Them",
+ "costo": {
+  "v": "$10 million",
+  "l": "more than planned, and it didn't buy any peace"
+ },
+ "numeros": [
+  {
+   "v": "800,000",
+   "l": "caps, at most, with the same number",
+   "rojo": true
+  },
+  {
+   "v": "$2 million",
+   "l": "set aside for the whole contest"
+  },
+  {
+   "v": "486,170",
+   "l": "caps traded in for 500 pesos"
+  },
+  {
+   "v": "14 years",
+   "l": "until the Supreme Court closed one of the cases"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Early 1992",
+   "d": "Number Fever starts. Sales go up by nearly forty percent."
+  },
+  {
+   "t": "The extension",
+   "d": "It's going so well that they add five weeks and ask for twenty-five more winning numbers."
+  },
+  {
+   "t": "May 25, 1992",
+   "d": "The news announces 349. It was already out there on losing caps.",
+   "rojo": true
+  },
+  {
+   "t": "3 a.m.",
+   "d": "The company offers 500 pesos a cap, as goodwill. It expects a few thousand people."
+  },
+  {
+   "t": "The line",
+   "d": "486,170 caps come in.",
+   "rojo": true
+  },
+  {
+   "t": "February 1993",
+   "d": "A grenade thrown at a parked truck kills a teacher and a five-year-old girl. Nobody ever proved who was behind the attacks.",
+   "rojo": true
+  },
+  {
+   "t": "October 2006",
+   "d": "The Supreme Court rules that the number has to match the code."
+  }
+ ],
+ "leccion": "If the part people see says yes and the part they can't see says no, you've told them yes. These seven days are about doing the multiplication first.",
+ "reto": [
+  {
+   "area": "The multiplication",
+   "icon": "audit",
+   "txt": "Take something you're offering a group. Find out which yes empties your pocket.",
+   "url": "audit/",
+   "enlace": "Open All Of Them"
+  },
+  {
+   "area": "The visible part",
+   "icon": "card",
+   "txt": "Write the limit in the same size as the prize, and copy it into your invitation or coupon.",
+   "url": "audit/",
+   "enlace": "Build the wording"
+  },
+  {
+   "area": "The offer you forgot",
+   "icon": "cloud",
+   "txt": "Look for a subscription, trial or promise you never ended. It's still saying yes.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "The sign",
+   "icon": "flame",
+   "txt": "Would a stranger understand your notice in one look? Test it.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The second list",
+   "icon": "people",
+   "txt": "They drew new winners without checking the old ones. See who else is using your number.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The three a.m. answer",
+   "icon": "card",
+   "txt": "Write the apology now, calmly, so you don't have to write it that night.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "Somebody else's fine print",
+   "icon": "cloud",
+   "txt": "Read how the FTC tells real prizes from fake ones before you answer the next one.",
+   "url": "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+   "enlace": "FTC: fake prize scams"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Calculator",
+   "para": "What if they all say yes?",
+   "nombre": "All Of Them",
+   "desc": "One prize, a pile of tickets and your budget. Slide until it breaks, then print the limit where people will see it.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "record",
+   "para": "Why the holder of seven caps got nothing",
+   "nombre": "Supreme Court of the Philippines, G.R. No. 167866",
+   "desc": "The ruling, with the codes, the dates and the company's notice.",
+   "url": "https://lawphil.net/judjuris/juri2006/oct2006/gr_167866_2006.html"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "What it was like outside the gates",
+   "nombre": "Los Angeles Times, July 1993",
+   "desc": "The families, the marches and the three a.m. meeting.",
+   "url": "https://www.latimes.com/archives/la-xpm-1993-07-26-mn-17084-story.html"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Supreme Court of the Philippines, G.R. No. 167866, October 12, 2006",
+   "url": "https://lawphil.net/judjuris/juri2006/oct2006/gr_167866_2006.html"
+  },
+  {
+   "nombre": "Los Angeles Times, Bob Drogin, July 26, 1993",
+   "url": "https://www.latimes.com/archives/la-xpm-1993-07-26-mn-17084-story.html"
+  }
+ ]
+}

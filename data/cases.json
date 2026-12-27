@@ -1,6 +1,1248 @@
 {
  "casos": [
   {
+   "num": "060",
+   "slug": "060-skylab-parasol",
+   "titulo": "NASA Fixed It With Fishing Rods",
+   "gancho": "The space station's cooking, and NASA's got a fishing rod.",
+   "grupo": "Space",
+   "ano": 1973,
+   "temas": [
+    "Space",
+    "Building"
+   ],
+   "herramienta": "The Junk Drawer Test",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Play it",
+     "para": "Could you fix it with your junk drawer?",
+     "nombre": "The Junk Drawer Test",
+     "desc": "Your drawer, one broken thing, ten minutes and three items.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "1 sunshade",
+    "l": "and one of the two big solar wings"
+   },
+   "tools": [
+    "six-eyes",
+    "built-for",
+    "looks-good",
+    "downstream",
+    "oops-message",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "NASA SP-4208, Living and Working in Space, chapter 14",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch14.htm"
+   }
+  },
+  {
+   "num": "059",
+   "slug": "059-salton-sea",
+   "titulo": "The Shortcut That Made a Sea",
+   "gancho": "They dug a ditch, and it swallowed a river.",
+   "grupo": "Cities and industry",
+   "ano": 1904,
+   "temas": [
+    "Building",
+    "Nature"
+   ],
+   "herramienta": "Which One's Your River?",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "For your list",
+     "para": "Which of your temporary things is a river?",
+     "nombre": "Which One's Your River?",
+     "desc": "List them, and get the one to finish first.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "A whole river",
+    "l": "in the desert for almost two years"
+   },
+   "tools": [
+    "stop-sign",
+    "built-for",
+    "downstream",
+    "subscriptions",
+    "review-report",
+    "cover-note"
+   ],
+   "fuente": {
+    "nombre": "George Kennan, The Salton Sea: An Account of Harriman's Fight with the Colorado River (1917)",
+    "url": "https://gutenberg.org/cache/epub/68463/pg68463-images.html"
+   }
+  },
+  {
+   "num": "058",
+   "slug": "058-tacoma-narrows",
+   "titulo": "They Made the Bridge Too Thin",
+   "gancho": "This bridge is waving like a flag. There's a dog on it.",
+   "grupo": "Cities and industry",
+   "ano": 1940,
+   "temas": [
+    "Building",
+    "Money"
+   ],
+   "herramienta": "Pick the Beam",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Which beam would you buy?",
+     "nombre": "Pick the Beam",
+     "desc": "Three beams, one wind dial, and a dog who gets off in time.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "One bridge",
+    "l": "four months old, and a dog named Tubby"
+   },
+   "tools": [
+    "built-for",
+    "alerts",
+    "review-report",
+    "stop-sign",
+    "subscriptions",
+    "looks-good"
+   ],
+   "fuente": {
+    "nombre": "WSDOT, Tacoma Narrows Bridge history: Collapse",
+    "url": "https://wsdot.wa.gov/tnbhistory/collapse.htm"
+   }
+  },
+  {
+   "num": "057",
+   "slug": "057-new-london-gas",
+   "titulo": "This School Is Full of Gas",
+   "gancho": "This school is full of gas, and nobody can smell it.",
+   "grupo": "Cities and industry",
+   "ano": 1937,
+   "temas": [
+    "Building",
+    "Alarms"
+   ],
+   "herramienta": "What Your House Can't Tell You",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "For your house",
+     "para": "What can hurt you there without a sound?",
+     "nombre": "What Your House Can't Tell You",
+     "desc": "Build your house, and see which alarms go where.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "Almost 300",
+    "l": "people killed, most of them children"
+   },
+   "tools": [
+    "stop-sign",
+    "subscriptions",
+    "recalls",
+    "alerts",
+    "downstream",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "Texas State Library, The New London School Explosion",
+    "url": "https://www.tsl.texas.gov/lobbyexhibits/extraextra/newlondonschoolexplosion"
+   }
+  },
+  {
+   "num": "056",
+   "slug": "056-mizuho-boxes",
+   "titulo": "He Typed the Price in the Wrong Box",
+   "gancho": "Two boxes on a screen, and he mixed them up. It cost more than three hundred million dollars.",
+   "grupo": "Money and code",
+   "ano": 2005,
+   "temas": [
+    "Money",
+    "Computers"
+   ],
+   "herramienta": "The Two-Box Test",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Would you have read the warning?",
+     "nombre": "The Two-Box Test",
+     "desc": "Eight orders against the clock, and a screen that isn't on your side.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "40 billion yen",
+    "l": "more than $300 million, mostly in sixteen minutes"
+   },
+   "tools": [
+    "button-audit",
+    "alerts",
+    "built-for",
+    "two-numbers",
+    "six-eyes",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Associated Press, December 9, 2005",
+    "url": "https://www.nbcnews.com/news/amp/wbna10394551"
+   }
+  },
+  {
+   "num": "055",
+   "slug": "055-kal-007-knob",
+   "titulo": "The One Click That Gave You GPS",
+   "gancho": "They had five and a half hours to find it, and it was lit up right in front of them.",
+   "grupo": "Planes and ships",
+   "ano": 1983,
+   "temas": [
+    "Planes",
+    "Alarms"
+   ],
+   "herramienta": "Off by One Degree",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "On the globe",
+     "para": "Where would one degree take you?",
+     "nombre": "Off by One Degree",
+     "desc": "Pick two cities, aim a little wrong and fly the same distance.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "269",
+    "l": "people on board, and nobody lived"
+   },
+   "tools": [
+    "subscriptions",
+    "alerts",
+    "two-numbers",
+    "button-audit",
+    "downstream",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "ICAO report, 1993 (copied text)",
+    "url": "https://hkintexts.histsyn.com/page/1545697"
+   }
+  },
+  {
+   "num": "054",
+   "slug": "054-vasa-warship",
+   "titulo": "20 Minutes, Then It Sank",
+   "gancho": "Thirty men run across the deck. By the third run, an admiral yells at them to stop.",
+   "grupo": "Planes and ships",
+   "ano": 1628,
+   "temas": [
+    "Ships",
+    "Warnings"
+   ],
+   "herramienta": "Load the Guns",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Can you load her so she floats?",
+     "nombre": "Load the Guns",
+     "desc": "Guns, rock, width and wind. See where she tips.",
+     "url": "audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "For your letter",
+     "para": "How do you say it without the panic?",
+     "nombre": "The Three-Line Letter",
+     "desc": "You put in what you saw, and it takes the panic out.",
+     "url": "audit/#letter"
+    }
+   ],
+   "costo": {
+    "v": "20 minutes",
+    "l": "from leaving the dock to the bottom"
+   },
+   "tools": [
+    "cover-note",
+    "two-numbers",
+    "six-eyes",
+    "looks-good",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "Vasa Museum, fragment of a carpenter's rule",
+    "url": "https://www.vasamuseet.se/en/explore/collections/find-in-focus/fragment-of-a-carpenters-rule/"
+   }
+  },
+  {
+   "num": "053",
+   "slug": "053-exxon-valdez",
+   "titulo": "When Would You Turn?",
+   "gancho": "You've got the wheel, and I'm not going to help. When you'd turn, say \"now.\"",
+   "grupo": "Planes and ships",
+   "ano": 1989,
+   "temas": [
+    "Sleep",
+    "Ships"
+   ],
+   "herramienta": "Steer the Ship",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Simulator",
+     "para": "Could you miss the reef?",
+     "nombre": "Steer the Ship",
+     "desc": "A thousand feet of tanker that answers late.",
+     "url": "audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "For your week",
+     "para": "How much sleep do you owe?",
+     "nombre": "The Tired Calculator",
+     "desc": "Seven nights, one number, and a cutoff to say out loud.",
+     "url": "audit/#tired"
+    }
+   ],
+   "costo": {
+    "v": "11 million",
+    "l": "gallons of oil, nearly"
+   },
+   "tools": [
+    "one-line",
+    "cover-note",
+    "subscriptions",
+    "alerts",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "Alaska Oil Spill Commission, Details about the Accident (archived copy)",
+    "url": "https://web.archive.org/web/2015/http://www.evostc.state.ak.us/index.cfm?FA=facts.details"
+   }
+  },
+  {
+   "num": "052",
+   "slug": "052-bay-of-pigs-hour",
+   "titulo": "They Missed the War by an Hour",
+   "gancho": "It's the exact same moment on both clocks. And that's how you lose an hour.",
+   "grupo": "War and false alarms",
+   "ano": 1961,
+   "temas": [
+    "Handoffs",
+    "Warnings"
+   ],
+   "herramienta": "Whose Three O'Clock?",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Clock checker",
+     "para": "Whose three o'clock is it?",
+     "nombre": "Whose Three O'Clock?",
+     "desc": "See everyone's clock for one call, and the weeks when the usual time breaks.",
+     "url": "audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "You decide",
+     "para": "Which paper do you believe?",
+     "nombre": "Three Papers",
+     "desc": "The president's inquiry, the CIA and Alabama, side by side.",
+     "url": "audit/#papers"
+    }
+   ],
+   "costo": {
+    "v": "1 hour",
+    "l": "between two clocks that were both right"
+   },
+   "tools": [
+    "one-line",
+    "six-eyes",
+    "two-numbers",
+    "cover-note",
+    "alerts"
+   ],
+   "fuente": {
+    "nombre": "Taylor Committee report, 1961 (document 233)",
+    "url": "https://www.globalsecurity.org/intell/library/reports/1997/frusX/226_235.html"
+   }
+  },
+  {
+   "num": "051",
+   "slug": "051-citicorp-bolts",
+   "titulo": "The Skyscraper Nobody Warned You About",
+   "gancho": "One storm could knock over a brand-new skyscraper, and the people inside weren't told.",
+   "grupo": "Cities and industry",
+   "ano": 1978,
+   "temas": [
+    "Building",
+    "Warnings"
+   ],
+   "herramienta": "Push the Building",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Push it yourself",
+     "para": "Would your tower stand up to the corner wind?",
+     "nombre": "Push the Building",
+     "desc": "Legs, bolts, power and wind. Find the storm that breaks it.",
+     "url": "audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "Six questions",
+     "para": "Where's the weak spot in your plan?",
+     "nombre": "Dumb Questions",
+     "desc": "It asks. You answer. It marks the ones where you guessed.",
+     "url": "audit/#ask"
+    }
+   ],
+   "costo": {
+    "v": "1 in 16",
+    "l": "the chance each year, by his own numbers"
+   },
+   "tools": [
+    "six-eyes",
+    "downstream",
+    "looks-good",
+    "built-for",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Joe Morgenstern, The New Yorker, May 29, 1995 (copy at Duke University)",
+    "url": "https://people.duke.edu/~hpgavin/cee421/citicorp1.htm"
+   }
+  },
+  {
+   "num": "050",
+   "slug": "050-parity-wallet",
+   "titulo": "I Accidentally Killed It",
+   "gancho": "A hundred and fifty million dollars, and nobody can touch it.",
+   "grupo": "Money and code",
+   "ano": 2017,
+   "temas": [
+    "Computers",
+    "Money"
+   ],
+   "herramienta": "The Wall of Levers",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "For your accounts",
+     "para": "Which of your accounts has no owner?",
+     "nombre": "The Wall of Levers",
+     "desc": "List them, say who could shut each one down, and see the blanks. It never asks for a password.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$150 million",
+    "l": "that everyone can see and nobody can move"
+   },
+   "tools": [
+    "passwords",
+    "button-audit",
+    "review-report",
+    "cover-note",
+    "downstream",
+    "subscriptions"
+   ],
+   "fuente": {
+    "nombre": "Parity Technologies, postmortem (November 15, 2017)",
+    "url": "https://medium.com/paritytech/a-postmortem-on-the-parity-multi-sig-library-self-destruct-63daca3a4cf7"
+   }
+  },
+  {
+   "num": "049",
+   "slug": "049-ronan-point",
+   "titulo": "She Lit the Stove. The Corner Fell.",
+   "gancho": "She lit the stove for a cup of tea, and the corner of the building fell off.",
+   "grupo": "Cities and industry",
+   "ano": 1968,
+   "temas": [
+    "Building",
+    "Fire and gas"
+   ],
+   "herramienta": "Pull a Card",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive tower",
+     "para": "Which wall brings down the corner?",
+     "nombre": "Pull a Card",
+     "desc": "Take out one wall on any floor. Then fix the joints and try again.",
+     "url": "audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "For your home",
+     "para": "Who's holding up everybody else?",
+     "nombre": "Your House of Cards",
+     "desc": "List who does what. It shows what falls if one person's away.",
+     "url": "audit/#home"
+    }
+   ],
+   "costo": {
+    "v": "1 wall",
+    "l": "was holding up a corner of 22 floors"
+   },
+   "tools": [
+    "passwords",
+    "cover-note",
+    "downstream",
+    "recalls",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "House of Commons, Ronan Point Flats (Report), November 6, 1968",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1968/nov/06/ronan-point-flats-report"
+   }
+  },
+  {
+   "num": "048",
+   "slug": "048-patriot-clock",
+   "titulo": "This Computer Can't Write One Tenth",
+   "gancho": "It gets really, really close. And twenty-eight people die in the gap.",
+   "grupo": "War and false alarms",
+   "ano": 1991,
+   "temas": [
+    "Computers",
+    "Warnings"
+   ],
+   "herramienta": "The Drifting Clock",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Simulator",
+     "para": "Watch a tiny error grow up",
+     "nombre": "The Drifting Clock",
+     "desc": "Leave the radar on and see how far off it looks. Then turn it off and on again.",
+     "url": "audit/"
+    },
+    {
+     "propio": true,
+     "tipo": "Note checker",
+     "para": "Does your warning say how long?",
+     "nombre": "Put the Number In",
+     "desc": "Paste a note. It marks every word that ought to be a number.",
+     "url": "audit/#note"
+    }
+   ],
+   "costo": {
+    "v": "28",
+    "l": "people killed in one barracks"
+   },
+   "tools": [
+    "recalls",
+    "built-for",
+    "alerts",
+    "two-numbers",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "GAO/IMTEC-92-26, Patriot Missile Defense (copy at NYU)",
+    "url": "https://cs.nyu.edu/exact/resource/mirror/patriot.htm"
+   }
+  },
+  {
+   "num": "047",
+   "slug": "047-walkie-talkie-glare",
+   "titulo": "The Building That Melted a Jaguar",
+   "gancho": "A parked Jaguar melted in London, and the weapon was thirty-seven floors tall.",
+   "grupo": "Cities and industry",
+   "ano": 2013,
+   "temas": [
+    "Money",
+    "Handoffs"
+   ],
+   "herramienta": "Cook the Street",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Toy model",
+     "para": "Can you bend the tower and miss the Jaguar?",
+     "nombre": "Cook the Street",
+     "desc": "Change the curve, move the sun and see where the light lands.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "£946",
+    "l": "paid for one melted Jaguar"
+   },
+   "tools": [
+    "subscriptions",
+    "downstream",
+    "cover-note",
+    "built-for",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "The Guardian, September 6, 2013",
+    "url": "https://www.theguardian.com/artanddesign/2013/sep/06/walkie-talkie-architect-predicted-reflection-sun-rays"
+   }
+  },
+  {
+   "num": "046",
+   "slug": "046-kegworth-engine",
+   "titulo": "They Shut Down the Wrong Engine",
+   "gancho": "One engine's on fire, and the pilots turn off the other one.",
+   "grupo": "Planes and ships",
+   "ano": 1989,
+   "temas": [
+    "Warnings",
+    "Handoffs"
+   ],
+   "herramienta": "Nineteen Seconds",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Cockpit drill",
+     "para": "Could you find the bad engine in 19 seconds?",
+     "nombre": "Nineteen Seconds",
+     "desc": "Two columns of dials, one bang and a voice on the radio. Pick an engine.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "47",
+    "l": "people died, half a mile from the runway"
+   },
+   "tools": [
+    "button-audit",
+    "alerts",
+    "six-eyes",
+    "one-line",
+    "built-for"
+   ],
+   "fuente": {
+    "nombre": "AAIB, Aircraft Accident Report 4/90 (copy at Bielefeld University)",
+    "url": "https://www.rvs-bi.de/publications/Incidents/DOCS/ComAndRep/Kegworth/AAIB/COPY/gobmerep.htm"
+   }
+  },
+  {
+   "num": "045",
+   "slug": "045-killer-bees",
+   "titulo": "He Let the Killer Bees Out",
+   "gancho": "He took a little screen off a beehive, because it was in the way.",
+   "grupo": "Nature and medicine",
+   "ano": 1957,
+   "temas": [
+    "Handoffs",
+    "Nature"
+   ],
+   "herramienta": "The Bee Map",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Map",
+     "para": "Did the killer bees make it to your state?",
+     "nombre": "The Bee Map",
+     "desc": "Tap your state and get the first date on record. Drag the year and watch them come in.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "26 hives",
+    "l": "one screen at a time"
+   },
+   "tools": [
+    "cover-note",
+    "alerts",
+    "button-audit",
+    "downstream",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "Africanized bee, summary with sources",
+    "url": "https://en.wikipedia.org/wiki/Africanized_bee"
+   }
+  },
+  {
+   "num": "044",
+   "slug": "044-enigma-no-l",
+   "titulo": "The Secret Message With No L",
+   "gancho": "One letter was missing from a page of nonsense. A nineteen-year-old noticed.",
+   "grupo": "War and false alarms",
+   "ano": 1941,
+   "temas": [
+    "Habits",
+    "Codes"
+   ],
+   "herramienta": "The Lazy Finger",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Little Enigma",
+     "para": "Can a friend tell which key you leaned on?",
+     "nombre": "The Lazy Finger",
+     "desc": "Press one key, get a page of nonsense and share it. The answer is in what's missing.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "1 letter",
+    "l": "missing from the page gave the machine away"
+   },
+   "tools": [
+    "passwords",
+    "button-audit",
+    "subscriptions",
+    "alerts",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "Mavis Batey, summary with sources",
+    "url": "https://en.wikipedia.org/wiki/Mavis_Batey"
+   }
+  },
+  {
+   "num": "043",
+   "slug": "043-eastland-lifeboats",
+   "titulo": "The Lifeboats That Helped Sink a Ship",
+   "gancho": "They added boats to make it safer. It rolled over while it was still tied to the dock.",
+   "grupo": "Planes and ships",
+   "ano": 1915,
+   "temas": [
+    "Side effects",
+    "Ships"
+   ],
+   "herramienta": "Load the Ship",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Balance simulator",
+     "para": "Would your ship come back up?",
+     "nombre": "Load the Ship",
+     "desc": "Choose where each thing goes, give it a push and see if it straightens.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "844",
+    "l": "people died, twenty feet from the dock"
+   },
+   "tools": [
+    "downstream",
+    "built-for",
+    "looks-good",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "Smithsonian Magazine, The Eastland Disaster (2014)",
+    "url": "https://www.smithsonianmag.com/history/eastland-disaster-killed-more-passengers-titanic-and-lusitania-why-has-it-been-forgotten-180953146/"
+   }
+  },
+  {
+   "num": "042",
+   "slug": "042-facebook-outage",
+   "titulo": "One Command Deleted Facebook",
+   "gancho": "A question about spare room disconnected every building. Then the tools to fix it went down too.",
+   "grupo": "Money and code",
+   "ano": 2021,
+   "temas": [
+    "Hidden dependencies",
+    "Internet"
+   ],
+   "herramienta": "What Falls With It",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Dependency map",
+     "para": "What falls if you lose one key?",
+     "nombre": "What Falls With It",
+     "desc": "Mark your accounts and how you'd get back in. Then knock one out and see what goes with it.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "Close to 6 hours",
+    "l": "without Facebook, Instagram and WhatsApp"
+   },
+   "tools": [
+    "passwords",
+    "button-audit",
+    "downstream",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "Meta Engineering, More details about the October 4 outage (2021)",
+    "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+   }
+  },
+  {
+   "num": "041",
+   "slug": "041-gm-ignition-switch",
+   "titulo": "Your Keys Can Turn Off Your Car",
+   "gancho": "A weak spring let heavy keys switch off the engine and the airbags. Somebody fixed it, and told nobody.",
+   "grupo": "Cities and industry",
+   "ano": 2014,
+   "temas": [
+    "Hidden changes",
+    "Cars"
+   ],
+   "herramienta": "The Key Ring Scale",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Scale and note",
+     "para": "How hard do your keys pull?",
+     "nombre": "The Key Ring Scale",
+     "desc": "Add up what's on your key ring, compare a slot with a round hole, and write the note that should go with any quiet repair.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "124 deaths",
+    "l": "accepted by the fund that paid the families"
+   },
+   "tools": [
+    "recalls",
+    "one-line",
+    "downstream"
+   ],
+   "fuente": {
+    "nombre": "U.S. Department of Justice, Deferred Prosecution Agreement and Statement of Facts, General Motors (2015)",
+    "url": "https://www.justice.gov/usao-sdny/file/772311/download"
+   }
+  },
+  {
+   "num": "040",
+   "slug": "040-wrong-resistor",
+   "titulo": "He Grabbed the Wrong Part and It Began to Beat",
+   "gancho": "One stripe of paint was the wrong color. The machine he ruined turned into the pacemaker.",
+   "grupo": "Nature and medicine",
+   "ano": 1958,
+   "temas": [
+    "Lucky mistakes",
+    "Medicine"
+   ],
+   "herramienta": "The Wrong Stripe",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Sound toy",
+     "para": "Hear what one stripe changes",
+     "nombre": "The Wrong Stripe",
+     "desc": "Change the color stripes on a resistor and listen: one combination hums, and the wrong one beats like a heart.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "One wrong resistor",
+    "l": "and he kept it in the circuit"
+   },
+   "tools": [
+    "button-audit",
+    "built-for",
+    "two-numbers",
+    "downstream"
+   ],
+   "fuente": {
+    "nombre": "S. S. Barold, Wilson Greatbatch (1919-2011), Cardiology Journal, 2011",
+    "url": "https://journals.viamedica.pl/cardiology_journal/article/download/21189/16793"
+   }
+  },
+  {
+   "num": "039",
+   "slug": "039-opana-radar",
+   "titulo": "Radar Saw Pearl Harbor Coming",
+   "gancho": "The radar worked. Two privates phoned it in. The answer was four words long.",
+   "grupo": "War and false alarms",
+   "ano": 1941,
+   "temas": [
+    "Communication",
+    "Warnings"
+   ],
+   "herramienta": "Hard to Hang Up On",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Sentence builder",
+     "para": "Say it so nobody can wave it away",
+     "nombre": "Hard to Hang Up On",
+     "desc": "Write your worry, and see what's left of it after three people pass it along. Then practice the answer from the other end.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "2,403 lives",
+    "l": "Americans killed in the attack that morning"
+   },
+   "tools": [
+    "two-numbers",
+    "alerts",
+    "cover-note",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "National Park Service, Opana Mobile Radar Site",
+    "url": "https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm"
+   }
+  },
+  {
+   "num": "038",
+   "slug": "038-eastern-401-bulb",
+   "titulo": "The Plane That Crashed Over a Light Bulb",
+   "gancho": "One light bulb was out. Everybody in the cockpit went to fix it, and nobody watched the altitude.",
+   "grupo": "Planes and ships",
+   "ano": 1972,
+   "temas": [
+    "Attention",
+    "Aviation"
+   ],
+   "herramienta": "The Number in the Corner",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Attention test",
+     "para": "Would you have noticed?",
+     "nombre": "The Number in the Corner",
+     "desc": "Fix a light while an altitude quietly drifts down. It measures how long you went without looking, and helps you settle who watches.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "101 lives",
+    "l": "counting two people who died later in the hospital"
+   },
+   "tools": [
+    "alerts",
+    "two-numbers",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "NTSB, Aircraft Accident Report AAR-73-14 (1973)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AAR73-14%20%28Eastern%20Flight%20401%20accident%20report%29.pdf"
+   }
+  },
+  {
+   "num": "037",
+   "slug": "037-johnstown-fish-screen",
+   "titulo": "The Dam That Saved the Fish",
+   "gancho": "A club put a screen across the only way out of its lake, so the fish wouldn't leave. Then it rained all night.",
+   "grupo": "Cities and industry",
+   "ano": 1889,
+   "temas": [
+    "Water",
+    "Backups"
+   ],
+   "herramienta": "The Last Way Out",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Simulator",
+     "para": "Where would the water go?",
+     "nombre": "The Last Way Out",
+     "desc": "Clog the exits of a sink, a stairwell, a flat roof or your own place, turn up the rain, and see where the water ends up.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "2,209 lives",
+    "l": "the official count in the valley below"
+   },
+   "tools": [
+    "alerts",
+    "looks-good",
+    "downstream",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "National Park Service, The South Fork Dam",
+    "url": "https://www.nps.gov/jofl/learn/historyculture/the-south-fork-dam.htm"
+   }
+  },
+  {
+   "num": "036",
+   "slug": "036-bitcoin-landfill",
+   "titulo": "He Threw Away the Wrong Hard Drive",
+   "gancho": "Two hard drives in one drawer. One was blank. The other held the only key to 8,000 bitcoin, and it went out with the trash.",
+   "grupo": "Money and code",
+   "ano": 2013,
+   "temas": [
+    "Backups",
+    "Labels"
+   ],
+   "herramienta": "The One Finger List",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Inventory",
+     "para": "What would you never get back?",
+     "nombre": "The One Finger List",
+     "desc": "Name what you can't replace, mark where it lives, and see what one fire or one trash bag would take.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "8,000 bitcoin",
+    "l": "that anybody can see and nobody can move"
+   },
+   "tools": [
+    "stop-sign",
+    "passwords",
+    "cover-note",
+    "looks-good"
+   ],
+   "fuente": {
+    "nombre": "High Court of Justice, Howells v Newport City Council [2025] EWHC 22 (Ch), January 9, 2025",
+    "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/22"
+   }
+  },
+  {
+   "num": "035",
+   "slug": "035-four-bolts",
+   "titulo": "Four Bolts Nobody Put Back",
+   "gancho": "A piece of a new airplane flew off at 14,830 feet. The four bolts that held it had never been put back, and there was no record that anybody had taken them out.",
+   "grupo": "Planes and ships",
+   "ano": 2024,
+   "temas": [
+    "Missing information",
+    "Maintenance"
+   ],
+   "herramienta": "The Open Tag",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Printable tag",
+     "para": "What has to go back in?",
+     "nombre": "The Open Tag",
+     "desc": "Say what you're about to open. It gives you a tag to print, with a box for every piece.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "8 people",
+    "l": "with minor injuries, and a hole in a new airplane"
+   },
+   "tools": [
+    "cover-note",
+    "six-eyes",
+    "looks-good",
+    "recalls",
+    "downstream"
+   ],
+   "fuente": {
+    "nombre": "NTSB, Aviation Investigation Report AIR-25-04",
+    "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2504.pdf"
+   }
+  },
+  {
+   "num": "034",
+   "slug": "034-berlin-wall-note",
+   "titulo": "He Opened the Berlin Wall by Accident",
+   "gancho": "A tired spokesman read a sheet of paper on live television. It didn't say when the rule started, so he guessed.",
+   "grupo": "War and false alarms",
+   "ano": 1989,
+   "temas": [
+    "Missing information",
+    "Pressure"
+   ],
+   "herramienta": "The Missing Line",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Checker",
+     "para": "What would a stranger have to guess?",
+     "nombre": "The Missing Line",
+     "desc": "Paste a message. It looks for the start time, the people it's for and the next step, and marks the words only insiders understand.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "28 years",
+    "l": "of a closed wall, opened in one evening"
+   },
+   "tools": [
+    "cover-note",
+    "one-line",
+    "downstream",
+    "six-eyes",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Press conference transcript, Making the History of 1989, George Mason University",
+    "url": "https://1989.rrchnm.org/items/show/449.html"
+   }
+  },
+  {
+   "num": "033",
+   "slug": "033-mars-bluff-bomb",
+   "titulo": "He Grabbed the Wrong Handle",
+   "gancho": "A man in a dark bomb bay needed something to hold on to. The handle he found let go of an atomic bomb.",
+   "grupo": "War and false alarms",
+   "ano": 1958,
+   "temas": [
+    "Controls",
+    "Near misses"
+   ],
+   "herramienta": "Closest One To You",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Map",
+     "para": "How close did one fall to you?",
+     "nombre": "Closest One To You",
+     "desc": "The 32 accidents on the Pentagon's list. Click where you live and it sorts them by distance.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "6 people",
+    "l": "hurt, and a house destroyed. Nobody died"
+   },
+   "tools": [
+    "button-audit",
+    "stop-sign",
+    "alerts",
+    "six-eyes",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Department of Defense, Narrative Summaries of Accidents Involving U.S. Nuclear Weapons, 1950-1980",
+    "url": "https://archive.org/details/DODNarrativeSummariesofAccidentsInvolvingUSNuclearWeapons19501980"
+   }
+  },
+  {
+   "num": "032",
+   "slug": "032-pepsi-349",
+   "titulo": "Pepsi Printed Too Many Winners",
+   "gancho": "The TV said 349. Pepsi thought it had one big winner. It had printed that number on as many as eight hundred thousand caps.",
+   "grupo": "Money and code",
+   "ano": 1992,
+   "temas": [
+    "Fine print",
+    "Promises"
+   ],
+   "herramienta": "All Of Them",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Calculator",
+     "para": "What if they all say yes?",
+     "nombre": "All Of Them",
+     "desc": "One prize, a pile of tickets and your budget. Slide until it breaks, then print the limit where people will see it.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$10 million",
+    "l": "more than planned, and it didn't buy any peace"
+   },
+   "tools": [
+    "subscriptions",
+    "stop-sign",
+    "downstream",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Supreme Court of the Philippines, G.R. No. 167866, October 12, 2006",
+    "url": "https://lawphil.net/judjuris/juri2006/oct2006/gr_167866_2006.html"
+   }
+  },
+  {
+   "num": "031",
+   "slug": "031-key-bridge-label",
+   "titulo": "A Label Brought Down This Bridge",
+   "gancho": "A sleeve with a few printed letters sat a hair too low on one wire. A ship the length of the Eiffel Tower went dark in front of a bridge.",
+   "grupo": "Planes and ships",
+   "ano": 2024,
+   "temas": [
+    "Loose wires",
+    "Single points of failure"
+   ],
+   "herramienta": "Wire Number One",
+   "youtube": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Interactive map",
+     "para": "What takes everything else down?",
+     "nombre": "Wire Number One",
+     "desc": "Wire up the things your day hangs on. Pull one and watch what goes dark.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$4 billion+",
+    "l": "for the new bridge. Six people never came home."
+   },
+   "tools": [
+    "built-for",
+    "oops-message",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "NTSB, board meeting summary, November 18, 2025",
+    "url": "https://www.ntsb.gov/investigations/Documents/Board%20Summary%20Contact%20of%20Containership%20Dali%20with%20Francis%20Scott%20Key%20Bridge.pdf"
+   }
+  },
+  {
    "num": "030",
    "slug": "030-penicillin-dish",
    "titulo": "He Didn't Do the Dishes. It Saved Millions of Lives.",

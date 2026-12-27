@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Wrong Stripe: Change one stripe and listen · One Small Screwup</title>
+<meta name="description" content="A sound toy: change the color stripes on a resistor and hear the same circuit hum, rattle or beat like a heart.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/040-wrong-resistor/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Wrong Stripe"><meta property="og:description" content="A sound toy: change the color stripes on a resistor and hear the same circuit hum, rattle or beat like a heart.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/040-wrong-resistor/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Wrong Stripe</span></p>
+<h1 class="d">Change one stripe and listen</h1><p>Each stripe is a digit, and the third one says how many zeros. Pick the colors, press play and hear what the circuit does.</p></div><div id="priv" data-t="Nothing you do here is sent or saved."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.res{width:100%;height:auto;display:block;margin:0 0 22px}.fr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}@media(max-width:720px){.fr{grid-template-columns:1fr}}.fr p{margin:0 0 8px;font-weight:600}.co{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.co button{height:40px;border-radius:8px;border:1px solid var(--line2);cursor:pointer;padding:0}.co button[aria-pressed=true]{outline:3px solid var(--txt);outline-offset:2px}.tr{width:100%;height:150px;display:block;border-radius:10px;background:#f4e2d8;margin:22px 0 14px}.ohm{font:600 34px/1.2 "IBM Plex Mono",monospace;margin:0}.ac{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}</style>
+<section class="panel"><svg class="res" id="s" viewBox="0 0 900 170" role="img" aria-label="A resistor with colored stripes"></svg><div class="fr" id="f"></div><p class="ohm" id="o" style="margin-top:24px"></p><canvas class="tr" id="t" width="1400" height="300" aria-hidden="true"></canvas><p class="ver" id="v" aria-live="polite"></p><div class="ac"><button type="button" class="btn y" id="p">Play</button><button type="button" class="btn o" id="a">The part he wanted</button><button type="button" class="btn o" id="b">The part he grabbed</button></div></section>
+<section class="panel"><h2>Give your mistake a minute</h2><p>Something came out wrong. Before you fix it, write down what it does.</p><div class="two-col"><div class="field"><label for="q1">What I wanted</label><input class="inp" id="q1" maxlength="80" placeholder="a machine that records a heart"></div><div class="field"><label for="q2">What it does instead</label><input class="inp" id="q2" maxlength="80" placeholder="it ticks once a second"></div><div class="field"><label for="q3">Who would want that</label><input class="inp" id="q3" maxlength="80" placeholder="somebody whose heart forgets to"></div><div class="field"><label for="q4">What I'll try before I undo it</label><input class="inp" id="q4" maxlength="80" placeholder="show it to a heart doctor"></div></div><p class="ver" id="n"></p><button type="button" class="btn o" id="c">Copy the note</button></section>
+<script>
+/*motor*/
+const COL=[['Black','#1b1917'],['Brown','#6a3a1d'],['Red','#b3261e'],['Orange','#e2701c'],['Yellow','#e6bd2a'],['Green','#2c7a3d'],['Blue','#2457a0'],['Violet','#6d4a9c'],['Gray','#8a8d8f'],['White','#f4f1ea']];
+const ohm=(a,b,c)=>(a*10+b)*10**c;
+// circuito de juguete: un millón de ohmios da un pulso por segundo
+const periodo=r=>r/1e6;
+const lee=r=>r>=1e9?`${+(r/1e9).toFixed(1)} billion ohms`:r>=1e6?`${+(r/1e6).toFixed(1)} million ohms`:`${r.toLocaleString('en-US')} ohms`;
+const dice=r=>{const T=periodo(r);if(!r)return 'No resistance at all. In a real circuit, this is where the smoke comes out.';if(T<.0005)return 'Too fast to hear. The circuit does nothing you would notice.';if(T<.02)return `It hums. ${Math.round(1/T).toLocaleString('en-US')} pulses every second.`;if(T<.2)return `It rattles, ${Math.round(1/T)} times a second.`;if(T<=.55)return 'It ticks, faster than a resting heart.';if(T<=1.5)return 'It beats about once a second, like a heart.';if(T<=20)return `One tick every ${+T.toFixed(1)} seconds. A heart can't wait that long.`;return 'You would wait a long time for the next tick.';};
+/*fin*/
+const $=i=>document.getElementById(i);let V=[1,0,3],ctx=null,tm=0,osc=null,prox=0,t0=performance.now();
+function pinta(){const X=[330,410,490];$('s').innerHTML=`<path d="M0 85H900" stroke="currentColor" stroke-width="8" opacity=".5"/><rect x="250" y="25" width="400" height="120" rx="42" fill="#c99b6b"/>${V.map((v,i)=>`<rect x="${X[i]}" y="25" width="42" height="120" fill="${COL[v][1]}"/>`).join('')}<rect x="582" y="25" width="26" height="120" fill="#b8913a"/>`;
+$('f').innerHTML=['First digit','Second digit','How many zeros'].map((n,i)=>`<div><p id="l${i}">${n}: ${COL[V[i]][0].toLowerCase()}, ${V[i]}</p><div class="co" role="group" aria-labelledby="l${i}">${COL.map((c,k)=>i===2&&k>7?'':`<button type="button" data-i="${i}" data-k="${k}" aria-pressed="${V[i]===k}" aria-label="${c[0]}" title="${c[0]}" style="background:${c[1]}"></button>`).join('')}</div></div>`).join('');
+const r=ohm(...V);$('o').textContent=lee(r);$('v').textContent=dice(r);}
+const T=()=>periodo(ohm(...V));
+function tic(t){const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.setValueAtTime(150,t);o.frequency.exponentialRampToValueAtTime(55,t+.09);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.5,t+.004);g.gain.exponentialRampToValueAtTime(.0001,t+.13);o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+.15);}
+function calla(){clearInterval(tm);tm=0;if(osc){try{osc.stop();}catch{}osc=null;}$('p').textContent='Play';}
+function suena(){calla();ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume();const p=T();$('p').textContent='Stop';if(!p||p<.0005){tm=setInterval(()=>{},1e6);return;}if(p<.02){osc=ctx.createOscillator();const g=ctx.createGain();osc.type='sawtooth';osc.frequency.value=1/p;g.gain.value=.05;osc.connect(g).connect(ctx.destination);osc.start();tm=setInterval(()=>{},1e6);return;}prox=ctx.currentTime+.05;const f=()=>{while(prox<ctx.currentTime+.3){tic(prox);prox+=p;}};f();tm=setInterval(f,100);}
+const pon=v=>{V=v;pinta();if(tm)suena();};
+$('p').onclick=()=>tm?calla():suena();$('a').onclick=()=>pon([1,0,3]);$('b').onclick=()=>{pon([1,0,5]);if(!tm)suena();};
+$('f').onclick=e=>{const b=e.target.closest('button');if(!b)return;const {i,k}=b.dataset;V[i]=+k;pon([...V]);$('f').querySelector(`[data-i="${i}"][data-k="${k}"]`).focus();};
+const c=$('t').getContext('2d'),quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function traza(a){const t=quieto?0:(a-t0)/1000,p=T();c.clearRect(0,0,1400,300);c.strokeStyle='rgba(192,80,70,.28)';c.lineWidth=2;c.beginPath();for(let x=0;x<=1400;x+=40){c.moveTo(x,0);c.lineTo(x,300);}for(let y=20;y<300;y+=40){c.moveTo(0,y);c.lineTo(1400,y);}c.stroke();c.strokeStyle='#17181a';c.lineWidth=5;c.lineJoin='round';c.beginPath();const q=250;c.moveTo(0,q);if(p>=.02){const n0=Math.floor((t-1400/330)/p);for(let n=n0;n*p<t;n++){const x=1400-(t-n*p)*330;c.lineTo(x-7,q);c.lineTo(x,50);c.lineTo(x+7,q);}}else if(p>=.0005){c.fillStyle='#17181a';c.globalAlpha=.75;c.fillRect(0,50,1400,200);c.globalAlpha=1;}c.lineTo(1400,q);c.stroke();if(!quieto)requestAnimationFrame(traza);}
+const nota=()=>{const g=(i,d)=>$(i).value.trim()||d;return `I wanted ${g('q1','a machine that records a heart')}. Instead, ${g('q2','it ticks once a second')}. That could be good for ${g('q3','somebody whose heart forgets to')}. Before I undo it, I'll ${g('q4','show it to a heart doctor')}.`;};
+const pn=()=>$('n').textContent=nota();for(const i of ['q1','q2','q3','q4'])$(i).oninput=pn;pn();
+$('c').onclick=async()=>{try{await navigator.clipboard.writeText(nota());toast('Copied');}catch{toast('Select the note and copy it');}};
+addEventListener('pagehide',calla);pinta();traza(t0);
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://journals.viamedica.pl/cardiology_journal/article/download/21189/16793" target="_blank" rel="noopener">S. S. Barold, Wilson Greatbatch (1919-2011), Cardiology Journal, 2011</a>. A simplified circuit where the time between pulses grows with the resistor. It's a toy about a mistake, not a medical device, and it says nothing about your heart.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

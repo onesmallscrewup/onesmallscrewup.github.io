@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Lazy Finger: Can a friend tell which key you leaned on? · One Small Screwup</title>
+<meta name="description" content="A little Enigma machine. Lean on one key, share the page and see if a friend can tell which letter it was.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/044-enigma-no-l/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Lazy Finger"><meta property="og:description" content="A little Enigma machine. Lean on one key, share the page and see if a friend can tell which letter it was.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/044-enigma-no-l/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Lazy Finger</span></p>
+<h1 class="d">Can a friend tell which key you leaned on?</h1><p>One key, pressed over and over, made the page on the right. Find which one. Then make a page of your own and send it to a friend.</p></div><div id="priv" data-t="Never type a real password here, or into anything like it. What you press stays in this browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.dos{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:start}@media(max-width:860px){.dos{grid-template-columns:1fr}}.te{display:grid;gap:7px;justify-items:center;margin:0 0 14px}.te div{display:flex;gap:6px;justify-content:center}.te span,.te button{width:clamp(27px,7.6vw,42px);height:clamp(27px,7.6vw,42px);border-radius:50%;display:grid;place-items:center;font:600 1rem 'IBM Plex Mono',monospace;border:1px solid var(--line2);padding:0}.te button{background:#1b1c1f;color:#f3efdf;cursor:pointer;touch-action:manipulation;user-select:none}.te button:active{transform:translateY(2px)}.te button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}.te .on{background:var(--yel);color:#111;border-color:var(--yel)}.ho{font:500 1.05rem/1.9 'IBM Plex Mono',monospace;letter-spacing:.06em;min-height:9.5em;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 12px}.cu{display:grid;grid-template-columns:repeat(13,1fr);gap:4px;font:500 .9rem 'IBM Plex Mono',monospace;text-align:center}.cu[hidden]{display:none}.cu b{display:block}.cu .no{color:var(--red)}.ops{display:flex;gap:8px;flex-wrap:wrap}</style>
+<section class="panel"><div class="dos"><div><h3>Lights</h3><div class="te" id="l" aria-hidden="true"></div><h3>Keys</h3><div class="te" id="t"></div><div class="ops"><button type="button" class="btn y" id="f">Lean on the last key</button> <button type="button" class="btn o" id="b">Make my own page</button></div></div>
+<div><h3 id="h">Your page</h3><p class="ho" id="o"></p><div class="cu" id="c" hidden></div><p class="ver" id="v" aria-live="polite"></p><div class="ops"><button type="button" class="btn sm" id="n">Count the letters</button> <button type="button" class="btn sm" id="s">Send it to a friend</button></div></div></div></section>
+<script>
+/*motor*/
+const AB='ABCDEFGHIJKLMNOPQRSTUVWXYZ',MX=250;
+const az=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};
+const ba=r=>{const p=[...Array(26).keys()];for(let i=25;i>0;i--){const j=Math.floor(r()*(i+1));[p[i],p[j]]=[p[j],p[i]];}return p;};
+// tres ruedas y un reflector que empareja letras: por eso ninguna sale igual
+function maq(sem){const r=az(sem),W=[ba(r),ba(r),ba(r)],I=W.map(w=>{const q=[];w.forEach((x,i)=>q[x]=i);return q;}),s=ba(r),U=[],p=[0,1,2].map(()=>Math.floor(r()*26)),m=x=>((x%26)+26)%26;for(let i=0;i<26;i+=2){U[s[i]]=s[i+1];U[s[i+1]]=s[i];}
+ return c=>{p[0]=m(p[0]+1);if(!p[0]){p[1]=m(p[1]+1);if(!p[1])p[2]=m(p[2]+1);}let x=AB.indexOf(c);for(let i=0;i<3;i++)x=m(W[i][m(x+p[i])]-p[i]);x=U[x];for(let i=2;i>=0;i--)x=m(I[i][m(x+p[i])]-p[i]);return AB[x];};}
+const falta=t=>[...AB].filter(c=>!t.includes(c));
+const limpia=t=>(t||'').toUpperCase().replace(/[^A-Z]/g,'').slice(0,MX);
+/*fin*/
+const $=i=>document.getElementById(i),F=['QWERTZUIO','ASDFGHJK','PYXCVBNML'],fila=(f,h)=>f.map(r=>`<div>${[...r].map(h).join('')}</div>`).join('');
+$('l').innerHTML=fila(F,c=>`<span data-l="${c}">${c}</span>`);$('t').innerHTML=fila(F,c=>`<button type="button" data-t="${c}">${c}</button>`);
+let M=maq(Date.now()&0xffffff),P='',H='',ult='',ajena=limpia(location.hash.slice(1)),demo=!ajena,ver=false,to;
+const gr=t=>t.replace(/(.{5})/g,'$1 ').trim();
+function pinta(m){const t=ajena||P;$('h').textContent=ajena?(demo?'Somebody leaned on one key to make this':'A friend sent you this page'):'Your page';$('o').textContent=t?gr(t):'Nothing yet. Press a key.';$('c').hidden=!ver;$('c').innerHTML=[...AB].map(c=>{const n=t.split(c).length-1;return `<span class="${n?'':'no'}"><b>${c}</b>${n}</span>`;}).join('');$('f').disabled=!ult;$('s').disabled=!!ajena||P.length<60;$('v').textContent=m||(ajena?'Which key was it? Press your guess.':P.length&&P.length<60?'Fill at least 60 letters before you send it.':'');}
+function una(c){const x=M(c);P=(P+x).slice(-MX);H=(H+c).slice(-MX);document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===x));clearTimeout(to);to=setTimeout(()=>document.querySelectorAll('.on').forEach(e=>e.classList.remove('on')),500);}
+$('t').onclick=e=>{const c=e.target.dataset?.t;if(!c)return;if(ajena){const f=falta(ajena);pinta(f.length===1&&f[0]===c?`Yes. They leaned on ${c}. It's the one letter that isn't there.`:ajena.includes(c)?`Not ${c}. It's on the page, and a letter never turns into itself.`:f.length>1?`It could be ${c}. The page is short, so ${f.length} letters are missing.`:`Not ${c}.`);return;}ult=c;una(c);pinta();};
+$('f').onclick=()=>{if(!ult)return;P=H='';for(let i=0;i<200;i++)una(ult);pinta('Read it slowly. Can you see what isn\'t there?');};
+$('b').onclick=()=>{P=H=ult='';ajena='';ver=demo=false;history.replaceState(null,'',location.pathname);M=maq(Date.now()&0xffffff);pinta();};
+$('n').onclick=()=>{ver=!ver;$('n').textContent=ver?'Hide the count':'Count the letters';pinta();};
+$('s').onclick=async()=>{const u=location.origin+location.pathname+'#'+P;try{if(navigator.share)await navigator.share({title:'Which key did I lean on?',url:u});else{await navigator.clipboard.writeText(u);pinta('Link copied. Your friend sees the page, not the key.');}}catch(e){if(e.name!=='AbortError')pinta('Copy this address: '+u);}};
+if(demo){const c=AB[Math.floor(Math.random()*26)],D=maq(Date.now()&0xffffff);do{for(let i=0;i<200;i++)ajena+=D(c);ajena=ajena.slice(-MX);}while(falta(ajena).length!==1);}
+pinta();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://en.wikipedia.org/wiki/Mavis_Batey" target="_blank" rel="noopener">Mavis Batey, summary with sources</a>. This is a small imitation with invented wiring. It keeps the rule that gave the real one away: a letter never turns into itself.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

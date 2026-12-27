@@ -1,0 +1,163 @@
+{
+ "num": "038",
+ "slug": "038-eastern-401-bulb",
+ "titulo": "The Plane That Crashed Over a Light Bulb",
+ "gancho": "One light bulb was out. Everybody in the cockpit went to fix it, and nobody watched the altitude.",
+ "resumen": "On December 29, 1972, Eastern Air Lines Flight 401 was coming in to land in Miami when one of three green lights didn't come on. The crew climbed to 2,000 feet, set the autopilot and went to work on the light. The autopilot let go of the altitude and the airplane began a slow descent. A warning chime sounded, and nobody on the recording mentions it. The airplane hit the Everglades and 101 people died. The nose wheel had been down and locked the whole time.",
+ "fecha": "December 29, 1972",
+ "grupo": "Planes and ships",
+ "ano": 1972,
+ "temas": [
+  "Attention",
+  "Aviation"
+ ],
+ "herramienta": "The Number in the Corner",
+ "costo": {
+  "v": "101 lives",
+  "l": "counting two people who died later in the hospital"
+ },
+ "numeros": [
+  {
+   "v": "2",
+   "l": "bulbs in the little green cover, and both were burned out",
+   "rojo": true
+  },
+  {
+   "v": "2,000 feet",
+   "l": "the altitude everybody thought they still had"
+  },
+  {
+   "v": "Half a second",
+   "l": "how long the warning chime played"
+  },
+  {
+   "v": "75",
+   "l": "people came out alive"
+  }
+ ],
+ "linea": [
+  {
+   "t": "11:34 p.m.",
+   "d": "The wheels go down on the way into Miami. Two green lights come on, and the third stays dark."
+  },
+  {
+   "t": "11:36",
+   "d": "At 2,000 feet the captain has the autopilot turned on."
+  },
+  {
+   "t": "11:37",
+   "d": "The light cover comes out and jams on its way back in. The flight engineer is sent below to look at the wheel."
+  },
+  {
+   "t": "11:40:38",
+   "d": "A chime warns that the airplane is 250 feet too low. Nobody mentions it.",
+   "rojo": true
+  },
+  {
+   "t": "11:41:40",
+   "d": "A controller sees 900 feet on his screen and asks how things are coming along."
+  },
+  {
+   "t": "11:42:05",
+   "d": "The copilot notices that something happened to the altitude."
+  },
+  {
+   "t": "11:42:12",
+   "d": "The airplane hits the Everglades."
+  }
+ ],
+ "leccion": "Everybody was doing something useful, and that was the trouble. One person had to do nothing except watch. These seven days are about deciding who that is, before both of you lean over the same thing.",
+ "reto": [
+  {
+   "area": "Your own attention",
+   "icon": "audit",
+   "txt": "Fix a few lights, and see how long you go without looking at the number.",
+   "url": "audit/",
+   "enlace": "Take the test"
+  },
+  {
+   "area": "Who's watching",
+   "icon": "people",
+   "txt": "Pick a chore two people do together, and write down who only watches.",
+   "url": "audit/",
+   "enlace": "Write the sentence"
+  },
+  {
+   "area": "The alarm nobody mentions",
+   "icon": "cloud",
+   "txt": "Find the alerts you've stopped hearing, and give each one an owner.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The question",
+   "icon": "card",
+   "txt": "Practice reading the number out loud, where you'd usually ask if everything's okay.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "The stop",
+   "icon": "flame",
+   "txt": "Decide what makes you put a small repair down and look up.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Behind the wheel",
+   "icon": "people",
+   "txt": "See what taking your eyes off the road does at 55 miles an hour.",
+   "url": "https://www.nhtsa.gov/risky-driving/distracted-driving",
+   "enlace": "Read the NHTSA page"
+  },
+  {
+   "area": "The last minutes",
+   "icon": "audit",
+   "txt": "Read what each person in the cockpit was looking at.",
+   "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N310EA",
+   "enlace": "Open the FAA page"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Attention test",
+   "para": "Would you have noticed?",
+   "nombre": "The Number in the Corner",
+   "desc": "Fix a light while an altitude quietly drifts down. It measures how long you went without looking, and helps you settle who watches.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Official report",
+   "grupo": "record",
+   "para": "What happened, second by second",
+   "nombre": "NTSB Aircraft Accident Report AAR-73-14",
+   "desc": "The timeline, the recording and the sentence about watching the airplane at all times.",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AAR73-14%20%28Eastern%20Flight%20401%20accident%20report%29.pdf"
+  },
+  {
+   "tipo": "Lessons",
+   "grupo": "record",
+   "para": "What changed after it",
+   "nombre": "FAA Lessons Learned: Eastern 401",
+   "desc": "The FAA's own page on the accident, with drawings of the cockpit and the autopilot.",
+   "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N310EA"
+  },
+  {
+   "tipo": "Guide",
+   "grupo": "deeper",
+   "para": "The same mistake, in a car",
+   "nombre": "NHTSA: Distracted Driving",
+   "desc": "What the road-safety agency knows about looking away while you drive.",
+   "url": "https://www.nhtsa.gov/risky-driving/distracted-driving"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "NTSB, Aircraft Accident Report AAR-73-14 (1973)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AAR73-14%20%28Eastern%20Flight%20401%20accident%20report%29.pdf"
+  },
+  {
+   "nombre": "FAA, Lessons Learned: Eastern Air Lines Flight 401, N310EA",
+   "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N310EA"
+  }
+ ]
+}

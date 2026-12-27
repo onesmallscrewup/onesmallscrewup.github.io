@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The One Finger List: What would you never get back? · One Small Screwup</title>
+<meta name="description" content="An inventory of what you can&#x27;t replace, with a test: what would one fire, one lost phone or one trash bag take?">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/036-bitcoin-landfill/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The One Finger List"><meta property="og:description" content="An inventory of what you can&#x27;t replace, with a test: what would one fire, one lost phone or one trash bag take?">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/036-bitcoin-landfill/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The One Finger List</span></p>
+<h1 class="d">What would you never get back?</h1><p>Name the things you can't replace and mark every place where each one lives. Then try a bad day on them.</p></div><div id="priv" data-t="Your list stays in this browser. Never type a password here or on any site that asks for one."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.dn{overflow-x:auto}.dn table{width:100%;border-collapse:collapse;min-width:680px}.dn th{font-size:15px;text-align:center;padding:0 6px 10px;font-weight:600;line-height:1.25}.dn th:first-child{text-align:left}.dn td{border-top:1px solid var(--line);padding:10px 6px;text-align:center;vertical-align:middle}.dn td:first-child{text-align:left;width:36%;padding-left:0}.dn .inp{width:100%;box-sizing:border-box}.dn .p{all:unset;box-sizing:border-box;width:46px;height:46px;border:2px solid var(--line2,#b9b6ab);border-radius:10px;cursor:pointer;display:inline-grid;place-items:center;font-size:22px;font-weight:700}.dn .p[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:#111}.dn .p:focus-visible,.dn .x:focus-visible{outline:3px solid var(--yel);outline-offset:3px}.dn .p.ido{background:transparent;border:2px dashed var(--red);color:var(--red)}.dn .x{all:unset;box-sizing:border-box;width:44px;height:44px;text-align:center;cursor:pointer;font-size:22px}.dn .c{font:700 22px "IBM Plex Mono",monospace;white-space:nowrap}.dn tr.ay .c,.dn tr.ay .inp{color:var(--red)}.fila{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}.dn+.fila{margin-bottom:4px}</style>
+<section class="panel"><p class="ver" id="v" aria-live="polite"></p><p id="d"></p><div class="fila" id="m" role="group" aria-label="Try a bad day"></div></section>
+<section class="panel"><div class="dn"><table><thead><tr id="h"></tr></thead><tbody id="b"></tbody></table></div><div class="fila"><button type="button" class="btn o" id="mas">Add something</button></div></section>
+<script>
+/*motor*/
+const L=['On my phone','On a computer','In a drawer at home','In an online account','In another building'],M=[['Nothing yet',[]],['A trash bag',[2]],['A lost phone',[0]],['A fire at home',[0,1,2]],['Locked out of the account',[3]]];
+const dedos=p=>(p[0]||p[1]||p[2]?1:0)+(p[3]?1:0)+(p[4]?1:0),queda=(p,m)=>p.map((x,i)=>x&&!M[m][1].includes(i)?1:0),perdido=(p,m)=>!queda(p,m).some(Boolean);
+/*fin*/
+const $=i=>document.getElementById(i),Q=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D,m=0;try{D=JSON.parse(localStorage.getItem('oss-one-finger'))}catch{}
+if(!Array.isArray(D)||!D.length)D=[['Photos of the kids',[1,0,0,0,0]],['The phone that gets my bank codes',[1,0,0,0,0]],['Papers for the house',[0,0,1,0,0]],['Grandma’s recipes',[0,0,1,0,0]]];
+$('h').innerHTML='<th scope="col">What you can’t replace</th>'+L.map(x=>`<th scope="col">${x}</th>`).join('')+'<th scope="col">Fingers</th><th><span class="sr">Remove</span></th>';
+function di(){try{localStorage.setItem('oss-one-finger',JSON.stringify(D))}catch{}$('m').innerHTML=M.map((x,i)=>`<button type="button" class="chip" aria-pressed="${i===m}" data-m="${i}">${x[0]}</button>`).join('');const N=D.filter(x=>x[0].trim()),u=N.filter(x=>dedos(x[1])<2),g=N.filter(x=>perdido(x[1],m)),S=(a,b)=>a.map(x=>x[0].trim()).slice(0,4).join(', ')+(a.length>4?' and more':'')+b;
+if(!N.length){$('v').textContent='Name the first thing.';$('d').textContent='Start with the one that would hurt most.';}else if(m){$('v').textContent=g.length?`${g.length} of ${N.length} gone.`:'You still have everything.';$('d').textContent=g.length?S(g,'.'):'Try another bad day.';}else{$('v').textContent=u.length?`${u.length} of ${N.length} on one finger or less.`:'Nothing here depends on one place.';$('d').textContent=u.length?S(u,'. Each one needs a second place, away from the first.'):'Check once a year that the copies still open.';}
+[...$('b').rows].forEach((r,i)=>{const p=D[i][1],q=queda(p,m);r.className=(m?perdido(p,m):dedos(p)<2)?'ay':'';r.querySelectorAll('.p').forEach((b,j)=>{b.setAttribute('aria-pressed',!!p[j]);b.className='p'+(p[j]&&!q[j]?' ido':'');b.textContent=p[j]?(q[j]?'✓':'×'):'';});r.querySelector('.c').textContent=dedos(q);});}
+function lista(){$('b').innerHTML=D.map((x,i)=>`<tr><td><input class="inp" maxlength="50" value="${Q(x[0])}" data-i="${i}" aria-label="Thing ${i+1}"></td>${L.map((l,j)=>`<td><button type="button" class="p" data-i="${i}" data-j="${j}" aria-label="${l}"></button></td>`).join('')}<td class="c"></td><td><button type="button" class="x" data-x="${i}" aria-label="Remove thing ${i+1}">×</button></td></tr>`).join('');di();}
+$('b').oninput=e=>{D[e.target.dataset.i][0]=e.target.value;di();};$('b').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.x){D.splice(+b.dataset.x,1);lista();$('mas').focus();return;}const p=D[b.dataset.i][1];p[b.dataset.j]=p[b.dataset.j]?0:1;di();};
+$('m').onclick=e=>{const b=e.target.closest('button');if(!b)return;m=+b.dataset.m;di();$('m').children[m].focus();};$('mas').onclick=()=>{if(D.length>=15)return toast('Fifteen is plenty. Start with these.');D.push(['',[0,0,0,0,0]]);lista();$('b').lastElementChild.querySelector('input').focus();};lista();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/22" target="_blank" rel="noopener">High Court of Justice, Howells v Newport City Council [2025] EWHC 22 (Ch), January 9, 2025</a>. Everything inside your home counts as one place, because one fire or one burglary takes it all. The U.S. cyber agency suggests three copies, with one of them in another building.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

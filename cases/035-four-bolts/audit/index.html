@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Open Tag: What has to go back in? · One Small Screwup</title>
+<meta name="description" content="A printable tag for anything you take apart, with a box for every piece that has to go back.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/035-four-bolts/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Open Tag"><meta property="og:description" content="A printable tag for anything you take apart, with a box for every piece that has to go back.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/035-four-bolts/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Open Tag</span></p>
+<h1 class="d">What has to go back in?</h1><p>Say what you're about to open and list every piece that comes off. Tape the tag to it before you touch the first screw.</p></div><div id="priv" data-t="Your list stays in this browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.ot .fila{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}.ot #pz{list-style:none;margin:0;padding:0}.ot #pz li{display:grid;grid-template-columns:76px 1fr 44px;gap:8px;margin:0 0 8px}.ot #pz .inp{width:100%;box-sizing:border-box}.ot #pz button{all:unset;box-sizing:border-box;width:44px;height:44px;text-align:center;cursor:pointer;font-size:22px;border-radius:8px}.ot #pz button:hover{background:var(--line)}.ot #pz button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}.marco{display:flex;justify-content:center;align-items:flex-start;padding:46px 0 10px}.tag{position:relative;width:min(100%,360px);box-sizing:border-box;background:#E9D5A4;color:#1f1b14;padding:66px 26px 24px;clip-path:polygon(17% 0,83% 0,100% 58px,100% 100%,0 100%,0 58px);-webkit-print-color-adjust:exact;print-color-adjust:exact}.tag::before{content:"";position:absolute;left:50%;top:18px;width:24px;height:24px;margin-left:-16px;border-radius:50%;background:var(--card,#fff);border:4px solid #8d7a4e}.tag .op{font:400 74px/1 Anton,Impact,sans-serif;margin:0;color:#B3261E;letter-spacing:.01em}.tag .q{font-size:21px;font-weight:700;margin:4px 0 2px;overflow-wrap:anywhere}.tag .f{margin:0 0 14px;font-size:15px}.tag ul{list-style:none;margin:0;padding:0;border-top:3px solid #1f1b14}.tag li{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:center;border-bottom:1px solid #9f8b5d;padding:8px 0;font-size:17px;overflow-wrap:anywhere}.tag li i{width:20px;height:20px;border:2.5px solid #1f1b14;box-sizing:border-box;background:#fff8e6}.tag .z{display:flex;justify-content:space-between;font-weight:700;margin:12px 0 0;font-size:16px}@media print{@page{margin:12mm}.crumbs,h1,.lead{display:none!important}.ot{border:0!important;padding:0!important;display:block!important}.marco{justify-content:flex-start;padding:0}.tag{width:95mm}}</style>
+<section class="panel two-col ot"><div class="noprint"><div class="fila" id="ej"></div>
+<div class="field"><label for="q">What are you opening?</label><input id="q" class="inp" maxlength="60"></div>
+<p id="lp"><b>What comes off, and how many</b></p><ul id="pz" aria-labelledby="lp"></ul>
+<div class="fila" style="margin-top:14px"><button type="button" class="btn o" id="mas">Add a piece</button><button type="button" class="btn y" id="im">Print the tag</button></div><p class="note" id="n" aria-live="polite"></p></div>
+<div class="marco"><article class="tag" id="t" aria-label="Your tag"></article></div></section>
+<script>
+const $=i=>document.getElementById(i),E={'Bike wheel':[[1,'Axle or quick release'],[2,'Axle nuts'],[2,'Washers'],[1,'Brake hooked back up']],'Dresser':[[2,'Wall anchors'],[1,'Anti-tip strap'],[8,'Back panel screws'],[4,'Drawer slides']],'Computer':[[2,'Side panel screws'],[1,'Power cable'],[2,'Drive cables'],[4,'Drive screws']],'Sink trap':[[2,'Slip nuts'],[2,'Washers'],[1,'Trap'],[1,'Bucket, until it stays dry']],'Crib or bed':[[8,'Long bolts'],[8,'Barrel nuts'],[4,'Slat screws'],[1,'Hex key']]},Q=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D;try{D=JSON.parse(localStorage.getItem('oss-open-tag'))}catch{}
+if(!D||!Array.isArray(D.p))D={q:'Bike wheel',p:E['Bike wheel'].map(x=>[...x])};
+const num=v=>Math.max(1,Math.min(999,Math.round(+v)||1));
+function tag(){try{localStorage.setItem('oss-open-tag',JSON.stringify(D))}catch{}const L=D.p.filter(x=>x[1].trim()),n=L.reduce((a,x)=>a+x[0],0),h=new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});$('t').innerHTML=`<p class="op">OPEN</p><p class="q">${Q(D.q||'Something')}</p><p class="f">Opened ${h}<br>by ______________________</p><ul>${L.map(x=>`<li><i></i><span>${Q(x[1])}</span><b>× ${x[0]}</b></li>`).join('')}</ul><p class="z"><span>Pieces back in</span><span>___ of ${n}</span></p>`;$('n').textContent=n?`${n} ${n===1?'piece':'pieces'} to put back. The tag comes off last.`:'Add the first piece.';}
+function lista(){$('q').value=D.q;$('pz').innerHTML=D.p.map((x,i)=>`<li><input class="inp" type="number" min="1" max="999" inputmode="numeric" value="${x[0]}" data-i="${i}" data-k="0" aria-label="How many of piece ${i+1}"><input class="inp" value="${Q(x[1])}" maxlength="60" data-i="${i}" data-k="1" aria-label="Name of piece ${i+1}"><button type="button" data-x="${i}" aria-label="Remove piece ${i+1}">×</button></li>`).join('');tag();}
+$('ej').innerHTML=Object.keys(E).map(k=>`<button type="button" class="chip">${k}</button>`).join('');$('ej').onclick=e=>{const b=e.target.closest('button');if(!b)return;D={q:b.textContent,p:E[b.textContent].map(x=>[...x])};lista();};
+$('q').oninput=e=>{D.q=e.target.value;tag();};$('pz').oninput=e=>{const d=e.target.dataset;D.p[d.i][d.k]=d.k==='0'?num(e.target.value):e.target.value;tag();};$('pz').onclick=e=>{const b=e.target.closest('[data-x]');if(!b)return;D.p.splice(+b.dataset.x,1);lista();$('mas').focus();};
+$('mas').onclick=()=>{if(D.p.length>=16)return toast('Sixteen is the most that fits on one tag.');D.p.push([1,'']);lista();$('pz').lastElementChild.querySelectorAll('input')[1].focus();};$('im').onclick=()=>print();lista();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2504.pdf" target="_blank" rel="noopener">NTSB, Aviation Investigation Report AIR-25-04</a>. The starting lists are common pieces, and yours may be different. For gas, brakes or mains power, follow the maker's manual or call a professional.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

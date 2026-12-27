@@ -1,0 +1,170 @@
+{
+ "num": "039",
+ "slug": "039-opana-radar",
+ "titulo": "Radar Saw Pearl Harbor Coming",
+ "gancho": "The radar worked. Two privates phoned it in. The answer was four words long.",
+ "resumen": "On December 7, 1941, two Army privates on a hill in Oahu saw the biggest signal their radar had ever shown, 137 miles out. They called it in. The message went through a switchboard operator, who wrote down \"a large number of planes\", and reached a lieutenant on his second day at the job. He knew American bombers were due that morning, so he told them not to worry about it. The attack began about half an hour after the call.",
+ "fecha": "December 7, 1941",
+ "grupo": "War and false alarms",
+ "ano": 1941,
+ "temas": [
+  "Communication",
+  "Warnings"
+ ],
+ "herramienta": "Hard to Hang Up On",
+ "costo": {
+  "v": "2,403 lives",
+  "l": "Americans killed in the attack that morning"
+ },
+ "numeros": [
+  {
+   "v": "137 miles",
+   "l": "how far away the planes were when the radar first showed them"
+  },
+  {
+   "v": "180+",
+   "l": "planes in the first wave, a number nobody at the information center was given",
+   "rojo": true
+  },
+  {
+   "v": "12",
+   "l": "American bombers due that morning from almost the same direction"
+  },
+  {
+   "v": "3",
+   "l": "people the warning went through before it stopped"
+  }
+ ],
+ "linea": [
+  {
+   "t": "7:00 a.m.",
+   "d": "The radar shift ends. The truck to breakfast is late, so the two privates keep practicing."
+  },
+  {
+   "t": "7:02",
+   "d": "A huge signal shows up 137 miles north of Oahu."
+  },
+  {
+   "t": "About 7:20",
+   "d": "They phone the information center. The operator writes down a large number of planes."
+  },
+  {
+   "t": "Minutes later",
+   "d": "The lieutenant on duty tells them not to worry about it.",
+   "rojo": true
+  },
+  {
+   "t": "7:39",
+   "d": "The signal disappears behind the mountains, close to the island."
+  },
+  {
+   "t": "About 7:50",
+   "d": "The attack begins."
+  }
+ ],
+ "leccion": "Both sides of that phone call had one more thing they could have said. The hill had a size, and the table had a reason. These seven days are for saying that extra thing, whichever end of the phone you're on.",
+ "reto": [
+  {
+   "area": "Your worry",
+   "icon": "card",
+   "txt": "Turn something that's bothering you into one sentence with a number in it.",
+   "url": "audit/",
+   "enlace": "Write the sentence"
+  },
+  {
+   "area": "The other end",
+   "icon": "people",
+   "txt": "Practice answering with a reason, so the other person can tell you it's wrong.",
+   "url": "audit/",
+   "enlace": "Practice the answer"
+  },
+  {
+   "area": "A missing size",
+   "icon": "audit",
+   "txt": "Put two numbers side by side and see if your big problem is still big.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "Who gets the call",
+   "icon": "cloud",
+   "txt": "Check that your alerts reach somebody who knows what to do with them.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The handover",
+   "icon": "people",
+   "txt": "Leave a note the next person can use without calling you.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "When to stop everything",
+   "icon": "flame",
+   "txt": "Write down now what would make you wake somebody up.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The operator's own words",
+   "icon": "audit",
+   "txt": "Read what the man at the switchboard told the Army board. It's short.",
+   "url": "https://www.ibiblio.org/pha/myths/radar/mcdonald_1.html",
+   "enlace": "Read the testimony"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Sentence builder",
+   "para": "Say it so nobody can wave it away",
+   "nombre": "Hard to Hang Up On",
+   "desc": "Write your worry, and see what's left of it after three people pass it along. Then practice the answer from the other end.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Testimony",
+   "grupo": "record",
+   "para": "What the lieutenant said he was thinking",
+   "nombre": "Roberts Commission: Lt. Kermit Tyler",
+   "desc": "His own account of the phone call, given to the first inquiry.",
+   "url": "https://www.ibiblio.org/pha/myths/radar/tyler_1.html"
+  },
+  {
+   "tipo": "Testimony",
+   "grupo": "record",
+   "para": "The man who asked twice",
+   "nombre": "Army Pearl Harbor Board: Joseph P. McDonald",
+   "desc": "The switchboard operator explains what he wrote down and who he gave it to.",
+   "url": "https://www.ibiblio.org/pha/myths/radar/mcdonald_1.html"
+  },
+  {
+   "tipo": "Park page",
+   "grupo": "deeper",
+   "para": "The hill, the trucks and the radar",
+   "nombre": "National Park Service: Opana Mobile Radar Site",
+   "desc": "How the station worked and what it saw that morning.",
+   "url": "https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "National Park Service, Opana Mobile Radar Site",
+   "url": "https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm"
+  },
+  {
+   "nombre": "National Park Service, Pearl Harbor timeline",
+   "url": "https://www.nps.gov/perl/learn/historyculture/timeline.htm"
+  },
+  {
+   "nombre": "Roberts Commission, testimony of Lt. Kermit A. Tyler",
+   "url": "https://www.ibiblio.org/pha/myths/radar/tyler_1.html"
+  },
+  {
+   "nombre": "Army Pearl Harbor Board, testimony of Joseph P. McDonald",
+   "url": "https://www.ibiblio.org/pha/myths/radar/mcdonald_1.html"
+  },
+  {
+   "nombre": "Naval History and Heritage Command, The Pearl Harbor Attack",
+   "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/the-pearl-harbor-attack-7-december-1941.html"
+  }
+ ]
+}

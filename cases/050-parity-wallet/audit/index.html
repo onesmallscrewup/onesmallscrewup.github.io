@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Wall of Levers: Which of your accounts has no owner? · One Small Screwup</title>
+<meta name="description" content="List your accounts, say who could shut each one down, and see which ones nobody owns.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/050-parity-wallet/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Wall of Levers"><meta property="og:description" content="List your accounts, say who could shut each one down, and see which ones nobody owns.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/050-parity-wallet/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Wall of Levers</span></p>
+<h1 class="d">Which of your accounts has no owner?</h1><p>Every account's a lever. Put a name under each one: the person who could shut it down tomorrow.</p></div><div id="priv" data-t="Don't type any passwords. This page never asks for one, and your list stays in this browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.pa{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}.pa div{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;overflow-wrap:anywhere}.pa svg{width:64px;height:84px;display:block;margin:0 auto 6px}.pa b,.pa span{display:block}.pa span{font-size:.92rem;margin-top:4px;min-height:1.4em}.pa .no{border:2px solid var(--red)}.pa .no span{color:var(--red);font-weight:600}.li{display:grid;gap:10px;margin:18px 0}.fi{display:grid;grid-template-columns:1.2fr 1.2fr auto;gap:10px;align-items:center}@media(max-width:640px){.fi{grid-template-columns:1fr 1fr}}.fi .inp{width:100%;min-width:0}.bt{display:flex;gap:10px;flex-wrap:wrap}</style>
+<section class="panel"><p class="ver" id="v" aria-live="polite"></p><div class="pa" id="p"></div></section>
+<section class="panel"><h2>Your levers</h2><p>Leave the name blank if you'd have to go ask.</p><div class="li" id="l"></div><div class="bt"><button type="button" class="btn y" id="a">Add an account</button><button type="button" class="btn sm" id="c">Copy the list</button></div><p class="note" id="m" aria-live="polite"></p></section>
+<script>
+/*motor*/
+const BL=/^(\?+|no idea|nobody|no one|don'?t know|unknown|not sure|n\/a|-+)$/i;
+const dueno=w=>{w=(w||'').trim();return BL.test(w)?'':w;};
+function repasa(L){const A=L.filter(r=>r.q.trim()),B=A.filter(r=>!dueno(r.w)),C={};for(const r of A){const d=dueno(r.w);if(d)(C[d.toLowerCase()]??={n:d,k:[]}).k.push(r.q.trim());}const M=Object.values(C).sort((a,b)=>b.k.length-a.k.length)[0];return{n:A.length,b:B.map(r=>r.q.trim()),m:M&&M.k.length>2&&M.k.length>A.length/2?M:null};}
+function dice(R){if(!R.n)return'Add an account to start.';let t=!R.b.length?'Every lever has a name.':R.b.length===1?`One lever with no name: ${R.b[0]}.`:`${R.b.length} levers with no name. Start with ${R.b[0]}.`;if(R.m)t+=` ${R.m.n} holds ${R.m.k.length} of ${R.n}, so somebody should know where to find ${R.m.n}.`;return t;}
+/*fin*/
+const $=i=>document.getElementById(i),S=K.store('levers050',[{q:'Wi-Fi router',w:'Dad'},{q:'Family photos',w:''},{q:'Electric bill',w:'Mom'},{q:'Phone plan',w:'Mom'},{q:"Uncle's store website",w:''},{q:'Streaming',w:''}]),L=S.get();
+const pal=s=>`<svg viewBox="0 0 64 84" aria-hidden="true"><rect x="14" y="20" width="36" height="60" rx="6" fill="var(--line2)"/><rect x="28" y="28" width="8" height="44" rx="4" fill="var(--bg)"/><path d="M32 52L32 16" stroke="var(--txt)" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="13" r="9" fill="${s?'var(--yel)':'var(--red)'}"/></svg>`;
+function muro(){S.set(L);const p=$('p');p.textContent='';for(const r of L){if(!r.q.trim())continue;const w=dueno(r.w),d=document.createElement('div');d.className=w?'':'no';d.innerHTML=pal(w);const b=document.createElement('b'),s=document.createElement('span');b.textContent=r.q;s.textContent=w||'no name';d.append(b,s);p.append(d);}$('v').textContent=dice(repasa(L));}
+function filas(){const l=$('l');l.textContent='';L.forEach((r,i)=>{const d=document.createElement('div');d.className='fi';for(const [k,t]of[['q','Account'],['w','Who could shut it down?']]){const n=document.createElement('input');n.className='inp';n.maxLength=50;n.placeholder=t;n.autocomplete='off';n.setAttribute('aria-label',t);n.value=r[k];n.oninput=()=>{r[k]=n.value;muro();};d.append(n);}const b=document.createElement('button');b.type='button';b.className='btn sm';b.textContent='Remove';b.onclick=()=>{L.splice(i,1);filas();muro();};d.append(b);l.append(d);});}
+$('a').onclick=()=>{L.push({q:'',w:''});filas();$('l').lastChild.firstChild.focus();};
+$('c').onclick=async()=>{const t=L.filter(r=>r.q.trim()).map(r=>`${r.q}: ${dueno(r.w)||'NO NAME'}`).join('\n');try{await navigator.clipboard.writeText(t);$('m').textContent='Copied. Send it to whoever should have it.';}catch(e){$('m').textContent=t;}};
+filas();muro();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://medium.com/paritytech/a-postmortem-on-the-parity-multi-sig-library-self-destruct-63daca3a4cf7" target="_blank" rel="noopener">Parity Technologies, postmortem (November 15, 2017)</a>. For the family photos, set up a second person now, while you can both sign in.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

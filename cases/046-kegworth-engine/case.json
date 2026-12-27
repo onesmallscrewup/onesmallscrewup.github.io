@@ -1,0 +1,153 @@
+{
+ "num": "046",
+ "slug": "046-kegworth-engine",
+ "titulo": "They Shut Down the Wrong Engine",
+ "gancho": "One engine's on fire, and the pilots turn off the other one.",
+ "resumen": "In January 1989 a fan blade broke in the left engine of a British Midland 737. The pilots smelled smoke, went by how the older planes were built, and shut down the right one. The shaking stopped, so it looked fixed. People in the back had seen fire on the left, and nobody told the cockpit. The plane came down half a mile short of the runway, and 47 people died.",
+ "fecha": "January 8, 1989",
+ "grupo": "Planes and ships",
+ "ano": 1989,
+ "temas": [
+  "Warnings",
+  "Handoffs"
+ ],
+ "herramienta": "Nineteen Seconds",
+ "costo": {
+  "v": "47",
+  "l": "people died, half a mile from the runway"
+ },
+ "numeros": [
+  {
+   "v": "19 seconds",
+   "l": "from the bang to pulling back the wrong engine",
+   "rojo": true
+  },
+  {
+   "v": "126",
+   "l": "people on board"
+  },
+  {
+   "v": "3",
+   "l": "flight attendants had seen the fire, too"
+  },
+  {
+   "v": "53 hours",
+   "l": "the first officer had flown the new model"
+  }
+ ],
+ "linea": [
+  {
+   "t": "13 minutes in",
+   "d": "A fan blade breaks in the left engine. The plane shakes and there's smoke."
+  },
+  {
+   "t": "19 seconds later",
+   "d": "The crew pulls back the right engine, the good one.",
+   "rojo": true
+  },
+  {
+   "t": "It goes quiet",
+   "d": "The broken engine gets a rest, so it looks like they picked right."
+  },
+  {
+   "t": "Two minutes",
+   "d": "They shut the right engine down for good."
+  },
+  {
+   "t": "The question",
+   "d": "The captain starts to go back over what they saw, and a radio call cuts him off."
+  },
+  {
+   "t": "2½ miles out",
+   "d": "The left engine quits. There isn't another one."
+  }
+ ],
+ "leccion": "Everybody on that plane together knew which engine it was. These seven days are about getting what the back row knows up to the front.",
+ "reto": [
+  {
+   "area": "The front seat",
+   "icon": "flame",
+   "txt": "Find the bad engine on the dials before the time runs out.",
+   "url": "audit/",
+   "enlace": "Take the seat"
+  },
+  {
+   "area": "Before you turn it off",
+   "icon": "audit",
+   "txt": "Make sure the button does what you think, to the thing you think.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "The dial you stopped reading",
+   "icon": "audit",
+   "txt": "Find the warning you now ignore because it used to be wrong.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The back row",
+   "icon": "people",
+   "txt": "Ask someone who sees it from the other side.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Four seconds",
+   "icon": "people",
+   "txt": "Write the one line you'd say even if you might be wrong.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The new model",
+   "icon": "cloud",
+   "txt": "Check what your habit was built for before you use it on the new one.",
+   "tool": "built-for"
+  },
+  {
+   "area": "The real thing",
+   "icon": "cloud",
+   "txt": "Look at the panel the pilots had in front of them.",
+   "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME",
+   "enlace": "See the FAA's page"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Cockpit drill",
+   "para": "Could you find the bad engine in 19 seconds?",
+   "nombre": "Nineteen Seconds",
+   "desc": "Two columns of dials, one bang and a voice on the radio. Pick an engine.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Official report",
+   "grupo": "record",
+   "para": "Read what the investigators found",
+   "nombre": "AAIB report 4/90",
+   "desc": "The full investigation, with the recording from the cockpit.",
+   "url": "https://www.rvs-bi.de/publications/Incidents/DOCS/ComAndRep/Kegworth/AAIB/COPY/gobmerep.htm"
+  },
+  {
+   "tipo": "FAA",
+   "grupo": "deeper",
+   "para": "See what changed afterwards",
+   "nombre": "FAA Lessons Learned: British Midland 92",
+   "desc": "The panel, the engine and the rules that came out of it.",
+   "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "AAIB, Aircraft Accident Report 4/90 (copy at Bielefeld University)",
+   "url": "https://www.rvs-bi.de/publications/Incidents/DOCS/ComAndRep/Kegworth/AAIB/COPY/gobmerep.htm"
+  },
+  {
+   "nombre": "FAA, Lessons Learned: British Midland Flight 92",
+   "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME"
+  },
+  {
+   "nombre": "Kegworth air disaster, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Kegworth_air_disaster"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "num": "036",
+ "slug": "036-bitcoin-landfill",
+ "titulo": "He Threw Away the Wrong Hard Drive",
+ "gancho": "Two hard drives in one drawer. One was blank. The other held the only key to 8,000 bitcoin, and it went out with the trash.",
+ "resumen": "In 2009, James Howells ran an early Bitcoin program on his laptop in Newport, Wales. The key to 8,000 coins stayed on its hard drive, and the drive went into a drawer. In August 2013 he cleared out his office and put the wrong drive in a trash bag. The bag went to the city landfill. Newport City Council said that what arrives at the dump belongs to the dump. In January 2025 a High Court judge agreed and threw out his claim. The judge took the story as Howells told it, without ruling on whether it was true.",
+ "fecha": "August 2013",
+ "grupo": "Money and code",
+ "ano": 2013,
+ "temas": [
+  "Backups",
+  "Labels"
+ ],
+ "herramienta": "The One Finger List",
+ "costo": {
+  "v": "8,000 bitcoin",
+  "l": "that anybody can see and nobody can move"
+ },
+ "numeros": [
+  {
+   "v": "1",
+   "l": "copy of the key",
+   "rojo": true
+  },
+  {
+   "v": "350,000 tons",
+   "l": "of trash in the landfill in 2013"
+  },
+  {
+   "v": "10,000 to 15,000 tons",
+   "l": "in the area where it might be"
+  },
+  {
+   "v": "£600 million",
+   "l": "what he said it was worth when he sued"
+  }
+ ],
+ "linea": [
+  {
+   "t": "February 2009",
+   "d": "The laptop starts making bitcoin. Nobody wants it yet."
+  },
+  {
+   "t": "2010",
+   "d": "The hard drive comes out of the laptop and goes into a drawer. It's the only copy of the key."
+  },
+  {
+   "t": "August 4, 2013",
+   "d": "He clears out his office and puts the wrong drive in the bag.",
+   "rojo": true
+  },
+  {
+   "t": "That night",
+   "d": "The bags sit at the bottom of the stairs. He decides to check them in the morning."
+  },
+  {
+   "t": "The next morning",
+   "d": "The bags are gone. His partner had done him a favor."
+  },
+  {
+   "t": "November 2013",
+   "d": "He finds out what the drive is worth and goes to the landfill to ask."
+  },
+  {
+   "t": "January 9, 2025",
+   "d": "The High Court throws out the claim. The drive belongs to the city."
+  }
+ ],
+ "leccion": "The drive wasn't lost in the landfill. It was lost in 2010, the day it became the only copy. These seven days are about finding yours.",
+ "reto": [
+  {
+   "area": "The list",
+   "icon": "card",
+   "txt": "Name what you can't get back, and count the places where each one lives.",
+   "url": "audit/",
+   "enlace": "Make the list"
+  },
+  {
+   "area": "The label",
+   "icon": "audit",
+   "txt": "His drive had a label. It didn't say don't throw this out. Write one that does.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The keys",
+   "icon": "cloud",
+   "txt": "Check which passwords are holding up everything else.",
+   "tool": "passwords"
+  },
+  {
+   "area": "The favor",
+   "icon": "people",
+   "txt": "Somebody at home is about to help you clean up. Tell them what stays.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "The night check",
+   "icon": "flame",
+   "txt": "Pick the small doubt you've put off until morning and settle it now.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "The second building",
+   "icon": "people",
+   "txt": "Read the government's short guide on keeping three copies.",
+   "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf",
+   "enlace": "Read the guide"
+  },
+  {
+   "area": "The verdict",
+   "icon": "card",
+   "txt": "Read the real judgment. Start at paragraph 15, where the drawer comes in.",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/22",
+   "enlace": "Read the judgment"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Inventory",
+   "para": "What would you never get back?",
+   "nombre": "The One Finger List",
+   "desc": "Name what you can't replace, mark where it lives, and see what one fire or one trash bag would take.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Judgment",
+   "grupo": "record",
+   "para": "What the judge really said",
+   "nombre": "Howells v Newport City Council [2025] EWHC 22 (Ch)",
+   "desc": "The drawer, the stairs and the word absurd are all in there.",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/22"
+  },
+  {
+   "tipo": "Link",
+   "grupo": "deeper",
+   "para": "How to keep copies that survive",
+   "nombre": "CISA: Data Backup Options",
+   "desc": "The U.S. cyber agency on where to keep the second and the third copy.",
+   "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "High Court of Justice, Howells v Newport City Council [2025] EWHC 22 (Ch), January 9, 2025",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/22"
+  },
+  {
+   "nombre": "CISA, Data Backup Options",
+   "url": "https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf"
+  }
+ ]
+}

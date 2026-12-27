@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nineteen Seconds: Could you find the bad engine in 19 seconds? · One Small Screwup</title>
+<meta name="description" content="A cockpit drill with two engines, seven pairs of dials and nineteen seconds to pick the right one.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/046-kegworth-engine/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Nineteen Seconds"><meta property="og:description" content="A cockpit drill with two engines, seven pairs of dials and nineteen seconds to pick the right one.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/046-kegworth-engine/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Nineteen Seconds</span></p>
+<h1 class="d">Could you find the bad engine in 19 seconds?</h1><p>You're up front. Something goes bang. Two columns of dials, left and right, and one of them knows. Shut down the bad engine.</p></div><div id="priv" data-t="Your tries stay in this browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.pn{background:#25282b;border-radius:14px;padding:18px clamp(10px,3vw,30px);max-width:620px;margin:0 auto}.pn svg{width:100%;height:auto;display:block}.pn text{font-family:'IBM Plex Mono',monospace;fill:#cfd4d6}.sac{animation:sa .09s linear infinite alternate}@keyframes sa{to{transform:translate(1.5px,1px)}}@media(prefers-reduced-motion:reduce){.sac{animation:none}}.ti{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:14px 0}.ti i{display:block;height:100%;width:100%;background:var(--yel);transform-origin:left}.ap{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ap .btn{width:100%;justify-content:center}.ra{min-height:3.2em;margin:0}.jg{max-width:680px;margin:0 auto}</style>
+<section class="panel"><div class="jg"><p class="ra" id="r" aria-live="polite">Everything's normal. Look the panel over before you start.</p><div class="pn" id="pn"><svg viewBox="0 0 560 500" id="g" role="img" aria-label="Engine dials, left and right"></svg></div><div class="ti" aria-hidden="true"><i id="b"></i></div>
+<div class="ap"><button type="button" class="btn o" id="iz" disabled>Shut down left</button><button type="button" class="btn o" id="de" disabled>Shut down right</button></div><p class="ver" id="v" aria-live="assertive"></p><button type="button" class="btn y" id="s">Start the climb</button></div></section>
+<script>
+/*motor*/
+// [nombre, normal, máximo, radio, columna, fila]
+const DI=[['N1 %',88,110,46],['EGT',720,950,46],['N2 %',93,110,46],['FUEL',3.1,6,46],['OIL P',48,100,27],['OIL T',95,165,27],['VIB',.8,5,27]];
+const T=19;
+// solo la vibración delata de verdad: el resto tiembla casi igual en los dos lados
+function lee(i,lado,malo,t,seg){const [,n,m]=DI[i],w=Math.sin(seg*(5+i)+lado*2+i)*.5+Math.sin(seg*(11+i*2)+lado)*.5;if(t<0)return n*(1+w*.004);if(i===6)return lado===malo?Math.min(5,n+(5-n)*Math.min(1,t/1.2)):n*(1+w*.1);return Math.max(0,Math.min(m,n*(1+w*(lado===malo&&i<2?.05:.03))));}
+const VO=[[0,'Bang. The whole plane is shaking.'],[3,'You smell smoke. It\'s coming in through the air vents.'],[7,'The radio: "Say your intentions."'],[11,'The other pilot: "It\'s the... it\'s the..."'],[15,'The cabin phone is ringing.']];
+const voz=t=>VO.filter(v=>v[0]<=t).pop()[1];
+/*fin*/
+const $=i=>document.getElementById(i),PO=[[78,78],[78,196],[78,314],[78,432],[196,120],[196,215],[196,310]];let malo=0,t0=0,on=false,n=0,raf;
+const pos=(i,l)=>[l?560-PO[i][0]:PO[i][0],PO[i][1]];
+$('g').innerHTML='<text x="78" y="20" text-anchor="middle" font-size="15">LEFT</text><text x="482" y="20" text-anchor="middle" font-size="15">RIGHT</text>'+[0,1].map(l=>DI.map((d,i)=>{const [x,y]=pos(i,l),r=d[3];return `<circle cx="${x}" cy="${y}" r="${r}" fill="#0f1112" stroke="#5d6468" stroke-width="2"/>${[...Array(9)].map((_,k)=>{const a=(-225+k*33.75)*Math.PI/180;return `<path d="M${x+Math.cos(a)*r*.82} ${y+Math.sin(a)*r*.82}L${x+Math.cos(a)*r*.96} ${y+Math.sin(a)*r*.96}" stroke="#aab0b3" stroke-width="1.5"/>`;}).join('')}<g id="d${l}${i}"></g><text x="${x}" y="${y+r+15}" text-anchor="middle" font-size="12">${d[0]}</text>`;}).join('')).join('');
+function dibuja(t,s){for(const l of[0,1])DI.forEach((d,i)=>{const [x,y]=pos(i,l),v=lee(i,l,malo,t,s),a=(-225+270*v/d[2])*Math.PI/180,r=d[3];$('d'+l+i).innerHTML=i<4?`<path d="M${x} ${y}L${x+Math.cos(a)*r*.78} ${y+Math.sin(a)*r*.78}" stroke="#fff" stroke-width="3"/><circle cx="${x}" cy="${y}" r="4" fill="#fff"/>`:`<circle cx="${x+Math.cos(a)*r*.89}" cy="${y+Math.sin(a)*r*.89}" r="3.6" fill="#fff"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="12">${v.toFixed(i===6?1:0)}</text>`;});}
+function bucle(){const s=performance.now()/1000,t=on?s-t0:-1;if(on||!n)dibuja(t,s);if(on){$('b').style.transform=`scaleX(${Math.max(0,1-t/T)})`;const w=voz(t);if($('r').textContent!==w)$('r').textContent=w;if(t>=T)fin(-1,T);}raf=requestAnimationFrame(bucle);}
+function fin(l,t){on=false;$('pn').classList.remove('sac');$('iz').disabled=$('de').disabled=true;$('s').hidden=false;$('s').textContent='Try again';const m=['left','right'][malo],c='#ffd21f',[x,y]=pos(6,malo);$('d'+malo+'6').insertAdjacentHTML('beforeend',`<circle cx="${x}" cy="${y}" r="36" fill="none" stroke="${c}" stroke-width="4"/>`);
+ $('v').textContent=l<0?`Time. It was the ${m} one.`:l===malo?`Right. It was the ${m} one, in ${t.toFixed(1)} seconds.`:`You shut down the good one. It was the ${m} one.`;$('r').textContent=l===malo?'Now imagine that dial had lied to you for years.':'It\'s the little one at the bottom, marked VIB. On the older planes, pilots had stopped trusting it.';}
+$('s').onclick=()=>{malo=Math.random()<.5?0:1;n++;$('v').textContent='';$('s').hidden=true;$('r').textContent='Climbing. All normal.';$('pn').classList.remove('sac');on=false;const k=n;n=0;setTimeout(()=>{n=k;t0=performance.now()/1000;on=true;$('pn').classList.add('sac');$('iz').disabled=$('de').disabled=false;},1200+Math.random()*2200);};
+$('iz').onclick=()=>on&&fin(0,performance.now()/1000-t0);$('de').onclick=()=>on&&fin(1,performance.now()/1000-t0);
+bucle();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.rvs-bi.de/publications/Incidents/DOCS/ComAndRep/Kegworth/AAIB/COPY/gobmerep.htm" target="_blank" rel="noopener">AAIB, Aircraft Accident Report 4/90 (copy at Bielefeld University)</a>. This is a simple version of the panel, for the exercise. The bad engine is picked at random each time, and on the real plane the crew also had to fly, talk to the tower and calm the cabin.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

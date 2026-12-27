@@ -1,0 +1,156 @@
+{
+ "num": "050",
+ "slug": "050-parity-wallet",
+ "titulo": "I Accidentally Killed It",
+ "gancho": "A hundred and fifty million dollars, and nobody can touch it.",
+ "resumen": "Hundreds of digital vaults shared one copy of their instructions, and the line that said who owned it was blank. A stranger wrote his name there in November 2017, then pressed a function that erased it. 587 vaults locked for good, with about 150 million dollars inside. Somebody had pointed at the blank line three months before.",
+ "fecha": "November 6, 2017",
+ "grupo": "Money and code",
+ "ano": 2017,
+ "temas": [
+  "Computers",
+  "Money"
+ ],
+ "herramienta": "The Wall of Levers",
+ "costo": {
+  "v": "$150 million",
+  "l": "that everyone can see and nobody can move"
+ },
+ "numeros": [
+  {
+   "v": "587",
+   "l": "vaults locked for good",
+   "rojo": true
+  },
+  {
+   "v": "1",
+   "l": "blank line where the owner goes"
+  },
+  {
+   "v": "109 days",
+   "l": "it sat there, open to anyone"
+  },
+  {
+   "v": "55%",
+   "l": "voted to leave it that way"
+  }
+ ],
+ "linea": [
+  {
+   "t": "July 20, 2017",
+   "d": "After a robbery, Parity puts out a new shared copy of the code. The owner line is empty."
+  },
+  {
+   "t": "August",
+   "d": "Someone points it out. The team calls it a convenience enhancement and plans to fix it later."
+  },
+  {
+   "t": "November 6",
+   "d": "devops199 makes himself the owner, then calls the function that erases the code.",
+   "rojo": true
+  },
+  {
+   "t": "The same day",
+   "d": "He opens a report: \"I accidentally killed it.\""
+  },
+  {
+   "t": "April 2018",
+   "d": "A vote on putting it back. 55% say no."
+  }
+ ],
+ "leccion": "A name on a lever means there's somebody to ask before you pull it. These seven days are about finding the ones with no name.",
+ "reto": [
+  {
+   "area": "Your wall",
+   "icon": "cloud",
+   "txt": "List your accounts and who could shut each one down. The blanks show up in red.",
+   "url": "audit/",
+   "enlace": "Label your levers"
+  },
+  {
+   "area": "The front door",
+   "icon": "card",
+   "txt": "See how a password like yours would hold, without typing the real one.",
+   "tool": "passwords"
+  },
+  {
+   "area": "The button",
+   "icon": "audit",
+   "txt": "Check what it really does before you press it.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "The tidy suggestion",
+   "icon": "people",
+   "txt": "Look again at the comment you filed under \"nice to have\".",
+   "tool": "review-report"
+  },
+  {
+   "area": "The next owner",
+   "icon": "people",
+   "txt": "Leave a note so somebody can run it without you.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "What leans on it",
+   "icon": "flame",
+   "txt": "Follow what stops working if one thing disappears.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Still paying for it",
+   "icon": "card",
+   "txt": "Find the account nobody uses and somebody pays.",
+   "tool": "subscriptions"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "For your accounts",
+   "para": "Which of your accounts has no owner?",
+   "nombre": "The Wall of Levers",
+   "desc": "List them, say who could shut each one down, and see the blanks. It never asks for a password.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Company report",
+   "grupo": "record",
+   "para": "Read what the company said went wrong",
+   "nombre": "Parity's postmortem",
+   "desc": "The dates, the blank line and the fix that hadn't gone out.",
+   "url": "https://medium.com/paritytech/a-postmortem-on-the-parity-multi-sig-library-self-destruct-63daca3a4cf7"
+  },
+  {
+   "tipo": "The original post",
+   "grupo": "record",
+   "para": "Read his one line",
+   "nombre": "GitHub issue 6995",
+   "desc": "\"anyone can kill your contract\", and people slowly working out what it means.",
+   "url": "https://github.com/openethereum/parity-ethereum/issues/6995"
+  },
+  {
+   "tipo": "News report",
+   "grupo": "deeper",
+   "para": "How it looked that week",
+   "nombre": "The Guardian, November 8, 2017",
+   "desc": "The first days, before anyone knew the total.",
+   "url": "https://www.theguardian.com/technology/2017/nov/08/cryptocurrency-300m-dollars-stolen-bug-ether"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Parity Technologies, postmortem (November 15, 2017)",
+   "url": "https://medium.com/paritytech/a-postmortem-on-the-parity-multi-sig-library-self-destruct-63daca3a4cf7"
+  },
+  {
+   "nombre": "GitHub, issue 6995",
+   "url": "https://github.com/openethereum/parity-ethereum/issues/6995"
+  },
+  {
+   "nombre": "The Guardian, November 8, 2017",
+   "url": "https://www.theguardian.com/technology/2017/nov/08/cryptocurrency-300m-dollars-stolen-bug-ether"
+  }
+ ]
+}

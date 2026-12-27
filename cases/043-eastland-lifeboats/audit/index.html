@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Load the Ship: Would your ship come back up? · One Small Screwup</title>
+<meta name="description" content="A small balance simulator. Put weight up high or down low, push the ship and see if it comes back.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/043-eastland-lifeboats/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Load the Ship"><meta property="og:description" content="A small balance simulator. Put weight up high or down low, push the ship and see if it comes back.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/043-eastland-lifeboats/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Load the Ship</span></p>
+<h1 class="d">Would your ship come back up?</h1><p>Choose a deck for each thing. Then give the ship a push and see how long it takes to straighten.</p></div><div id="priv" data-t="Nothing you do here leaves your browser."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:start}@media(max-width:860px){.dos{grid-template-columns:1fr}}.dos svg{width:100%;height:auto;display:block;border-radius:12px}.fi{border:0;padding:0;margin:0 0 12px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}.fi legend{float:left;padding:0;font-weight:600}.fi div{display:flex;border:1px solid var(--line2);border-radius:10px;overflow:hidden}.fi label{padding:9px 12px;cursor:pointer;border-left:1px solid var(--line2)}.fi label:first-child{border-left:0}.fi input{position:absolute;opacity:0}.fi label:has(input:checked){background:var(--yel);color:#111}.fi label:focus-within{outline:2px solid currentColor;outline-offset:-3px}.vivo{font-variant-numeric:tabular-nums}@media(max-width:480px){.fi{grid-template-columns:1fr}}</style>
+<section class="panel"><div class="dos"><div><h3>Where does it go?</h3><div id="f"></div><div class="ops"><button type="button" class="btn y" id="p">Push the ship</button> <button type="button" class="btn o" id="e">Load it like the Eastland</button></div></div>
+<div><svg id="s" viewBox="0 0 720 520" role="img" aria-label="A ship seen from the front"><rect width="720" height="520" fill="#bcd6df"/><g id="b"><path d="M190 250H530L512 380 470 430H250L208 380Z" fill="#f1e6cf" stroke="#2a1c10" stroke-width="4"/><path d="M203 340H517L512 380 470 430H250L208 380Z" fill="#5d5850"/><path d="M205 165H515V250H205ZM220 90H500V165H220Z" fill="#f1e6cf" stroke="#2a1c10" stroke-width="4"/><g id="c"></g></g><path d="M0 352H720V520H0Z" fill="#4d7d99" opacity=".82"/></svg><p class="vivo" id="n"></p><p class="ver" id="v" aria-live="polite"></p></div></div></section>
+<script>
+/*motor*/
+const CO=[['Lifeboats',3],['Rafts',3],['Life jackets',1],['Passengers',4],['Piano and band',1],['Coal',5],['Cargo',4]];
+const AL={top:3,mid:2,low:.6};
+// empuje de vuelta, en pies de juguete: punto fijo menos la altura media del peso (casco: 14 unidades a 1.0)
+function gm(d){let w=14,m=14;CO.forEach(([,p],i)=>{w+=p;m+=p*AL[d[i]];});return Math.round((1.78-m/w)*4*100)/100;}
+const fin=g=>g<=0?'over':g<.5?'barely':g<2?'slow':'good';
+// inclinacion en grados a los t segundos del empujon
+function inc(g,t){if(g<=0)return Math.min(88,14*Math.exp(t*.75));const w=1.1*Math.sqrt(g);return Math.min(40,16/Math.sqrt(Math.max(.25,g)))*Math.sin(w*t)*Math.exp(-t*.09*(1+g));}
+/*fin*/
+const $=i=>document.getElementById(i),NO={top:'Top',mid:'Middle',low:'Bottom'},C0=['mid','low','mid','mid','mid','low','low'],EA=['top','top','top','top','mid','low','mid'];let D=K.store?.get?.('ship')||[...C0],raf=0;
+const COL=['#bf4a35','#d9a63a','#e8862b','#2f5fa8','#6b3a1e','#2b2b2b','#8a6a45'];
+function filas(){$('f').innerHTML=CO.map(([n],i)=>`<fieldset class="fi"><legend>${n}</legend><div>${Object.entries(NO).map(([k,v])=>`<label><input type="radio" name="r${i}" value="${k}" ${D[i]===k?'checked':''}>${v}</label>`).join('')}</div></fieldset>`).join('');}
+const pon=a=>$('b').setAttribute('transform',`rotate(${a.toFixed(2)} 360 340)`);
+function pinta(){const x={top:0,mid:0,low:0},Y={top:88,mid:248,low:424};$('c').innerHTML=CO.map(([n,p],i)=>{const k=D[i],w=p*15,X=(k==='low'?262:228)+x[k];x[k]+=w+6;return `<rect x="${X}" y="${Y[k]-46}" width="${w}" height="44" rx="4" fill="${COL[i]}" stroke="#2a1c10" stroke-width="2"><title>${n}</title></rect>`;}).join('');const g=gm(D);$('n').innerHTML=`Push back: <b>${g<=0?'none':g.toFixed(1)+' feet'}</b>`;$('v').textContent={over:'This one won\'t come back. Move something heavy to the bottom.',barely:'It stands, and that\'s about all. The Eastland was in this range, at four inches.',slow:'It comes back slowly. A real ship like this would want at least two feet.',good:'It snaps back up. That\'s what low weight buys you.'}[fin(g)];pon(0);}
+function empuja(){cancelAnimationFrame(raf);const g=gm(D);if(matchMedia('(prefers-reduced-motion:reduce)').matches){pon(g<=0?88:0);return;}const t0=performance.now();const paso=t=>{const s=(t-t0)/1000;pon(inc(g,s));if(s<(g<=0?3.2:16))raf=requestAnimationFrame(paso);else if(g>0)pon(0);};raf=requestAnimationFrame(paso);}
+const cambia=()=>{cancelAnimationFrame(raf);try{K.store.set('ship',D);}catch{}pinta();};
+$('f').onchange=e=>{D[+e.target.name.slice(1)]=e.target.value;cambia();};$('p').onclick=empuja;$('e').onclick=()=>{D=[...EA];filas();cambia();empuja();};
+filas();pinta();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.smithsonianmag.com/history/eastland-disaster-killed-more-passengers-titanic-and-lusitania-why-has-it-been-forgotten-180953146/" target="_blank" rel="noopener">Smithsonian Magazine, The Eastland Disaster (2014)</a>. This is a toy ship with made-up weights. It follows the same rule as a real one: the higher the weight, the weaker the push back. Don't use it to load a real boat.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

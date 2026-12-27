@@ -1,0 +1,165 @@
+{
+ "num": "053",
+ "slug": "053-exxon-valdez",
+ "titulo": "When Would You Turn?",
+ "gancho": "You've got the wheel, and I'm not going to help. When you'd turn, say \"now.\"",
+ "resumen": "On a clear, calm night in March 1989, the Exxon Valdez swung wide to miss some ice. She had to turn back a few minutes later. A tired officer, alone on the bridge, let the next man sleep a bit longer, and a ship that long keeps going straight after you turn the wheel. She hit the one reef in a wide open bay, and almost eleven million gallons of oil came out.",
+ "fecha": "March 24, 1989",
+ "grupo": "Planes and ships",
+ "ano": 1989,
+ "temas": [
+  "Sleep",
+  "Ships"
+ ],
+ "herramienta": "Steer the Ship",
+ "costo": {
+  "v": "11 million",
+  "l": "gallons of oil, nearly"
+ },
+ "numeros": [
+  {
+   "v": "A few minutes",
+   "l": "too late to turn",
+   "rojo": true
+  },
+  {
+   "v": "1,300 miles",
+   "l": "of coast with oil on it"
+  },
+  {
+   "v": "1",
+   "l": "officer on the bridge. There should've been two"
+  },
+  {
+   "v": "8 of 11",
+   "l": "tanks ripped open"
+  }
+ ],
+ "linea": [
+  {
+   "t": "11:24 p.m.",
+   "d": "The harbor pilot climbs off. There's ice ahead."
+  },
+  {
+   "t": "The detour",
+   "d": "The ship leaves its lane and goes around, on autopilot."
+  },
+  {
+   "t": "11:53 p.m.",
+   "d": "The captain goes below. The third mate is on his own, at the end of a very long day.",
+   "rojo": true
+  },
+  {
+   "t": "The turn",
+   "d": "He gives the order about where he was told to. The ship barely answers."
+  },
+  {
+   "t": "12:04 a.m.",
+   "d": "Six jolts. She's on Bligh Reef."
+  }
+ ],
+ "leccion": "He let the next guy sleep, and it was a kindness. These seven days are about picking your number before you're tired.",
+ "reto": [
+  {
+   "area": "The wheel",
+   "icon": "cloud",
+   "txt": "Take the ship around the ice and back, with the real lag.",
+   "url": "audit/",
+   "enlace": "Steer the ship"
+  },
+  {
+   "area": "Your week",
+   "icon": "audit",
+   "txt": "Put in your last seven nights and see how much sleep you owe.",
+   "url": "audit/#tired",
+   "enlace": "Do the math"
+  },
+  {
+   "area": "Wake me up",
+   "icon": "people",
+   "txt": "Write the one line that tells someone when to wake you.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The handoff",
+   "icon": "people",
+   "txt": "Leave the next shift a note they can use half asleep.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "The autopilot",
+   "icon": "card",
+   "txt": "Find what you've got running that nobody watches.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "The alarm at midnight",
+   "icon": "audit",
+   "txt": "See which alert you'd sleep through.",
+   "tool": "alerts"
+  },
+  {
+   "area": "The second officer",
+   "icon": "people",
+   "txt": "Pick who checks you when you're worn out.",
+   "tool": "six-eyes"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Simulator",
+   "para": "Could you miss the reef?",
+   "nombre": "Steer the Ship",
+   "desc": "A thousand feet of tanker that answers late.",
+   "url": "audit/"
+  },
+  {
+   "propio": true,
+   "tipo": "For your week",
+   "para": "How much sleep do you owe?",
+   "nombre": "The Tired Calculator",
+   "desc": "Seven nights, one number, and a cutoff to say out loud.",
+   "url": "audit/#tired"
+  },
+  {
+   "tipo": "Official report",
+   "grupo": "record",
+   "para": "Read that night minute by minute",
+   "nombre": "Alaska Oil Spill Commission",
+   "desc": "Details about the accident, from the state's final report.",
+   "url": "https://web.archive.org/web/2015/http://www.evostc.state.ak.us/index.cfm?FA=facts.details"
+  },
+  {
+   "tipo": "NTSB",
+   "grupo": "deeper",
+   "para": "See the whole list of causes",
+   "nombre": "NTSB report MAR-90/04",
+   "desc": "Crew, company, Coast Guard and sleep.",
+   "url": "https://www.arlis.org/docs/vol1/B/22590091.pdf"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Alaska Oil Spill Commission, Details about the Accident (archived copy)",
+   "url": "https://web.archive.org/web/2015/http://www.evostc.state.ak.us/index.cfm?FA=facts.details"
+  },
+  {
+   "nombre": "NTSB/MAR-90/04",
+   "url": "https://www.arlis.org/docs/vol1/B/22590091.pdf"
+  },
+  {
+   "nombre": "Oil & Gas Journal, August 6, 1990",
+   "url": "https://www.ogj.com/general-interest/hse/article/17214342/ntsb-there39s-exxon-valdez-blame-for-all"
+  },
+  {
+   "nombre": "Exxon Valdez oil spill, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill"
+  },
+  {
+   "nombre": "CDC, How much sleep you need",
+   "url": "https://www.cdc.gov/sleep/about/index.html"
+  }
+ ]
+}
