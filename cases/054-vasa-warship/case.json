@@ -157,5 +157,6 @@
    "nombre": "Vasa (ship), summary with sources",
    "url": "https://en.wikipedia.org/wiki/Vasa_(ship)"
   }
- ]
+ ],
+ "fallo": "warn"
 }

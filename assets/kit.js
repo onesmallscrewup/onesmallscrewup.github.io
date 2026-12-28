@@ -81,5 +81,11 @@
   const rango = (el, o, f) => { el.classList.add('rg'); el.innerHTML = `<label><span>${esc(o.t)}</span><output></output><input type="range" min="${o.min}" max="${o.max}" step="${o.step ?? 1}" value="${o.v}"></label>`; const i = el.querySelector('input'), s = el.querySelector('output');
     const pon = () => { s.textContent = o.f ? o.f(+i.value) : i.value; i.style.setProperty('--p', (i.value - o.min) / (o.max - o.min)); i.setAttribute('aria-valuetext', s.textContent); }; i.oninput = () => { pon(); f(+i.value); }; pon(); return v => { i.value = v; pon(); f(+i.value); }; };
 
-  window.K = { opts, rango, esc, money, store, download, ics, calendar, at9, card, share, privacy };
+  // Un caso en una lista (portada y página de caso). `raiz` es el camino hasta la portada. El estado del video sale de su fecha.
+  const sale = c => c.youtube && c.publicado ? Date.parse(c.publicado) : null, visto = c => sale(c) !== null && sale(c) <= Date.now();
+  const dia = (c, o = { month: 'short', day: 'numeric' }) => new Date(sale(c)).toLocaleDateString('en-US', o);
+  const PLAY = '<svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.5 6z" fill="currentColor"/></svg>';
+  const caso = (c, raiz = '') => `<li><a class="c" href="${raiz}cases/${esc(c.slug)}/"><img src="${raiz}assets/obj/${esc(c.slug)}.webp" width="640" height="400" alt="" loading="lazy"><div><h3>${esc(c.titulo)}</h3><p>${esc(c.gancho)}</p><div class="co"><b>${esc(c.costo.v)}</b><span>${esc(c.costo.l.replace(/\.$/, ''))}, ${c.ano}</span>${visto(c) ? `<em class="out">${PLAY}Video out</em>` : sale(c) ? `<em>Video ${dia(c)}</em>` : ''}</div></div></a></li>`;
+
+  window.K = { caso, sale, visto, dia, PLAY, opts, rango, esc, money, store, download, ics, calendar, at9, card, share, privacy };
 })();

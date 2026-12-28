@@ -176,5 +176,6 @@
  "portada": "espejo",
  "grupo": "Space",
  "ano": 1990,
- "publicado": "2027-01-03T10:00:00-05:00"
+ "publicado": "2027-01-03T10:00:00-05:00",
+ "fallo": "quiet"
 }

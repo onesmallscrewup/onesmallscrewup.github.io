@@ -149,5 +149,6 @@
    "nombre": "Kegworth air disaster, summary with sources",
    "url": "https://en.wikipedia.org/wiki/Kegworth_air_disaster"
   }
- ]
+ ],
+ "fallo": "warn"
 }

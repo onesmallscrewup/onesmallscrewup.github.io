@@ -212,5 +212,6 @@
  },
  "grupo": "Money and code",
  "ano": 2012,
- "publicado": "2026-12-27T10:00:00-05:00"
+ "publicado": "2026-12-27T10:00:00-05:00",
+ "fallo": "warn"
 }

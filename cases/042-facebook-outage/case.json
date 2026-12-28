@@ -158,5 +158,6 @@
    "nombre": "PBS NewsHour and AP, October 4, 2021",
    "url": "https://www.pbs.org/newshour/economy/facebook-whatsapp-instagram-suffer-worldwide-outage"
   }
- ]
+ ],
+ "fallo": "single"
 }

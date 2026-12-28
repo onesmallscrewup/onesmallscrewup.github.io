@@ -28,10 +28,14 @@
 <div class="wrap tray" style="padding:0"><ul id="tray" role="radiogroup" aria-label="Pick what failed"></ul></div></header>
 
 <section id="cases"><div class="wrap">
-<div class="sh"><h2 class="d">What went wrong, and what it cost</h2></div>
-<div class="bar" id="bar"></div>
+<p class="now" id="now" hidden></p>
+<div class="sh"><div><h2 class="d">Which kind of mistake is yours?</h2><p>Every case is filed under what really went wrong. Pick the one that sounds familiar.</p></div></div>
+<div class="tb cb"><div class="rail"><input class="inp" id="q" type="search" placeholder="Search a case, a year, a place" aria-label="Search the cases" autocomplete="off" spellcheck="false">
+<div class="kinds" id="kinds" role="group" aria-label="Kind of mistake"></div><select class="inp ksel" id="ksel" aria-label="Kind of mistake"></select></div>
+<div><div class="kd" id="kd" hidden></div>
+<div class="bar"><span id="cuenta" role="status"></span><select class="inp" id="tema" aria-label="Topic"></select><select class="inp" id="orden" aria-label="Sort the cases"><option value="video">By video date</option><option value="old">Oldest story first</option><option value="recent">Newest story first</option></select></div>
 <ol class="led" id="led"><li class="note">Loading cases…</li></ol>
-<p class="more" id="more" hidden><button class="btn o" type="button"></button></p>
+<p class="more" id="more" hidden><button class="btn o" type="button"></button></p></div></div>
 </div></section>
 
 <section id="tools" class="alt"><div class="wrap">
@@ -46,7 +50,7 @@
 // Los casos salen de data/cases.json (lo arma sitio.py), las herramientas de data/tools.json y los objetos de assets/objects/.
 const esc=K.esc,$=id=>document.getElementById(id),img=(s,w=640,h=400)=>`<img src="assets/obj/${esc(s)}.webp" width="${w}" height="${h}" alt="" loading="lazy">`;
 const ico=(p,s=26)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-const [{casos},{tools,grupos}]=await Promise.all(['data/cases.json','data/tools.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).catch(()=>{$('led').innerHTML='<li class="note">The cases did not load. Refresh the page, or watch them on <a href="https://www.youtube.com/@OneSmallScrewup">YouTube</a>.</li>';return [{casos:[]},{tools:[],grupos:{}}];});
+const [{casos},{tools,grupos},fallos]=await Promise.all(['data/cases.json','data/tools.json','data/mistakes.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).catch(()=>{$('led').innerHTML='<li class="note">The cases did not load. Refresh the page, or watch them on <a href="https://www.youtube.com/@OneSmallScrewup">YouTube</a>.</li>';return [{casos:[]},{tools:[],grupos:{}},{}];});
 
 // 1. El escenario
 let st=null,k=0,turno=0;const u=c=>`cases/${esc(c.slug)}/`,kit=c=>c.recursos.find(r=>/^audit/.test(r.url));
@@ -59,15 +63,32 @@ if(casos.length){$('tray').innerHTML=casos.map((c,i)=>`<li role="presentation"><
  $('tray').onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();pick(k+d,true);}};
  pick(Math.max(0,casos.findIndex(c=>c.slug==='004-hubble-mirror')));}
 
-// 2. La lista de casos, con filtro por tema y orden
-const G=['Space','Planes and ships','Money and code','War and false alarms','Cities and industry','Nature and medicine'].filter(g=>casos.some(c=>c.grupo===g));let g='',orden='new',todo=false;const TOPE=12;
-$('bar').innerHTML=['',...G].map(x=>`<button class="chip" type="button" data-g="${esc(x)}">${x||'All'}<span>${x?casos.filter(c=>c.grupo===x).length:casos.length}</span></button>`).join('')+'<select class="inp" aria-label="Sort the cases"><option value="new">Latest cases</option><option value="old">Oldest story first</option><option value="recent">Newest story first</option></select>';
-const lista=()=>{const L=casos.filter(c=>!g||c.grupo===g);if(orden!=='new')L.sort((a,b)=>(a.ano-b.ano)*(orden==='old'?1:-1));const V=todo||g?L:L.slice(0,TOPE);
- $('bar').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g));
- $('led').innerHTML=V.map(c=>`<li><a class="c" href="${u(c)}">${img(c.slug)}<div><h3>${esc(c.titulo)}</h3><p>${esc(c.gancho)}</p></div><div class="co"><b>${esc(c.costo.v)}</b><span>${esc(c.costo.l)}, ${c.ano}</span></div></a></li>`).join('');
- $('more').hidden=V.length===L.length;$('more').firstElementChild.textContent=`Show all ${L.length} cases`;};
-$('bar').onclick=e=>{const b=e.target.closest('button');if(b){g=b.dataset.g;lista();}};$('bar').querySelector('select').onchange=e=>{orden=e.target.value;lista();};$('more').firstElementChild.onclick=()=>{todo=true;lista();$('led').children[TOPE].querySelector('a').focus();};
-if(casos.length)lista();
+// 2. Los casos: por tipo de error (izquierda), con buscador, tema y orden. El estado vive en la URL para poder compartirlo.
+const P=new URLSearchParams(location.search),TOPE=12,F=Object.keys(fallos),G=[...new Set(casos.map(c=>c.grupo))].sort();
+let f=fallos[P.get('kind')]?P.get('kind'):'',g=G.includes(P.get('topic'))?P.get('topic'):'',q=P.get('q')||'',orden='video',todo=false;
+const llano=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,''),texto=new Map(casos.map(c=>[c,llano([c.titulo,c.gancho,c.grupo,c.ano,c.temas.join(' '),c.herramienta,c.costo.v,c.costo.l,fallos[c.fallo]?.t].join(' '))]));
+// Primero los videos que ya salieron (el más nuevo arriba), después los que vienen por fecha y al final los que aún no tienen.
+const porVideo=(a,b)=>{const r=c=>K.visto(c)?0:K.sale(c)?1:2;return r(a)-r(b)||(r(a)===0?K.sale(b)-K.sale(a):r(a)===1?K.sale(a)-K.sale(b):a.num-b.num);};
+const lista=()=>{const W=llano(q).split(/\s+/).filter(Boolean),pasa=c=>(!g||c.grupo===g)&&W.every(w=>texto.get(c).includes(w)),B=casos.filter(pasa),L=B.filter(c=>!f||c.fallo===f).sort(orden==='video'?porVideo:(a,b)=>(a.ano-b.ano)*(orden==='old'?1:-1));
+ const libre=!f&&!g&&!q,V=todo||!libre?L:L.slice(0,TOPE),n=x=>x?B.filter(c=>c.fallo===x).length:B.length;
+ $('kinds').innerHTML=['',...F].map(x=>`<button type="button" data-f="${x}" aria-pressed="${x===f}"${n(x)?'':' class="cero"'}>${x?esc(fallos[x].t):'All the cases'}<span>${n(x)}</span></button>`).join('');
+ $('ksel').innerHTML=['',...F].map(x=>`<option value="${x}">${x?esc(fallos[x].t):'All kinds of mistake'} (${n(x)})</option>`).join('');$('ksel').value=f;
+ const k=fallos[f];$('kd').hidden=!k;$('kd').innerHTML=k?`<div><h3>${esc(k.t)}</h3><p>${esc(k.how)}</p></div><div><p class="ask">${esc(k.ask)}</p><a class="btn o sm" href="${esc(k.url)}">${esc(k.tool)}</a></div>`:'';
+ $('cuenta').textContent=`${L.length} ${L.length===1?'case':'cases'}`;
+ $('led').innerHTML=V.map(c=>K.caso(c)).join('')||'<li class="note">No case matches that. <button class="lk" type="button" id="limpia">Show them all</button></li>';
+ $('more').hidden=V.length===L.length;$('more').firstElementChild.textContent=`Show all ${L.length} cases`;
+ const u=new URLSearchParams();if(f)u.set('kind',f);if(g)u.set('topic',g);if(q)u.set('q',q);history.replaceState(null,'',(u.size?'?'+u:location.pathname)+location.hash);};
+if(casos.length){
+ $('tema').innerHTML='<option value="">Every topic</option>'+G.map(x=>`<option>${esc(x)}</option>`).join('');$('tema').value=g;$('q').value=q;lista();
+ $('kinds').onclick=e=>{const b=e.target.closest('button');if(!b)return;f=b.dataset.f;lista();$('kinds').querySelector(`[data-f="${f}"]`).focus({preventScroll:true});};
+ $('ksel').onchange=e=>{f=e.target.value;lista();};$('tema').onchange=e=>{g=e.target.value;lista();};$('orden').onchange=e=>{orden=e.target.value;lista();};$('q').oninput=e=>{q=e.target.value.trim();lista();};
+ $('led').onclick=e=>{if(e.target.id==='limpia'){f=g=q='';$('q').value='';$('tema').value='';lista();$('q').focus();}};
+ $('more').firstElementChild.onclick=()=>{todo=true;lista();$('led').children[TOPE].querySelector('a').focus();};
+ // Qué video salió y cuál sigue
+ const E=[...casos].sort(porVideo),ya=E.find(K.visto),sig=E.find(c=>K.sale(c)&&!K.visto(c));
+ if(ya||sig){$('now').hidden=false;$('now').innerHTML=(ya?`<span>${K.PLAY}New video: <a href="${u(ya)}">${esc(ya.titulo)}</a></span>`:'')+(sig?`<span>Next, ${K.dia(sig,{weekday:'long',month:'long',day:'numeric'})}: <a href="${u(sig)}">${esc(sig.titulo)}</a></span>`:'');}
+ if(f||g||q)$('cases').scrollIntoView({behavior:'instant'});
+}
 
 // 3. Las herramientas por lo que te preocupa. Los interactivos de cada caso van primero.
 const T=[['play','Try the mistake yourself',casos.filter(kit).map(c=>{const r=kit(c);return {url:u(c)+r.url,use:r.para,name:r.desc,slug:c.slug};})],...Object.entries(grupos).map(([x,t])=>[x,t,tools.filter(y=>y.group===x)])].filter(x=>x[2].length);
