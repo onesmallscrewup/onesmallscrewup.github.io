@@ -1,0 +1,153 @@
+{
+ "num": "067",
+ "slug": "067-split-or-steal",
+ "titulo": "Split or Steal?",
+ "gancho": "There's forty thousand dollars on this table, and one stranger.",
+ "resumen": "You and a stranger each turn over a tile: split or steal. The table is made up. The numbers aren't: economists watched almost 300 episodes of a real game show and counted who kept their word, what they'd said, and even who laughed.",
+ "fecha": "Fiction. The numbers are real.",
+ "grupo": "Money and code",
+ "ano": 2027,
+ "temas": [
+  "Promises",
+  "Fiction"
+ ],
+ "herramienta": "Six Strangers",
+ "costo": {
+  "v": "$20,000",
+  "l": "if you both keep your word"
+ },
+ "numeros": [
+  {
+   "v": "53 percent",
+   "l": "chose to split"
+  },
+  {
+   "v": "1 in 4",
+   "l": "times, they both stole, and nobody got a thing",
+   "rojo": true
+  },
+  {
+   "v": "3 in 10",
+   "l": "times, both went home happy"
+  },
+  {
+   "v": "45 percent",
+   "l": "still split when the money was big"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Four minutes",
+   "d": "You both get to talk. She has a photo of a dog on her keys."
+  },
+  {
+   "t": "Three",
+   "d": "\"I want to split it.\" She didn't say she will.",
+   "rojo": true
+  },
+  {
+   "t": "Two",
+   "d": "She laughs, and touches your arm."
+  },
+  {
+   "t": "Ten seconds",
+   "d": "Both hands are on the tiles."
+  },
+  {
+   "t": "Turn it over",
+   "d": "Marian split."
+  }
+ ],
+ "leccion": "\"I want to\" isn't \"I will.\" These seven days are for asking plainly, and then being quiet.",
+ "reto": [
+  {
+   "area": "Six strangers",
+   "icon": "people",
+   "txt": "Play all six, and find out who you trust.",
+   "url": "audit/",
+   "enlace": "Open the table"
+  },
+  {
+   "area": "I will",
+   "icon": "card",
+   "txt": "Read your last promise. Did you say will, or want to?",
+   "tool": "one-line"
+  },
+  {
+   "area": "By when?",
+   "icon": "audit",
+   "txt": "Ask one person for a yes and a day.",
+   "tool": "review-report"
+  },
+  {
+   "area": "Be quiet",
+   "icon": "people",
+   "txt": "Ask, and don't fill the silence."
+  },
+  {
+   "area": "On my way",
+   "icon": "cloud",
+   "txt": "Don't send one half-true text today."
+  },
+  {
+   "area": "Your little door",
+   "icon": "audit",
+   "txt": "Find the promise where you left yourself a way out."
+  },
+  {
+   "area": "Tell them",
+   "icon": "people",
+   "txt": "Tell somebody you'd trust with the tile."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Split, or steal?",
+   "nombre": "Six Strangers",
+   "desc": "Six strangers, one line from each. You can lose to all of them.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Management Science, 2012",
+   "grupo": "record",
+   "para": "See who split, and for how much",
+   "nombre": "Split or Steal?",
+   "desc": "Almost 300 episodes, by age, sex and size of the pot.",
+   "url": "https://repub.eur.nl/pub/31292/SplitorSteal_2012.pdf"
+  },
+  {
+   "tipo": "Management Science, 2019",
+   "grupo": "deeper",
+   "para": "See which promises hold",
+   "nombre": "Malleable Lies",
+   "desc": "\"I will\" against \"I want to.\"",
+   "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3159"
+  },
+  {
+   "tipo": "Radiolab",
+   "grupo": "deeper",
+   "para": "Hear the strangest one",
+   "nombre": "The Golden Rule",
+   "desc": "The man who promised to steal.",
+   "url": "https://radiolab.org/podcast/golden-rule-2304/transcript"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Management Science, 2012, Split or Steal?",
+   "url": "https://repub.eur.nl/pub/31292/SplitorSteal_2012.pdf"
+  },
+  {
+   "nombre": "Management Science, 2019, Malleable Lies",
+   "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3159"
+  },
+  {
+   "nombre": "Radiolab, The Golden Rule",
+   "url": "https://radiolab.org/podcast/golden-rule-2304/transcript"
+  }
+ ],
+ "fallo": "words"
+}

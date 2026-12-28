@@ -1,0 +1,8 @@
+// A jar of glue and a yellow note that lifts off a page and sticks back again.
+export default { n: "A jar of glue and a yellow note that lifts off a page and sticks back again", de: "1968", a: "1980", d: "years with the jar", v: t => String(Math.round(12*t)), cam: { yaw: -.35, alto: .45, dist: 14, y: 1.6 },
+  crea(kit) {
+    const { std, caja, cil, esf, grupo, tex, cara, azar, F } = kit;
+    caja(9.6,.3,5.8,'madera',0,-.15,0,.05);const j=grupo(-2.9,0,-.6);cil(1.05,1.05,2,'vidrio',0,1.05,0,j);cil(.96,.96,1.4,'hueso',0,.78,0,j);cil(1.1,1.1,.36,'rojo',0,2.2,0,j);const a=azar(9);for(let i=0;i<22;i++)esf(.08+a()*.07,'blanco',(a()-.5)*1.7,.3+a()*1.1,.8+a()*.2,j);const e=tex(300,150,(x,w,h)=>{x.fillStyle='#FBF9F3';x.fillRect(0,0,w,h);x.fillStyle='#111';x.font=F(40,700);x.textAlign='center';x.fillText("DOESN'T",w/2,64);x.fillText('STICK',w/2,114);});cara(1.3,.65,e,0,1.1,1.07,j);
+    const b=grupo(1.4,.05,.3);b.rotation.y=-.12;caja(4.6,.3,3.6,'azul',0,.15,0,.05,b);for(const s of[-1,1]){caja(2.2,.24,3.4,'papel',s*1.12,.42,0,.05,b);for(let i=0;i<7;i++)caja(1.6,.01,.05,'gris',s*1.12,.55,-1.2+i*.38,0,b);}const n=tex(256,256,(x,w)=>{x.fillStyle='#FFE14A';x.fillRect(0,0,w,w);x.strokeStyle='#3A3420';x.lineWidth=7;x.beginPath();for(let i=0;i<40;i++)x.lineTo(40+i*4.4,90+Math.sin(i*.9)*13);x.moveTo(40,150);for(let i=0;i<26;i++)x.lineTo(40+i*4.4,150+Math.sin(i*1.1)*12);x.stroke();}),p=grupo(1.12,.58,-.7,b),q=cara(1.35,1.35,n,0,0,.67,p);q.rotation.x=-Math.PI/2;
+    const L=[];for(let i=0;i<12;i++)L.push(caja(1.35,.07,1.35,i%4===3?'amarillo':std('#FFE873',0,.8),-.7,.04+i*.075,2.1,.01));return t=>{p.rotation.x=-Math.abs(Math.sin(t*Math.PI*3))*1.25;p.position.y=.58+Math.abs(Math.sin(t*Math.PI*3))*.25;L.forEach((l,i)=>l.visible=t*12>=i);};
+  } };

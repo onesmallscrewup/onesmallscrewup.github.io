@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run the Race: How many can you get home? · One Small Screwup</title>
+<meta name="description" content="Set the hour, the cars and the water for 32 runners, and start the race.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/082-worst-marathon/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Run the Race"><meta property="og:description" content="Set the hour, the cars and the water for 32 runners, and start the race.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/082-worst-marathon/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Run the Race</span></p>
+<h1 class="d">How many can you get home?</h1><p>Set the hour, the cars and the water for 32 runners, and start the race.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fo{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:900px){.fo{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fo{grid-template-columns:1fr}}.fo label{display:grid;gap:6px;font-weight:600}.pl svg{width:100%;display:block;margin:20px 0 0;border-radius:10px}#v{min-height:3em}</style>
+<section class="panel pl"><div class="fo"><label>Start at<select class="inp" id="h"><option value="0">6 in the morning</option><option value="1">9 in the morning</option><option value="3" selected>3 in the afternoon</option></select></label><label>Water stops<select class="inp" id="w"><option value="1" selected>1, a well</option><option value="3">3</option><option value="8">8</option></select></label><label>The officials' cars<select class="inp" id="c"><option value="1" selected>In front, on the dirt road</option><option value="0">Behind the runners</option></select></label><label>When somebody falls<select class="inp" id="d"><option value="1" selected>Give him rat poison and brandy</option><option value="0">Give him water and stop him</option></select></label></div><svg id="s" class="ancho" viewBox="0 0 1000 250" role="img" aria-label="Thirty-two runners on a road"></svg><p class="ver" id="v" aria-live="polite">You're running the race. This is how they set it up in 1904.</p><button class="btn y" type="button" id="g">Start the race</button></section>
+<script>
+/*motor*/
+const llegan=(h,w,c,d)=>Math.round(Math.max(3,Math.min(31,31-h*2.6-(w===1?6:w===3?2:0)-c*2-d*1.2)));
+/*fin*/
+const $=i=>document.getElementById(i),Q=matchMedia('(prefers-reduced-motion: reduce)').matches;let raf=0;const R=Array.from({length:32},(_,i)=>({y:60+(i*53)%150,v:.8+((i*37)%32)/110,o:(i*19)%32}));
+const pon=(u,n,H,c)=>{let o=`<rect width="1000" height="250" fill="${H>2?'#D9B27C':H?'#C9C39A':'#B7C4C4'}"/><path d="M0 40H1000V230H0Z" fill="#B48F5E"/><path d="M930 30V240" stroke="#fff" stroke-width="8" stroke-dasharray="14 12"/>`;if(+c)o+=`<ellipse cx="${90+u*700}" cy="120" rx="170" ry="80" fill="#EBD5AE" opacity=".6"/><rect x="${150+u*760}" y="100" width="66" height="30" rx="6" fill="#26282B"/>`;R.forEach(r=>{const cae=r.o>=n,l=cae?.25+r.o/64:1,x=30+Math.min(u*r.v*1.06,l)*(cae?860:940);const z=cae&&u*r.v*1.06>=l;o+=`<g transform="translate(${x} ${r.y}) rotate(${z?84:0})"><circle cy="-15" r="6" fill="#7A4A2B"/><path d="M-6 -8H6V8H3V18H-3V8H-6Z" fill="${z?'#E5261F':'#F4EDDC'}"/></g>`;});$('s').innerHTML=o;};
+$('g').onclick=()=>{cancelAnimationFrame(raf);const h=+$('h').value,w=+$('w').value,c=+$('c').value,d=+$('d').value,n=llegan(h,w,c,d),t0=performance.now();const fin=()=>{$('v').textContent=`${n} of 32 got home. ${n<=14?'In 1904 it was 14, and the man in charge called it an experiment.':n<26?'Better. What would you fix next?':'You moved the hour, you put out water, and you got the cars out of the way. None of it needed a theory.'}`;};if(Q){pon(1.3,n,h,c);return fin();}const p=t=>{const u=(t-t0)/3600;pon(Math.min(1.3,u),n,h,c);u<1.3?raf=requestAnimationFrame(p):fin();};raf=requestAnimationFrame(p);};pon(0,32,3,1);
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.smithsonianmag.com/history/the-1904-olympic-marathon-may-have-been-the-strangest-ever-14910747/" target="_blank" rel="noopener">Smithsonian Magazine, The strangest Olympic marathon</a>. It's a toy model of the 1904 race. It isn't training or medical advice.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

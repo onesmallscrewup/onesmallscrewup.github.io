@@ -1,0 +1,8 @@
+// A furnace pipe in the wall of a house, with snow rising until it covers it.
+export default { n: "A furnace pipe in the wall of a house, with snow rising until it covers it", de: "clear", a: "covered", d: "inches of snow", v: t => String(Math.round(22*t)), cam: { yaw: -.5, alto: .35, dist: 16, y: 2 },
+  crea(kit) {
+    const { T, std, luz, sm, lp, caja, cil, esf, toro, grupo, varias } = kit;
+    caja(10,.3,6,'blanco',0,-.15,0,.06);const W=std('#8FA7B5',0,.8);for(let i=0;i<9;i++)caja(9,.52,.2,W,0,.3+i*.54,-1.2,.03);caja(1.8,1.5,.1,luz('#FFD98A',.9),2.4,3.2,-1.1,.02);for(const x of[1.45,2.4,3.35])caja(.12,1.6,.16,'blanco',x,3.2,-1.05,.02);for(const y of[2.4,3.2,4])caja(2,.12,.16,'blanco',2.4,y,-1.05,.02);const r=cil(.34,.34,1.1,'rojo',-1.8,1.1,-.6);r.rotation.x=Math.PI/2;toro(.36,.08,'rojoM',-1.8,1.1,-.05);
+    const n=std('#F7FAFC',0,.9),s=caja(9.6,2,4.2,n,0,-.9,.9,.3);const J=[];for(let i=0;i<8;i++){const e=esf(.7,n,-4+i*1.15,0,-.4+(i%3)*.5);e.scale.y=.4;J.push(e);}const S=std('#6B6660',0,1);S.transparent=true;S.depthWrite=false;S.opacity=.35;const hu=varias(new T.SphereGeometry(.24,12,8),S,16,()=>{}),d=grupo(3.4,0,1.6);const P=std('#A9784A',0,.9);const c=esf(.42,P,0,.6,0,d);c.scale.set(1.5,.9,.8);esf(.3,P,.75,.95,0,d);for(const x of[-.35,.35])for(const z of[-.2,.2])cil(.08,.08,.5,P,x,.25,z,d);
+    return t=>{const h=1.75*sm(0,1,t);s.position.y=-.95+h;J.forEach(e=>e.position.y=.06+h);d.position.y=h*.92;const q=performance.now()/3000,k=sm(.6,.9,t);hu.mueve((i,p)=>{const f=(i/16+q)%1;p.position.set(-1.8+Math.sin(i)*f*.5,1.1+f*(1.4-k),lp(f*2.4,-f*.9,k)-.05);p.scale.setScalar(.5+f*1.6);});};
+  } };

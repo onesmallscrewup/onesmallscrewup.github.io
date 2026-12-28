@@ -1,0 +1,143 @@
+{
+ "num": "077",
+ "slug": "077-stay-or-go",
+ "titulo": "You're Lost. Keep Walking or Sit Down?",
+ "gancho": "You're lost. You've known it for about ten minutes.",
+ "resumen": "Neil steps off a trail and keeps walking. On another map, a search circle keeps growing. Neil is made up. The advice is what searchers ask for: stop, stay in one place, make noise, and tell somebody where you're going before you leave.",
+ "fecha": "Fiction. The advice is real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Plans",
+  "Fiction"
+ ],
+ "herramienta": "The Trip Card",
+ "costo": {
+  "v": "300 yards",
+  "l": "from the trail, all night"
+ },
+ "numeros": [
+  {
+   "v": "300 yards",
+   "l": "from the trail when they found him"
+  },
+  {
+   "v": "90 yards",
+   "l": "when he could have sat down",
+   "rojo": true
+  },
+  {
+   "v": "3",
+   "l": "of anything means help"
+  },
+  {
+   "v": "1 text",
+   "l": "would have saved six hours"
+  }
+ ],
+ "linea": [
+  {
+   "t": "3:40 p.m.",
+   "d": "He follows a deer path.",
+   "rojo": true
+  },
+  {
+   "t": "4:00",
+   "d": "He could sit down. He's ninety yards from the trail."
+  },
+  {
+   "t": "Dark",
+   "d": "He falls, and hurts his wrist."
+  },
+  {
+   "t": "1 a.m.",
+   "d": "Eleven trucks and thirty people at the parking lot."
+  },
+  {
+   "t": "7 a.m.",
+   "d": "He sits down, and hits a log three times."
+  }
+ ],
+ "leccion": "Nobody knew which trail. These seven days are for telling one person.",
+ "reto": [
+  {
+   "area": "The card",
+   "icon": "people",
+   "txt": "Fill in the trip and send it to one person.",
+   "url": "audit/",
+   "enlace": "Open the card"
+  },
+  {
+   "area": "Your one person",
+   "icon": "people",
+   "txt": "Tell them they're it."
+  },
+  {
+   "area": "Sit down",
+   "icon": "flame",
+   "txt": "Practice stopping: feet flat, breathe out, look.",
+   "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+   "enlace": "See what to do"
+  },
+  {
+   "area": "Three of anything",
+   "icon": "cloud",
+   "txt": "Put a whistle on your keys."
+  },
+  {
+   "area": "The phone",
+   "icon": "lock",
+   "txt": "Learn to turn it off and save it."
+  },
+  {
+   "area": "Turn-around time",
+   "icon": "flame",
+   "txt": "Pick the hour when you'd go back.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Who checks?",
+   "icon": "people",
+   "txt": "Agree on what they do if you don't call.",
+   "tool": "two-numbers"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Who would know where you are?",
+   "nombre": "The Trip Card",
+   "desc": "Fill in where you're going. It writes the text for the one person who'd worry.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "U.S. Forest Service",
+   "grupo": "record",
+   "para": "Know what to do first",
+   "nombre": "If you get lost",
+   "desc": "Stop, think, observe, plan.",
+   "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost"
+  },
+  {
+   "tipo": "National Park Service",
+   "grupo": "deeper",
+   "para": "Leave a plan behind",
+   "nombre": "Trip plan",
+   "desc": "What to write down before you go.",
+   "url": "https://www.nps.gov/articles/gtgtripplan.htm"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "U.S. Forest Service, If you get lost",
+   "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost"
+  },
+  {
+   "nombre": "National Park Service, Trip plan",
+   "url": "https://www.nps.gov/articles/gtgtripplan.htm"
+  }
+ ],
+ "fallo": "relay"
+}

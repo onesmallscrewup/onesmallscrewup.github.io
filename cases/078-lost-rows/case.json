@@ -1,0 +1,144 @@
+{
+ "num": "078",
+ "slug": "078-lost-rows",
+ "titulo": "The Spreadsheet That Lost 16,000 People",
+ "gancho": "Sixteen thousand sick people fell off the bottom of a spreadsheet.",
+ "resumen": "In the fall of 2020 England's list of positive COVID tests went through an old spreadsheet format that holds 65,536 rows. Each person took several rows, so it was full at about 1,400 people. It dropped the rest and said nothing, for eight days.",
+ "fecha": "October 2, 2020",
+ "grupo": "Money and code",
+ "ano": 2020,
+ "temas": [
+  "Data",
+  "Computers"
+ ],
+ "herramienta": "Who Fell Off?",
+ "costo": {
+  "v": "15,841 people",
+  "l": "missing for eight days"
+ },
+ "numeros": [
+  {
+   "v": "15,841",
+   "l": "cases left out of the count",
+   "rojo": true
+  },
+  {
+   "v": "65,536",
+   "l": "rows, and not one more"
+  },
+  {
+   "v": "About 1,400",
+   "l": "people fit"
+  },
+  {
+   "v": "8 days",
+   "l": "until somebody looked down"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The labs",
+   "d": "They send plain text files. Those are fine."
+  },
+  {
+   "t": "September 25, 2020",
+   "d": "The old format fills up. The rest is dropped.",
+   "rojo": true
+  },
+  {
+   "t": "The next days",
+   "d": "The numbers look low, and that's good news.",
+   "rojo": true
+  },
+  {
+   "t": "October 2",
+   "d": "Somebody finally looks at the bottom."
+  },
+  {
+   "t": "That weekend",
+   "d": "They cut the big file into smaller ones."
+  }
+ ],
+ "leccion": "It was full, and it didn't say so. These seven days are for counting what went in and what came out.",
+ "reto": [
+  {
+   "area": "Two lists",
+   "icon": "audit",
+   "txt": "Drop them in, and see who fell off.",
+   "url": "audit/",
+   "enlace": "Open the lists"
+  },
+  {
+   "area": "Your bottom row",
+   "icon": "cloud",
+   "txt": "Find out what you have that's filling up."
+  },
+  {
+   "area": "Does it scream?",
+   "icon": "flame",
+   "txt": "Check what happens when it's full.",
+   "tool": "alerts"
+  },
+  {
+   "area": "A round number",
+   "icon": "audit",
+   "txt": "Be suspicious of the same total twice."
+  },
+  {
+   "area": "Good news",
+   "icon": "people",
+   "txt": "Double-check something that went better than expected.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "How big can it get?",
+   "icon": "card",
+   "txt": "Ask it on day one, with a sandwich.",
+   "tool": "built-for"
+  },
+  {
+   "area": "And then what?",
+   "icon": "people",
+   "txt": "Write down who gets told.",
+   "tool": "cover-note"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Did anybody fall off your list?",
+   "nombre": "Who Fell Off?",
+   "desc": "Drop in the list you sent and the list that arrived. It stays on your computer.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Microsoft",
+   "grupo": "record",
+   "para": "See where a spreadsheet ends",
+   "nombre": "Excel specifications and limits",
+   "desc": "How many rows, in the new format and the old one.",
+   "url": "https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3"
+  },
+  {
+   "tipo": "University of Warwick, 2020",
+   "grupo": "deeper",
+   "para": "See what a phone call is worth",
+   "nombre": "Does contact tracing work?",
+   "desc": "The first estimate from the towns that were missed.",
+   "url": "https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/wp521.2020.pdf"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Microsoft, Excel specifications and limits",
+   "url": "https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3"
+  },
+  {
+   "nombre": "University of Warwick, 2020, Does contact tracing work?",
+   "url": "https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/wp521.2020.pdf"
+  }
+ ],
+ "fallo": "relay"
+}

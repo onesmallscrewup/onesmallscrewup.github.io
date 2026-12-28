@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Wakes Up?: Who wakes up in your house? · One Small Screwup</title>
+<meta name="description" content="Put alarms on the floors. It picks a night, and shows you who hears one.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/073-everybody-headache/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Who Wakes Up?"><meta property="og:description" content="Put alarms on the floors. It picks a night, and shows you who hears one.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/073-everybody-headache/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Who Wakes Up?</span></p>
+<h1 class="d">Who wakes up in your house?</h1><p>Put alarms on the floors. It picks a night, and shows you who hears one.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.pl svg{width:100%;display:block}.pl g[data-i]{cursor:pointer}.pl g:focus-visible{outline:3px solid var(--yel)}#v{min-height:3.4em}.co{display:flex;gap:10px;flex-wrap:wrap}</style>
+<section class="panel pl"><p>You've got three alarms. Tap a spot to put one up or take it down.</p><svg id="s" class="ancho" viewBox="0 0 900 520" role="group" aria-label="A house cut open, with six places for an alarm"></svg><p class="ver" id="v" aria-live="polite"></p><div class="co"><button class="btn y" type="button" id="g">Pick a night</button></div></section>
+<script>
+/*motor*/
+const P=[{n:'garage',x:120,y:330},{n:'kitchen',x:360,y:330},{n:'living room',x:620,y:330},{n:'upstairs hall',x:450,y:175},{n:'attic',x:450,y:75},{n:'basement stairs',x:480,y:440}];
+// noche: por dónde entra el gas y qué alarmas suenan a tiempo; los de arriba solo oyen la del pasillo
+const N=[{t:'It snows over the furnace pipe.',s:[5],d:'The gas comes from the basement.'},{t:'Somebody warms up the car.',s:[0,1],d:'The gas comes in from the garage.'},{t:'The power goes out, and a neighbor runs a generator under your window.',s:[2,3],d:'It comes in on the ground floor.'}];
+const noche=(A,n)=>{const suena=n.s.filter(i=>A.has(i)),arriba=A.has(3);return {suena,abajo:suena.length>0,arriba};};
+/*fin*/
+const $=i=>document.getElementById(i),A=new Set([4]);let k=0,R=null;
+const pon=()=>{let o='<path d="M100 130L450 20L800 130Z" fill="var(--line)" stroke="var(--txt)" stroke-width="4"/><rect x="240" y="130" width="560" height="130" fill="var(--bg)" stroke="var(--txt)" stroke-width="4"/><rect x="40" y="260" width="760" height="140" fill="var(--bg)" stroke="var(--txt)" stroke-width="4"/><rect x="240" y="400" width="560" height="100" fill="var(--line)" stroke="var(--txt)" stroke-width="4"/><path d="M240 260V400M500 260V340M360 130V200M560 130V200" stroke="var(--txt)" stroke-width="4"/>';
+for(const [x,t] of [[290,'bedroom'],[640,'bedroom']])o+=`<rect x="${x-34}" y="222" width="110" height="26" rx="8" fill="#4B78B8"/><circle cx="${x-14}" cy="214" r="13" fill="#D9A77A"/><text x="${x-40}" y="160" font-size="17" fill="var(--mute)">${t}</text>`;o+='<rect x="640" y="420" width="70" height="76" fill="#55585C"/><text x="720" y="470" font-size="17" fill="var(--txt)">furnace</text>';
+P.forEach((p,i)=>{const h=A.has(i),z=R&&R.suena.includes(i);o+=`<g data-i="${i}" role="button" tabindex="0" aria-label="${p.n}: ${h?'alarm':'no alarm'}"><circle cx="${p.x}" cy="${p.y}" r="30" fill="transparent"/><circle cx="${p.x}" cy="${p.y}" r="19" fill="${z?'#E5261F':h?'#FFD21F':'none'}" stroke="var(--txt)" stroke-width="3" ${h?'':'stroke-dasharray="6 5"'}/>${z?`<path d="M${p.x-34} ${p.y-14}q-10 14 0 28M${p.x+34} ${p.y-14}q10 14 0 28" stroke="#E5261F" stroke-width="4" fill="none"/>`:''}<text x="${p.x}" y="${p.y+42}" text-anchor="middle" font-size="16" fill="var(--txt)">${p.n}</text></g>`;});$('s').innerHTML=o;};
+const toca=e=>{const g=e.target.closest('[data-i]');if(!g||(e.type==='keydown'&&!['Enter',' '].includes(e.key)))return;e.preventDefault();const i=+g.dataset.i;R=null;if(A.has(i))A.delete(i);else if(A.size>=3)$('v').textContent='You\'ve only got three. Take one down first.';else A.add(i);pon();$('s').querySelector(`[data-i="${i}"]`).focus({preventScroll:true});};
+$('s').onclick=toca;$('s').onkeydown=toca;$('g').onclick=()=>{const n=N[k++%N.length];R=noche(A,n);pon();$('v').textContent=`${n.t} ${n.d} ${R.abajo&&R.arriba?'An alarm goes off, and the one in the hall is close enough to wake people up. Everybody\'s outside in their socks.':R.abajo?'One goes off, but it\'s far from the beds, with the doors shut. Would you hear it?':R.arriba?'The only one near the beds goes off late, once the gas has climbed. You want one closer to where it starts, too.':'Nothing goes off near anybody. Nobody wakes up.'}`;$('g').textContent='Another night';};pon();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.cdc.gov/carbon-monoxide/about/index.html" target="_blank" rel="noopener">CDC, Carbon monoxide poisoning basics</a>. It's a drawing. For the real rules, follow your alarm's manual and the CPSC page.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

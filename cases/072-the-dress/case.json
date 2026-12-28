@@ -1,0 +1,154 @@
+{
+ "num": "072",
+ "slug": "072-the-dress",
+ "titulo": "Blue and Black, or White and Gold?",
+ "gancho": "What color is this dress?",
+ "resumen": "In February 2015 a badly lit photo of a dress split the internet in two. The dress was blue and black. The people who saw white and gold weren't wrong about the photo: their brains took out a different light. Scientists later found that early risers saw white and gold more often.",
+ "fecha": "February 2015",
+ "grupo": "Nature and medicine",
+ "ano": 2015,
+ "temas": [
+  "Second looks",
+  "Signals"
+ ],
+ "herramienta": "The Lamp",
+ "costo": {
+  "v": "One dress",
+  "l": "and half of everybody sure the other half was joking"
+ },
+ "numeros": [
+  {
+   "v": "57 percent",
+   "l": "said blue and black"
+  },
+  {
+   "v": "30 percent",
+   "l": "said white and gold"
+  },
+  {
+   "v": "11 percent",
+   "l": "said blue and brown, which is what's on the screen",
+   "rojo": true
+  },
+  {
+   "v": "13,000",
+   "l": "people asked about their mornings"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Before the wedding",
+   "d": "A mother photographs a dress. Her daughter says it's white.",
+   "rojo": true
+  },
+  {
+   "t": "The wedding",
+   "d": "The band has seen it, and still argues about the photo."
+  },
+  {
+   "t": "February 26, 2015",
+   "d": "Someone posts it. By night it's everywhere."
+  },
+  {
+   "t": "2015",
+   "d": "A study of 1,400 people counts who saw what."
+  },
+  {
+   "t": "2017",
+   "d": "Early birds turn out to see white and gold more."
+  }
+ ],
+ "leccion": "You took out the light, and you never felt it. These seven days are for asking what it looked like from the other side.",
+ "reto": [
+  {
+   "area": "The lamp",
+   "icon": "cloud",
+   "txt": "Move the light until the dress matches your brain.",
+   "url": "audit/",
+   "enlace": "Open the lamp"
+  },
+  {
+   "area": "Pass it over",
+   "icon": "people",
+   "txt": "Hand it to somebody and see where they stop."
+  },
+  {
+   "area": "What did it look like?",
+   "icon": "people",
+   "txt": "Ask that in your next argument."
+  },
+  {
+   "area": "White paper",
+   "icon": "audit",
+   "txt": "Look at a white mug by a window, and then under a lamp."
+  },
+  {
+   "area": "Two readers",
+   "icon": "people",
+   "txt": "Let a second person read your message before you send it.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The word",
+   "icon": "card",
+   "txt": "Find a word you and your boss use differently.",
+   "tool": "one-line"
+  },
+  {
+   "area": "You're home early",
+   "icon": "people",
+   "txt": "Say out loud what you meant.",
+   "tool": "oops-message"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Where does your brain put the light?",
+   "nombre": "The Lamp",
+   "desc": "Drag the lamp until the dress looks right to you. Then hand it to somebody else.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Current Biology, 2015",
+   "grupo": "record",
+   "para": "See how people split",
+   "nombre": "Striking individual differences in color perception",
+   "desc": "Fourteen hundred people and one photo.",
+   "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(15)00535-7"
+  },
+  {
+   "tipo": "Journal of Vision, 2017",
+   "grupo": "deeper",
+   "para": "Find out what mornings have to do with it",
+   "nombre": "Illumination assumptions",
+   "desc": "Early birds, night owls and the light they expect.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5672910"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "Read the whole story",
+   "nombre": "The dress",
+   "desc": "The wedding, the island and the night it got loose.",
+   "url": "https://en.wikipedia.org/wiki/The_dress"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Current Biology, 2015, Striking individual differences in color perception",
+   "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(15)00535-7"
+  },
+  {
+   "nombre": "Journal of Vision, 2017, Illumination assumptions",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5672910"
+  },
+  {
+   "nombre": "The dress, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/The_dress"
+  }
+ ],
+ "fallo": "words"
+}

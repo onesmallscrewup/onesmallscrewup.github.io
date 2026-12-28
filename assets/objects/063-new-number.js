@@ -1,0 +1,8 @@
+// Two phones side by side: an old cracked one, and a new one with a message from Dad.
+export default { n: "Two phones side by side: an old cracked one, and a new one with a message from Dad", de: "a normal text", a: "$900", d: "asked for so far", v: t => '$'+Math.round(900*t), cam: { yaw: -.3, alto: .22, dist: 13, y: 2.6 },
+  crea(kit) {
+    const { g, sm, caja, esf, grupo, tex, cara, F } = kit;
+    const tx=(f)=>tex(300,560,f),f1=tx((x,w,h)=>{x.fillStyle='#1B2430';x.fillRect(0,0,w,h);x.strokeStyle='#cfd6de';x.lineWidth=2;x.beginPath();x.moveTo(40,60);x.lineTo(130,190);x.lineTo(110,300);x.lineTo(210,420);x.moveTo(130,190);x.lineTo(260,150);x.stroke();x.fillStyle='#fff';x.font=F(64);x.textAlign='center';x.fillText('80%',w/2,320);});
+    const L=["It's Dad.","New phone.","Save this","number."],f2=tx(()=>{});const cel=(x,m,ry)=>{const g=grupo(x,2.6,0);g.rotation.y=ry;caja(2.5,4.8,.3,'negro',0,0,0,.16,g);cara(2.2,4.2,m,0,0,.17,g,{emissive:'#fff',emissiveMap:m,emissiveIntensity:.5});return g;};cel(-1.9,f1,.22);const nv=cel(1.9,f2,-.22);caja(9,.24,3.6,'madera',0,0,0,.05);const M=esf(.3,'rojo',3,5,.3);let z=-1;
+    return t=>{const n=t>.7?2:t>.35?1:0;if(n!==z){z=n;f2.pinta((x,w,h)=>{x.fillStyle='#F4F2EC';x.fillRect(0,0,w,h);x.fillStyle=n===2?'#E5261F':'#DDE3EA';x.beginPath();x.roundRect(20,150,250,n?210:200,26);x.fill();x.fillStyle=n===2?'#fff':'#111';x.font=F(36);(n===2?['$900.','Today.',"Don't tell","your mother."]:n?["I'm in kind","of a jam."]:L).forEach((s,i)=>x.fillText(s,40,200+i*44));});}M.scale.setScalar(.4+sm(.6,1,t)*.8);nv.rotation.z=Math.sin(performance.now()/60)*.012*(t>.05&&t<.98?1:0);};
+  } };

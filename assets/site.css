@@ -373,3 +373,4 @@ textarea.inp{min-height:130px;resize:vertical;line-height:1.5}
  main [style*="grid-template-columns"]{grid-template-columns:1fr!important}
  .ancho{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}.ancho>svg{min-width:600px}
 }
+.mz-n{margin:0 0 10px}.mz-v{min-height:120px}.mz-b{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}.mz-b button:disabled{opacity:.55;cursor:default;transform:none}.mz-b button.y:disabled{opacity:1}.mz-d{min-height:120px;margin:16px 0 0}.mz-d .btn,.mz-f .btn{margin:12px 0 0}.mz-f{outline:0}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Crook: How would a crook beat your rule? · One Small Screwup</title>
+<meta name="description" content="Type in what you pay for. It finds five ways to cheat it, and you try again.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/070-rat-tails/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Crook"><meta property="og:description" content="Type in what you pay for. It finds five ways to cheat it, and you try again.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/070-rat-tails/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Crook</span></p>
+<h1 class="d">How would a crook beat your rule?</h1><p>Type in what you pay for. It finds five ways to cheat it, and you try again.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fo{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(max-width:760px){.fo{grid-template-columns:1fr}}.fo label{display:grid;gap:6px;font-weight:600}#l{list-style:none;padding:0;display:grid;gap:0;margin:18px 0;border-top:1px solid var(--line)}#l li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}#l span{flex:1}#l li.no span{text-decoration:line-through;color:var(--mute)}#v{min-height:2.8em}</style>
+<section class="panel"><div class="fo"><label>I'll pay for each<input class="inp" id="q" value="book finished" maxlength="50"></label><label>How do you know it happened?<select class="inp" id="c"><option value="tail">They bring me something that proves it</option><option value="say">They tell me</option><option value="log">A computer counts it</option><option value="time">I count the hours</option><option value="less">I count how many problems are left</option></select></label></div><p><button class="btn y" type="button" id="g">Let the crook look at it</button></p><p class="ver" id="v" aria-live="polite"></p><ul id="l"></ul></section>
+<script>
+/*motor*/
+const X={tail:['Bring the proof and leave the rest of the job undone.','Make more of them, where nobody\'s looking.','Buy some from the next town.','Cut one in half and get paid twice.'],say:['Say yes.','Say yes, louder.','Get a friend to say it for me.','Do it once and tell it three ways.'],log:['Do the smallest one there is, over and over.','Put the counter on the dog.','Hang up on the hard ones.','Split one big one into ten little ones.'],time:['Walk slowly. It\'s a lovely tunnel.','Take the long way every time.','Fix it badly, so I can fix it again.','Bring a chair.'],less:['Hide them until you\'ve finished counting.','Call them something else.','Be the one who does the counting.','Move them next door.']};
+const roba=(q,c)=>[`Pick the easiest ${q} in the world.`,...X[c]];
+const nota=n=>n===5?'You blocked all five. Now hand it to the laziest, smartest person you know.':n>=3?`You blocked ${n}. The crook only needs one.`:n?`You blocked ${n}. The crook's having a good day.`:'Would any of these work on your rule? Check off the ones you\'ve got an answer for.';
+/*fin*/
+const $=i=>document.getElementById(i);const ve=()=>{const q=$('q').value.trim().toLowerCase()||'thing';$('l').innerHTML=roba(K.esc(q),$('c').value).map((x,i)=>`<li><span id="r${i}">${x}</span><label><input type="checkbox" aria-describedby="r${i}"> I'd catch that</label></li>`).join('');$('v').textContent=`"A dollar for each ${q}?" says the crook. "Lovely." ${nota(0)}`;};
+$('g').onclick=ve;$('l').onchange=()=>{const L=[...$('l').querySelectorAll('input')];L.forEach(x=>x.closest('li').classList.toggle('no',x.checked));$('v').textContent=nota(L.filter(x=>x.checked).length);};
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://muse.jhu.edu/article/42110" target="_blank" rel="noopener">French Colonial History, 2003, Of Rats, Rice, and Race</a>. The crook uses a short list of tricks that people have really used. It isn't artificial intelligence.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

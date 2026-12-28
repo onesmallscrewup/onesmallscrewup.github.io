@@ -1,0 +1,142 @@
+{
+ "num": "066",
+ "slug": "066-apple-800-dollars",
+ "titulo": "He Sold 10% of Apple for $800",
+ "gancho": "You own ten percent of a company. It's twelve days old.",
+ "resumen": "Ronald Wayne wrote Apple's first contract, drew its first logo and left twelve days later, for 800 dollars. He was the only partner with anything to lose. Years later he sold his copy of the contract for 500, and that one went for about two and a half million.",
+ "fecha": "April 12, 1976",
+ "grupo": "Money and code",
+ "ano": 1976,
+ "temas": [
+  "Money",
+  "Contracts"
+ ],
+ "herramienta": "What Does It Cost to Keep?",
+ "costo": {
+  "v": "$800",
+  "l": "for ten percent of Apple"
+ },
+ "numeros": [
+  {
+   "v": "$800",
+   "l": "for his ten percent",
+   "rojo": true
+  },
+  {
+   "v": "12 days",
+   "l": "as a partner, on paper"
+  },
+  {
+   "v": "$15,000",
+   "l": "borrowed for the first order"
+  },
+  {
+   "v": "$500",
+   "l": "for the contract he could have left in a drawer"
+  }
+ ],
+ "linea": [
+  {
+   "t": "April 1, 1976",
+   "d": "Three men sign. He gets ten percent, and the deciding vote."
+  },
+  {
+   "t": "That week",
+   "d": "The young partner borrows for a store that's slow to pay."
+  },
+  {
+   "t": "April 12",
+   "d": "He takes his name off, and gets 800 dollars.",
+   "rojo": true
+  },
+  {
+   "t": "A year later",
+   "d": "Another 1,500, to give up any claim."
+  },
+  {
+   "t": "Years after",
+   "d": "He sells his copy of the contract for 500 dollars.",
+   "rojo": true
+  }
+ ],
+ "leccion": "One of his mistakes could have cost him his house. The other one only took up a drawer. These seven days are for telling them apart.",
+ "reto": [
+  {
+   "area": "The table",
+   "icon": "card",
+   "txt": "Put in what you'd lose and what you'd keep.",
+   "url": "audit/",
+   "enlace": "Open the table"
+  },
+  {
+   "area": "One drawer",
+   "icon": "card",
+   "txt": "Find one paper you own only one copy of."
+  },
+  {
+   "area": "What does it cost?",
+   "icon": "card",
+   "txt": "List what you pay every month to keep something.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "Who signs?",
+   "icon": "lock",
+   "txt": "Ask who can sign for you, and for how much."
+  },
+  {
+   "area": "The worst it can do",
+   "icon": "flame",
+   "txt": "Before you quit something, write down the worst case.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The tiebreaker",
+   "icon": "people",
+   "txt": "Say who decides when two of you disagree."
+  },
+  {
+   "area": "Too cheap",
+   "icon": "people",
+   "txt": "Tell somebody what you let go of, and why."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Walk away, or keep it?",
+   "nombre": "What Does It Cost to Keep?",
+   "desc": "Put in what it costs to keep and the worst it can do. It tells you which of his two mistakes you're looking at.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "record",
+   "para": "Read what happened to his share",
+   "nombre": "Ronald Wayne",
+   "desc": "The dates, the payments and the auctions.",
+   "url": "https://en.wikipedia.org/wiki/Ronald_Wayne"
+  },
+  {
+   "tipo": "U.S. Securities and Exchange Commission",
+   "grupo": "deeper",
+   "para": "See what it turned into",
+   "nombre": "Apple's annual reports",
+   "desc": "What the company tells the government each year.",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Ronald Wayne, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Ronald_Wayne"
+  },
+  {
+   "nombre": "U.S. Securities and Exchange Commission, Apple's annual reports",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K"
+  }
+ ],
+ "fallo": "grow"
+}

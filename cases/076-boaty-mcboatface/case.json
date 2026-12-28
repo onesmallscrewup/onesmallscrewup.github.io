@@ -1,0 +1,153 @@
+{
+ "num": "076",
+ "slug": "076-boaty-mcboatface",
+ "titulo": "They Let the Internet Name the Ship",
+ "gancho": "You've got a brand new ship. It cost two hundred million pounds.",
+ "resumen": "In 2016 a British research council asked the public to name a polar ship, with a box where you could type anything. Boaty McBoatface won three to one. The ship became the Sir David Attenborough, a little yellow submarine got the joke, and it went and did serious science under Antarctica.",
+ "fecha": "March 2016",
+ "grupo": "Planes and ships",
+ "ano": 2016,
+ "temas": [
+  "Ships",
+  "Words"
+ ],
+ "herramienta": "Build a Poll",
+ "costo": {
+  "v": "124,109 votes",
+  "l": "for a joke"
+ },
+ "numeros": [
+  {
+   "v": "124,109",
+   "l": "votes for Boaty McBoatface"
+  },
+  {
+   "v": "1 line",
+   "l": "of small print: the final say wasn't yours",
+   "rojo": true
+  },
+  {
+   "v": "3 to 1",
+   "l": "over second place"
+  },
+  {
+   "v": "111 miles",
+   "l": "under Antarctica, on its first big job"
+  }
+ ],
+ "linea": [
+  {
+   "t": "March 2016",
+   "d": "A web page asks for names. There's a box you can type in.",
+   "rojo": true
+  },
+  {
+   "t": "Days later",
+   "d": "A radio man's joke is far ahead."
+  },
+  {
+   "t": "April",
+   "d": "It wins with 124,109 votes."
+  },
+  {
+   "t": "May",
+   "d": "The ship is named after David Attenborough."
+  },
+  {
+   "t": "2017",
+   "d": "The submarine called Boaty goes two and a half miles down."
+  }
+ ],
+ "leccion": "They'd asked for suggestions, and everybody thought it was a vote. These seven days are for saying which one it is.",
+ "reto": [
+  {
+   "area": "Your poll",
+   "icon": "people",
+   "txt": "Build one, and let a crowd loose on it.",
+   "url": "audit/",
+   "enlace": "Open the poll"
+  },
+  {
+   "area": "Vote or advice?",
+   "icon": "card",
+   "txt": "Say which one it is before you ask.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The small print",
+   "icon": "audit",
+   "txt": "Find a rule you hid at the bottom."
+  },
+  {
+   "area": "Three pajamas",
+   "icon": "people",
+   "txt": "Offer choices you can live with."
+  },
+  {
+   "area": "Already decided",
+   "icon": "people",
+   "txt": "Skip one meeting where the slides are done."
+  },
+  {
+   "area": "The way out",
+   "icon": "flame",
+   "txt": "Decide now what you'd do with a joke answer.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Give them the submarine",
+   "icon": "people",
+   "txt": "Find a small place to say yes."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "What would a crowd do to your poll?",
+   "nombre": "Build a Poll",
+   "desc": "Write your question and your rules. A crowd votes, and you see how it goes wrong.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "National Oceanography Centre",
+   "grupo": "record",
+   "para": "See what Boaty does now",
+   "nombre": "NOC's Autosub Long Range is Boaty McBoatface",
+   "desc": "The yellow submarine, from the people who run it.",
+   "url": "https://www.noc.ac.uk/news/nocs-autosub-long-range-boaty-mcboatface"
+  },
+  {
+   "tipo": "Smithsonian Magazine",
+   "grupo": "record",
+   "para": "Read what it found",
+   "nombre": "Boaty's first mission",
+   "desc": "The warm water at the bottom, and why it matters.",
+   "url": "https://www.smithsonianmag.com/smart-news/results-boaty-mcboatfaces-first-mission-published-180972449/"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "Follow the votes",
+   "nombre": "RRS Sir David Attenborough",
+   "desc": "The poll, the numbers and the ship.",
+   "url": "https://en.wikipedia.org/wiki/RRS_Sir_David_Attenborough"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "National Oceanography Centre, NOC's Autosub Long Range is Boaty McBoatface",
+   "url": "https://www.noc.ac.uk/news/nocs-autosub-long-range-boaty-mcboatface"
+  },
+  {
+   "nombre": "Smithsonian Magazine, Boaty's first mission",
+   "url": "https://www.smithsonianmag.com/smart-news/results-boaty-mcboatfaces-first-mission-published-180972449/"
+  },
+  {
+   "nombre": "RRS Sir David Attenborough, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/RRS_Sir_David_Attenborough"
+  }
+ ],
+ "fallo": "words"
+}

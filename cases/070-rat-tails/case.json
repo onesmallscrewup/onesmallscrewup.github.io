@@ -1,0 +1,144 @@
+{
+ "num": "070",
+ "slug": "070-rat-tails",
+ "titulo": "They Paid for Rat Tails. They Got Rat Farms.",
+ "gancho": "The city'll pay you for a rat's tail. Just the tail.",
+ "resumen": "In 1902 the French government of Hanoi paid a cent for every rat tail. Tails came in by the basket. Then people began to see healthy rats with no tails, and inspectors found farms outside the city. It's all in the colonial archive, in ledgers.",
+ "fecha": "1902",
+ "grupo": "Cities and industry",
+ "ano": 1902,
+ "temas": [
+  "Money",
+  "Side effects"
+ ],
+ "herramienta": "The Crook",
+ "costo": {
+  "v": "159 people",
+  "l": "caught plague the next year"
+ },
+ "numeros": [
+  {
+   "v": "20,112",
+   "l": "rats killed on June 21, 1902"
+  },
+  {
+   "v": "1 cent",
+   "l": "per tail, with no rat attached",
+   "rojo": true
+  },
+  {
+   "v": "12 miles",
+   "l": "of sewer under the rich part of town"
+  },
+  {
+   "v": "159",
+   "l": "known plague cases the year after"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1902",
+   "d": "Hanoi's new sewers are full of rats."
+  },
+  {
+   "t": "June 21",
+   "d": "The hired catchers bring up 20,112 in one day."
+  },
+  {
+   "t": "Weeks later",
+   "d": "Anybody can bring in a tail for a cent.",
+   "rojo": true
+  },
+  {
+   "t": "Soon after",
+   "d": "Rats without tails, and farms outside town.",
+   "rojo": true
+  },
+  {
+   "t": "1903",
+   "d": "The bounty is gone, and the plague comes."
+  }
+ ],
+ "leccion": "Pay for a number, and you'll get the number. These seven days are for spending ten minutes as the crook.",
+ "reto": [
+  {
+   "area": "Your rule",
+   "icon": "audit",
+   "txt": "Type in your rule and let the crook at it.",
+   "url": "audit/",
+   "enlace": "Open the crook"
+  },
+  {
+   "area": "What gets counted",
+   "icon": "card",
+   "txt": "Name one number at your job that people play."
+  },
+  {
+   "area": "A dollar a book",
+   "icon": "people",
+   "txt": "Pay for a conversation instead."
+  },
+  {
+   "area": "Whose rat?",
+   "icon": "cloud",
+   "txt": "Ask who gains if the problem stays.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The laziest friend",
+   "icon": "people",
+   "txt": "Show your plan to somebody who cuts corners.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The tail",
+   "icon": "audit",
+   "txt": "Find the thing you check instead of the real thing.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "Call it off",
+   "icon": "flame",
+   "txt": "Decide when you'd stop a rule that isn't working.",
+   "tool": "stop-sign"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "How would a crook beat your rule?",
+   "nombre": "The Crook",
+   "desc": "Type in what you pay for. It finds five ways to cheat it, and you try again.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "French Colonial History, 2003",
+   "grupo": "record",
+   "para": "Read the paper that found the ledgers",
+   "nombre": "Of Rats, Rice, and Race",
+   "desc": "Michael Vann's article, from the archive.",
+   "url": "https://muse.jhu.edu/article/42110"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "Follow the numbers",
+   "nombre": "Great Hanoi Rat Massacre",
+   "desc": "The daily counts, the bounty and the plague.",
+   "url": "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "French Colonial History, 2003, Of Rats, Rice, and Race",
+   "url": "https://muse.jhu.edu/article/42110"
+  },
+  {
+   "nombre": "Great Hanoi Rat Massacre, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre"
+  }
+ ],
+ "fallo": "change"
+}

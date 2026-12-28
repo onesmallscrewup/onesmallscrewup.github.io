@@ -1,0 +1,141 @@
+{
+ "num": "087",
+ "slug": "087-found-usb",
+ "titulo": "Don't Plug It In",
+ "gancho": "There's a flash drive in the parking lot. It's got somebody's keys on it.",
+ "resumen": "Wendy finds a flash drive with house keys on it, and only wants to give it back. The cheese factory is made up. The study isn't: in 2015 researchers dropped 297 drives on a university campus. Nearly half were opened, the first in under six minutes, mostly by people trying to be nice.",
+ "fecha": "Fiction, and then the real study",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Computers",
+  "Fiction"
+ ],
+ "herramienta": "What You Found",
+ "costo": {
+  "v": "3 weeks",
+  "l": "of cheese, for a nice thing to do"
+ },
+ "numeros": [
+  {
+   "v": "297",
+   "l": "drives dropped on a campus"
+  },
+  {
+   "v": "290",
+   "l": "picked up"
+  },
+  {
+   "v": "Nearly half",
+   "l": "opened a file",
+   "rojo": true
+  },
+  {
+   "v": "Under 6 minutes",
+   "l": "until the first one"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The parking lot",
+   "d": "A drive with keys. The label says Winter Break."
+  },
+  {
+   "t": "The label machine",
+   "d": "Photos, a dog in a hat, and a file that closes itself.",
+   "rojo": true
+  },
+  {
+   "t": "Thursday, 2 a.m.",
+   "d": "Every screen goes black."
+  },
+  {
+   "t": "Three weeks",
+   "d": "Labels by hand, some with hearts."
+  },
+  {
+   "t": "2015, for real",
+   "d": "Two out of three were looking for the owner."
+  }
+ ],
+ "leccion": "It was the people who'd hold the door for you. These seven days are for being nice another way.",
+ "reto": [
+  {
+   "area": "Your pocket",
+   "icon": "lock",
+   "txt": "Five things you might find. Decide.",
+   "url": "audit/",
+   "enlace": "Open your pocket"
+  },
+  {
+   "area": "The front desk",
+   "icon": "people",
+   "txt": "Find out where lost things go."
+  },
+  {
+   "area": "Found, keys",
+   "icon": "people",
+   "txt": "Say what you found without saying what's on it."
+  },
+  {
+   "area": "That same minute",
+   "icon": "flame",
+   "txt": "Practice saying: I clicked on something.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "Old machines",
+   "icon": "cloud",
+   "txt": "List the computer nobody updates."
+  },
+  {
+   "area": "Your keys",
+   "icon": "lock",
+   "txt": "Put a way to reach you on them, without your address."
+  },
+  {
+   "area": "Ask Dale",
+   "icon": "people",
+   "txt": "Ask somebody who'll say no.",
+   "tool": "six-eyes"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "You found it. What do you do?",
+   "nombre": "What You Found",
+   "desc": "Five things turn up on your way to work. Every one of them wants you to be nice.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "IEEE Security and Privacy, 2016",
+   "grupo": "record",
+   "para": "Read the study",
+   "nombre": "Users Really Do Plug in USB Drives They Find",
+   "desc": "What they opened, and why.",
+   "url": "https://zakird.com/papers/usb.pdf"
+  },
+  {
+   "tipo": "CISA",
+   "grupo": "deeper",
+   "para": "Know what to do with one",
+   "nombre": "Using caution with USB drives",
+   "desc": "What the government asks you to do.",
+   "url": "https://www.cisa.gov/news-events/news/using-caution-usb-drives"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "IEEE Security and Privacy, 2016, Users Really Do Plug in USB Drives They Find",
+   "url": "https://zakird.com/papers/usb.pdf"
+  },
+  {
+   "nombre": "CISA, Using caution with USB drives",
+   "url": "https://www.cisa.gov/news-events/news/using-caution-usb-drives"
+  }
+ ],
+ "fallo": "slip"
+}

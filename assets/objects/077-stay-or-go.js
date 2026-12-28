@@ -1,0 +1,8 @@
+// A paper map with a trail, a red dot and a circle that keeps growing around it.
+export default { n: "A paper map with a trail, a red dot and a circle that keeps growing around it", de: "a dime", a: "the whole map", d: "minutes of walking", v: t => String(Math.round(60*t)), cam: { yaw: -.3, alto: .85, dist: 15, y: .4 },
+  crea(kit) {
+    const { caja, cil, esf, toro, grupo, tex, cara } = kit;
+    caja(9.6,.3,6.8,'madera',0,-.2,0,.06);const m=tex(900,620,(x,w,h)=>{x.fillStyle='#DDE3C8';x.fillRect(0,0,w,h);x.strokeStyle='#A9B58C';x.lineWidth=3;for(let k=0;k<9;k++){for(const[a,b]of[[230,200],[650,420]]){x.beginPath();for(let i=0;i<=60;i++){const q=i/60*Math.PI*2,r=(24+k*30)*(1+.16*Math.sin(q*3+a)+.08*Math.sin(q*5+k*.3));x.lineTo(a+Math.cos(q)*r,b+Math.sin(q)*r*.8);}x.stroke();}}x.strokeStyle='#4B78B8';x.lineWidth=8;x.beginPath();x.moveTo(420,0);x.bezierCurveTo(380,200,560,300,470,620);x.stroke();x.strokeStyle='#7A4A2B';x.lineWidth=7;x.setLineDash([22,14]);x.beginPath();x.moveTo(0,520);x.bezierCurveTo(240,440,300,340,560,250);x.lineTo(900,110);x.stroke();});const c=cara(8.6,5.9,m,0,0,0);c.rotation.x=-Math.PI/2;
+    for(const x of[-1.45,1.45])caja(.03,.012,5.9,'hueso',x,.01,0,0);const p=grupo(.6,0,-.2);cil(.02,.16,.9,'rojo',0,.45,0,p).rotation.x=Math.PI;esf(.28,'rojoM',0,1,0,p);const r=toro(1,.05,'rojo',.6,.06,-.2);r.rotation.x=Math.PI/2;const b=grupo(3.4,.1,2);cil(.7,.7,.2,'laton',0,.05,0,b);cil(.6,.6,.03,'blanco',0,.17,0,b);const n=caja(.09,.03,.9,'rojo',0,.21,0,.01,b);
+    return t=>{const k=.15+2.7*t;r.scale.set(k,k,1);p.position.x=.6+t*.8;p.position.z=-.2+Math.sin(t*4)*.5;n.rotation.y=Math.sin(performance.now()/500)*.3+t*3;};
+  } };

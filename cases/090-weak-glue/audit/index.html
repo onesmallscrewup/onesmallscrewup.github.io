@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Would Want That?: Who&#x27;d want your mistake? · One Small Screwup</title>
+<meta name="description" content="Say what yours does wrong. It asks who has the opposite problem.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/090-weak-glue/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Who Would Want That?"><meta property="og:description" content="Say what yours does wrong. It asks who has the opposite problem.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/090-weak-glue/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Who Would Want That?</span></p>
+<h1 class="d">Who'd want your mistake?</h1><p>Say what yours does wrong. It asks who has the opposite problem.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fo{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(max-width:760px){.fo{grid-template-columns:1fr}}.fo label{display:grid;gap:6px;font-weight:600}.pa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0 0}@media(max-width:760px){.pa{grid-template-columns:1fr}}.pa p{margin:0;background:#FFE873;color:#1A1A1A;padding:20px;min-height:170px;font-size:18px;line-height:1.4;box-shadow:0 14px 18px -14px rgba(0,0,0,.6)}.pa p:nth-child(even){transform:rotate(1.2deg)}.pa p:nth-child(3n){transform:rotate(-1deg)}#v{min-height:2.8em}</style>
+<section class="panel"><div class="fo"><label>What did you make that came out wrong?<input class="inp" id="a" maxlength="50" value="a glue"></label><label>What's wrong with it?<select class="inp" id="b"><option value="weak">It's too weak, or it lets go</option><option value="slow">It's too slow</option><option value="small">It's too small, or too short</option><option value="loud">It's too loud, or too much</option><option value="plain">It's too plain</option><option value="odd">It's just strange</option></select></label><label>Does it do the same thing every time?<select class="inp" id="c"><option value="1">Yes, every time</option><option value="0">No, it changes</option></select></label><label>How many people have you shown it to?<input class="inp" id="d" type="number" min="0" value="1"></label></div><p class="ver" id="v" aria-live="polite"></p><div class="pa" id="p"></div></section>
+<script>
+/*motor*/
+const Q={weak:['Who needs to undo things all day?','Who\'s afraid of leaving a mark?','What gets ruined because it holds on too hard?'],slow:['Who wishes something would take longer?','Who\'s in a hurry all day and hates it?','What gets better if you wait for it?'],small:['Who has no room?','Who only needs one?','Who\'d carry it if it fit in a pocket?'],loud:['Who can\'t hear the normal one?','Who needs to be noticed from across the street?','Where is everything else too quiet?'],plain:['Who\'s tired of all the buttons?','Who wants to add their own part?','Who has to teach it to somebody in a minute?'],odd:['Who collects things like this?','Who\'d laugh, and then ask for another one?','What else in the world does that?']};
+const preg=(a,b,c,d)=>{const L=[...Q[b]];if(b==='weak')L.push('Who loses their place in a book every Sunday?');L.push(d<5?`You've shown it to ${d}. Who are the next five, and which of them has a different job from yours?`:'Of the people you showed, who tilted their head?');L.push(c?`Could you give ${a} to somebody for a week, and not explain it?`:`What would make ${a} do the same strange thing twice?`);return L.slice(0,6);};
+const dice=(c,d)=>!c?'It isn\'t a jar of anything yet. Find out what makes it change.':d<5?'It does something odd, and it does it every time. Hardly anybody knows, though.':'It does something odd every time, and people know. Now put one in their hands.';
+/*fin*/
+const $=i=>document.getElementById(i);const ve=()=>{const a=$('a').value.trim()||'it',c=+$('c').value,d=Math.max(0,+$('d').value||0);$('v').textContent=dice(c,d);$('p').innerHTML=preg(a,$('b').value,c,d).map(x=>`<p>${K.esc(x)}</p>`).join('');};['a','b','c','d'].forEach(i=>$(i).oninput=ve);ve();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.mnopedia.org/thing/post-it-notes" target="_blank" rel="noopener">Minnesota Historical Society, Post-it Notes</a>. It asks questions. The idea's still yours, and most jars are just jars.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

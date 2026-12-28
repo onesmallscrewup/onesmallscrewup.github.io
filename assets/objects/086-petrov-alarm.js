@@ -1,0 +1,8 @@
+// A cold war console with one big red word, five blips and a telephone.
+export default { n: "A cold war console with one big red word, five blips and a telephone", de: "one", a: "five", d: "missiles on the screen", v: t => String(Math.round(5*t)), cam: { yaw: -.35, alto: .28, dist: 15, y: 2.2 },
+  crea(kit) {
+    const { g, std, caja, cil, esf, toro, grupo, tex, cara, F } = kit;
+    caja(9.6,.3,5,'oscuro',0,-.15,0,.05);const G=std('#6E7F74',.2,.6);caja(7,1.6,2.2,G,0,.8,0,.08);const k=grupo(0,1.6,.1);k.rotation.x=-.3;caja(7,.2,1.6,G,0,.05,.5,.04,k);for(let i=0;i<16;i++)cil(.12,.12,.12,i===5?'rojo':i%3?'hueso':'negro',-3+(i%8)*.62,.2,.25+Math.floor(i/8)*.5,k);caja(6.4,3.6,1,G,0,3.7,-.8,.16);const m=tex(700,380,()=>{});cara(5.6,3.04,m,0,3.7,-.28,g,{emissive:'#fff',emissiveMap:m,emissiveIntensity:.9});
+    const p=grupo(3.9,.05,1.3);caja(1.3,.5,1.3,'rojo',0,.25,0,.14,p);toro(.3,.07,'blanco',0,.55,.1,p).rotation.x=Math.PI/2;const h=grupo(0,.75,-.2,p);const q=cil(.12,.12,1.5,'rojoM',0,.1,0,h);q.rotation.z=Math.PI/2;for(const s of[-1,1])esf(.24,'rojoM',s*.75,0,0,h);let z=-1;
+    return t=>{const n=Math.round(5*t);if(n!==z){z=n;m.pinta((x,w,H)=>{x.fillStyle='#04140B';x.fillRect(0,0,w,H);x.strokeStyle='#1E6B41';x.lineWidth=2;for(let i=1;i<7;i++){x.beginPath();x.arc(110,H-30,i*96,-Math.PI,0);x.stroke();}for(let i=0;i<n;i++){x.fillStyle='#8CFFB4';const a=250+i*78,b=230-Math.abs(i-2)*20;x.beginPath();x.moveTo(a,b-22);x.lineTo(a+12,b+14);x.lineTo(a-12,b+14);x.fill();}x.fillStyle=n?'#FF4A3E':'#2F8F58';x.font=F(74,700);x.textAlign='center';x.fillText(n?'LAUNCH':'QUIET',w/2,340);});}h.position.y=.75+(t>.6?Math.abs(Math.sin(performance.now()/70))*.06:0);h.rotation.z=t>.6?Math.sin(performance.now()/50)*.04:0;};
+  } };

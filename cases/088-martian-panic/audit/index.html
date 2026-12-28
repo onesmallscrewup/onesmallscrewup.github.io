@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Many, Out of How Many?: Is that a lot of people? · One Small Screwup</title>
+<meta name="description" content="Paste a headline and answer four short questions. It writes it again, the way it should have been.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/088-martian-panic/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="How Many, Out of How Many?"><meta property="og:description" content="Paste a headline and answer four short questions. It writes it again, the way it should have been.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/088-martian-panic/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>How Many, Out of How Many?</span></p>
+<h1 class="d">Is that a lot of people?</h1><p>Paste a headline and answer four short questions. It writes it again, the way it should have been.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fo{display:grid;gap:18px}.fo label{display:grid;gap:6px;font-weight:600}.nu{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(max-width:620px){.nu{grid-template-columns:1fr}}.ti{font-family:Georgia,serif;font-weight:700;font-size:clamp(24px,4vw,42px);line-height:1.12;border-top:4px double var(--txt);border-bottom:4px double var(--txt);padding:18px 0;margin:24px 0 14px;text-wrap:balance}.pu svg{width:100%;max-width:520px;display:block}</style>
+<section class="panel pu"><div class="fo"><label>Paste a headline<input class="inp" id="h" maxlength="140" value="Radio listeners in panic, taking war drama as fact"></label><div class="nu"><label>How many people did it?<input class="inp" id="a" type="number" min="0" placeholder="I can't tell"></label><label>Out of how many?<input class="inp" id="b" type="number" min="1" placeholder="I can't tell"></label></div><div class="nu"><label>Who told them?<select class="inp" id="c"><option value="0">It doesn't say</option><option value="1">Somebody who heard about it</option><option value="2">Somebody who was there</option><option value="3">Somebody who counted</option></select></label><label>Who'd like it to be true?<input class="inp" id="d" maxlength="50" placeholder="The other newspaper, a rival, me"></label></div></div><p class="ti" id="t" aria-live="polite"></p><svg id="s" viewBox="0 0 520 210" role="img" aria-label="A hundred windows"></svg><p class="ver" id="v"></p></section>
+<script>
+/*motor*/
+const escribe=x=>{const q=['nobody says who told them','says somebody who heard about it','says somebody who was there','says somebody who counted'][x.c],n=x.a>0&&x.b>=x.a?x.a/x.b:null;const c=n==null?(x.a>0?`${x.a.toLocaleString('en-US')} people, out of nobody knows how many`:'Some people'):`${x.a.toLocaleString('en-US')} out of ${x.b.toLocaleString('en-US')}`;return {n,t:`${c}: "${x.h||'a headline'}," ${q}`,v:(n==null?'Without both numbers, all you\'ve got is a story. ':n<.01?'That\'s fewer than one window in a hundred. ':n<.1?'It happened, and it wasn\'t everybody. ':'That\'s a lot of people. ')+(x.d?`And it's good for ${x.d}, so look twice.`:'Now ask who\'d like it to be true.')};};
+/*fin*/
+const $=i=>document.getElementById(i);const ve=()=>{const r=escribe({h:$('h').value.trim(),a:+$('a').value,b:+$('b').value,c:+$('c').value,d:$('d').value.trim()});$('t').textContent=r.t;$('v').textContent=r.v;const k=r.n==null?0:Math.round(r.n*100);let o='';for(let i=0;i<100;i++){const x=(i%20)*26+3,y=Math.floor(i/20)*41+4,z=(i*37)%100<k;o+=`<rect x="${x}" y="${y}" width="18" height="30" fill="${z?'var(--yel)':'var(--bg)'}" stroke="var(--line2)" stroke-width="2"/>`;}$('s').innerHTML=o;};['h','a','b','c','d'].forEach(i=>$(i).oninput=ve);ve();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://slate.com/culture/2013/10/orson-welles-war-of-the-worlds-panic-myth-the-infamous-radio-broadcast-did-not-cause-a-nationwide-hysteria.html" target="_blank" rel="noopener">Slate, 2013, The Myth of the War of the Worlds Panic</a>. It can't check whether a story is true. It shows you what's missing from the headline.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

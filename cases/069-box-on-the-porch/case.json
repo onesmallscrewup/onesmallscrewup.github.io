@@ -1,0 +1,156 @@
+{
+ "num": "069",
+ "slug": "069-box-on-the-porch",
+ "titulo": "Don't Scan the Card in the Box",
+ "gancho": "There's a box on your porch. You didn't order anything.",
+ "resumen": "A box turns up with your name on it and a ring inside. The porch is made up. The box isn't: it's called brushing, and postal inspectors warn about it. The ring is harmless. The little card with the square code is the part that bites.",
+ "fecha": "Fiction. The package is real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Codes",
+  "Fiction"
+ ],
+ "herramienta": "Where Does It Go?",
+ "costo": {
+  "v": "$1.99",
+  "l": "and the password you use for everything"
+ },
+ "numeros": [
+  {
+   "v": "6",
+   "l": "layers in the box, and one bites"
+  },
+  {
+   "v": "1 code",
+   "l": "you can't read before you scan it",
+   "rojo": true
+  },
+  {
+   "v": "$1.99",
+   "l": "\"for delivery\""
+  },
+  {
+   "v": "5 stars",
+   "l": "on a review you never wrote"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The porch",
+   "d": "A box with your middle name, and an old phone number."
+  },
+  {
+   "t": "The ring",
+   "d": "It's yours to keep. That's the law."
+  },
+  {
+   "t": "The card",
+   "d": "\"Scan to see who it's from.\"",
+   "rojo": true
+  },
+  {
+   "t": "The page",
+   "d": "Name, email, password, and a dollar ninety-nine."
+  },
+  {
+   "t": "The website",
+   "d": "Five stars, signed by you.",
+   "rojo": true
+  }
+ ],
+ "leccion": "You can keep the ring. Leave the card alone. These seven days are for what's already in your file.",
+ "reto": [
+  {
+   "area": "The link",
+   "icon": "lock",
+   "txt": "Take a link apart before you open it.",
+   "url": "audit/",
+   "enlace": "Open the link reader"
+  },
+  {
+   "area": "That password",
+   "icon": "lock",
+   "txt": "Change the one you use for everything.",
+   "tool": "passwords"
+  },
+  {
+   "area": "Your own name",
+   "icon": "people",
+   "txt": "Search your name in quotes, with your street."
+  },
+  {
+   "area": "Your credit",
+   "icon": "card",
+   "txt": "Get your free credit report.",
+   "url": "https://www.annualcreditreport.com/",
+   "enlace": "Open the official page"
+  },
+  {
+   "area": "The reviews",
+   "icon": "audit",
+   "txt": "Look for reviews with your name on them."
+  },
+  {
+   "area": "The parking meter",
+   "icon": "car",
+   "txt": "Type the address yourself instead of scanning."
+  },
+  {
+   "area": "Two bucks",
+   "icon": "card",
+   "txt": "Look for a small charge you don't recognize.",
+   "tool": "subscriptions"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Where does this link really go?",
+   "nombre": "Where Does It Go?",
+   "desc": "Paste any address and see which part to read. Nothing gets opened.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "U.S. Postal Inspection Service",
+   "grupo": "record",
+   "para": "Know what this box is",
+   "nombre": "Brushing scam",
+   "desc": "What it means, and what to do with it.",
+   "url": "https://www.uspis.gov/news/scam-article/brushing-scam"
+  },
+  {
+   "tipo": "FBI",
+   "grupo": "record",
+   "para": "Read the warning about the card",
+   "nombre": "QR codes in unsolicited packages",
+   "desc": "Why the code is the dangerous part.",
+   "url": "https://www.ic3.gov/PSA/2025/PSA250731"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "deeper",
+   "para": "Keep what you didn't order",
+   "nombre": "Unordered merchandise",
+   "desc": "You don't owe anybody a thing.",
+   "url": "https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "U.S. Postal Inspection Service, Brushing scam",
+   "url": "https://www.uspis.gov/news/scam-article/brushing-scam"
+  },
+  {
+   "nombre": "FBI, QR codes in unsolicited packages",
+   "url": "https://www.ic3.gov/PSA/2025/PSA250731"
+  },
+  {
+   "nombre": "Federal Trade Commission, Unordered merchandise",
+   "url": "https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products"
+  }
+ ],
+ "fallo": "quiet"
+}

@@ -1,0 +1,154 @@
+{
+ "num": "074",
+ "slug": "074-cottingley-fairies",
+ "titulo": "Five Fairy Photos Fooled the Man Who Wrote Sherlock Holmes",
+ "gancho": "Real or fake?",
+ "resumen": "In 1917 two cousins in Yorkshire photographed fairies by a stream. An expert found no trick in the photo, and Arthur Conan Doyle told the world they were real. They were paper cutouts standing on hatpins. The expert had checked the photo, and nobody had checked the garden.",
+ "fecha": "1917 to 1983",
+ "grupo": "War and false alarms",
+ "ano": 1917,
+ "temas": [
+  "Checks",
+  "Signatures"
+ ],
+ "herramienta": "Stamp It",
+ "costo": {
+  "v": "66 years",
+  "l": "before anybody confessed"
+ },
+ "numeros": [
+  {
+   "v": "5",
+   "l": "photos"
+  },
+  {
+   "v": "2",
+   "l": "cousins, 16 and 9 years old"
+  },
+  {
+   "v": "0",
+   "l": "people who asked to see the bedroom",
+   "rojo": true
+  },
+  {
+   "v": "66 years",
+   "l": "until they said it in print"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1917",
+   "d": "Elsie borrows her father's camera. He says it's cardboard."
+  },
+  {
+   "t": "1919",
+   "d": "Her mother shows the prints after a lecture."
+  },
+  {
+   "t": "The expert",
+   "d": "\"What was in front of the camera.\" He's right.",
+   "rojo": true
+  },
+  {
+   "t": "Christmas 1920",
+   "d": "Conan Doyle publishes them."
+  },
+  {
+   "t": "1983",
+   "d": "The cousins confess to four. Frances never gives up the fifth."
+  }
+ ],
+ "leccion": "It was a straight picture of what was in front of the camera. These seven days are for asking what was in front of it.",
+ "reto": [
+  {
+   "area": "The stamp",
+   "icon": "audit",
+   "txt": "Ten pictures. Real, or cardboard?",
+   "url": "audit/",
+   "enlace": "Open the pictures"
+  },
+  {
+   "area": "What was in front of it?",
+   "icon": "cloud",
+   "txt": "Ask it about one video today."
+  },
+  {
+   "area": "Look for the pin",
+   "icon": "audit",
+   "txt": "Find the thing holding up a story you like.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "Who says so?",
+   "icon": "people",
+   "txt": "Count how many experts said no.",
+   "tool": "review-report"
+  },
+  {
+   "area": "Search the picture",
+   "icon": "lock",
+   "txt": "Run one photo through an image search."
+  },
+  {
+   "area": "You want it to be true",
+   "icon": "people",
+   "txt": "Name one thing you hope is real."
+  },
+  {
+   "area": "Your own fairy",
+   "icon": "people",
+   "txt": "Tell somebody what you got away with.",
+   "tool": "oops-message"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Real, or cardboard?",
+   "nombre": "Stamp It",
+   "desc": "Ten pictures and one stamp. The real ones look terrible.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Project Gutenberg",
+   "grupo": "record",
+   "para": "Read Conan Doyle defending them",
+   "nombre": "The Coming of the Fairies",
+   "desc": "His whole book, with the letter about the waterfall.",
+   "url": "https://www.gutenberg.org/ebooks/47506"
+  },
+  {
+   "tipo": "National Science and Media Museum",
+   "grupo": "record",
+   "para": "See the cameras",
+   "nombre": "Cottingley Fairies",
+   "desc": "The museum that keeps the photos.",
+   "url": "https://www.scienceandmediamuseum.org.uk/about-us/press-office/museum-acquires-final-camera-cottingley-fairies-story"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "Follow the confession",
+   "nombre": "Cottingley Fairies",
+   "desc": "The experts, the letters and the fifth photo.",
+   "url": "https://en.wikipedia.org/wiki/Cottingley_Fairies"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Project Gutenberg, The Coming of the Fairies",
+   "url": "https://www.gutenberg.org/ebooks/47506"
+  },
+  {
+   "nombre": "National Science and Media Museum, Cottingley Fairies",
+   "url": "https://www.scienceandmediamuseum.org.uk/about-us/press-office/museum-acquires-final-camera-cottingley-fairies-story"
+  },
+  {
+   "nombre": "Cottingley Fairies, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Cottingley_Fairies"
+  }
+ ],
+ "fallo": "quiet"
+}

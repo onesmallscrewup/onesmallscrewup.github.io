@@ -1,0 +1,142 @@
+{
+ "num": "080",
+ "slug": "080-lottery-loophole",
+ "titulo": "They Beat the Lottery With Math",
+ "gancho": "A man reads the back of a lottery flyer. Nobody does that.",
+ "resumen": "In 2003 Jerry Selbee read a lottery flyer and saw that on certain weeks a one-dollar ticket was worth more than a dollar. He and his wife Marge bet for nine years, first in Michigan and then in Massachusetts, and their group won about 26 million dollars. The state knew.",
+ "fecha": "2003 to 2012",
+ "grupo": "Money and code",
+ "ano": 2003,
+ "temas": [
+  "Numbers",
+  "Money"
+ ],
+ "herramienta": "What's a Ticket Worth?",
+ "costo": {
+  "v": "$26 million",
+  "l": "won, from the back of a flyer"
+ },
+ "numeros": [
+  {
+   "v": "$50",
+   "l": "for three numbers on a roll-down week, instead of $5"
+  },
+  {
+   "v": "9 years",
+   "l": "with the hole printed on the flyer",
+   "rojo": true
+  },
+  {
+   "v": "$26 million",
+   "l": "won by the group, before the cost of the tickets"
+  },
+  {
+   "v": "40 cents",
+   "l": "of every dollar, for the state"
+  }
+ ],
+ "linea": [
+  {
+   "t": "2003",
+   "d": "Jerry reads the flyer in Evart, Michigan."
+  },
+  {
+   "t": "The first try",
+   "d": "He bets $2,200 and loses $50.",
+   "rojo": true
+  },
+  {
+   "t": "The second",
+   "d": "He bets $3,400 and gets $6,300 back."
+  },
+  {
+   "t": "2005",
+   "d": "Michigan ends the game. They drive to Massachusetts."
+  },
+  {
+   "t": "2012",
+   "d": "The game is closed."
+  }
+ ],
+ "leccion": "Somebody ought to read the back. These seven days are for the pages you clicked \"agree\" on.",
+ "reto": [
+  {
+   "area": "The ticket",
+   "icon": "card",
+   "txt": "Put in the odds and the prizes, and see what it's worth.",
+   "url": "audit/",
+   "enlace": "Open the machine"
+  },
+  {
+   "area": "The back",
+   "icon": "audit",
+   "txt": "Read the back of one thing in your wallet."
+  },
+  {
+   "area": "Which way does it point?",
+   "icon": "card",
+   "txt": "Find a rule that costs you money.",
+   "tool": "subscriptions"
+  },
+  {
+   "area": "More bets",
+   "icon": "cloud",
+   "txt": "Ask if doing it more makes it better, or just bigger.",
+   "tool": "downstream"
+  },
+  {
+   "area": "Tell your wife",
+   "icon": "people",
+   "txt": "Tell somebody about the money you're betting."
+  },
+  {
+   "area": "Keep the losers",
+   "icon": "lock",
+   "txt": "Save the papers that prove what you did."
+  },
+  {
+   "area": "Show me",
+   "icon": "people",
+   "txt": "Ask for the numbers, like Marge did.",
+   "tool": "six-eyes"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Is this ticket worth a dollar?",
+   "nombre": "What's a Ticket Worth?",
+   "desc": "Put in the price, the odds and the prizes. It tells you what a ticket is really worth.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "HuffPost Highline",
+   "grupo": "record",
+   "para": "Read the whole story",
+   "nombre": "The Lottery Hackers",
+   "desc": "Jerry, Marge, the barn and the students.",
+   "url": "https://highline.huffingtonpost.com/articles/en/lotto-winners/"
+  },
+  {
+   "tipo": "The Tech, 2012",
+   "grupo": "record",
+   "para": "Read what the state found",
+   "nombre": "The Cash WinFall report",
+   "desc": "What the inspector general wrote, from MIT's newspaper.",
+   "url": "https://thetech.com/2012/08/01/cashwinfall-v132-n30"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "HuffPost Highline, The Lottery Hackers",
+   "url": "https://highline.huffingtonpost.com/articles/en/lotto-winners/"
+  },
+  {
+   "nombre": "The Tech, 2012, The Cash WinFall report",
+   "url": "https://thetech.com/2012/08/01/cashwinfall-v132-n30"
+  }
+ ],
+ "fallo": "luck"
+}

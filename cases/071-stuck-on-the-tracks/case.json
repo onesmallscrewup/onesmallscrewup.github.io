@@ -1,0 +1,154 @@
+{
+ "num": "071",
+ "slug": "071-stuck-on-the-tracks",
+ "titulo": "Stuck on the Train Tracks. What Do You Do First?",
+ "gancho": "Your car just died. You're parked on a railroad track.",
+ "resumen": "Your car dies on a crossing in Iowa, with a train four miles off and a birthday cake on the seat. The car and the cake are made up. The blue sign is real: every public crossing has one, with a phone number that goes to the railroad and a code that says exactly where you are.",
+ "fecha": "Fiction. The blue sign is real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Signals",
+  "Fiction"
+ ],
+ "herramienta": "Find the Blue Sign",
+ "costo": {
+  "v": "One car",
+  "l": "and nobody in it"
+ },
+ "numeros": [
+  {
+   "v": "About a mile",
+   "l": "for a freight train to stop from 55"
+  },
+  {
+   "v": "4 miles",
+   "l": "away when your car dies",
+   "rojo": true
+  },
+  {
+   "v": "1 blue sign",
+   "l": "on every public crossing in the country"
+  },
+  {
+   "v": "5",
+   "l": "choices, and one that nobody says out loud"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Four miles",
+   "d": "The car won't start. You get out."
+  },
+  {
+   "t": "2.6 miles",
+   "d": "You leave it, instead of pushing."
+  },
+  {
+   "t": "1.9 miles",
+   "d": "You look for the little blue sign.",
+   "rojo": true
+  },
+  {
+   "t": "1.4 miles",
+   "d": "The railroad is talking to the engineer."
+  },
+  {
+   "t": "Zero",
+   "d": "It stops. There's nobody in the car."
+  }
+ ],
+ "leccion": "The sign was at eye level the whole time. These seven days are for seeing the ones you drive past.",
+ "reto": [
+  {
+   "area": "The blue sign",
+   "icon": "car",
+   "txt": "Find it in four seconds. Then find it in the rain.",
+   "url": "audit/",
+   "enlace": "Open the street"
+  },
+  {
+   "area": "Your crossing",
+   "icon": "car",
+   "txt": "Take a picture of the blue sign nearest your house.",
+   "url": "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/emergency-notification",
+   "enlace": "See the sign"
+  },
+  {
+   "area": "Room on the other side",
+   "icon": "car",
+   "txt": "Don't cross until there's space for your whole car."
+  },
+  {
+   "area": "Say it out loud",
+   "icon": "people",
+   "txt": "Tell whoever rides with you: out, away, blue sign."
+  },
+  {
+   "area": "Where am I?",
+   "icon": "cloud",
+   "txt": "Find out how your phone shows your exact location."
+  },
+  {
+   "area": "The other signs",
+   "icon": "audit",
+   "txt": "Read one sign you pass every day.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Who told you?",
+   "icon": "people",
+   "txt": "Teach it to one new driver."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Can you find it in four seconds?",
+   "nombre": "Find the Blue Sign",
+   "desc": "A street full of signs, and one that calls the railroad. Then it starts to rain.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Federal Railroad Administration",
+   "grupo": "record",
+   "para": "Learn what the blue sign does",
+   "nombre": "Emergency Notification System",
+   "desc": "The phone number and the crossing code.",
+   "url": "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/emergency-notification"
+  },
+  {
+   "tipo": "Operation Lifesaver",
+   "grupo": "deeper",
+   "para": "Know what to do if you stall",
+   "nombre": "Driving safety tips",
+   "desc": "Out, away, and toward the train at an angle.",
+   "url": "https://oli.org/safety-near-trains/driving-safely-near-tracks"
+  },
+  {
+   "tipo": "U.S. Department of Transportation",
+   "grupo": "deeper",
+   "para": "See why a train can't stop for you",
+   "nombre": "Stop. Trains Can't.",
+   "desc": "How long it takes, and what the engineer sees.",
+   "url": "https://www.transportation.gov/stop-trains-cant"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Federal Railroad Administration, Emergency Notification System",
+   "url": "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/emergency-notification"
+  },
+  {
+   "nombre": "Operation Lifesaver, Driving safety tips",
+   "url": "https://oli.org/safety-near-trains/driving-safely-near-tracks"
+  },
+  {
+   "nombre": "U.S. Department of Transportation, Stop. Trains Can't.",
+   "url": "https://www.transportation.gov/stop-trains-cant"
+  }
+ ],
+ "fallo": "warn"
+}

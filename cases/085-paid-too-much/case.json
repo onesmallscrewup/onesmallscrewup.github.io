@@ -1,0 +1,144 @@
+{
+ "num": "085",
+ "slug": "085-paid-too-much",
+ "titulo": "The Check Was Too Big. That Was the Trick.",
+ "gancho": "You sold a table for six hundred. The check says twenty-six.",
+ "resumen": "Ray sells a table for 600 dollars and gets a check for 2,600. He waits until the bank says the money's available, and sends back the extra. Ray's made up. The gap isn't: banks have to let you use the money in days, and finding out that a check is fake can take weeks.",
+ "fecha": "Fiction. The check trick is real.",
+ "grupo": "Money and code",
+ "ano": 2027,
+ "temas": [
+  "Banking",
+  "Fiction"
+ ],
+ "herramienta": "The Check Calendar",
+ "costo": {
+  "v": "$1,950",
+  "l": "sent to a mover who never came"
+ },
+ "numeros": [
+  {
+   "v": "Available",
+   "l": "isn't the same word as good",
+   "rojo": true
+  },
+  {
+   "v": "Days",
+   "l": "until you can spend it"
+  },
+  {
+   "v": "Weeks",
+   "l": "until a fake one comes back"
+  },
+  {
+   "v": "$2,600",
+   "l": "he owes, for a table he still has"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Friday",
+   "d": "A $2,600 check for a $600 table.",
+   "rojo": true
+  },
+  {
+   "t": "Tuesday",
+   "d": "\"Funds available.\" He sends $1,950.",
+   "rojo": true
+  },
+  {
+   "t": "Thursday",
+   "d": "Nobody comes for the table."
+  },
+  {
+   "t": "A week and a half later",
+   "d": "The check comes back, all of it."
+  },
+  {
+   "t": "By Christmas",
+   "d": "His neighbors own a lot of birdhouses."
+  }
+ ],
+ "leccion": "Nobody real pays you and then asks for change. These seven days are for being nice, and slow.",
+ "reto": [
+  {
+   "area": "The calendar",
+   "icon": "card",
+   "txt": "Put in the day you got the check.",
+   "url": "audit/",
+   "enlace": "Open the calendar"
+  },
+  {
+   "area": "Available",
+   "icon": "card",
+   "txt": "Ask your bank what the word means.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The right amount",
+   "icon": "people",
+   "txt": "Practice saying: send me one for the right amount."
+  },
+  {
+   "area": "First job",
+   "icon": "people",
+   "txt": "Tell somebody who's looking for work."
+  },
+  {
+   "area": "Their own number",
+   "icon": "lock",
+   "txt": "Look up the bank yourself.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "Too polite",
+   "icon": "flame",
+   "txt": "Decide what you never do quickly.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The word",
+   "icon": "audit",
+   "txt": "Find a word on a screen that you've never checked.",
+   "tool": "looks-good"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Is it your money yet?",
+   "nombre": "The Check Calendar",
+   "desc": "Put in the day you got the check. It shows what you can spend, and what could still come back.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "record",
+   "para": "See how the gap works",
+   "nombre": "Fake checks",
+   "desc": "Why you're the one who owes the money.",
+   "url": "https://consumer.ftc.gov/articles/how-spot-avoid-report-fake-check-scams"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "deeper",
+   "para": "Report it",
+   "nombre": "ReportFraud.ftc.gov",
+   "desc": "Call your bank first.",
+   "url": "https://reportfraud.ftc.gov/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Federal Trade Commission, Fake checks",
+   "url": "https://consumer.ftc.gov/articles/how-spot-avoid-report-fake-check-scams"
+  },
+  {
+   "nombre": "Federal Trade Commission, ReportFraud.ftc.gov",
+   "url": "https://reportfraud.ftc.gov/"
+  }
+ ],
+ "fallo": "words"
+}

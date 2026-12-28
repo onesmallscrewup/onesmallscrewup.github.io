@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Lamp: Where does your brain put the light? · One Small Screwup</title>
+<meta name="description" content="Drag the lamp until the dress looks right to you. Then hand it to somebody else.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/072-the-dress/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Lamp"><meta property="og:description" content="Drag the lamp until the dress looks right to you. Then hand it to somebody else.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/072-the-dress/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Lamp</span></p>
+<h1 class="d">Where does your brain put the light?</h1><p>Drag the lamp until the dress looks right to you. Then hand it to somebody else.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.pl svg{width:100%;max-width:560px;display:block;margin:0 auto;border-radius:12px;touch-action:none}.wi{display:grid;gap:8px;max-width:560px;margin:16px auto 0}.wi input{width:100%;accent-color:var(--red)}.wi span{display:flex;justify-content:space-between}#v{min-height:3em}.ca{display:flex;flex-wrap:wrap;gap:10px}#l{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}</style>
+<section class="panel pl"><svg id="s" viewBox="0 0 560 460" role="img" aria-label="A striped dress under a light you can change"></svg><div class="wi"><label for="r">Move the light until the dress looks right to you</label><input type="range" id="r" min="0" max="100" value="50"><span class="note"><span>Yellow lamp</span><span>Blue shade</span></span></div><p class="ver" id="v" aria-live="polite"></p><div class="ca"><button class="btn y" type="button" id="g">That's what I see</button></div><div id="l"></div></section>
+<script>
+/*motor*/
+// la foto no cambia (azul lavado y café); lo que cambia es la luz que el cerebro le resta
+const FOTO=[[137,148,190],[112,92,58]];
+const luz=v=>{const t=v/100;return [255-(255-150)*t,214+(182-214)*t+0,120+(255-120)*t];};
+const tela=(c,v)=>{const l=luz(v),m=(l[0]+l[1]+l[2])/3;return c.map((x,i)=>Math.round(Math.max(0,Math.min(255,(x*m/l[i])*(v>50?1+(v-50)/130:1-(50-v)/95)))));};
+const nombre=v=>v<40?'blue and black':v>60?'white and gold':'right in the middle';
+/*fin*/
+const $=i=>document.getElementById(i),hex=c=>`rgb(${c.join(',')})`;let L=[];
+const pon=()=>{const v=+$('r').value,a=hex(tela(FOTO[0],v)),b=hex(tela(FOTO[1],v)),l=luz(v).map(Math.round);let o=`<rect width="560" height="460" fill="rgb(${l.map(x=>Math.round(x*.55+90))})"/><circle cx="${60+v*4.4}" cy="46" r="70" fill="rgb(${l})" opacity=".55"/><circle cx="${60+v*4.4}" cy="46" r="22" fill="#fff"/><clipPath id="d"><path d="M218 70L246 58Q280 84 314 58L342 70L372 160L340 172L334 214Q392 330 402 434Q280 456 158 434Q168 330 226 214L220 172L188 160Z"/></clipPath><g clip-path="url(#d)"><rect width="560" height="460" fill="${a}"/>`;for(let i=0;i<9;i++)o+=`<path d="M140 ${92+i*42}Q280 ${108+i*44} 420 ${92+i*42}v${11+i}Q280 ${120+i*45} 140 ${103+i*43}Z" fill="${b}"/>`;$('s').innerHTML=o+'</g>';$('v').textContent=v<40?'Your brain says there\'s a yellow lamp. Take the yellow out, and it\'s blue and black.':v>60?'Your brain says it\'s in blue shade. Take the blue out, and it\'s white and gold.':'This is close to what\'s really in the picture: pale blue and brown.';};
+$('r').oninput=pon;$('g').onclick=()=>{L.push(+$('r').value);$('l').innerHTML=L.map((v,i)=>`<span class="chip ok">Person ${i+1}: ${nombre(v)}</span>`).join('');$('v').textContent=L.length<2?'Now hand it to somebody, and don\'t tell them where you stopped.':Math.abs(L.at(-1)-L.at(-2))>25?'You two are looking at the same picture. Ask them what it looks like from there.':'You\'re close. Try somebody who gets up at a different hour.';$('r').value=50;};pon();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.cell.com/current-biology/fulltext/S0960-9822(15)00535-7" target="_blank" rel="noopener">Current Biology, 2015, Striking individual differences in color perception</a>. This is our own painting of a dress, with the same trick as the photo. The real picture belongs to the person who took it.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

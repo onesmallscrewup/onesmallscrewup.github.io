@@ -1,0 +1,7 @@
+// A contract with three signatures, one of them being crossed out, next to a small pile of bills.
+export default { n: "A contract with three signatures, one of them being crossed out, next to a small pile of bills", de: "ten percent", a: "$800", d: "of the company, his", v: t => (10*(1-t)).toFixed(0)+'%', cam: { yaw: -.35, alto: .7, dist: 14, y: .8 },
+  crea(kit) {
+    const { std, sm, lp, caja, cil, grupo, tex, cara, F } = kit;
+    caja(9.6,.3,6.4,'madera',0,-.15,0,.06);const m=tex(700,900,()=>{});const h=grupo(-1.4,.06,0);h.rotation.set(-Math.PI/2,0,.08);cara(4.2,5.4,m,0,0,0,h);const p=grupo(1,.3,1.6);cil(.09,.09,2.6,'negro',0,1.2,0,p);cil(.09,.01,.4,'laton',0,-.3,0,p);p.rotation.z=-.7;const B=[];for(let i=0;i<8;i++){const b=caja(2,.07,.9,i%2?'verde':std('#8DAE86',0,.8),3,.05+i*.08,.6+(i%3)*.05,.01);b.rotation.y=(i%3-1)*.08;B.push(b);}caja(.5,.09,.92,'rojo',3,.7,.6,.01);let z=-1;
+    return t=>{const k=Math.round(sm(.1,.7,t)*20)/20;if(k!==z){z=k;m.pinta((x,w,h)=>{x.fillStyle='#F6F0DF';x.fillRect(0,0,w,h);x.fillStyle='#B9AF98';for(let i=0;i<11;i++)x.fillRect(80,150+i*34,i%4===3?320:540,8);x.fillStyle='#222';x.font=F(44,700);x.textAlign='center';x.fillText('AGREEMENT',w/2,96);x.strokeStyle='#1E3A78';x.lineWidth=6;[0,1,2].forEach(j=>{x.beginPath();for(let i=0;i<60;i++)x.lineTo(100+i*7,620+j*92+Math.sin(i*.8+j*2)*20*Math.sin(i*.17+j));x.stroke();});x.strokeStyle='#E5261F';x.lineWidth=16;x.beginPath();x.moveTo(80,806);x.lineTo(80+470*k,790);if(k>0)x.stroke();});}B.forEach((b,i)=>b.visible=t>i/9);p.position.x=lp(-2.6,1.2,k);};
+  } };

@@ -1,0 +1,9 @@
+// A clear wallet on a counter with a key, a shopping list and bills that slide in.
+export default { n: "A clear wallet on a counter with a key, a shopping list and bills that slide in", de: "empty", a: "$94", d: "out of 100 come back", v: t => String(Math.round(t<.5?(40 + (51 - 40) * (t*2)):(51 + (72 - 51) * (t*2-1)))), cam: { yaw: -.3, alto: .7, dist: 13, y: .6 },
+  crea(kit) {
+    const { sm, lp, caja, toro, grupo, tex, cara, F } = kit;
+    caja(9.6,.3,6,'madera',0,-.15,0,.06);const w=grupo(0,0,0);caja(5.4,.06,3.6,'vidrio',0,.06,0,.03,w);for(const z of[-1.78,1.78])caja(5.4,.5,.07,'acero',0,.28,z,.02,w);for(const x of[-2.68,2.68])caja(.07,.5,3.6,'acero',x,.28,0,.02,w);
+    const m=tex(260,340,(x,a,b)=>{x.fillStyle='#FFFDF4';x.fillRect(0,0,a,b);x.fillStyle='#2B3A67';x.font=F(38);['milk','bread','pasta','bananas'].forEach((s,i)=>x.fillText(s,30,76+i*66));});const l=cara(1.5,1.96,m,-1.7,.16,.4);l.rotation.set(-Math.PI/2,0,.12);const c=tex(300,180,(x,a,b)=>{x.fillStyle='#fff';x.fillRect(0,0,a,b);x.fillStyle='#111';x.font=F(34,700);x.fillText('B. Smith',26,70);x.fillStyle='#A9ACB2';x.fillRect(26,96,190,9);x.fillRect(26,122,140,9);});for(let i=0;i<3;i++){const q=cara(1.5,.9,c,.2+i*.1,.13+i*.03,1-i*.1);q.rotation.set(-Math.PI/2,0,-.1*i);}
+    const k=grupo(1.7,.25,.9);toro(.3,.09,'rojo',0,0,0,k).rotation.x=Math.PI/2;caja(1,.09,.13,'rojo',.7,0,0,.02,k);for(const x of[.95,1.12])caja(.09,.09,.22,'rojo',x,0,.12,.01,k);k.rotation.y=.6;const d=tex(400,180,(x,a,b)=>{x.fillStyle='#A9C49F';x.fillRect(0,0,a,b);x.strokeStyle='#3F5F3A';x.lineWidth=8;x.strokeRect(14,14,a-28,b-28);x.beginPath();x.arc(a/2,b/2,46,0,7);x.stroke();x.fillStyle='#3F5F3A';x.font=F(46,700);x.fillText('$',36,72);x.fillText('$',330,140);});const B=[0,1,2,3].map(i=>{const q=cara(2.6,1.16,d,0,0,0);q.rotation.set(-Math.PI/2,0,.06*i);return q;});
+    return t=>B.forEach((q,i)=>{const u=sm(i*.22,i*.22+.3,t);q.position.set(lp(5.5,.5+i*.14,u),.24+i*.05,-.95+i*.1);q.visible=u>0;});
+  } };

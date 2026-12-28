@@ -1,0 +1,142 @@
+{
+ "num": "084",
+ "slug": "084-counting-horse",
+ "titulo": "The Horse That Could Count",
+ "gancho": "This horse can do fractions. Go ahead, ask him something.",
+ "resumen": "In 1904 a Berlin horse named Hans answered math questions by tapping his foot, and thirteen experts signed that there was no trick. A student named Oskar Pfungst found the answer: Hans was reading tiny movements in whoever asked. It's one reason good tests hide the answer from the person asking.",
+ "fecha": "1904 to 1907",
+ "grupo": "Nature and medicine",
+ "ano": 1904,
+ "temas": [
+  "Animals",
+  "Tests"
+ ],
+ "herramienta": "Which Way Did You Lean?",
+ "costo": {
+  "v": "4 years",
+  "l": "of lessons, and he learned something else"
+ },
+ "numeros": [
+  {
+   "v": "50 of 56",
+   "l": "right when he could see the person"
+  },
+  {
+   "v": "2 of 35",
+   "l": "right with blinders on",
+   "rojo": true
+  },
+  {
+   "v": "13",
+   "l": "experts who signed: no tricks"
+  },
+  {
+   "v": "About 1/5 mm",
+   "l": "of head movement was enough"
+  }
+ ],
+ "linea": [
+  {
+   "t": "About 1900",
+   "d": "A retired teacher starts lessons with his horse."
+  },
+  {
+   "t": "September 1904",
+   "d": "Thirteen experts sign. No tricks.",
+   "rojo": true
+  },
+  {
+   "t": "The cards",
+   "d": "If nobody knows the answer, neither does Hans."
+  },
+  {
+   "t": "The blinders",
+   "d": "Two right out of thirty-five."
+  },
+  {
+   "t": "After",
+   "d": "Pfungst does the horse's part, and people fall for him too."
+  }
+ ],
+ "leccion": "He hadn't been studying math. He'd been studying us. These seven days are for asking without leaning.",
+ "reto": [
+  {
+   "area": "The questions",
+   "icon": "audit",
+   "txt": "Answer a few. It shows you which way it leaned.",
+   "url": "audit/",
+   "enlace": "Open the questions"
+  },
+  {
+   "area": "Write yours first",
+   "icon": "card",
+   "txt": "Put your answer face down before you ask.",
+   "tool": "one-line"
+  },
+  {
+   "area": "No eyebrows",
+   "icon": "people",
+   "txt": "Ask \"how does this look?\" and look away."
+  },
+  {
+   "area": "Somebody else asks",
+   "icon": "people",
+   "txt": "Have a person who doesn't care ask for you.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The dog",
+   "icon": "people",
+   "txt": "Say a word he knows in the wrong voice."
+  },
+  {
+   "area": "Try the trick",
+   "icon": "people",
+   "txt": "Count out loud and watch a chin."
+  },
+  {
+   "area": "You say yes",
+   "icon": "audit",
+   "txt": "Notice when you agreed with somebody's face.",
+   "tool": "looks-good"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Which way were you leaning?",
+   "nombre": "Which Way Did You Lean?",
+   "desc": "Plain questions, asked two ways. Then it shows you what the wording did.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Project Gutenberg",
+   "grupo": "record",
+   "para": "Read the student who worked it out",
+   "nombre": "Clever Hans, by Oskar Pfungst",
+   "desc": "The whole investigation, 1911.",
+   "url": "https://www.gutenberg.org/ebooks/33936"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "See what came of it",
+   "nombre": "Clever Hans",
+   "desc": "From a courtyard to double-blind tests.",
+   "url": "https://en.wikipedia.org/wiki/Clever_Hans"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Project Gutenberg, Clever Hans, by Oskar Pfungst",
+   "url": "https://www.gutenberg.org/ebooks/33936"
+  },
+  {
+   "nombre": "Clever Hans, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Clever_Hans"
+  }
+ ],
+ "fallo": "luck"
+}

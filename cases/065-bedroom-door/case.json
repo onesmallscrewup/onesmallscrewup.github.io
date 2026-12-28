@@ -1,0 +1,158 @@
+{
+ "num": "065",
+ "slug": "065-bedroom-door",
+ "titulo": "Your Bedroom Door: Open or Shut?",
+ "gancho": "You're going to bed. Is your door open or shut?",
+ "resumen": "Two roommates sleep on the same hallway. One leaves her door open and the other shuts hers. The roommates are made up, but the temperatures were measured in real houses that a lab burned on purpose: over 1,000 degrees with the door open, and about 100 with it closed.",
+ "fecha": "Fiction. The temperatures are real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Fire",
+  "Fiction"
+ ],
+ "herramienta": "Shut the Door",
+ "costo": {
+  "v": "900 degrees",
+  "l": "between two bedrooms on one hallway"
+ },
+ "numeros": [
+  {
+   "v": "Over 1,000 °F",
+   "l": "in a bedroom with the door open",
+   "rojo": true
+  },
+  {
+   "v": "About 100 °F",
+   "l": "in the same fire, with it closed"
+  },
+  {
+   "v": "3 minutes",
+   "l": "to get out now, or less"
+  },
+  {
+   "v": "17 minutes",
+   "l": "to get out, about forty years ago"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1:15 a.m.",
+   "d": "A spark behind the couch."
+  },
+  {
+   "t": "One minute",
+   "d": "The smoke goes up the stairs, to the open door.",
+   "rojo": true
+  },
+  {
+   "t": "2:30",
+   "d": "Priya wakes up. Her door is hot, and she leaves it shut."
+  },
+  {
+   "t": "Three minutes",
+   "d": "Dana gets to the floor, and kicks hers closed."
+  },
+  {
+   "t": "1:24 a.m.",
+   "d": "The fire trucks come. Both of them are out."
+  }
+ ],
+ "leccion": "It was the cheapest door in the house. These seven days are for the things that work only if you shut them.",
+ "reto": [
+  {
+   "area": "Your floor plan",
+   "icon": "flame",
+   "txt": "Put the fire somewhere and see which doors buy time.",
+   "url": "audit/",
+   "enlace": "Open the floor plan"
+  },
+  {
+   "area": "Tonight",
+   "icon": "lock",
+   "txt": "Shut the bedroom door before you go to sleep.",
+   "url": "https://fsri.org/programs/close-you-doze",
+   "enlace": "See the two bedrooms"
+  },
+  {
+   "area": "The alarm",
+   "icon": "flame",
+   "txt": "Press the button on every smoke alarm you have.",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+   "enlace": "Where they go"
+  },
+  {
+   "area": "Two ways out",
+   "icon": "people",
+   "txt": "Open a window you've never opened."
+  },
+  {
+   "area": "The tree",
+   "icon": "people",
+   "txt": "Agree on one place to meet outside.",
+   "url": "https://www.ready.gov/home-fires",
+   "enlace": "Make the plan"
+  },
+  {
+   "area": "The power strip",
+   "icon": "flame",
+   "txt": "Look behind the couch."
+  },
+  {
+   "area": "Recalls",
+   "icon": "car",
+   "txt": "Check whether something you own was recalled.",
+   "tool": "recalls"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Which doors buy you time?",
+   "nombre": "Shut the Door",
+   "desc": "Start a fire in any room, open and shut the doors, and run the clock.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "UL Fire Safety Research Institute",
+   "grupo": "record",
+   "para": "See both bedrooms after a fire",
+   "nombre": "Close Before You Doze",
+   "desc": "The tests behind the two temperatures.",
+   "url": "https://fsri.org/programs/close-you-doze"
+  },
+  {
+   "tipo": "U.S. Fire Administration",
+   "grupo": "deeper",
+   "para": "Draw your way out",
+   "nombre": "Home fire escape plans",
+   "desc": "Two ways out of every room, and a place to meet.",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/"
+  },
+  {
+   "tipo": "U.S. Fire Administration",
+   "grupo": "deeper",
+   "para": "Put the alarms in the right rooms",
+   "nombre": "Smoke alarms",
+   "desc": "How many, where, and when to replace them.",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "UL Fire Safety Research Institute, Close Before You Doze",
+   "url": "https://fsri.org/programs/close-you-doze"
+  },
+  {
+   "nombre": "U.S. Fire Administration, Home fire escape plans",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/"
+  },
+  {
+   "nombre": "U.S. Fire Administration, Smoke alarms",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"
+  }
+ ],
+ "fallo": "single"
+}

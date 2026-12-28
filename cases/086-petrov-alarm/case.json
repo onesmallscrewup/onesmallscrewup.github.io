@@ -1,0 +1,156 @@
+{
+ "num": "086",
+ "slug": "086-petrov-alarm",
+ "titulo": "The Computer Said Five Missiles",
+ "gancho": "The screen says five missiles. The phone's in his hand.",
+ "resumen": "Just after midnight on September 26, 1983, a Soviet computer told Stanislav Petrov that five American missiles were coming. He said it was a false alarm, and he wasn't sure. It was sunlight on high clouds. Experts still argue about what would have happened if he'd said yes.",
+ "fecha": "September 26, 1983",
+ "grupo": "War and false alarms",
+ "ano": 1983,
+ "temas": [
+  "Alarms",
+  "Missiles"
+ ],
+ "herramienta": "Your Shift",
+ "costo": {
+  "v": "23 minutes",
+  "l": "to find out if he was right"
+ },
+ "numeros": [
+  {
+   "v": "5",
+   "l": "missiles on the screen"
+  },
+  {
+   "v": "50-50",
+   "l": "is how sure he said he was",
+   "rojo": true
+  },
+  {
+   "v": "Nearly 30",
+   "l": "checks the alarm had passed"
+  },
+  {
+   "v": "23 minutes",
+   "l": "until he knew"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Past midnight",
+   "d": "One launch. A minute later, four more.",
+   "rojo": true
+  },
+  {
+   "t": "The checks",
+   "d": "The alarm passes every one, and fast."
+  },
+  {
+   "t": "The radar",
+   "d": "It sees nothing, but it's too soon."
+  },
+  {
+   "t": "The phone",
+   "d": "\"It's a false alarm.\""
+  },
+  {
+   "t": "23 minutes later",
+   "d": "Nothing comes. It was the sun."
+  }
+ ],
+ "leccion": "He asked two things: does this make sense, and who else can see it? These seven days are for the alarms that tell you not to think.",
+ "reto": [
+  {
+   "area": "Your shift",
+   "icon": "flame",
+   "txt": "Take the calls. Real, or false?",
+   "url": "audit/",
+   "enlace": "Open the console"
+  },
+  {
+   "area": "A clock on it",
+   "icon": "lock",
+   "txt": "Find a message that's rushing you, and wait."
+  },
+  {
+   "area": "Who else sees it?",
+   "icon": "people",
+   "txt": "Pick a second way to check.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "Too many alarms",
+   "icon": "cloud",
+   "txt": "Turn off one that's always wrong.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Why does he know?",
+   "icon": "people",
+   "txt": "Ask the person who built it.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "The form",
+   "icon": "audit",
+   "txt": "Write it down after, not during.",
+   "tool": "oops-message"
+  },
+  {
+   "area": "Too easy",
+   "icon": "audit",
+   "txt": "Double-check something that passed too fast.",
+   "tool": "looks-good"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Real, or false?",
+   "nombre": "Your Shift",
+   "desc": "The alarms come in, and there's a clock. You make the call.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "RFE/RL",
+   "grupo": "record",
+   "para": "Hear it from him",
+   "nombre": "The colonel who averted nuclear war",
+   "desc": "An interview, thirty years later.",
+   "url": "https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html"
+  },
+  {
+   "tipo": "BBC News, 2013",
+   "grupo": "record",
+   "para": "Read how sure he was",
+   "nombre": "The man who may have saved the world",
+   "desc": "The gut feeling, and the third hand.",
+   "url": "https://www.bbc.com/news/world-europe-24280831"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "See what experts argue about",
+   "nombre": "Stanislav Petrov",
+   "desc": "Whether one man could have started it.",
+   "url": "https://en.wikipedia.org/wiki/Stanislav_Petrov"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "RFE/RL, The colonel who averted nuclear war",
+   "url": "https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html"
+  },
+  {
+   "nombre": "BBC News, 2013, The man who may have saved the world",
+   "url": "https://www.bbc.com/news/world-europe-24280831"
+  },
+  {
+   "nombre": "Stanislav Petrov, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Stanislav_Petrov"
+  }
+ ],
+ "fallo": "single"
+}

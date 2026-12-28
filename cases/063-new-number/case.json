@@ -1,0 +1,153 @@
+{
+ "num": "063",
+ "slug": "063-new-number",
+ "titulo": "It's Dad. New Phone.",
+ "gancho": "It's Dad. New phone. Save this number.",
+ "resumen": "A text comes in from a number you don't know, and it says it's your father. The family is made up. The message isn't: the FTC warns about it every year, and now it can come with a copied voice. It ends with one call to the number you already had.",
+ "fecha": "Fiction. The message is real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Messages",
+  "Fiction"
+ ],
+ "herramienta": "Is That You?",
+ "costo": {
+  "v": "$900",
+  "l": "and he never asked for it"
+ },
+ "numeros": [
+  {
+   "v": "$900",
+   "l": "due today, by six"
+  },
+  {
+   "v": "1 line",
+   "l": "that should scare you: don't tell your mother",
+   "rojo": true
+  },
+  {
+   "v": "2,000",
+   "l": "people got the same text, in our story"
+  },
+  {
+   "v": "9 seconds",
+   "l": "to call the old number"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Tuesday night",
+   "d": "\"It's Dad. New phone.\""
+  },
+  {
+   "t": "Ten minutes later",
+   "d": "He needs nine hundred dollars before six."
+  },
+  {
+   "t": "Before six",
+   "d": "\"Please don't tell your mother.\"",
+   "rojo": true
+  },
+  {
+   "t": "Forty miles away",
+   "d": "Your real dad is asleep on the couch, with his old phone."
+  },
+  {
+   "t": "That night",
+   "d": "You call the old number. He picks up."
+  }
+ ],
+ "leccion": "He started with nothing, and you filled in the rest. These seven days are for deciding who gets believed, and how.",
+ "reto": [
+  {
+   "area": "Practice round",
+   "icon": "people",
+   "txt": "Decide who is family and who isn't.",
+   "url": "audit/",
+   "enlace": "Open the messages"
+  },
+  {
+   "area": "The word",
+   "icon": "lock",
+   "txt": "Pick a family word and say it in person, at dinner."
+  },
+  {
+   "area": "The old number",
+   "icon": "card",
+   "txt": "Call the number you already had. Do it once, for practice."
+  },
+  {
+   "area": "Two numbers",
+   "icon": "people",
+   "txt": "Save a second way to reach the people you'd send money to.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "Where's your voice?",
+   "icon": "cloud",
+   "txt": "Find out where your voice is online."
+  },
+  {
+   "area": "The bank",
+   "icon": "card",
+   "txt": "Save your bank's real number tonight."
+  },
+  {
+   "area": "A clean oops",
+   "icon": "audit",
+   "txt": "Write what you'd say if you had already sent it.",
+   "tool": "oops-message"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Family, or a stranger?",
+   "nombre": "Is That You?",
+   "desc": "Eight messages. Some are from family. Decide before you answer.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "record",
+   "para": "Know the script they use",
+   "nombre": "Fake family emergencies",
+   "desc": "What they say, how they want to be paid, and what to do.",
+   "url": "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money"
+  },
+  {
+   "tipo": "Los Angeles County",
+   "grupo": "deeper",
+   "para": "Hear how a voice gets copied",
+   "nombre": "AI and family emergency scams",
+   "desc": "Why the voice on the phone proves nothing.",
+   "url": "https://dcba.lacounty.gov/front-page/scammers-use-ai-to-enhance-family-emergency-scams"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "deeper",
+   "para": "Report one",
+   "nombre": "ReportFraud.ftc.gov",
+   "desc": "Tell them what it said. Somebody else is getting the same one.",
+   "url": "https://reportfraud.ftc.gov/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Federal Trade Commission, Fake family emergencies",
+   "url": "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money"
+  },
+  {
+   "nombre": "Los Angeles County, AI and family emergency scams",
+   "url": "https://dcba.lacounty.gov/front-page/scammers-use-ai-to-enhance-family-emergency-scams"
+  },
+  {
+   "nombre": "Federal Trade Commission, ReportFraud.ftc.gov",
+   "url": "https://reportfraud.ftc.gov/"
+  }
+ ],
+ "fallo": "quiet"
+}

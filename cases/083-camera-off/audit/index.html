@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Their Favorite Lies: Have you heard any of these? · One Small Screwup</title>
+<meta name="description" content="The lies they use most. Check yours off. Nobody sees it but you.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/083-camera-off/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Their Favorite Lies"><meta property="og:description" content="The lies they use most. Check yours off. Nobody sees it but you.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/083-camera-off/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Their Favorite Lies</span></p>
+<h1 class="d">Have you heard any of these?</h1><p>The lies they use most. Check yours off. Nobody sees it but you.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.li{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}.li label{display:flex;gap:14px;padding:14px 4px;border-bottom:1px solid var(--line);cursor:pointer;font-size:18px;line-height:1.45}.li input{width:22px;height:22px;flex:none;accent-color:var(--red)}#v{min-height:2.8em;margin-top:20px}#z{white-space:pre-line}</style>
+<section class="panel"><ul class="li" id="l"></ul><p class="ver" id="v" aria-live="polite"></p><p id="z"></p></section>
+<script>
+/*motor*/
+const L=[['I\'m on a rig, or at sea, or in the army far away.',1],['My camera\'s broken.',1],['I was about to visit, and something came up.',1],['I\'ve never told anybody this. Keep it between us.',1],['Your family won\'t understand.',1],['Somebody\'s sick, or hurt, or in jail, and I need money.',2],['I can teach you how to invest.',2],['There\'s a package for you. You only have to pay the fee.',2],['I love you, and we haven\'t met.',1],['Can you receive some money for me and send it on?',3]];
+const mira=S=>{const n=S.length,m=S.some(i=>L[i][1]>=2),f=S.some(i=>L[i][1]===3);return !n?['Check off the ones you\'ve heard.','It\'s only you and this page.']:f?['Stop, and don\'t move that money.','It could be somebody else\'s, and you\'d be the one who sent it. Call your bank today and tell them what you were asked to do.']:m?['Don\'t send anything yet.','Send this instead: "Turn on your camera and hold up a spoon." If he\'s real, he\'ll laugh and go get one.']:n>2?['That\'s a lot of them from one person.','Ask for the spoon. Then tell somebody you trust about him, out loud, from the beginning.']:['It could still be a real person.','Ask for something he couldn\'t have prepared, on video, today.'];};
+/*fin*/
+const $=i=>document.getElementById(i);$('l').innerHTML=L.map((x,i)=>`<li><label><input type="checkbox" data-i="${i}"><span>"${K.esc(x[0])}"</span></label></li>`).join('');const ve=()=>{const r=mira([...$('l').querySelectorAll(':checked')].map(x=>+x.dataset.i));$('v').textContent=r[0];$('z').textContent=r[1];};$('l').onchange=ve;ve();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed" target="_blank" rel="noopener">Federal Trade Commission, Romance scammers&#x27; favorite lies</a>. The lies are the kinds the FTC counted in thousands of reports. If money's gone, call your bank first, and then ReportFraud.ftc.gov.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

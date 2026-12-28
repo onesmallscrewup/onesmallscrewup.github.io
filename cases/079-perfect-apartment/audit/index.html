@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six Keys: How many keys are left on your ring? · One Small Screwup</title>
+<meta name="description" content="Check an ad line by line. Each thing that&#x27;s off takes a key away.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/079-perfect-apartment/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Six Keys"><meta property="og:description" content="Check an ad line by line. Each thing that&#x27;s off takes a key away.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/079-perfect-apartment/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Six Keys</span></p>
+<h1 class="d">How many keys are left on your ring?</h1><p>Check an ad line by line. Each thing that's off takes a key away.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.ll svg{width:100%;max-width:560px;display:block}.li{list-style:none;padding:0;margin:14px 0;border-top:1px solid var(--line)}.li li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}.li p{margin:0;flex:1 1 320px}.li small{display:block;color:var(--mute);margin-top:4px;font-size:14px}.li div{display:flex;gap:8px}#v{min-height:2.8em}</style>
+<section class="panel ll"><svg id="s" viewBox="0 0 560 150" role="img" aria-label="A key ring"></svg><p class="ver" id="v" aria-live="polite"></p><ul class="li" id="l"></ul></section>
+<script>
+/*motor*/
+const P=[['Does it cost about what the others cost?','If everything nearby is $1,500 and this is $900, ask why.'],['Do the pictures show up only in this ad?','Search one of them. Look for a name cut off at the edge.'],['Can you meet somebody in person?','They\'re overseas, or they\'re sick, or they\'re working on a ship.'],['Did somebody from the company show it to you?','A door code isn\'t proof. You can get one by signing up for a tour.'],['Can you pay in a way that can be undone?','A wire, a payment app, crypto and gift cards all work like cash.'],['Did you find the owner\'s number yourself?','On the sign, on the company\'s site, or in the county\'s records.']];
+const juzga=(R)=>{const no=R.filter(x=>x===0).length,falta=R.filter(x=>x==null).length;return {no,quedan:6-no,falta,t:no===0?(falta?'All your keys are still on the ring. Keep going.':'Six keys. Go and see it, and read the lease before you pay.'):no===1?'One\'s gone. Ask about it before you do anything else.':no<4?`${no} are gone. Don't send money. Call the owner at a number you found.`:'Don\'t go in. Close the tab, and report the ad.'};};
+/*fin*/
+const $=i=>document.getElementById(i),R=P.map(()=>null);const pon=()=>{const j=juzga(R);let o='<circle cx="80" cy="74" r="46" fill="none" stroke="var(--txt)" stroke-width="7"/>';for(let i=0;i<6;i++){const f=R[i]===0;o+=`<g transform="translate(${f?200+i*62:104+i*5} ${f?52:78}) rotate(${f?90:-12+i*19})" fill="${f?'var(--line2)':'var(--yel)'}" stroke="var(--txt)" stroke-width="2"><circle r="13"/><path d="M12 -5H64V5H58V14H50V5H42V11H36V5H12Z"/></g>`;}$('s').innerHTML=o;$('v').textContent=j.t;};
+$('l').innerHTML=P.map((p,i)=>`<li><p>${p[0]}<small>${p[1]}</small></p><div role="group" aria-label="${p[0]}"><button class="chip" type="button" data-i="${i}" data-r="1">Yes</button><button class="chip" type="button" data-i="${i}" data-r="0">No</button></div></li>`).join('');$('l').onclick=e=>{const b=e.target.closest('button');if(!b)return;R[b.dataset.i]=+b.dataset.r;b.parentNode.querySelectorAll('button').forEach(q=>{q.classList.toggle('ok',q===b);q.setAttribute('aria-pressed',q===b);});pon();};pon();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://consumer.ftc.gov/articles/rental-listing-scams" target="_blank" rel="noopener">Federal Trade Commission, Rental listing scams</a>. Real landlords can trip one or two of these. If you aren't sure, call the owner at a number you found yourself.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

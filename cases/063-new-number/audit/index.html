@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is That You?: Family, or a stranger? · One Small Screwup</title>
+<meta name="description" content="Eight messages. Some are from family. Decide before you answer.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/063-new-number/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Is That You?"><meta property="og:description" content="Eight messages. Some are from family. Decide before you answer.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/063-new-number/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Is That You?</span></p>
+<h1 class="d">Family, or a stranger?</h1><p>Eight messages. Some are from family. Decide before you answer.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.ms{display:grid;gap:8px;max-width:520px}.ms small{color:var(--mute)}.ms p{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:18px 18px 18px 4px;padding:12px 16px;width:fit-content}</style>
+<section class="panel"><div id="z"></div></section>
+<script>
+/*motor*/
+const M=[{q:'Unknown number',m:['Hi Mom, I broke my phone. This is my new number.'],r:'c',t:'It never says a name. You\'d fill that in yourself.'},{q:'Your brother, the number you\'ve always had',m:['did you eat my leftovers','be honest'],r:'f',t:'It\'s his old number, and he isn\'t asking you for anything.'},{q:'Unknown number',m:['It\'s Uncle Rob, using a friend\'s phone.','I\'m at the hospital and I need $600 for the deposit.','Don\'t worry your aunt with this.'],r:'c',t:'It\'s urgent, it\'s money, and it\'s a secret. Any two of those are enough to call him.'},{q:'Mom, saved in your phone',m:['Can you send me $40 for the cake? You said you\'d split it.'],r:'f',t:'She\'s right, you did say that. It\'s a small amount, from a number you know, about something you both talked about.'},{q:'Your sister, saved in your phone',m:['hey can you buy me 3 gift cards, ill pay you back tonight'],r:'c',t:'This one\'s her real account, and somebody else is in it. Gift cards are the giveaway.'},{q:'Unknown number',m:['This is Dana from Lincoln Elementary. Theo forgot his lunch. Call the office when you can.'],r:'c',t:'It could be true! You still don\'t answer here. You call the school at the number on their website.'},{q:'A voice message that sounds just like your dad',m:['"It\'s me. I had an accident. I need you to wire the money before five."'],r:'c',t:'A voice can be copied from a short clip. Hang up and call him.'},{q:'Your dad, saved in your phone',m:['kiddo. what is the name of the thing. the thing for the garage. Love, Dad'],r:'f',t:'Nobody could fake that.'}];
+const juzga=(x,r)=>x.r===r;
+/*fin*/
+K.mazo(document.getElementById('z'),M,{B:[['f','I\'d answer'],['c','I\'d call first']],ve:x=>`<div class="ms"><small>${K.esc(x.q)}</small>${x.m.map(t=>`<p>${K.esc(t)}</p>`).join('')}</div>`,di:(x,r)=>[juzga(x,r),(juzga(x,r)?'Same here. ':x.r==='c'?'I\'d call first. ':'That one was fine. ')+K.esc(x.t)],fin:(n,t)=>`${n} of ${t}. ${n>6?'You\'d be hard to fool. Now pick a family word, and tell them in person.':'You don\'t need to spot them all. You only need the old number, and to call it.'}`});
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money" target="_blank" rel="noopener">Federal Trade Commission, Fake family emergencies</a>. If money's already gone, call your bank first, and then report it at ReportFraud.ftc.gov.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

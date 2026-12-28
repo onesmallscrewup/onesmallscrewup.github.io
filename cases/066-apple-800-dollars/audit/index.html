@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Does It Cost to Keep?: Walk away, or keep it? · One Small Screwup</title>
+<meta name="description" content="Put in what it costs to keep and the worst it can do. It tells you which of his two mistakes you&#x27;re looking at.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/066-apple-800-dollars/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="What Does It Cost to Keep?"><meta property="og:description" content="Put in what it costs to keep and the worst it can do. It tells you which of his two mistakes you&#x27;re looking at.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/066-apple-800-dollars/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>What Does It Cost to Keep?</span></p>
+<h1 class="d">Walk away, or keep it?</h1><p>Put in what it costs to keep and the worst it can do. It tells you which of his two mistakes you're looking at.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fo{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:760px){.fo{grid-template-columns:1fr}}.fo label{display:grid;gap:8px;font-weight:600}.me svg{width:100%;max-width:640px;display:block;margin:20px 0 0}#v{min-height:1.4em}</style>
+<section class="panel"><div class="fo"><label>What are you about to let go of?<input class="inp" id="q" maxlength="60" placeholder="A guitar, a domain name, a share"></label><label>What does it cost you to keep it, a month?<select class="inp" id="c"><option value="0">Nothing. It takes up a drawer.</option><option value="1">Less than a coffee</option><option value="2">I notice it on the bill</option><option value="4">It keeps me up at night</option></select></label><label>What's the worst it can do to you if you keep it?<select class="inp" id="w"><option value="0">Nothing. It just sits there.</option><option value="1">It bothers me</option><option value="3">I could lose some savings</option><option value="6">I could lose my house</option></select></label><label>If you sell and you're wrong, can you get it back?<select class="inp" id="b"><option value="0">Yes, there are others</option><option value="1">Maybe, for more money</option><option value="2">No, there's only one</option></select></label></div><div class="me"><svg id="s" viewBox="0 0 640 170" role="img" aria-label="A scale: what keeping it can cost on the left, what losing it can cost on the right"></svg></div><p class="ver" id="v" aria-live="polite"></p><p id="n"></p></section>
+<script>
+/*motor*/
+const pesa=(c,w,b)=>{const k=c+w,l=1+b*2;return {k,l,r:w>=6||k>l+1?'share':k<l?'paper':'even'};};
+/*fin*/
+const $=i=>document.getElementById(i),T={share:['This looks like the share.','He could have lost his house by staying. You can walk away from one of these and sleep fine, even if it turns into Apple.'],paper:['This looks like the paper.','It was only taking up a drawer, and he sold it for $500. Why are you in a hurry?'],even:['It\'s close.','Give it a date. Keep it until then, and decide once.']};
+const ve=()=>{const p=pesa(+$('c').value,+$('w').value,+$('b').value),a=Math.max(-14,Math.min(14,(p.l-p.k)*3)),q=$('q').value.trim();$('s').innerHTML=`<path d="M320 160V50M260 160h120" stroke="var(--txt)" stroke-width="8" stroke-linecap="round"/><g transform="rotate(${a} 320 50)"><path d="M90 50H550" stroke="var(--txt)" stroke-width="7" stroke-linecap="round"/><rect x="${120-p.k*4}" y="${44-p.k*7-8}" width="${60+p.k*8}" height="${p.k*7+8}" fill="var(--red)"/><rect x="${460-p.l*4}" y="${44-p.l*7-8}" width="${60+p.l*8}" height="${p.l*7+8}" fill="var(--yel)"/></g><text x="150" y="150" text-anchor="middle" font-size="17" fill="var(--txt)">keeping it</text><text x="490" y="150" text-anchor="middle" font-size="17" fill="var(--txt)">losing it</text>`;$('v').textContent=(q?q+': ':'')+T[p.r][0];$('n').textContent=T[p.r][1];};
+['q','c','w','b'].forEach(i=>$(i).oninput=ve);ve();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://en.wikipedia.org/wiki/Ronald_Wayne" target="_blank" rel="noopener">Ronald Wayne, summary with sources</a>. This isn't financial advice. It's the difference between his two mistakes.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

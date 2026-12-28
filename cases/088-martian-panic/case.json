@@ -1,0 +1,142 @@
+{
+ "num": "088",
+ "slug": "088-martian-panic",
+ "titulo": "The Panic That Didn't Happen",
+ "gancho": "Martians have landed in New Jersey. It's on the radio.",
+ "resumen": "Everybody knows that Orson Welles's Martian broadcast sent America running into the streets. That night a survey called 5,000 homes: two percent had the play on, and nobody said it was the news. Some people were really scared. The nationwide panic was mostly in the newspapers.",
+ "fecha": "October 30, 1938",
+ "grupo": "War and false alarms",
+ "ano": 1938,
+ "temas": [
+  "Messages",
+  "Checks"
+ ],
+ "herramienta": "How Many, Out of How Many?",
+ "costo": {
+  "v": "2 in 100",
+  "l": "were listening"
+ },
+ "numeros": [
+  {
+   "v": "2 percent",
+   "l": "had the play on",
+   "rojo": true
+  },
+  {
+   "v": "12,500",
+   "l": "newspaper stories in about three weeks"
+  },
+  {
+   "v": "5,000",
+   "l": "homes called that same night"
+  },
+  {
+   "v": "75 years",
+   "l": "of telling it at parties"
+  }
+ ],
+ "linea": [
+  {
+   "t": "October 30, 1938",
+   "d": "A radio play that sounds like the news."
+  },
+  {
+   "t": "That night",
+   "d": "Real calls reach the newspapers."
+  },
+  {
+   "t": "The next morning",
+   "d": "\"Panic,\" on every front page.",
+   "rojo": true
+  },
+  {
+   "t": "1940",
+   "d": "A study talks to 135 people, most of them picked because they were scared."
+  },
+  {
+   "t": "2013",
+   "d": "Two historians go back and count."
+  }
+ ],
+ "leccion": "How many, out of how many? These seven days are for knocking on some doors.",
+ "reto": [
+  {
+   "area": "The headline",
+   "icon": "audit",
+   "txt": "Paste one in, and ask it four questions.",
+   "url": "audit/",
+   "enlace": "Open the headline"
+  },
+  {
+   "area": "Out of how many?",
+   "icon": "card",
+   "txt": "Ask it once, out loud."
+  },
+  {
+   "area": "Who'd like it?",
+   "icon": "people",
+   "txt": "Ask who gains if it's true.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The uncle",
+   "icon": "people",
+   "txt": "Ask who was really there."
+  },
+  {
+   "area": "Look outside",
+   "icon": "cloud",
+   "txt": "Check one local story with your own eyes.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "Silly people",
+   "icon": "audit",
+   "txt": "Notice a story that makes you feel smarter."
+  },
+  {
+   "area": "Take it back",
+   "icon": "people",
+   "txt": "Correct something you've been repeating.",
+   "tool": "oops-message"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Is that a lot of people?",
+   "nombre": "How Many, Out of How Many?",
+   "desc": "Paste a headline and answer four short questions. It writes it again, the way it should have been.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Slate, 2013",
+   "grupo": "record",
+   "para": "Read who went back and counted",
+   "nombre": "The Myth of the War of the Worlds Panic",
+   "desc": "The survey, the headlines and the empty streets.",
+   "url": "https://slate.com/culture/2013/10/orson-welles-war-of-the-worlds-panic-myth-the-infamous-radio-broadcast-did-not-cause-a-nationwide-hysteria.html"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "Follow both sides",
+   "nombre": "The War of the Worlds (1938)",
+   "desc": "The broadcast, the claims and the doubts.",
+   "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Slate, 2013, The Myth of the War of the Worlds Panic",
+   "url": "https://slate.com/culture/2013/10/orson-welles-war-of-the-worlds-panic-myth-the-infamous-radio-broadcast-did-not-cause-a-nationwide-hysteria.html"
+  },
+  {
+   "nombre": "The War of the Worlds (1938), summary with sources",
+   "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)"
+  }
+ ],
+ "fallo": "grow"
+}

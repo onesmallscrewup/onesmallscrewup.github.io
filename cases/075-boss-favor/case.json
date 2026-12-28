@@ -1,0 +1,156 @@
+{
+ "num": "075",
+ "slug": "075-boss-favor",
+ "titulo": "Your Boss Needs Five Gift Cards",
+ "gancho": "Your boss just texted. She needs five gift cards. Now.",
+ "resumen": "You're three weeks into the job and the boss asks for five gift cards, and it's a surprise. The office is made up. The text goes out every day: the FTC says people reported losing three and a half billion dollars to impostors in one year.",
+ "fecha": "Fiction. The text is real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Messages",
+  "Fiction"
+ ],
+ "herramienta": "The Boss's Inbox",
+ "costo": {
+  "v": "$500",
+  "l": "in plastic, and one lie to a cashier"
+ },
+ "numeros": [
+  {
+   "v": "$3.5 billion",
+   "l": "reported lost to impostors in one year"
+  },
+  {
+   "v": "$500",
+   "l": "on your own card",
+   "rojo": true
+  },
+  {
+   "v": "5",
+   "l": "gift cards, and then five more"
+  },
+  {
+   "v": "1 rule",
+   "l": "gift cards are for gifts"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The text",
+   "d": "\"Keep it between us, okay?\""
+  },
+  {
+   "t": "Aisle six",
+   "d": "There's a sign on the register. You read it.",
+   "rojo": true
+  },
+  {
+   "t": "The cashier",
+   "d": "\"Are these for you?\" You say it's a birthday.",
+   "rojo": true
+  },
+  {
+   "t": "The parking lot",
+   "d": "She asks for the numbers on the back."
+  },
+  {
+   "t": "The phone rings",
+   "d": "It's your real boss."
+  }
+ ],
+ "leccion": "Gift cards are for gifts. These seven days are for making it easy to ask why.",
+ "reto": [
+  {
+   "area": "The inbox",
+   "icon": "people",
+   "txt": "Twelve messages. She really wrote some of them.",
+   "url": "audit/",
+   "enlace": "Open the inbox"
+  },
+  {
+   "area": "Her real number",
+   "icon": "lock",
+   "txt": "Save your boss's number today.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "Ask why",
+   "icon": "people",
+   "txt": "Ask one question you'd normally swallow."
+  },
+  {
+   "area": "If you're the boss",
+   "icon": "people",
+   "txt": "Tell them what you'll never ask for by text.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Your first day",
+   "icon": "cloud",
+   "txt": "Look at what you posted about your job."
+  },
+  {
+   "area": "The sign",
+   "icon": "audit",
+   "txt": "Read a warning as if it were for you.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Tell them",
+   "icon": "people",
+   "txt": "Practice saying, I sent it.",
+   "tool": "oops-message"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Did your boss really write this?",
+   "nombre": "The Boss's Inbox",
+   "desc": "Twelve messages from the boss. Pick out the ones she sent.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "record",
+   "para": "Know what to do with the cards",
+   "nombre": "Gift card scams",
+   "desc": "Who to call, card in hand.",
+   "url": "https://consumer.ftc.gov/articles/gift-card-scams"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "deeper",
+   "para": "See how much people lose",
+   "nombre": "Impostor scams in 2025",
+   "desc": "Three and a half billion dollars, reported.",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "deeper",
+   "para": "Report it",
+   "nombre": "ReportFraud.ftc.gov",
+   "desc": "It might help them find the person.",
+   "url": "https://reportfraud.ftc.gov/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Federal Trade Commission, Gift card scams",
+   "url": "https://consumer.ftc.gov/articles/gift-card-scams"
+  },
+  {
+   "nombre": "Federal Trade Commission, Impostor scams in 2025",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025"
+  },
+  {
+   "nombre": "Federal Trade Commission, ReportFraud.ftc.gov",
+   "url": "https://reportfraud.ftc.gov/"
+  }
+ ],
+ "fallo": "quiet"
+}

@@ -1,0 +1,153 @@
+{
+ "num": "064",
+ "slug": "064-three-doors",
+ "titulo": "Three Doors, and Almost Everyone Gets It Wrong",
+ "gancho": "One of these doors has a car behind it.",
+ "resumen": "In 1990 Marilyn vos Savant told her readers to switch doors, and about ten thousand people wrote in, many with PhDs, to say she was wrong. She was right. Then Monty Hall sat a reporter down at his dining table and showed him the part nobody had written down.",
+ "fecha": "September 1990",
+ "grupo": "Money and code",
+ "ano": 1990,
+ "temas": [
+  "Numbers",
+  "Second looks"
+ ],
+ "herramienta": "A Thousand Doors",
+ "costo": {
+  "v": "10,000 letters",
+  "l": "telling her she was wrong"
+ },
+ "numeros": [
+  {
+   "v": "2 out of 3",
+   "l": "how often switching wins, if the host has to ask"
+  },
+  {
+   "v": "Almost 1,000",
+   "l": "letters from people with PhDs",
+   "rojo": true
+  },
+  {
+   "v": "13 percent",
+   "l": "of people switched in one study"
+  },
+  {
+   "v": "8 out of 10",
+   "l": "cars for the reporter who switched"
+  }
+ ],
+ "linea": [
+  {
+   "t": "September 1990",
+   "d": "A reader sends Marilyn vos Savant three doors. She says switch."
+  },
+  {
+   "t": "The next months",
+   "d": "About ten thousand letters say she's wrong.",
+   "rojo": true
+  },
+  {
+   "t": "July 1991",
+   "d": "Monty Hall runs the game at home. Switching wins eight in ten."
+  },
+  {
+   "t": "Minutes later",
+   "d": "He starts choosing when to offer the switch, and wins every time."
+  },
+  {
+   "t": "2010",
+   "d": "Pigeons learn to switch faster than people do."
+  }
+ ],
+ "leccion": "Everybody argued about the odds, and hardly anybody asked for the rules. These seven days are for asking.",
+ "reto": [
+  {
+   "area": "A thousand doors",
+   "icon": "audit",
+   "txt": "Play it once, and then a thousand times.",
+   "url": "audit/",
+   "enlace": "Open the doors"
+  },
+  {
+   "area": "Does he always ask?",
+   "icon": "people",
+   "txt": "Next time somebody offers you a deal, ask if everybody gets it."
+  },
+  {
+   "area": "Switch",
+   "icon": "flame",
+   "txt": "Name one thing you're keeping only because you picked it first."
+  },
+  {
+   "area": "Say the rules",
+   "icon": "card",
+   "txt": "Before you argue, write down the rules you're both using.",
+   "tool": "one-line"
+  },
+  {
+   "area": "Six eyes",
+   "icon": "people",
+   "txt": "Ask somebody who doesn't know which answer you want.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "Print it again",
+   "icon": "audit",
+   "txt": "Think of a time you were right and folded."
+  },
+  {
+   "area": "At dinner",
+   "icon": "people",
+   "txt": "Try it with three cups and a grape."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Do you switch?",
+   "nombre": "A Thousand Doors",
+   "desc": "Play it by hand, run a thousand games, and then meet sneaky Monty.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "The New York Times, 1991",
+   "grupo": "record",
+   "para": "Read the afternoon at Monty's table",
+   "nombre": "Behind Monty Hall's Doors",
+   "desc": "The article with the raisins, the car key and the cash.",
+   "url": "https://www3.nd.edu/~rwilliam/stats1/appendices/Monty-NYTimes.pdf"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "See every proof",
+   "nombre": "Monty Hall problem",
+   "desc": "The math, the pigeons and the variations.",
+   "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+  },
+  {
+   "tipo": "Biography",
+   "grupo": "deeper",
+   "para": "Meet the woman who printed it again",
+   "nombre": "Marilyn vos Savant",
+   "desc": "Her column, and the letters.",
+   "url": "https://en.wikipedia.org/wiki/Marilyn_vos_Savant"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "The New York Times, 1991, Behind Monty Hall's Doors",
+   "url": "https://www3.nd.edu/~rwilliam/stats1/appendices/Monty-NYTimes.pdf"
+  },
+  {
+   "nombre": "Monty Hall problem, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+  },
+  {
+   "nombre": "Biography, Marilyn vos Savant",
+   "url": "https://en.wikipedia.org/wiki/Marilyn_vos_Savant"
+  }
+ ],
+ "fallo": "words"
+}

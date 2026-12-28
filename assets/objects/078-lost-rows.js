@@ -1,0 +1,7 @@
+// A tall sheet of rows that is full, with small people falling off the bottom edge.
+export default { n: "A tall sheet of rows that is full, with small people falling off the bottom edge", de: "all of them", a: "row 65,536", d: "people missing", v: t => Math.round(15841*((x) => x * x * (3 - 2 * x))(Math.max(0, (t - .35) / .65))).toLocaleString('en-US'), cam: { yaw: -.35, alto: .2, dist: 19.5, y: 3.6 },
+  crea(kit) {
+    const { std, cl, lp, caja, cil, esf, grupo, tex, cara } = kit;
+    const m=tex(420,760,(x,w,h)=>{x.fillStyle='#FBFAF5';x.fillRect(0,0,w,h);x.fillStyle='#2E7D4F';x.fillRect(0,0,w,44);x.strokeStyle='#C9CDC4';x.lineWidth=2;for(let i=0;i<20;i++){x.beginPath();x.moveTo(0,44+i*36);x.lineTo(w,44+i*36);x.stroke();}for(const q of[70,190,300]){x.beginPath();x.moveTo(q,0);x.lineTo(q,h);x.stroke();}x.fillStyle='#8A8F88';for(let i=0;i<19;i++){x.fillRect(84,56+i*36,80,10);x.fillRect(204,56+i*36,50+i*7%40,10);x.fillRect(314,56+i*36,70,10);}x.fillStyle='#E5261F';x.fillRect(0,724,w,36);});caja(4.6,8,.16,'blanco',0,4.6,0,.04);cara(4.4,7.8,m,0,4.6,.09);caja(9,.3,5,'negro',0,-.15,0,.05);const C=['#D9A77A','#8A5A3C','#F0CFA8'].map(q=>std(q,0,.7)),V=['azul','amarillo','verde','hueso','cobre'];
+    const L=[];for(let i=0;i<18;i++){const p=grupo(0,0,0);cil(.16,.2,.5,V[i%5],0,.35,0,p);esf(.17,C[i%3],0,.78,0,p);L.push([p,-1.9+(i*1.37%3.9),.6+(i*.77%1.7),i/18*.62]);}return t=>L.forEach(([p,x,z,d])=>{const u=cl((t-.3-d*.9)/.16);p.position.set(x,lp(1.2,0,u*u),lp(.3,z+.4,u));p.rotation.z=u>=1?1.5:u*3;p.position.y+=u>=1?.18:0;p.visible=u>0||t<.02&&false;});
+  } };

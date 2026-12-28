@@ -1,0 +1,143 @@
+{
+ "num": "082",
+ "slug": "082-worst-marathon",
+ "titulo": "The Worst Race Ever Run",
+ "gancho": "The winner rode in a car. The next guy was full of rat poison.",
+ "resumen": "The 1904 Olympic marathon started at three in the afternoon, in 90-degree heat, on a dust road with almost nowhere to drink. That was on purpose: the man in charge wanted to see what happened. One runner took a car, the winner was given strychnine, and a Cuban mailman stopped for a nap and came fourth.",
+ "fecha": "August 30, 1904",
+ "grupo": "Cities and industry",
+ "ano": 1904,
+ "temas": [
+  "Water",
+  "Plans"
+ ],
+ "herramienta": "Run the Race",
+ "costo": {
+  "v": "18 of 32",
+  "l": "runners never finished"
+ },
+ "numeros": [
+  {
+   "v": "14 of 32",
+   "l": "finished"
+  },
+  {
+   "v": "1 well",
+   "l": "to drink from, about halfway",
+   "rojo": true
+  },
+  {
+   "v": "90 °F",
+   "l": "at three in the afternoon"
+  },
+  {
+   "v": "11 miles",
+   "l": "by car, for the first man in"
+  }
+ ],
+ "linea": [
+  {
+   "t": "3 p.m.",
+   "d": "Thirty-two men start behind a line of cars."
+  },
+  {
+   "t": "Mile 9",
+   "d": "Fred Lorz gets a cramp, and then a ride."
+  },
+  {
+   "t": "The last seven miles",
+   "d": "Thomas Hicks gets strychnine and brandy, and no water.",
+   "rojo": true
+  },
+  {
+   "t": "The stadium",
+   "d": "Lorz is cheered, and then banned."
+  },
+  {
+   "t": "Fourth place",
+   "d": "Félix Carvajal, after his nap."
+  }
+ ],
+ "leccion": "There's always somebody with a theory in a car, and he isn't thirsty. These seven days are for getting out and walking.",
+ "reto": [
+  {
+   "area": "Your race",
+   "icon": "people",
+   "txt": "Pick the hour, the road and the water. Get them home.",
+   "url": "audit/",
+   "enlace": "Open the race"
+  },
+  {
+   "area": "Stand in your line",
+   "icon": "people",
+   "txt": "Use the thing you run like a stranger would."
+  },
+  {
+   "area": "Water first",
+   "icon": "flame",
+   "txt": "Find the one thing everybody needs, and check it's there.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "Whose theory?",
+   "icon": "audit",
+   "txt": "Ask who pays if the idea is wrong.",
+   "tool": "downstream"
+  },
+  {
+   "area": "You can stop it",
+   "icon": "flame",
+   "txt": "Say who's allowed to call it off.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The clipboard",
+   "icon": "card",
+   "txt": "Write the rule before anybody crosses the line.",
+   "tool": "one-line"
+  },
+  {
+   "area": "The mailman",
+   "icon": "people",
+   "txt": "Tell somebody who did better than their place."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "How many can you get home?",
+   "nombre": "Run the Race",
+   "desc": "Set the hour, the cars and the water for 32 runners, and start the race.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Smithsonian Magazine",
+   "grupo": "record",
+   "para": "Read the whole race",
+   "nombre": "The strangest Olympic marathon",
+   "desc": "The dust, the dog, the peaches.",
+   "url": "https://www.smithsonianmag.com/history/the-1904-olympic-marathon-may-have-been-the-strangest-ever-14910747/"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "See who finished",
+   "nombre": "The 1904 marathon",
+   "desc": "Every runner, and what happened.",
+   "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Smithsonian Magazine, The strangest Olympic marathon",
+   "url": "https://www.smithsonianmag.com/history/the-1904-olympic-marathon-may-have-been-the-strangest-ever-14910747/"
+  },
+  {
+   "nombre": "The 1904 marathon, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon"
+  }
+ ],
+ "fallo": "change"
+}

@@ -1,0 +1,8 @@
+// Paper cutouts of fairies standing on hatpins in the grass, in front of an old plate camera.
+export default { n: "Paper cutouts of fairies standing on hatpins in the grass, in front of an old plate camera", de: "from the front", a: "from the side", d: "degrees around them", v: t => String(Math.round(80*t)), cam: { yaw: -.1, alto: .25, dist: 14, y: 1.8 },
+  crea(kit) {
+    const { g, sm, caja, cil, esf, tubo, grupo, tex, cara, azar } = kit;
+    cil(4.8,4.8,.3,'verde',0,-.15,0);const a=azar(3);for(let i=0;i<70;i++){const h=.25+a()*.4,b=cil(.01,.04,h,'verde',(a()-.5)*8,h/2,(a()-.5)*5);b.rotation.z=(a()-.5)*.5;}const m=tex(256,360,(x,w,h)=>{x.clearRect(0,0,w,h);x.fillStyle='#F6EFDC';x.strokeStyle='#6B5B45';x.lineWidth=5;for(const s of[-1,1]){x.beginPath();x.moveTo(128,150);x.quadraticCurveTo(128+s*120,20,128+s*112,130);x.quadraticCurveTo(128+s*110,210,128,190);x.fill();x.stroke();}x.beginPath();x.moveTo(128,130);x.lineTo(70,290);x.lineTo(186,290);x.closePath();x.fill();x.stroke();x.beginPath();x.arc(128,96,30,0,7);x.fill();x.stroke();x.fillStyle='#4A3B2A';x.beginPath();x.arc(128,86,30,Math.PI,0);x.fill();x.beginPath();x.moveTo(100,290);x.lineTo(92,350);x.moveTo(156,290);x.lineTo(166,350);x.stroke();});
+    const R=grupo(0,0,0);for(let i=0;i<4;i++){const g=grupo(-2.5+i*1.65,1.75+(i%2)*.3,i%2*.4,R);cara(1.6,2.25,m,0,0,0,g,{transparent:true,alphaTest:.4});cil(.03,.03,2,'acero',0,-.9,-.07,g);esf(.1,'rojo',0,.12,-.09,g);}const c=grupo(0,0,3.6);caja(1.1,1,1,'madera',0,1.7,0,.05,c);cil(.32,.38,.5,'laton',0,1.7,-.7,c).rotation.x=Math.PI/2;for(const s of[-1,0,1])tubo([[0,1.2,0],[s*.7,0,s?.4:-.6]],.05,'madera',c);
+    return t=>{R.rotation.y=sm(0,1,t)*1.4;};
+  } };

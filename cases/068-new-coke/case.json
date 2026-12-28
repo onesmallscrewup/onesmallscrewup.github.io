@@ -1,0 +1,142 @@
+{
+ "num": "068",
+ "slug": "068-new-coke",
+ "titulo": "200,000 People Picked the Wrong Coke",
+ "gancho": "Two paper cups. Same color, same bubbles. One's sweeter.",
+ "resumen": "Coca-Cola tested a new recipe on nearly 200,000 people, and it won. In April 1985 they took the old one off the shelf. Nobody had asked people about that part. Seventy-nine days later the old one was back.",
+ "fecha": "April 23, 1985",
+ "grupo": "Money and code",
+ "ano": 1985,
+ "temas": [
+  "Tests",
+  "Change"
+ ],
+ "herramienta": "The Kitchen Blind Test",
+ "costo": {
+  "v": "79 days",
+  "l": "to bring the old one back"
+ },
+ "numeros": [
+  {
+   "v": "Nearly 200,000",
+   "l": "people in the taste tests"
+  },
+  {
+   "v": "1 in 10",
+   "l": "got angry in the tests, and it went at the bottom",
+   "rojo": true
+  },
+  {
+   "v": "1,500 calls",
+   "l": "a day, up from about 400"
+  },
+  {
+   "v": "79 days",
+   "l": "until the old one came back"
+  }
+ ],
+ "linea": [
+  {
+   "t": "1983",
+   "d": "Coke is down to 24 percent, and it loses the sip test."
+  },
+  {
+   "t": "The tests",
+   "d": "The new recipe wins. About one in ten people get mad."
+  },
+  {
+   "t": "April 23, 1985",
+   "d": "The new one goes out, and the old one is taken away.",
+   "rojo": true
+  },
+  {
+   "t": "June",
+   "d": "Fifteen hundred calls a day."
+  },
+  {
+   "t": "July 11",
+   "d": "The old one comes back, and outsells everything."
+  }
+ ],
+ "leccion": "They tested a sip, and people buy a can. These seven days are for testing things the way you'll use them.",
+ "reto": [
+  {
+   "area": "The blind test",
+   "icon": "audit",
+   "txt": "Run it in your kitchen, with the letters hidden.",
+   "url": "audit/",
+   "enlace": "Open the test"
+  },
+  {
+   "area": "The whole can",
+   "icon": "card",
+   "txt": "Try one thing for a week before you buy it."
+  },
+  {
+   "area": "What goes away?",
+   "icon": "cloud",
+   "txt": "Before you say yes, ask what gets taken off the shelf.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The bottom line",
+   "icon": "audit",
+   "txt": "Find the small number at the end of a report.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Friday night",
+   "icon": "people",
+   "txt": "Visit a place at its worst hour."
+  },
+  {
+   "area": "Your version",
+   "icon": "people",
+   "txt": "Ask somebody how they really use it.",
+   "tool": "built-for"
+  },
+  {
+   "area": "The old one",
+   "icon": "people",
+   "txt": "Bring back one thing you dropped too fast."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Can you taste the difference?",
+   "nombre": "The Kitchen Blind Test",
+   "desc": "A real blind test for your kitchen. It hides the letters and does the counting.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "The Coca-Cola Company",
+   "grupo": "record",
+   "para": "Hear it from them",
+   "nombre": "The most memorable marketing blunder",
+   "desc": "The company tells its own story.",
+   "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "Follow the calls and the numbers",
+   "nombre": "New Coke",
+   "desc": "The tests, the calls and Gay Mullins.",
+   "url": "https://en.wikipedia.org/wiki/New_Coke"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "The Coca-Cola Company, The most memorable marketing blunder",
+   "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
+  },
+  {
+   "nombre": "New Coke, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/New_Coke"
+  }
+ ],
+ "fallo": "change"
+}

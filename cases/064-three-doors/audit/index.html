@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Thousand Doors: Do you switch? · One Small Screwup</title>
+<meta name="description" content="Play it by hand, run a thousand games, and then meet sneaky Monty.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/064-three-doors/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="A Thousand Doors"><meta property="og:description" content="Play it by hand, run a thousand games, and then meet sneaky Monty.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/064-three-doors/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>A Thousand Doors</span></p>
+<h1 class="d">Do you switch?</h1><p>Play it by hand, run a thousand games, and then meet sneaky Monty.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.pu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:560px}.pu button{font:700 clamp(28px,6vw,44px)/1 inherit;aspect-ratio:3/4;border:3px solid var(--line2);border-radius:10px 10px 0 0;background:var(--bg);color:var(--txt);cursor:pointer}.pu button[aria-pressed=true]{border-color:var(--yel);box-shadow:inset 0 0 0 4px var(--yel)}.pu button.ab{background:#26282B;color:#fff;font-size:clamp(17px,3vw,24px)}.pu button:disabled{cursor:default}.ba{display:grid;gap:10px;margin:16px 0 0;max-width:560px}.ba div{height:26px;background:var(--bg);border:1px solid var(--line);border-radius:6px;overflow:hidden}.ba i{display:block;height:100%;background:var(--yel);width:0}#v{min-height:3em}.ca{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}</style>
+<section class="panel"><div class="ca" role="group" aria-label="Host"><button class="chip ok" type="button" data-h="0">Fair host</button><button class="chip" type="button" data-h="1">Sneaky Monty</button></div><div class="pu" id="p"></div><p class="ver" id="v" aria-live="polite"></p><div class="ca" id="c"></div><hr><p><button class="btn y" type="button" id="m">Play a thousand games</button></p><div class="ba" id="b" hidden><span id="q1"></span><div><i id="k1"></i></div><span id="q2"></span><div><i id="k2"></i></div></div><p class="note" id="nn"></p></section>
+<script>
+/*motor*/
+const abre=(car,mia,r=Math.random)=>{const L=[0,1,2].filter(x=>x!==car&&x!==mia);return L[Math.floor(r()*L.length)];};
+const mil=(cambia,fijo,n=1000,r=Math.random)=>{let g=0;for(let i=0;i<n;i++){const car=Math.floor(r()*3),mia=Math.floor(r()*3);if(fijo){if(mia===car&&!cambia)g++;continue;}const a=abre(car,mia,r),f=cambia?3-a-mia:mia;if(f===car)g++;}return g;};
+/*fin*/
+const $=i=>document.getElementById(i);let car,mia,ab,H=0,fin;
+const pon=()=>{$('p').innerHTML=[0,1,2].map(i=>{const A=fin||i===ab;return `<button type="button" data-i="${i}" class="${A?'ab':''}" aria-pressed="${i===mia}" ${mia!=null||fin?'disabled':''} aria-label="Door ${i+1}${A?(i===car?', the car':', a goat'):''}">${A?(i===car?'Car':'Goat'):i+1}</button>`;}).join('');};
+const nueva=()=>{car=Math.floor(Math.random()*3);mia=ab=null;fin=false;$('v').textContent=H?'Pick a door. He makes the rules today.':'Pick a door.';$('c').innerHTML='';pon();};
+const acaba=t=>{fin=true;pon();$('v').textContent=t;$('c').innerHTML='<button class="btn y sm" type="button" data-a="n">Again</button>';$('c').firstChild.focus({preventScroll:true});};
+$('p').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;mia=+b.dataset.i;if(H&&mia!==car)return acaba('He opens your door. Goat. He never offered you anything.');ab=abre(car,mia);pon();$('v').textContent=H?`Goat behind door ${ab+1}. And he's got $3,000 in his hand if you stay.`:`I opened door ${ab+1}. Goat. Do you want to switch?`;$('c').innerHTML=`<button class="btn y sm" type="button" data-a="s">Switch</button><button class="btn o sm" type="button" data-a="k">${H?'Keep it and take the money':'Keep my door'}</button>`;};
+$('c').onclick=e=>{const a=e.target.closest('button')?.dataset.a;if(!a)return;if(a==='n')return nueva();if(a==='s')mia=3-ab-mia;const g=mia===car;acaba(H?(g?'You got the car. He only asks when you\'ve already won.':'Goat. He only asks when you\'ve already won. Did he do that for everybody?'):g?(a==='s'?'The car. Switching does that two times out of three.':'The car! You kept it, and that\'s the one in three.'):(a==='s'?'Goat. You had it the first time. That\'s the one in three.':'Goat. It was behind the other one.'));};
+document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{H=+b.dataset.h;document.querySelectorAll('[data-h]').forEach(q=>q.classList.toggle('ok',q===b));nueva();});
+$('m').onclick=()=>{const s=mil(true,H),k=mil(false,H);$('b').hidden=false;$('q1').textContent=`Always switch: ${s} cars in 1,000`;$('q2').textContent=`Never switch: ${k} cars in 1,000`;$('k1').style.width=s/10+'%';$('k2').style.width=k/10+'%';$('nn').textContent=H?'With Sneaky Monty, switching never wins. The rules were the whole thing.':'Run it again. It hardly moves.';};nueva();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www3.nd.edu/~rwilliam/stats1/appendices/Monty-NYTimes.pdf" target="_blank" rel="noopener">The New York Times, 1991, Behind Monty Hall&#x27;s Doors</a>. The odds are the same ones from the 1990 column: the host always opens a goat and always asks.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

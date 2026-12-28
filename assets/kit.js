@@ -87,5 +87,22 @@
   const PLAY = '<svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.5 6z" fill="currentColor"/></svg>';
   const caso = (c, raiz = '') => `<li><a class="c" href="${raiz}cases/${esc(c.slug)}/"><img src="${raiz}assets/obj/${esc(c.slug)}.webp" width="640" height="400" alt="" loading="lazy"><div><h3>${esc(c.titulo)}</h3><p>${esc(c.gancho)}</p><div class="co"><b>${esc(c.costo.v)}</b><span>${esc(c.costo.l.replace(/\.$/, ''))}, ${c.ano}</span>${visto(c) ? `<em class="out">${PLAY}Video out</em>` : sale(c) ? `<em>Video ${dia(c)}</em>` : ''}</div></div></a></li>`;
 
-  window.K = { caso, sale, visto, dia, PLAY, opts, rango, esc, money, store, download, ics, calendar, at9, card, share, privacy };
+  // Mazo: una carta a la vez, dos o más botones, la respuesta y el puntaje. o = {B:[[valor,texto]…], ve:x=>html, di:(x,r)=>[acierta,html], fin:(aciertos,total)=>html}
+  const mazo = (el, L, o) => {
+    let i = 0, n = 0;
+    const carta = () => {
+      if (i >= L.length) { el.innerHTML = `<div class="mz-f" tabindex="-1"><p class="ver">${o.fin(n, L.length)}</p><button class="btn y" type="button">Start over</button></div>`; el.firstChild.focus({ preventScroll: true }); el.querySelector('button').onclick = () => { i = n = 0; carta(); }; return; }
+      const x = L[i];
+      el.innerHTML = `<p class="note mz-n">${i + 1} of ${L.length}</p><div class="mz-v">${o.ve(x)}</div><div class="mz-b" role="group" aria-label="Your answer">${(x.B || o.B).map(b => `<button class="btn o" type="button" data-r="${esc(b[0])}">${esc(b[1])}</button>`).join('')}</div><div class="mz-d" aria-live="polite"></div>`;
+      el.querySelector('.mz-b').onclick = e => {
+        const b = e.target.closest('button'); if (!b) return; const [ok, t] = o.di(x, b.dataset.r); if (ok) n++;
+        el.querySelectorAll('.mz-b button').forEach(q => { q.disabled = true; q.classList.toggle('y', q === b); q.classList.toggle('o', q !== b); });
+        el.querySelector('.mz-d').innerHTML = `<p class="ver">${t}</p><button class="btn y" type="button">${i + 1 < L.length ? 'Next' : 'See how you did'}</button>`;
+        const s = el.querySelector('.mz-d button'); s.focus({ preventScroll: true }); s.onclick = () => { i++; carta(); };
+      };
+    };
+    carta();
+  };
+
+  window.K = { mazo, caso, sale, visto, dia, PLAY, opts, rango, esc, money, store, download, ics, calendar, at9, card, share, privacy };
 })();

@@ -1,0 +1,146 @@
+{
+ "num": "083",
+ "slug": "083-camera-off",
+ "titulo": "My Sister's Fiancé Never Turned On His Camera",
+ "gancho": "My sister's getting married. None of us have seen his face.",
+ "resumen": "A brother reads back the messages that nearly cost his sister everything. They're both made up. The lies come from a list the FTC put together from thousands of reports: he's on a rig, he's in the army far away, his camera's broken. In one year people lost 1.3 billion dollars to it.",
+ "fecha": "Fiction. The lies are real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Messages",
+  "Fiction"
+ ],
+ "herramienta": "Their Favorite Lies",
+ "costo": {
+  "v": "$19,000",
+  "l": "and five months without a sister"
+ },
+ "numeros": [
+  {
+   "v": "$1.3 billion",
+   "l": "reported lost in one year"
+  },
+  {
+   "v": "Nearly 70,000",
+   "l": "people who told the government"
+  },
+  {
+   "v": "$800",
+   "l": "paid back, so she'd send 19,000",
+   "rojo": true
+  },
+  {
+   "v": "10 seconds",
+   "l": "for a picture search"
+  }
+ ],
+ "linea": [
+  {
+   "t": "April",
+   "d": "\"I think I meant this for somebody else.\""
+  },
+  {
+   "t": "July",
+   "d": "The camera's broken.",
+   "rojo": true
+  },
+  {
+   "t": "October",
+   "d": "Her brother says it at lunch. She stops talking to him."
+  },
+  {
+   "t": "November",
+   "d": "An accident, and a frozen account.",
+   "rojo": true
+  },
+  {
+   "t": "February",
+   "d": "She finds the same log in two photos."
+  },
+  {
+   "t": "March",
+   "d": "\"Hold up a spoon.\""
+  }
+ ],
+ "leccion": "You can't drag somebody out. You can leave a door open. These seven days are for asking about the toast.",
+ "reto": [
+  {
+   "area": "The list",
+   "icon": "people",
+   "txt": "Check off the ones you've heard.",
+   "url": "audit/",
+   "enlace": "Open the list"
+  },
+  {
+   "area": "The spoon",
+   "icon": "cloud",
+   "txt": "Ask for something nobody could prepare."
+  },
+  {
+   "area": "The toast",
+   "icon": "people",
+   "txt": "Ask somebody what they had for breakfast."
+  },
+  {
+   "area": "What's he like?",
+   "icon": "people",
+   "txt": "Ask, and don't argue with the answer."
+  },
+  {
+   "area": "The picture",
+   "icon": "lock",
+   "txt": "Search one photo."
+  },
+  {
+   "area": "Money",
+   "icon": "card",
+   "txt": "Agree that nobody sends money before meeting.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "Say sorry",
+   "icon": "people",
+   "txt": "Fix one lunch.",
+   "tool": "oops-message"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Have you heard any of these?",
+   "nombre": "Their Favorite Lies",
+   "desc": "The lies they use most. Check yours off. Nobody sees it but you.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "record",
+   "para": "See the whole list",
+   "nombre": "Romance scammers' favorite lies",
+   "desc": "Counted from real reports.",
+   "url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "deeper",
+   "para": "Know what to do now",
+   "nombre": "Romance scams",
+   "desc": "How to check, how to stop, who to call.",
+   "url": "https://consumer.ftc.gov/articles/what-know-about-romance-scams"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Federal Trade Commission, Romance scammers' favorite lies",
+   "url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed"
+  },
+  {
+   "nombre": "Federal Trade Commission, Romance scams",
+   "url": "https://consumer.ftc.gov/articles/what-know-about-romance-scams"
+  }
+ ],
+ "fallo": "warn"
+}

@@ -1,0 +1,143 @@
+{
+ "num": "081",
+ "slug": "081-little-water",
+ "titulo": "How Much Water Can Move Your Car?",
+ "gancho": "There's water on the road. It's about as deep as your hand.",
+ "resumen": "Hollis is six minutes from home when he meets water on a road he drives every day. He's made up. The inches come from the National Weather Service: six can knock down a grown man, twelve can carry off a small car, and at night you can't see that the road is gone.",
+ "fecha": "Fiction. The inches are real.",
+ "grupo": "Nature and medicine",
+ "ano": 2027,
+ "temas": [
+  "Water",
+  "Fiction"
+ ],
+ "herramienta": "Where Does It Let Go?",
+ "costo": {
+  "v": "6 minutes",
+  "l": "saved, and one car"
+ },
+ "numeros": [
+  {
+   "v": "6 inches",
+   "l": "of fast water can knock you down",
+   "rojo": true
+  },
+  {
+   "v": "12 inches",
+   "l": "can carry away a small car"
+  },
+  {
+   "v": "18 to 24 inches",
+   "l": "takes most cars, trucks and SUVs"
+  },
+  {
+   "v": "More than half",
+   "l": "of flood deaths happen in a vehicle"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Two hours earlier",
+   "d": "It rains up the hill. It never rains on his road."
+  },
+  {
+   "t": "9 p.m.",
+   "d": "The yellow line goes into the water, and doesn't come out.",
+   "rojo": true
+  },
+  {
+   "t": "Twelve inches",
+   "d": "The steering wheel goes light."
+  },
+  {
+   "t": "A minute",
+   "d": "The window is the way out, not the door."
+  },
+  {
+   "t": "Two hours later",
+   "d": "They get him off the roof."
+  }
+ ],
+ "leccion": "The line stopped, and he thought it was dark. These seven days are for finding the dip before it rains.",
+ "reto": [
+  {
+   "area": "Your car",
+   "icon": "car",
+   "txt": "Pick it, and slide the water up.",
+   "url": "audit/",
+   "enlace": "Open the road"
+  },
+  {
+   "area": "Your shin",
+   "icon": "flame",
+   "txt": "Put your hand six inches from the floor."
+  },
+  {
+   "area": "The dip",
+   "icon": "car",
+   "txt": "Name the low spot on the way home.",
+   "url": "https://www.weather.gov/ffc/flood_awareness_tadd",
+   "enlace": "See why it matters"
+  },
+  {
+   "area": "The other way",
+   "icon": "cloud",
+   "txt": "Drive the long way once, while it's dry."
+  },
+  {
+   "area": "The window",
+   "icon": "car",
+   "txt": "Know how to open yours without power."
+  },
+  {
+   "area": "Alerts",
+   "icon": "audit",
+   "txt": "Turn on flood alerts for your county.",
+   "tool": "alerts"
+  },
+  {
+   "area": "Be the jerk",
+   "icon": "people",
+   "txt": "Stop somebody who says he'd make it.",
+   "tool": "stop-sign"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "How much water moves your car?",
+   "nombre": "Where Does It Let Go?",
+   "desc": "Pick what you drive and slide the water up. It shows you where it lets go.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "National Weather Service",
+   "grupo": "record",
+   "para": "See the inches",
+   "nombre": "Turn Around Don't Drown",
+   "desc": "What each depth can move.",
+   "url": "https://www.weather.gov/ffc/flood_awareness_tadd"
+  },
+  {
+   "tipo": "Ready.gov",
+   "grupo": "deeper",
+   "para": "Get ready before it rains",
+   "nombre": "Floods",
+   "desc": "Before, during and after.",
+   "url": "https://www.ready.gov/floods"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "National Weather Service, Turn Around Don't Drown",
+   "url": "https://www.weather.gov/ffc/flood_awareness_tadd"
+  },
+  {
+   "nombre": "Ready.gov, Floods",
+   "url": "https://www.ready.gov/floods"
+  }
+ ],
+ "fallo": "quiet"
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What&#x27;s a Ticket Worth?: Is this ticket worth a dollar? · One Small Screwup</title>
+<meta name="description" content="Put in the price, the odds and the prizes. It tells you what a ticket is really worth.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/080-lottery-loophole/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="What&#x27;s a Ticket Worth?"><meta property="og:description" content="Put in the price, the odds and the prizes. It tells you what a ticket is really worth.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/080-lottery-loophole/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>What's a Ticket Worth?</span></p>
+<h1 class="d">Is this ticket worth a dollar?</h1><p>Put in the price, the odds and the prizes. It tells you what a ticket is really worth.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fo{display:flex;gap:14px;flex-wrap:wrap;align-items:end}.fo label,td label{display:grid;gap:6px;font-weight:600}table{border-collapse:collapse;width:100%;max-width:640px;margin:18px 0}th{text-align:left;font-size:14px;color:var(--mute)}td,th{padding:6px 10px 6px 0}.ba{height:34px;background:var(--bg);border:1px solid var(--line2);border-radius:6px;position:relative;max-width:640px;overflow:hidden}.ba i{position:absolute;inset:0 auto 0 0;background:var(--yel)}.ba b{position:absolute;inset:0 auto 0 50%;border-left:3px solid var(--red)}#v{min-height:1.4em}</style>
+<section class="panel"><div class="fo"><button class="chip" type="button" data-e="0">A normal week in 2003</button><button class="chip" type="button" data-e="1">Jerry's week</button><button class="chip" type="button" data-e="2">An office raffle</button></div><p style="max-width:220px"><label for="p"><b>What a ticket costs</b></label><input class="inp" id="p" type="number" min="0.01" step="0.01"></p><table><thead><tr><th scope="col">You win</th><th scope="col">One time in</th></tr></thead><tbody id="t"></tbody></table><p class="ver" id="v" aria-live="polite"></p><div class="ba" aria-hidden="true"><i id="b"></i><b></b></div><p class="note">The red line is what you paid.</p><p id="n"></p></section>
+<script>
+/*motor*/
+// los pagos son redondos, y las probabilidades salen de escoger 6 números entre 49
+const E=[{p:1,L:[[2000000,13983816],[2500,54201],[100,1032],[5,57]]},{p:1,L:[[2000000,13983816],[25000,54201],[1000,1032],[50,57]]},{p:5,L:[[200,100],[50,100],['',''],['','']]}];
+const vale=L=>L.reduce((s,[w,n])=>s+(w>0&&n>=1?w/n:0),0);
+/*fin*/
+const $=i=>document.getElementById(i);$('t').innerHTML=[0,1,2,3].map(i=>`<tr><td><input class="inp" type="number" min="0" data-w="${i}" aria-label="Prize ${i+1}, in dollars"></td><td><input class="inp" type="number" min="1" data-n="${i}" aria-label="Odds of prize ${i+1}, one in"></td></tr>`).join('');
+const ve=()=>{const L=[0,1,2,3].map(i=>[+$('t').querySelector(`[data-w="${i}"]`).value,+$('t').querySelector(`[data-n="${i}"]`).value]),p=+$('p').value,v=vale(L);if(!(p>0)){$('v').textContent='What does a ticket cost?';return;}const r=v/p;$('b').style.width=Math.min(100,r*50)+'%';$('v').textContent=`A ${K.money(p,p%1)} ticket is worth ${K.money(v,true)}.`;$('n').textContent=r>1.02?'That\'s more than you paid, on average. It almost never happens. Check the back again, and ask who you\'d be sharing the prize with.':r>.98?'It\'s about even.':`You'd lose ${Math.round((1-r)*100)} cents of every dollar, on average. The more you play, the surer that gets.`;};
+const pon=i=>{const e=E[i];$('p').value=e.p;e.L.forEach(([w,n],k)=>{$('t').querySelector(`[data-w="${k}"]`).value=w;$('t').querySelector(`[data-n="${k}"]`).value=n;});document.querySelectorAll('[data-e]').forEach((b,k)=>b.classList.toggle('ok',k===i));ve();};
+document.querySelectorAll('[data-e]').forEach((b,i)=>b.onclick=()=>pon(i));$('p').oninput=$('t').oninput=ve;pon(1);
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://highline.huffingtonpost.com/articles/en/lotto-winners/" target="_blank" rel="noopener">HuffPost Highline, The Lottery Hackers</a>. It's arithmetic, and it isn't advice to play. It leaves out taxes and sharing the big prize.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

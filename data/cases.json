@@ -1,6 +1,1192 @@
 {
  "casos": [
   {
+   "num": "090",
+   "slug": "090-weak-glue",
+   "titulo": "The Glue That Didn't Stick",
+   "gancho": "He invented a glue that doesn't stick. Do you keep it?",
+   "grupo": "Cities and industry",
+   "ano": 1968,
+   "temas": [
+    "Lucky mistakes",
+    "Waiting"
+   ],
+   "herramienta": "Who Would Want That?",
+   "youtube": "",
+   "fallo": "luck",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Who'd want your mistake?",
+     "nombre": "Who Would Want That?",
+     "desc": "Say what yours does wrong. It asks who has the opposite problem.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "12 years",
+    "l": "from a bad glue to every desk"
+   },
+   "tools": [
+    "stop-sign",
+    "built-for"
+   ],
+   "fuente": {
+    "nombre": "Minnesota Historical Society, Post-it Notes",
+    "url": "https://www.mnopedia.org/thing/post-it-notes"
+   }
+  },
+  {
+   "num": "089",
+   "slug": "089-found-wallet",
+   "titulo": "They Lost 17,000 Wallets on Purpose",
+   "gancho": "You found a wallet. There's ninety-four dollars in it.",
+   "grupo": "Everyday life",
+   "ano": 2016,
+   "temas": [
+    "Money",
+    "Tests"
+   ],
+   "herramienta": "Bet on a Country",
+   "youtube": "",
+   "fallo": "luck",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Would it come back?",
+     "nombre": "Bet on a Country",
+     "desc": "Bet on the wallets one by one. Then see what everybody else bet.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "17,000 wallets",
+    "l": "in 40 countries"
+   },
+   "tools": [],
+   "fuente": {
+    "nombre": "Science, 2019, Civic honesty around the globe",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31221770"
+   }
+  },
+  {
+   "num": "088",
+   "slug": "088-martian-panic",
+   "titulo": "The Panic That Didn't Happen",
+   "gancho": "Martians have landed in New Jersey. It's on the radio.",
+   "grupo": "War and false alarms",
+   "ano": 1938,
+   "temas": [
+    "Messages",
+    "Checks"
+   ],
+   "herramienta": "How Many, Out of How Many?",
+   "youtube": "",
+   "fallo": "grow",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Is that a lot of people?",
+     "nombre": "How Many, Out of How Many?",
+     "desc": "Paste a headline and answer four short questions. It writes it again, the way it should have been.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "2 in 100",
+    "l": "were listening"
+   },
+   "tools": [
+    "downstream",
+    "looks-good",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Slate, 2013, The Myth of the War of the Worlds Panic",
+    "url": "https://slate.com/culture/2013/10/orson-welles-war-of-the-worlds-panic-myth-the-infamous-radio-broadcast-did-not-cause-a-nationwide-hysteria.html"
+   }
+  },
+  {
+   "num": "087",
+   "slug": "087-found-usb",
+   "titulo": "Don't Plug It In",
+   "gancho": "There's a flash drive in the parking lot. It's got somebody's keys on it.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Computers",
+    "Fiction"
+   ],
+   "herramienta": "What You Found",
+   "youtube": "",
+   "fallo": "slip",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "You found it. What do you do?",
+     "nombre": "What You Found",
+     "desc": "Five things turn up on your way to work. Every one of them wants you to be nice.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "3 weeks",
+    "l": "of cheese, for a nice thing to do"
+   },
+   "tools": [
+    "oops-message",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "IEEE Security and Privacy, 2016, Users Really Do Plug in USB Drives They Find",
+    "url": "https://zakird.com/papers/usb.pdf"
+   }
+  },
+  {
+   "num": "086",
+   "slug": "086-petrov-alarm",
+   "titulo": "The Computer Said Five Missiles",
+   "gancho": "The screen says five missiles. The phone's in his hand.",
+   "grupo": "War and false alarms",
+   "ano": 1983,
+   "temas": [
+    "Alarms",
+    "Missiles"
+   ],
+   "herramienta": "Your Shift",
+   "youtube": "",
+   "fallo": "single",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Real, or false?",
+     "nombre": "Your Shift",
+     "desc": "The alarms come in, and there's a clock. You make the call.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "23 minutes",
+    "l": "to find out if he was right"
+   },
+   "tools": [
+    "two-numbers",
+    "alerts",
+    "cover-note",
+    "oops-message",
+    "looks-good"
+   ],
+   "fuente": {
+    "nombre": "RFE/RL, The colonel who averted nuclear war",
+    "url": "https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html"
+   }
+  },
+  {
+   "num": "085",
+   "slug": "085-paid-too-much",
+   "titulo": "The Check Was Too Big. That Was the Trick.",
+   "gancho": "You sold a table for six hundred. The check says twenty-six.",
+   "grupo": "Money and code",
+   "ano": 2027,
+   "temas": [
+    "Banking",
+    "Fiction"
+   ],
+   "herramienta": "The Check Calendar",
+   "youtube": "",
+   "fallo": "words",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Is it your money yet?",
+     "nombre": "The Check Calendar",
+     "desc": "Put in the day you got the check. It shows what you can spend, and what could still come back.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$1,950",
+    "l": "sent to a mover who never came"
+   },
+   "tools": [
+    "one-line",
+    "two-numbers",
+    "stop-sign",
+    "looks-good"
+   ],
+   "fuente": {
+    "nombre": "Federal Trade Commission, Fake checks",
+    "url": "https://consumer.ftc.gov/articles/how-spot-avoid-report-fake-check-scams"
+   }
+  },
+  {
+   "num": "084",
+   "slug": "084-counting-horse",
+   "titulo": "The Horse That Could Count",
+   "gancho": "This horse can do fractions. Go ahead, ask him something.",
+   "grupo": "Nature and medicine",
+   "ano": 1904,
+   "temas": [
+    "Animals",
+    "Tests"
+   ],
+   "herramienta": "Which Way Did You Lean?",
+   "youtube": "",
+   "fallo": "luck",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Which way were you leaning?",
+     "nombre": "Which Way Did You Lean?",
+     "desc": "Plain questions, asked two ways. Then it shows you what the wording did.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "4 years",
+    "l": "of lessons, and he learned something else"
+   },
+   "tools": [
+    "one-line",
+    "six-eyes",
+    "looks-good"
+   ],
+   "fuente": {
+    "nombre": "Project Gutenberg, Clever Hans, by Oskar Pfungst",
+    "url": "https://www.gutenberg.org/ebooks/33936"
+   }
+  },
+  {
+   "num": "083",
+   "slug": "083-camera-off",
+   "titulo": "My Sister's Fiancé Never Turned On His Camera",
+   "gancho": "My sister's getting married. None of us have seen his face.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Messages",
+    "Fiction"
+   ],
+   "herramienta": "Their Favorite Lies",
+   "youtube": "",
+   "fallo": "warn",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Have you heard any of these?",
+     "nombre": "Their Favorite Lies",
+     "desc": "The lies they use most. Check yours off. Nobody sees it but you.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$19,000",
+    "l": "and five months without a sister"
+   },
+   "tools": [
+    "stop-sign",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Federal Trade Commission, Romance scammers' favorite lies",
+    "url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2023/02/romance-scammers-favorite-lies-exposed"
+   }
+  },
+  {
+   "num": "082",
+   "slug": "082-worst-marathon",
+   "titulo": "The Worst Race Ever Run",
+   "gancho": "The winner rode in a car. The next guy was full of rat poison.",
+   "grupo": "Cities and industry",
+   "ano": 1904,
+   "temas": [
+    "Water",
+    "Plans"
+   ],
+   "herramienta": "Run the Race",
+   "youtube": "",
+   "fallo": "change",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "How many can you get home?",
+     "nombre": "Run the Race",
+     "desc": "Set the hour, the cars and the water for 32 runners, and start the race.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "18 of 32",
+    "l": "runners never finished"
+   },
+   "tools": [
+    "two-numbers",
+    "downstream",
+    "stop-sign",
+    "one-line"
+   ],
+   "fuente": {
+    "nombre": "Smithsonian Magazine, The strangest Olympic marathon",
+    "url": "https://www.smithsonianmag.com/history/the-1904-olympic-marathon-may-have-been-the-strangest-ever-14910747/"
+   }
+  },
+  {
+   "num": "081",
+   "slug": "081-little-water",
+   "titulo": "How Much Water Can Move Your Car?",
+   "gancho": "There's water on the road. It's about as deep as your hand.",
+   "grupo": "Nature and medicine",
+   "ano": 2027,
+   "temas": [
+    "Water",
+    "Fiction"
+   ],
+   "herramienta": "Where Does It Let Go?",
+   "youtube": "",
+   "fallo": "quiet",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "How much water moves your car?",
+     "nombre": "Where Does It Let Go?",
+     "desc": "Pick what you drive and slide the water up. It shows you where it lets go.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "6 minutes",
+    "l": "saved, and one car"
+   },
+   "tools": [
+    "alerts",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "National Weather Service, Turn Around Don't Drown",
+    "url": "https://www.weather.gov/ffc/flood_awareness_tadd"
+   }
+  },
+  {
+   "num": "080",
+   "slug": "080-lottery-loophole",
+   "titulo": "They Beat the Lottery With Math",
+   "gancho": "A man reads the back of a lottery flyer. Nobody does that.",
+   "grupo": "Money and code",
+   "ano": 2003,
+   "temas": [
+    "Numbers",
+    "Money"
+   ],
+   "herramienta": "What's a Ticket Worth?",
+   "youtube": "",
+   "fallo": "luck",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Is this ticket worth a dollar?",
+     "nombre": "What's a Ticket Worth?",
+     "desc": "Put in the price, the odds and the prizes. It tells you what a ticket is really worth.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$26 million",
+    "l": "won, from the back of a flyer"
+   },
+   "tools": [
+    "subscriptions",
+    "downstream",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "HuffPost Highline, The Lottery Hackers",
+    "url": "https://highline.huffingtonpost.com/articles/en/lotto-winners/"
+   }
+  },
+  {
+   "num": "079",
+   "slug": "079-perfect-apartment",
+   "titulo": "The Apartment Was Real. The Landlord Wasn't.",
+   "gancho": "It's got a window seat. It's nine hundred a month.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Money",
+    "Fiction"
+   ],
+   "herramienta": "Six Keys",
+   "youtube": "",
+   "fallo": "quiet",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "How many keys are left on your ring?",
+     "nombre": "Six Keys",
+     "desc": "Check an ad line by line. Each thing that's off takes a key away.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$1,000",
+    "l": "is what the middle one costs"
+   },
+   "tools": [
+    "two-numbers",
+    "stop-sign",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "Federal Trade Commission, Rental listing scams",
+    "url": "https://consumer.ftc.gov/articles/rental-listing-scams"
+   }
+  },
+  {
+   "num": "078",
+   "slug": "078-lost-rows",
+   "titulo": "The Spreadsheet That Lost 16,000 People",
+   "gancho": "Sixteen thousand sick people fell off the bottom of a spreadsheet.",
+   "grupo": "Money and code",
+   "ano": 2020,
+   "temas": [
+    "Data",
+    "Computers"
+   ],
+   "herramienta": "Who Fell Off?",
+   "youtube": "",
+   "fallo": "relay",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Did anybody fall off your list?",
+     "nombre": "Who Fell Off?",
+     "desc": "Drop in the list you sent and the list that arrived. It stays on your computer.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "15,841 people",
+    "l": "missing for eight days"
+   },
+   "tools": [
+    "alerts",
+    "looks-good",
+    "built-for",
+    "cover-note"
+   ],
+   "fuente": {
+    "nombre": "Microsoft, Excel specifications and limits",
+    "url": "https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3"
+   }
+  },
+  {
+   "num": "077",
+   "slug": "077-stay-or-go",
+   "titulo": "You're Lost. Keep Walking or Sit Down?",
+   "gancho": "You're lost. You've known it for about ten minutes.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Plans",
+    "Fiction"
+   ],
+   "herramienta": "The Trip Card",
+   "youtube": "",
+   "fallo": "relay",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Who would know where you are?",
+     "nombre": "The Trip Card",
+     "desc": "Fill in where you're going. It writes the text for the one person who'd worry.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "300 yards",
+    "l": "from the trail, all night"
+   },
+   "tools": [
+    "stop-sign",
+    "two-numbers"
+   ],
+   "fuente": {
+    "nombre": "U.S. Forest Service, If you get lost",
+    "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost"
+   }
+  },
+  {
+   "num": "076",
+   "slug": "076-boaty-mcboatface",
+   "titulo": "They Let the Internet Name the Ship",
+   "gancho": "You've got a brand new ship. It cost two hundred million pounds.",
+   "grupo": "Planes and ships",
+   "ano": 2016,
+   "temas": [
+    "Ships",
+    "Words"
+   ],
+   "herramienta": "Build a Poll",
+   "youtube": "",
+   "fallo": "words",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "What would a crowd do to your poll?",
+     "nombre": "Build a Poll",
+     "desc": "Write your question and your rules. A crowd votes, and you see how it goes wrong.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "124,109 votes",
+    "l": "for a joke"
+   },
+   "tools": [
+    "one-line",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "National Oceanography Centre, NOC's Autosub Long Range is Boaty McBoatface",
+    "url": "https://www.noc.ac.uk/news/nocs-autosub-long-range-boaty-mcboatface"
+   }
+  },
+  {
+   "num": "075",
+   "slug": "075-boss-favor",
+   "titulo": "Your Boss Needs Five Gift Cards",
+   "gancho": "Your boss just texted. She needs five gift cards. Now.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Messages",
+    "Fiction"
+   ],
+   "herramienta": "The Boss's Inbox",
+   "youtube": "",
+   "fallo": "quiet",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Did your boss really write this?",
+     "nombre": "The Boss's Inbox",
+     "desc": "Twelve messages from the boss. Pick out the ones she sent.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$500",
+    "l": "in plastic, and one lie to a cashier"
+   },
+   "tools": [
+    "two-numbers",
+    "stop-sign",
+    "alerts",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Federal Trade Commission, Gift card scams",
+    "url": "https://consumer.ftc.gov/articles/gift-card-scams"
+   }
+  },
+  {
+   "num": "074",
+   "slug": "074-cottingley-fairies",
+   "titulo": "Five Fairy Photos Fooled the Man Who Wrote Sherlock Holmes",
+   "gancho": "Real or fake?",
+   "grupo": "War and false alarms",
+   "ano": 1917,
+   "temas": [
+    "Checks",
+    "Signatures"
+   ],
+   "herramienta": "Stamp It",
+   "youtube": "",
+   "fallo": "quiet",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Real, or cardboard?",
+     "nombre": "Stamp It",
+     "desc": "Ten pictures and one stamp. The real ones look terrible.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "66 years",
+    "l": "before anybody confessed"
+   },
+   "tools": [
+    "looks-good",
+    "review-report",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Project Gutenberg, The Coming of the Fairies",
+    "url": "https://www.gutenberg.org/ebooks/47506"
+   }
+  },
+  {
+   "num": "073",
+   "slug": "073-everybody-headache",
+   "titulo": "Everybody Woke Up With a Headache",
+   "gancho": "Everybody in the house woke up with a headache.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Alarms",
+    "Fiction"
+   ],
+   "herramienta": "Who Wakes Up?",
+   "youtube": "",
+   "fallo": "warn",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Who wakes up in your house?",
+     "nombre": "Who Wakes Up?",
+     "desc": "Put alarms on the floors. It picks a night, and shows you who hears one.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "Six suspects",
+    "l": "and it wasn't any of them"
+   },
+   "tools": [
+    "alerts"
+   ],
+   "fuente": {
+    "nombre": "CDC, Carbon monoxide poisoning basics",
+    "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+   }
+  },
+  {
+   "num": "072",
+   "slug": "072-the-dress",
+   "titulo": "Blue and Black, or White and Gold?",
+   "gancho": "What color is this dress?",
+   "grupo": "Nature and medicine",
+   "ano": 2015,
+   "temas": [
+    "Second looks",
+    "Signals"
+   ],
+   "herramienta": "The Lamp",
+   "youtube": "",
+   "fallo": "words",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Where does your brain put the light?",
+     "nombre": "The Lamp",
+     "desc": "Drag the lamp until the dress looks right to you. Then hand it to somebody else.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "One dress",
+    "l": "and half of everybody sure the other half was joking"
+   },
+   "tools": [
+    "six-eyes",
+    "one-line",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Current Biology, 2015, Striking individual differences in color perception",
+    "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(15)00535-7"
+   }
+  },
+  {
+   "num": "071",
+   "slug": "071-stuck-on-the-tracks",
+   "titulo": "Stuck on the Train Tracks. What Do You Do First?",
+   "gancho": "Your car just died. You're parked on a railroad track.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Signals",
+    "Fiction"
+   ],
+   "herramienta": "Find the Blue Sign",
+   "youtube": "",
+   "fallo": "warn",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Can you find it in four seconds?",
+     "nombre": "Find the Blue Sign",
+     "desc": "A street full of signs, and one that calls the railroad. Then it starts to rain.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "One car",
+    "l": "and nobody in it"
+   },
+   "tools": [
+    "alerts"
+   ],
+   "fuente": {
+    "nombre": "Federal Railroad Administration, Emergency Notification System",
+    "url": "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/emergency-notification"
+   }
+  },
+  {
+   "num": "070",
+   "slug": "070-rat-tails",
+   "titulo": "They Paid for Rat Tails. They Got Rat Farms.",
+   "gancho": "The city'll pay you for a rat's tail. Just the tail.",
+   "grupo": "Cities and industry",
+   "ano": 1902,
+   "temas": [
+    "Money",
+    "Side effects"
+   ],
+   "herramienta": "The Crook",
+   "youtube": "",
+   "fallo": "change",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "How would a crook beat your rule?",
+     "nombre": "The Crook",
+     "desc": "Type in what you pay for. It finds five ways to cheat it, and you try again.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "159 people",
+    "l": "caught plague the next year"
+   },
+   "tools": [
+    "downstream",
+    "six-eyes",
+    "looks-good",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "French Colonial History, 2003, Of Rats, Rice, and Race",
+    "url": "https://muse.jhu.edu/article/42110"
+   }
+  },
+  {
+   "num": "069",
+   "slug": "069-box-on-the-porch",
+   "titulo": "Don't Scan the Card in the Box",
+   "gancho": "There's a box on your porch. You didn't order anything.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Codes",
+    "Fiction"
+   ],
+   "herramienta": "Where Does It Go?",
+   "youtube": "",
+   "fallo": "quiet",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Where does this link really go?",
+     "nombre": "Where Does It Go?",
+     "desc": "Paste any address and see which part to read. Nothing gets opened.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$1.99",
+    "l": "and the password you use for everything"
+   },
+   "tools": [
+    "passwords",
+    "subscriptions"
+   ],
+   "fuente": {
+    "nombre": "U.S. Postal Inspection Service, Brushing scam",
+    "url": "https://www.uspis.gov/news/scam-article/brushing-scam"
+   }
+  },
+  {
+   "num": "068",
+   "slug": "068-new-coke",
+   "titulo": "200,000 People Picked the Wrong Coke",
+   "gancho": "Two paper cups. Same color, same bubbles. One's sweeter.",
+   "grupo": "Money and code",
+   "ano": 1985,
+   "temas": [
+    "Tests",
+    "Change"
+   ],
+   "herramienta": "The Kitchen Blind Test",
+   "youtube": "",
+   "fallo": "change",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Can you taste the difference?",
+     "nombre": "The Kitchen Blind Test",
+     "desc": "A real blind test for your kitchen. It hides the letters and does the counting.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "79 days",
+    "l": "to bring the old one back"
+   },
+   "tools": [
+    "downstream",
+    "alerts",
+    "built-for"
+   ],
+   "fuente": {
+    "nombre": "The Coca-Cola Company, The most memorable marketing blunder",
+    "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
+   }
+  },
+  {
+   "num": "067",
+   "slug": "067-split-or-steal",
+   "titulo": "Split or Steal?",
+   "gancho": "There's forty thousand dollars on this table, and one stranger.",
+   "grupo": "Money and code",
+   "ano": 2027,
+   "temas": [
+    "Promises",
+    "Fiction"
+   ],
+   "herramienta": "Six Strangers",
+   "youtube": "",
+   "fallo": "words",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Split, or steal?",
+     "nombre": "Six Strangers",
+     "desc": "Six strangers, one line from each. You can lose to all of them.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$20,000",
+    "l": "if you both keep your word"
+   },
+   "tools": [
+    "one-line",
+    "review-report"
+   ],
+   "fuente": {
+    "nombre": "Management Science, 2012, Split or Steal?",
+    "url": "https://repub.eur.nl/pub/31292/SplitorSteal_2012.pdf"
+   }
+  },
+  {
+   "num": "066",
+   "slug": "066-apple-800-dollars",
+   "titulo": "He Sold 10% of Apple for $800",
+   "gancho": "You own ten percent of a company. It's twelve days old.",
+   "grupo": "Money and code",
+   "ano": 1976,
+   "temas": [
+    "Money",
+    "Contracts"
+   ],
+   "herramienta": "What Does It Cost to Keep?",
+   "youtube": "",
+   "fallo": "grow",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Walk away, or keep it?",
+     "nombre": "What Does It Cost to Keep?",
+     "desc": "Put in what it costs to keep and the worst it can do. It tells you which of his two mistakes you're looking at.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$800",
+    "l": "for ten percent of Apple"
+   },
+   "tools": [
+    "subscriptions",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "Ronald Wayne, summary with sources",
+    "url": "https://en.wikipedia.org/wiki/Ronald_Wayne"
+   }
+  },
+  {
+   "num": "065",
+   "slug": "065-bedroom-door",
+   "titulo": "Your Bedroom Door: Open or Shut?",
+   "gancho": "You're going to bed. Is your door open or shut?",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Fire",
+    "Fiction"
+   ],
+   "herramienta": "Shut the Door",
+   "youtube": "",
+   "fallo": "single",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Which doors buy you time?",
+     "nombre": "Shut the Door",
+     "desc": "Start a fire in any room, open and shut the doors, and run the clock.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "900 degrees",
+    "l": "between two bedrooms on one hallway"
+   },
+   "tools": [
+    "recalls"
+   ],
+   "fuente": {
+    "nombre": "UL Fire Safety Research Institute, Close Before You Doze",
+    "url": "https://fsri.org/programs/close-you-doze"
+   }
+  },
+  {
+   "num": "064",
+   "slug": "064-three-doors",
+   "titulo": "Three Doors, and Almost Everyone Gets It Wrong",
+   "gancho": "One of these doors has a car behind it.",
+   "grupo": "Money and code",
+   "ano": 1990,
+   "temas": [
+    "Numbers",
+    "Second looks"
+   ],
+   "herramienta": "A Thousand Doors",
+   "youtube": "",
+   "fallo": "words",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Do you switch?",
+     "nombre": "A Thousand Doors",
+     "desc": "Play it by hand, run a thousand games, and then meet sneaky Monty.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "10,000 letters",
+    "l": "telling her she was wrong"
+   },
+   "tools": [
+    "one-line",
+    "six-eyes"
+   ],
+   "fuente": {
+    "nombre": "The New York Times, 1991, Behind Monty Hall's Doors",
+    "url": "https://www3.nd.edu/~rwilliam/stats1/appendices/Monty-NYTimes.pdf"
+   }
+  },
+  {
+   "num": "063",
+   "slug": "063-new-number",
+   "titulo": "It's Dad. New Phone.",
+   "gancho": "It's Dad. New phone. Save this number.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Messages",
+    "Fiction"
+   ],
+   "herramienta": "Is That You?",
+   "youtube": "",
+   "fallo": "quiet",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Family, or a stranger?",
+     "nombre": "Is That You?",
+     "desc": "Eight messages. Some are from family. Decide before you answer.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "$900",
+    "l": "and he never asked for it"
+   },
+   "tools": [
+    "two-numbers",
+    "oops-message"
+   ],
+   "fuente": {
+    "nombre": "Federal Trade Commission, Fake family emergencies",
+    "url": "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money"
+   }
+  },
+  {
+   "num": "062",
+   "slug": "062-toilet-submarine",
+   "titulo": "The Toilet That Sank a Submarine",
+   "gancho": "This toilet sank a submarine. It's got three valves.",
+   "grupo": "Planes and ships",
+   "ano": 1945,
+   "temas": [
+    "Ships",
+    "Checklists"
+   ],
+   "herramienta": "The Order Card",
+   "youtube": "",
+   "fallo": "slip",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Which two steps can you never swap?",
+     "nombre": "The Order Card",
+     "desc": "Write your own steps. It shuffles them, and you put them back.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "One submarine",
+    "l": "and four men"
+   },
+   "tools": [
+    "six-eyes",
+    "cover-note",
+    "button-audit",
+    "downstream"
+   ],
+   "fuente": {
+    "nombre": "Submarine archive, uboat.net: U-1206",
+    "url": "https://uboat.net/boats/u1206.htm"
+   }
+  },
+  {
+   "num": "061",
+   "slug": "061-safe-water",
+   "titulo": "The Safe Water Is the Dangerous Water",
+   "gancho": "One of these two spots can drown you. Pick.",
+   "grupo": "Everyday life",
+   "ano": 2027,
+   "temas": [
+    "Water",
+    "Fiction"
+   ],
+   "herramienta": "Where Would You Swim?",
+   "youtube": "",
+   "fallo": "quiet",
+   "publicado": "",
+   "recursos": [
+    {
+     "propio": true,
+     "historia": true,
+     "tipo": "Try it",
+     "para": "Which water would you walk into?",
+     "nombre": "Where Would You Swim?",
+     "desc": "Eight beaches from above. Tap a spot and watch where the water takes you.",
+     "url": "audit/"
+    }
+   ],
+   "costo": {
+    "v": "About 100 people",
+    "l": "a year, in this country, in rip currents"
+   },
+   "tools": [
+    "looks-good",
+    "stop-sign"
+   ],
+   "fuente": {
+    "nombre": "National Weather Service, Rip Current Science",
+    "url": "https://www.weather.gov/safety/ripcurrent-science"
+   }
+  },
+  {
    "num": "060",
    "slug": "060-skylab-parasol",
    "titulo": "NASA Fixed It With Fishing Rods",

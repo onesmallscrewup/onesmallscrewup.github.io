@@ -1,0 +1,143 @@
+{
+ "num": "079",
+ "slug": "079-perfect-apartment",
+ "titulo": "The Apartment Was Real. The Landlord Wasn't.",
+ "gancho": "It's got a window seat. It's nine hundred a month.",
+ "resumen": "Tess finds the perfect apartment, gets the door code and stands inside it. The apartment is real, and the landlord isn't. She's made up, but the trick isn't: the FTC has about 65,000 reports of fake rentals since 2020, and people typically lost around 1,000 dollars.",
+ "fecha": "Fiction. The ad is real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Money",
+  "Fiction"
+ ],
+ "herramienta": "Six Keys",
+ "costo": {
+  "v": "$1,000",
+  "l": "is what the middle one costs"
+ },
+ "numeros": [
+  {
+   "v": "About 65,000",
+   "l": "reports of rental scams since 2020"
+  },
+  {
+   "v": "$1,000",
+   "l": "lost, typically"
+  },
+  {
+   "v": "3 times",
+   "l": "as likely, if you're 18 to 29",
+   "rojo": true
+  },
+  {
+   "v": "About half",
+   "l": "of recent ones started with an ad on Facebook"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The ad",
+   "d": "$900, where everything else is $1,500."
+  },
+  {
+   "t": "Mark",
+   "d": "He's lovely, and he's always overseas.",
+   "rojo": true
+  },
+  {
+   "t": "The code",
+   "d": "She tours it alone. He got the code from the real company.",
+   "rojo": true
+  },
+  {
+   "t": "4:20 p.m.",
+   "d": "He wants $1,800 before five."
+  },
+  {
+   "t": "The hall",
+   "d": "\"Oh, honey. Is it Mark?\""
+  }
+ ],
+ "leccion": "She saw the apartment. She never saw who she was paying. These seven days are for finding your own phone number.",
+ "reto": [
+  {
+   "area": "Six keys",
+   "icon": "audit",
+   "txt": "Go down an ad line by line.",
+   "url": "audit/",
+   "enlace": "Open the key ring"
+  },
+  {
+   "area": "The picture",
+   "icon": "cloud",
+   "txt": "Search one photo from an ad."
+  },
+  {
+   "area": "Your own number",
+   "icon": "people",
+   "txt": "Find the owner without using their number.",
+   "tool": "two-numbers"
+  },
+  {
+   "area": "How you pay",
+   "icon": "card",
+   "txt": "Know which payments can't come back."
+  },
+  {
+   "area": "Your papers",
+   "icon": "lock",
+   "txt": "Check who has a copy of your ID."
+  },
+  {
+   "area": "No hurry",
+   "icon": "flame",
+   "txt": "Decide what you never do in forty minutes.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "The laundry lady",
+   "icon": "people",
+   "txt": "Ask a neighbor.",
+   "tool": "six-eyes"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "How many keys are left on your ring?",
+   "nombre": "Six Keys",
+   "desc": "Check an ad line by line. Each thing that's off takes a key away.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "record",
+   "para": "Know the signs",
+   "nombre": "Rental listing scams",
+   "desc": "What fake landlords say, and what to do.",
+   "url": "https://consumer.ftc.gov/articles/rental-listing-scams"
+  },
+  {
+   "tipo": "Federal Trade Commission",
+   "grupo": "deeper",
+   "para": "Report one",
+   "nombre": "ReportFraud.ftc.gov",
+   "desc": "If you already paid, call the bank first.",
+   "url": "https://reportfraud.ftc.gov/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Federal Trade Commission, Rental listing scams",
+   "url": "https://consumer.ftc.gov/articles/rental-listing-scams"
+  },
+  {
+   "nombre": "Federal Trade Commission, ReportFraud.ftc.gov",
+   "url": "https://reportfraud.ftc.gov/"
+  }
+ ],
+ "fallo": "quiet"
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build a Poll: What would a crowd do to your poll? · One Small Screwup</title>
+<meta name="description" content="Write your question and your rules. A crowd votes, and you see how it goes wrong.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/076-boaty-mcboatface/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Build a Poll"><meta property="og:description" content="Write your question and your rules. A crowd votes, and you see how it goes wrong.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/076-boaty-mcboatface/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Build a Poll</span></p>
+<h1 class="d">What would a crowd do to your poll?</h1><p>Write your question and your rules. A crowd votes, and you see how it goes wrong.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fo{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(max-width:760px){.fo{grid-template-columns:1fr}}.fo label{display:grid;gap:6px;font-weight:600}.fo .k{display:flex;gap:10px;align-items:center;font-weight:400}.ba{display:grid;gap:12px;margin:20px 0}.ba div{display:grid;grid-template-columns:minmax(110px,220px) 1fr auto;gap:12px;align-items:center}.ba i{height:24px;background:var(--yel);border-radius:4px;display:block;transition:width .7s}.ba .j i{background:var(--red)}@media(prefers-reduced-motion:reduce){.ba i{transition:none}}#v{min-height:3em}</style>
+<section class="panel"><div class="fo"><label>What are you asking them to choose?<input class="inp" id="q" value="A name for the office plant" maxlength="60"></label><label>Your options, one per line<textarea class="inp" id="o" rows="4">Fern
+Daisy
+Sir David</textarea></label><label class="k"><input type="checkbox" id="w" checked> People can type in their own</label><label class="k"><input type="checkbox" id="p"> It's open to the whole internet</label><label class="k"><input type="checkbox" id="f"> The final say is mine, and it says so in big letters</label></div><p><button class="btn y" type="button" id="g">Open the poll</button></p><div class="ba" id="b"></div><p class="ver" id="v" aria-live="polite"></p></section>
+<script>
+/*motor*/
+const vota=(L,w,p,r=Math.random)=>{const n=p?20000:40,peso=L.map(()=>.4+r()*.6),R=L.map((t,i)=>({t,k:peso[i]}));if(w)R.push({t:'(a joke)',j:1,k:p?peso.reduce((a,b)=>a+b,0)*(1.6+r()):.15+r()*.5});const s=R.reduce((a,x)=>a+x.k,0)||1;return R.map(x=>({t:x.t,j:x.j,n:Math.round(n*x.k/s)})).sort((a,b)=>b.n-a.n);};
+const chiste=q=>{const p=q.replace(/[^a-zA-Z ]/g,'').trim().split(/\s+/).filter(x=>x.length>3).pop()||'Thing',P=p[0].toUpperCase()+p.slice(1).toLowerCase();return `${P}y Mc${P}face`.replace('yy','y').replace('ey','y');};
+const dice=(R,w,p,f)=>R[0].j?(f?'The joke won. You told everybody that the last word was yours, so you can laugh, and pick something else. Find a small place to use the joke.':'The joke won, and nobody knew you had the last word. Now you either paint it on the ship or tell them it was never a vote.'):w&&p?'You got lucky. Open it again.':w?'It went fine. They know you, and they\'ve got to see you on Monday.':'You could live with any of these, so you can\'t lose. It\'s the red pajamas or the blue ones.';
+/*fin*/
+const $=i=>document.getElementById(i);$('g').onclick=()=>{const L=$('o').value.split('\n').map(x=>x.trim()).filter(Boolean).slice(0,8);if(L.length<2){$('v').textContent='Give them at least two.';return;}const w=$('w').checked,p=$('p').checked,f=$('f').checked,R=vota(L,w,p),m=R[0].n||1;$('b').innerHTML=R.map(x=>`<div class="${x.j?'j':''}"><span>${K.esc(x.j?chiste($('q').value):x.t)}</span><i style="width:${Math.max(1,x.n/m*100)}%"></i><b>${x.n.toLocaleString('en-US')}</b></div>`).join('');$('v').textContent=dice(R,w,p,f);};
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://www.noc.ac.uk/news/nocs-autosub-long-range-boaty-mcboatface" target="_blank" rel="noopener">National Oceanography Centre, NOC&#x27;s Autosub Long Range is Boaty McBoatface</a>. The crowd is a simple simulation. The write-in jokes are ours, and the lesson's from 2016.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

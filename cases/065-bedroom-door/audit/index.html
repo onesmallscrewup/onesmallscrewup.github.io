@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shut the Door: Which doors buy you time? · One Small Screwup</title>
+<meta name="description" content="Start a fire in any room, open and shut the doors, and run the clock.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/065-bedroom-door/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Shut the Door"><meta property="og:description" content="Start a fire in any room, open and shut the doors, and run the clock.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/065-bedroom-door/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Shut the Door</span></p>
+<h1 class="d">Which doors buy you time?</h1><p>Start a fire in any room, open and shut the doors, and run the clock.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.pl svg{width:100%;display:block}.pl g[role=button]{cursor:pointer}.pl g:focus-visible{outline:3px solid var(--yel)}.co{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}#v{min-height:3.2em}</style>
+<section class="panel pl"><div class="co"><label for="f">The fire starts in the</label><select class="inp" id="f" style="width:auto"></select></div><svg id="s" class="ancho" viewBox="0 0 900 470" role="group" aria-label="Floor plan. Choose a door to open or shut it."></svg><div class="co"><button class="btn y" type="button" id="g">Run the clock</button><b id="t"></b></div><p class="ver" id="v" aria-live="polite">Open and shut the doors, and then run it.</p></section>
+<script>
+/*motor*/
+const C=[{n:'living room',x:20,y:20,w:330,h:210},{n:'kitchen',x:20,y:240,w:330,h:210},{n:'hallway',x:360,y:190,w:300,h:90},{n:'bedroom 1',x:360,y:20,w:300,h:160,d:1},{n:'bedroom 2',x:360,y:290,w:300,h:160,d:1},{n:'kids\' room',x:670,y:20,w:210,h:430,d:1}];
+// puertas: [cuarto, cuarto, x, y, vertical]; un paso abierto deja pasar el humo en medio minuto, y una puerta cerrada en siete
+const D=[[0,2,355,212,1],[1,2,355,258,1],[2,3,510,185,0],[2,4,510,285,0],[2,5,665,235,1]];
+const llega=(ini,cer)=>{const T=C.map(()=>1e9);T[ini]=0;for(let k=0;k<C.length;k++)D.forEach(([a,b],i)=>{const p=cer.has(i)?7:.6;if(T[a]+p<T[b])T[b]=T[a]+p;if(T[b]+p<T[a])T[a]=T[b]+p;});return T;};
+/*fin*/
+const $=i=>document.getElementById(i),Z=new Set([2]);let m=0,raf=0,T=C.map(()=>1e9);$('f').innerHTML=C.map((c,i)=>i===2?'':`<option value="${i}">${c.n}</option>`).join('');
+const pon=()=>{let o='';C.forEach((c,i)=>{const h=Math.max(0,Math.min(1,(m-T[i])/1.2));o+=`<rect x="${c.x}" y="${c.y}" width="${c.w}" height="${c.h}" fill="var(--bg)" stroke="var(--txt)" stroke-width="4"/><rect x="${c.x}" y="${c.y}" width="${c.w}" height="${c.h}" fill="${i===+$('f').value?'#E5261F':'#55514D'}" opacity="${h*.75}"/><text x="${c.x+16}" y="${c.y+32}" font-size="21" fill="${h>.5?'#fff':'var(--txt)'}">${c.n}</text>`;});
+D.forEach(([a,b,x,y,v],i)=>{const z=Z.has(i);o+=`<g role="button" tabindex="0" data-i="${i}" aria-label="Door from ${C[a].n} to ${C[b].n}: ${z?'shut':'open'}"><rect x="${x-34}" y="${y-34}" width="68" height="68" fill="transparent"/><rect x="${x-(v?8:28)}" y="${y-(v?28:8)}" width="${v?16:56}" height="${v?56:16}" fill="${z?'#C98A00':'var(--card)'}" stroke="var(--txt)" stroke-width="2"/>${z?'':`<path d="M${x-(v?0:28)} ${y-(v?28:0)}l${v?-40:40} ${v?-14:-34}" stroke="#C98A00" stroke-width="7"/>`}</g>`;});$('s').innerHTML=o;};
+const puerta=e=>{const g=e.target.closest('[data-i]');if(!g||(e.type==='keydown'&&!['Enter',' '].includes(e.key)))return;e.preventDefault();const i=+g.dataset.i;Z.has(i)?Z.delete(i):Z.add(i);if(raf){T=llega(+$('f').value,Z);}pon();$('s').querySelector(`[data-i="${i}"]`).focus({preventScroll:true});};
+$('s').onclick=puerta;$('s').onkeydown=puerta;$('f').onchange=()=>{cancelAnimationFrame(raf);raf=0;m=0;T=C.map(()=>1e9);$('t').textContent='';pon();};
+$('g').onclick=()=>{cancelAnimationFrame(raf);T=llega(+$('f').value,Z);const t0=performance.now();const p=t=>{m=Math.min(4,(t-t0)/1500);$('t').textContent=`${Math.floor(m)}:${String(Math.floor(m%1*60)).padStart(2,'0')}`;pon();if(m<4){raf=requestAnimationFrame(p);return;}raf=0;const B=C.map((c,i)=>i).filter(i=>C[i].d&&i!==+$('f').value),S=B.filter(i=>T[i]>4);$('v').textContent=S.length===B.length?'Four minutes in, every bedroom still has air. That\'s a few cheap doors.':S.length?`Four minutes in, there's still air in ${S.map(i=>C[i].n).join(' and ')}. Smoke got into ${B.filter(i=>!S.includes(i)).map(i=>C[i].n).join(' and ')}.`:'Four minutes in, there\'s smoke in every bedroom. Shut one door and run it again.';};raf=requestAnimationFrame(p);};pon();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://fsri.org/programs/close-you-doze" target="_blank" rel="noopener">UL Fire Safety Research Institute, Close Before You Doze</a>. It's a drawing, not a fire model. The two bedroom temperatures in the video come from UL's tests.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

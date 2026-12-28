@@ -1,0 +1,151 @@
+{
+ "num": "089",
+ "slug": "089-found-wallet",
+ "titulo": "They Lost 17,000 Wallets on Purpose",
+ "gancho": "You found a wallet. There's ninety-four dollars in it.",
+ "resumen": "Researchers handed in more than 17,000 lost wallets in 40 countries, some with money and some without. Almost everyone, economists included, bet that the empty ones would come back more. It went the other way. The man at the bus stop is made up, and the wallets are real.",
+ "fecha": "2013 to 2016",
+ "grupo": "Everyday life",
+ "ano": 2016,
+ "temas": [
+  "Money",
+  "Tests"
+ ],
+ "herramienta": "Bet on a Country",
+ "costo": {
+  "v": "17,000 wallets",
+  "l": "in 40 countries"
+ },
+ "numeros": [
+  {
+   "v": "40 percent",
+   "l": "of empty wallets reported"
+  },
+  {
+   "v": "51 percent",
+   "l": "with about 13 dollars"
+  },
+  {
+   "v": "72 percent",
+   "l": "with about 94 dollars",
+   "rojo": true
+  },
+  {
+   "v": "38 of 40",
+   "l": "countries went the same way"
+  }
+ ],
+ "linea": [
+  {
+   "t": "The counter",
+   "d": "\"I found this around the corner. Could you take care of it?\""
+  },
+  {
+   "t": "The bet",
+   "d": "Regular people and economists say the empty one.",
+   "rojo": true
+  },
+  {
+   "t": "The count",
+   "d": "Money brings them back."
+  },
+  {
+   "t": "More money",
+   "d": "With 94 dollars, even more."
+  },
+  {
+   "t": "The key",
+   "d": "With a key inside, more came home too."
+  }
+ ],
+ "leccion": "Everybody thinks they're the only honest one. These seven days are for finding out.",
+ "reto": [
+  {
+   "area": "Forty countries",
+   "icon": "cloud",
+   "txt": "Bet first, and then turn it over.",
+   "url": "audit/",
+   "enlace": "Open the bets"
+  },
+  {
+   "area": "Your number",
+   "icon": "card",
+   "txt": "Write it where the money is."
+  },
+  {
+   "area": "Only yours",
+   "icon": "people",
+   "txt": "Put a list or a picture in your wallet."
+  },
+  {
+   "area": "The key",
+   "icon": "lock",
+   "txt": "Take your address off your keys."
+  },
+  {
+   "area": "Bet on somebody",
+   "icon": "people",
+   "txt": "Guess what your neighbor would do. Then ask."
+  },
+  {
+   "area": "Let it ring",
+   "icon": "people",
+   "txt": "Call back somebody you gave up on."
+  },
+  {
+   "area": "You saw you",
+   "icon": "audit",
+   "txt": "Do one thing right with nobody looking."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Would it come back?",
+   "nombre": "Bet on a Country",
+   "desc": "Bet on the wallets one by one. Then see what everybody else bet.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Science, 2019",
+   "grupo": "record",
+   "para": "Read the study",
+   "nombre": "Civic honesty around the globe",
+   "desc": "17,303 wallets, 355 cities, 40 countries.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31221770"
+  },
+  {
+   "tipo": "University of Michigan",
+   "grupo": "deeper",
+   "para": "Find out why they did it",
+   "nombre": "Moral concerns override profit",
+   "desc": "What the researchers think is going on.",
+   "url": "https://news.umich.edu/moral-concerns-override-desire-to-profit-from-finding-a-lost-wallet"
+  },
+  {
+   "tipo": "Scientific American",
+   "grupo": "deeper",
+   "para": "Read the short version",
+   "nombre": "Wallets with more cash come back more",
+   "desc": "What surprised the economists.",
+   "url": "https://www.scientificamerican.com/article/missing-wallets-with-more-cash-are-more-likely-to-be-returned/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Science, 2019, Civic honesty around the globe",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31221770"
+  },
+  {
+   "nombre": "University of Michigan, Moral concerns override profit",
+   "url": "https://news.umich.edu/moral-concerns-override-desire-to-profit-from-finding-a-lost-wallet"
+  },
+  {
+   "nombre": "Scientific American, Wallets with more cash come back more",
+   "url": "https://www.scientificamerican.com/article/missing-wallets-with-more-cash-are-more-likely-to-be-returned/"
+  }
+ ],
+ "fallo": "luck"
+}

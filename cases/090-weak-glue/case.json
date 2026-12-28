@@ -1,0 +1,158 @@
+{
+ "num": "090",
+ "slug": "090-weak-glue",
+ "titulo": "The Glue That Didn't Stick",
+ "gancho": "He invented a glue that doesn't stick. Do you keep it?",
+ "resumen": "In 1968 Spencer Silver was trying to make a strong glue at 3M and got a weak one that never wore out. He showed it to everybody for years. One of them sang in a choir and kept losing his bookmarks. It still took until 1980, and giving them away in Boise, to become the Post-it note.",
+ "fecha": "1968 to 1980",
+ "grupo": "Cities and industry",
+ "ano": 1968,
+ "temas": [
+  "Lucky mistakes",
+  "Waiting"
+ ],
+ "herramienta": "Who Would Want That?",
+ "costo": {
+  "v": "12 years",
+  "l": "from a bad glue to every desk"
+ },
+ "numeros": [
+  {
+   "v": "1968",
+   "l": "the glue that lets go"
+  },
+  {
+   "v": "12 years",
+   "l": "until it was in every store",
+   "rojo": true
+  },
+  {
+   "v": "More than 90 percent",
+   "l": "in Boise said they'd buy more"
+  },
+  {
+   "v": "1977",
+   "l": "the first try in stores. It flopped."
+  }
+ ],
+ "linea": [
+  {
+   "t": "1968",
+   "d": "Silver wants a strong glue and gets a weak one.",
+   "rojo": true
+  },
+  {
+   "t": "For years",
+   "d": "He tells anybody who'll listen."
+  },
+  {
+   "t": "1974",
+   "d": "Art Fry thinks of his choir book."
+  },
+  {
+   "t": "1977",
+   "d": "Four cities. It flops.",
+   "rojo": true
+  },
+  {
+   "t": "1978",
+   "d": "They give them away in Boise, Idaho."
+  },
+  {
+   "t": "1980",
+   "d": "Every store in America."
+  }
+ ],
+ "leccion": "It did something odd, and it did it every time. These seven days are for what's in your drawer.",
+ "reto": [
+  {
+   "area": "The drawer",
+   "icon": "people",
+   "txt": "Say what it does wrong, and see who'd want that.",
+   "url": "audit/",
+   "enlace": "Open the drawer"
+  },
+  {
+   "area": "Same odd thing",
+   "icon": "audit",
+   "txt": "Try it twice. Does it do it again?"
+  },
+  {
+   "area": "Tell five people",
+   "icon": "people",
+   "txt": "Show it to somebody with a different problem."
+  },
+  {
+   "area": "The head tilt",
+   "icon": "people",
+   "txt": "Watch their face, not their words."
+  },
+  {
+   "area": "Hand it over",
+   "icon": "card",
+   "txt": "Give one away instead of explaining it."
+  },
+  {
+   "area": "How many years?",
+   "icon": "flame",
+   "txt": "Write down when you'd stop.",
+   "tool": "stop-sign"
+  },
+  {
+   "area": "What it's for",
+   "icon": "audit",
+   "txt": "List what it does before what it's for.",
+   "tool": "built-for"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Who'd want your mistake?",
+   "nombre": "Who Would Want That?",
+   "desc": "Say what yours does wrong. It asks who has the opposite problem.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Minnesota Historical Society",
+   "grupo": "record",
+   "para": "Read it from Minnesota",
+   "nombre": "Post-it Notes",
+   "desc": "From the lab to Boise.",
+   "url": "https://www.mnopedia.org/thing/post-it-notes"
+  },
+  {
+   "tipo": "National Inventors Hall of Fame",
+   "grupo": "deeper",
+   "para": "Meet the man from the choir",
+   "nombre": "Art Fry",
+   "desc": "The bookmark, and the note to his boss.",
+   "url": "https://www.invent.org/blog/inventors/art-fry-post-it-notes"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "Follow the years",
+   "nombre": "Post-it note",
+   "desc": "Silver, Fry and the yellow paper.",
+   "url": "https://en.wikipedia.org/wiki/Post-it_note"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Minnesota Historical Society, Post-it Notes",
+   "url": "https://www.mnopedia.org/thing/post-it-notes"
+  },
+  {
+   "nombre": "National Inventors Hall of Fame, Art Fry",
+   "url": "https://www.invent.org/blog/inventors/art-fry-post-it-notes"
+  },
+  {
+   "nombre": "Post-it note, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/Post-it_note"
+  }
+ ],
+ "fallo": "luck"
+}

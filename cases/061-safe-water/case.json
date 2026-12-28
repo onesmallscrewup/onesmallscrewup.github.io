@@ -1,0 +1,157 @@
+{
+ "num": "061",
+ "slug": "061-safe-water",
+ "titulo": "The Safe Water Is the Dangerous Water",
+ "gancho": "One of these two spots can drown you. Pick.",
+ "resumen": "Two friends get to a beach before the lifeguard does, and one of them walks into the flat, calm part between the waves. The friends are made up. The water isn't: that calm strip is often a rip current, and it takes about a hundred lives a year in the United States.",
+ "fecha": "Fiction. The water is real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Water",
+  "Fiction"
+ ],
+ "herramienta": "Where Would You Swim?",
+ "costo": {
+  "v": "About 100 people",
+  "l": "a year, in this country, in rip currents"
+ },
+ "numeros": [
+  {
+   "v": "1 to 2 feet a second",
+   "l": "the usual speed of a rip current"
+  },
+  {
+   "v": "8 feet a second",
+   "l": "on a bad day, faster than an Olympic swimmer",
+   "rojo": true
+  },
+  {
+   "v": "About 100",
+   "l": "deaths a year, Great Lakes included"
+  },
+  {
+   "v": "5",
+   "l": "picks, and most people miss the first one"
+  }
+ ],
+ "linea": [
+  {
+   "t": "9:40 a.m.",
+   "d": "Nobody is in the lifeguard chair yet."
+  },
+  {
+   "t": "First pick",
+   "d": "The flat water between the waves is the way out to sea.",
+   "rojo": true
+  },
+  {
+   "t": "Forty feet out",
+   "d": "He swims straight at his towel and stays in the same place."
+  },
+  {
+   "t": "On the sand",
+   "d": "His friend throws the cooler and points sideways."
+  },
+  {
+   "t": "Four minutes later",
+   "d": "He comes in through the ugly waves, a hundred yards down."
+  }
+ ],
+ "leccion": "The calm part was the drain. These seven days are for looking twice at the things that look safe.",
+ "reto": [
+  {
+   "area": "The beach",
+   "icon": "cloud",
+   "txt": "Tap where you would swim, eight times.",
+   "url": "audit/",
+   "enlace": "Open the beaches"
+  },
+  {
+   "area": "Two minutes",
+   "icon": "people",
+   "txt": "Before the towel goes down, stand up high and look for the gap.",
+   "url": "https://www.weather.gov/safety/ripcurrent",
+   "enlace": "See the signs"
+  },
+  {
+   "area": "What floats?",
+   "icon": "card",
+   "txt": "Name three things you bring to the water that float."
+  },
+  {
+   "area": "Say it out loud",
+   "icon": "people",
+   "txt": "Teach one person: float, wave, go sideways.",
+   "url": "https://www.weather.gov/safety/ripcurrent-science",
+   "enlace": "See how it works"
+  },
+  {
+   "area": "Who is watching?",
+   "icon": "people",
+   "txt": "Look up when the lifeguard starts at your beach."
+  },
+  {
+   "area": "It looks fine",
+   "icon": "audit",
+   "txt": "Find one thing you trust because nothing seems wrong with it.",
+   "tool": "looks-good"
+  },
+  {
+   "area": "Your stop sign",
+   "icon": "flame",
+   "txt": "Decide now what would keep you out of the water.",
+   "tool": "stop-sign"
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Which water would you walk into?",
+   "nombre": "Where Would You Swim?",
+   "desc": "Eight beaches from above. Tap a spot and watch where the water takes you.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "National Weather Service",
+   "grupo": "record",
+   "para": "See why the flat part pulls",
+   "nombre": "Rip Current Science",
+   "desc": "How the water gets in, and where it goes out.",
+   "url": "https://www.weather.gov/safety/ripcurrent-science"
+  },
+  {
+   "tipo": "National Weather Service",
+   "grupo": "deeper",
+   "para": "Know what to do if one has you",
+   "nombre": "Rip Current Safety",
+   "desc": "What to do in the water, and from the sand.",
+   "url": "https://www.weather.gov/safety/ripcurrent"
+  },
+  {
+   "tipo": "National Weather Service",
+   "grupo": "deeper",
+   "para": "Check the numbers",
+   "nombre": "Rip Current Basics (2021)",
+   "desc": "Speeds, deaths and photos, in one presentation.",
+   "url": "https://www.weather.gov/media/safety/2021_RipCurrentBasics_final.pdf"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "National Weather Service, Rip Current Science",
+   "url": "https://www.weather.gov/safety/ripcurrent-science"
+  },
+  {
+   "nombre": "National Weather Service, Rip Current Safety",
+   "url": "https://www.weather.gov/safety/ripcurrent"
+  },
+  {
+   "nombre": "National Weather Service, Rip Current Basics (2021)",
+   "url": "https://www.weather.gov/media/safety/2021_RipCurrentBasics_final.pdf"
+  }
+ ],
+ "fallo": "quiet"
+}

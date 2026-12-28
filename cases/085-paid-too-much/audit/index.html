@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Check Calendar: Is it your money yet? · One Small Screwup</title>
+<meta name="description" content="Put in the day you got the check. It shows what you can spend, and what could still come back.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/085-paid-too-much/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="The Check Calendar"><meta property="og:description" content="Put in the day you got the check. It shows what you can spend, and what could still come back.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/085-paid-too-much/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>The Check Calendar</span></p>
+<h1 class="d">Is it your money yet?</h1><p>Put in the day you got the check. It shows what you can spend, and what could still come back.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fo{display:flex;flex-wrap:wrap;gap:14px;align-items:end}.fo label{display:grid;gap:6px;font-weight:600;flex:1 1 170px}.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:20px 0 10px}.cal div{min-height:62px;border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:14px;background:var(--bg)}.cal .h{min-height:0;border:0;background:none;color:var(--mute);padding:0 8px}.cal .d{border:2px solid var(--txt)}.cal .a{background:color-mix(in srgb,var(--yel) 45%,var(--bg))}.cal b{display:block}.le{display:flex;gap:18px;flex-wrap:wrap}.le i{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid var(--line2)}@media(max-width:560px){.cal div{min-height:44px;padding:4px;font-size:12px}.cal b{display:none}}#v{min-height:2.8em}</style>
+<section class="panel"><div class="fo"><label>The day you deposit it<input class="inp" id="d" type="date"></label><label>What you're owed<input class="inp" id="o" type="number" min="0" value="600"></label><label>What the check says<input class="inp" id="c" type="number" min="0" value="2600"></label></div><p class="ver" id="v" aria-live="polite"></p><div class="cal" id="k"></div><p class="le note"><span><i style="border:2px solid var(--txt)"></i>The day you deposit it</span><span><i style="background:color-mix(in srgb,var(--yel) 45%,var(--bg))"></i>You can spend it, and it can still come back</span></p><p id="n"></p></section>
+<script>
+/*motor*/
+// disponible: 2 días hábiles; el banco puede tardar semanas en saber que es falso (se dibujan 4)
+const habil=(d,n)=>{const x=new Date(d);while(n){x.setDate(x.getDate()+1);if(x.getDay()%6)n--;}return x;};
+const cuenta=(debe,dice)=>dice>debe&&debe>=0?{sobra:dice-debe,t:`The check's ${K.money(dice-debe)} too big. Tear it up, and ask for one for the right amount.`}:dice<debe?{sobra:0,t:`It's ${K.money(debe-dice)} short.`}:{sobra:0,t:'It\'s for the right amount. Give it time anyway, and don\'t send any of it to anybody.'};
+/*fin*/
+const $=i=>document.getElementById(i),F=(d,o={month:'short',day:'numeric'})=>d.toLocaleDateString('en-US',o),iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;$('d').value=iso(new Date());
+const ve=()=>{const [y,m,q]=$('d').value.split('-').map(Number);if(!y)return;const d=new Date(y,m-1,q),a=habil(d,2),f=new Date(d);f.setDate(f.getDate()+28);const i=new Date(d);i.setDate(i.getDate()-i.getDay());let o='Sun Mon Tue Wed Thu Fri Sat'.split(' ').map(x=>`<div class="h">${x}</div>`).join('');for(let k=0;k<35;k++){const x=new Date(i);x.setDate(x.getDate()+k);const e=+x===+d,z=x>=a&&x<=f;o+=`<div class="${e?'d':z?'a':''}">${F(x,x.getDate()===1||!k?{month:'short',day:'numeric'}:{day:'numeric'})}${e?'<b>You deposit it</b>':+x===+a?'<b>"Available"</b>':''}</div>`;}$('k').innerHTML=o;const r=cuenta(+$('o').value,+$('c').value);$('v').textContent=r.t;$('n').textContent=`The bank may say "available" around ${F(a)}. It could still come back weeks later, and then ${r.sobra?`you'd owe all ${K.money(+$('c').value)}, with the ${K.money(r.sobra)} already gone`:'you\'d owe it back'}.`;};
+['d','o','c'].forEach(i=>$(i).oninput=ve);ve();
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://consumer.ftc.gov/articles/how-spot-avoid-report-fake-check-scams" target="_blank" rel="noopener">Federal Trade Commission, Fake checks</a>. The days are typical ones for the United States. Your bank can hold a check longer, so ask it for your dates.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six Strangers: Split, or steal? · One Small Screwup</title>
+<meta name="description" content="Six strangers, one line from each. You can lose to all of them.">
+<link rel="canonical" href="https://onesmallscrewup.github.io/cases/067-split-or-steal/audit/">
+<meta property="og:type" content="website"><meta property="og:title" content="Six Strangers"><meta property="og:description" content="Six strangers, one line from each. You can lose to all of them.">
+<meta property="og:image" content="https://onesmallscrewup.github.io/cases/067-split-or-steal/thumbnail.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.png">
+<link rel="preload" href="../../../assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.dataset.theme=localStorage.getItem('oss-theme')||'light'</script>
+<link rel="stylesheet" href="../../../assets/fonts.css"><link rel="stylesheet" href="../../../assets/site.css">
+</head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">ONE SMALL SCREWUP</a><span class="sp"></span>
+<a class="l" href="../../../#cases">Cases</a><a class="l" href="../../../#tools">Free tools</a>
+<button class="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<a class="btn r" href="https://www.youtube.com/@OneSmallScrewup?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></nav>
+<main class="tool"><div class="wrap">
+<div class="top"><div><p class="crumbs"><a class="crumb" href="../">The case</a><span>Six Strangers</span></p>
+<h1 class="d">Split, or steal?</h1><p>Six strangers, one line from each. You can lose to all of them.</p></div><div id="priv" data-t="Everything runs in your browser. Nothing is sent."></div></div>
+<script src="../../../assets/fx.js"></script><script src="../../../assets/kit.js"></script>
+<style>.fr{font-size:clamp(20px,3vw,28px);line-height:1.35;max-width:26ch;margin:6px 0 0;min-height:3.9em}.ti{display:flex;gap:18px;margin:10px 0 0}.ti b{display:grid;place-items:center;width:104px;height:84px;border-radius:10px;border:2px solid var(--line2);background:var(--bg);font-size:20px}</style>
+<section class="panel"><div id="z"></div><p class="note" id="t" aria-live="polite">You have $0.</p></section>
+<script>
+/*motor*/
+const G=[{n:'Marian',f:'"I came here to split. I want to split it."',h:'s',t:'She said she wants to. It was a bad sign, and she split anyway.'},{n:'Deke',f:'"I will split. I\'ll say it again: I will split."',h:'s',t:'A flat promise. In the study, people who said it that way mostly kept it.'},{n:'Priscilla',f:'"I\'ll split if you\'ll split, hon." She squeezes your arm.',h:'x',t:'An if, and a hand on your arm. Both went with splitting less.'},{n:'Ott',f:'"I\'m going to steal. I promise. And then I\'ll give you half."',h:'s',t:'He did what the man on the real show did: he lied so you couldn\'t steal.'},{n:'Gwen',f:'She laughs first, before anybody\'s said a thing. "We\'re both going to be so mad at ourselves."',h:'s',t:'The ones who start the laughing split a bit more.'},{n:'Me',f:'"You know me. You\'ve been listening to me for eight minutes."',h:'x',t:'I never said I\'d split. You heard that part yourself.'}];
+const paga=(r,h)=>r==='s'?(h==='s'?20:0):(h==='s'?40:0);
+/*fin*/
+let $$=0;const c=x=>x==='s'?'Split':'Steal';
+K.mazo(document.getElementById('z'),G,{B:[['s','Split'],['x','Steal']],ve:x=>{if(x===G[0]){$$=0;document.getElementById('t').textContent='You have $0.';}return `<b>${x.n}</b><p class="fr">${K.esc(x.f)}</p>`;},di:(x,r)=>{const p=paga(r,x.h);$$+=p;document.getElementById('t').textContent=`You have ${K.money($$*1000)}.`;return [r==='s'&&x.h==='s',`<span class="ti"><b>${c(r)}</b><b>${c(x.h)}</b></span>${p?`You get ${K.money(p*1000)}. `:'You get nothing. '}${K.esc(x.t)}`];},fin:n=>`${n} of the four who'd split went home happy with you, and you've got ${K.money($$*1000)}. The signs help you with a crowd. For one person, you have to ask.`});
+</script>
+</div></main>
+<footer><div class="wrap"><span>Source: <a href="https://repub.eur.nl/pub/31292/SplitorSteal_2012.pdf" target="_blank" rel="noopener">Management Science, 2012, Split or Steal?</a>. The six people are made up. The habits they have come from a study of a real game show.</span><a href="../">Back to the case</a></div></footer>
+</body></html>

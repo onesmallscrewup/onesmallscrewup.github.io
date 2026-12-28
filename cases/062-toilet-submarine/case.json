@@ -1,0 +1,155 @@
+{
+ "num": "062",
+ "slug": "062-toilet-submarine",
+ "titulo": "The Toilet That Sank a Submarine",
+ "gancho": "This toilet sank a submarine. It's got three valves.",
+ "resumen": "U-1206 had a new toilet that worked under pressure, if the valves were turned in the right order. In April 1945 it leaked into the batteries, the boat filled with gas, and it had to surface in daylight off Scotland. The captain's report and the famous story don't agree on whose hand it was.",
+ "fecha": "April 14, 1945",
+ "grupo": "Planes and ships",
+ "ano": 1945,
+ "temas": [
+  "Ships",
+  "Checklists"
+ ],
+ "herramienta": "The Order Card",
+ "costo": {
+  "v": "One submarine",
+  "l": "and four men"
+ },
+ "numeros": [
+  {
+   "v": "200 feet",
+   "l": "too deep for an ordinary toilet"
+  },
+  {
+   "v": "1",
+   "l": "wrong order, and the sea comes in",
+   "rojo": true
+  },
+  {
+   "v": "46",
+   "l": "men who made it"
+  },
+  {
+   "v": "230 feet",
+   "l": "down, where the wreck was found in the seventies"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Early in the war",
+   "d": "Deep submarines can't flush, so crews use buckets."
+  },
+  {
+   "t": "A new toilet",
+   "d": "It works under pressure, but only in the right order."
+  },
+  {
+   "t": "April 14, 1945",
+   "d": "Water comes in through the toilet and reaches the batteries.",
+   "rojo": true
+  },
+  {
+   "t": "Minutes later",
+   "d": "Chlorine gas. The boat has to surface in daylight."
+  },
+  {
+   "t": "The seventies",
+   "d": "A crew surveying for an oil pipe finds the wreck, beside an older one."
+  }
+ ],
+ "leccion": "Something you do every day only works in one order, and you've never written it down. These seven days are for writing it.",
+ "reto": [
+  {
+   "area": "The card",
+   "icon": "audit",
+   "txt": "Write your steps, mix them up, and find the two you can never swap.",
+   "url": "audit/",
+   "enlace": "Open the card"
+  },
+  {
+   "area": "Say it back",
+   "icon": "people",
+   "txt": "Read one important step out loud and have somebody repeat it.",
+   "tool": "six-eyes"
+  },
+  {
+   "area": "The handover",
+   "icon": "card",
+   "txt": "Write down the thing only you know how to do.",
+   "tool": "cover-note"
+  },
+  {
+   "area": "No undo",
+   "icon": "flame",
+   "txt": "Find the button in your day that can't be taken back.",
+   "tool": "button-audit"
+  },
+  {
+   "area": "What's under it?",
+   "icon": "cloud",
+   "txt": "Look at what sits below the thing that could leak.",
+   "tool": "downstream"
+  },
+  {
+   "area": "The funny version",
+   "icon": "people",
+   "txt": "Think of a story you repeat about somebody. Ask who told it first."
+  },
+  {
+   "area": "The boring one",
+   "icon": "audit",
+   "txt": "Say what you do first when you leave with the stove on."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Which two steps can you never swap?",
+   "nombre": "The Order Card",
+   "desc": "Write your own steps. It shuffles them, and you put them back.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "Submarine archive",
+   "grupo": "record",
+   "para": "Read the boat's record",
+   "nombre": "uboat.net: U-1206",
+   "desc": "Its dates, its captain and how it ended.",
+   "url": "https://uboat.net/boats/u1206.htm"
+  },
+  {
+   "tipo": "History",
+   "grupo": "deeper",
+   "para": "Compare the stories",
+   "nombre": "How a toilet sank a U-boat",
+   "desc": "The famous version and the captain's, side by side.",
+   "url": "https://www.todayifoundout.com/index.php/2019/07/that-time-a-wwii-german-u-boat-sank-as-a-result-of-flushing-a-toilet/"
+  },
+  {
+   "tipo": "Summary with sources",
+   "grupo": "deeper",
+   "para": "Follow the sources",
+   "nombre": "German submarine U-1206",
+   "desc": "The wreck, the pipeline survey and the references.",
+   "url": "https://en.wikipedia.org/wiki/German_submarine_U-1206"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Submarine archive, uboat.net: U-1206",
+   "url": "https://uboat.net/boats/u1206.htm"
+  },
+  {
+   "nombre": "History, How a toilet sank a U-boat",
+   "url": "https://www.todayifoundout.com/index.php/2019/07/that-time-a-wwii-german-u-boat-sank-as-a-result-of-flushing-a-toilet/"
+  },
+  {
+   "nombre": "German submarine U-1206, summary with sources",
+   "url": "https://en.wikipedia.org/wiki/German_submarine_U-1206"
+  }
+ ],
+ "fallo": "slip"
+}

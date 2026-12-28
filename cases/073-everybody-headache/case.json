@@ -1,0 +1,155 @@
+{
+ "num": "073",
+ "slug": "073-everybody-headache",
+ "titulo": "Everybody Woke Up With a Headache",
+ "gancho": "Everybody in the house woke up with a headache.",
+ "resumen": "Four people and a dog, a snowed-in weekend, and one headache each. The family is made up and nobody dies. The gas is real: carbon monoxide has no smell, and it kills more than 400 people a year in the United States. The dog had been at the crack under the door all night.",
+ "fecha": "Fiction. The gas is real.",
+ "grupo": "Everyday life",
+ "ano": 2027,
+ "temas": [
+  "Alarms",
+  "Fiction"
+ ],
+ "herramienta": "Who Wakes Up?",
+ "costo": {
+  "v": "Six suspects",
+  "l": "and it wasn't any of them"
+ },
+ "numeros": [
+  {
+   "v": "More than 400",
+   "l": "deaths a year in the United States"
+  },
+  {
+   "v": "100,000",
+   "l": "trips to the emergency room"
+  },
+  {
+   "v": "22 inches",
+   "l": "of snow, over the furnace pipe",
+   "rojo": true
+  },
+  {
+   "v": "20 feet",
+   "l": "from any window, for a generator"
+  }
+ ],
+ "linea": [
+  {
+   "t": "Overnight",
+   "d": "Snow covers the furnace pipe. The gas comes back in.",
+   "rojo": true
+  },
+  {
+   "t": "All night",
+   "d": "The dog keeps his nose to the crack under the door."
+  },
+  {
+   "t": "Morning",
+   "d": "Four headaches, and nobody has a fever."
+  },
+  {
+   "t": "Ten minutes outside",
+   "d": "You feel better, and you go back in.",
+   "rojo": true
+  },
+  {
+   "t": "Soon after",
+   "d": "Ray looks at the dog. Everybody out."
+  }
+ ],
+ "leccion": "Same place, same minute, same headache: get out. These seven days are for the alarm, and for the dog.",
+ "reto": [
+  {
+   "area": "Your house",
+   "icon": "flame",
+   "txt": "Put up the alarms, and see who wakes up.",
+   "url": "audit/",
+   "enlace": "Open the house"
+  },
+  {
+   "area": "The date on the back",
+   "icon": "flame",
+   "txt": "Look for the expiry date on your alarm."
+  },
+  {
+   "area": "Where they go",
+   "icon": "flame",
+   "txt": "One on every floor, and one outside the bedrooms.",
+   "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms",
+   "enlace": "See where"
+  },
+  {
+   "area": "The pipe",
+   "icon": "cloud",
+   "txt": "Find where your furnace breathes out."
+  },
+  {
+   "area": "The generator",
+   "icon": "car",
+   "txt": "Decide where it goes before the storm."
+  },
+  {
+   "area": "The dog",
+   "icon": "people",
+   "txt": "Think of a warning you laughed at.",
+   "tool": "alerts"
+  },
+  {
+   "area": "It's everybody",
+   "icon": "audit",
+   "txt": "Notice when several people have the same problem at once."
+  }
+ ],
+ "recursos": [
+  {
+   "propio": true,
+   "historia": true,
+   "tipo": "Try it",
+   "para": "Who wakes up in your house?",
+   "nombre": "Who Wakes Up?",
+   "desc": "Put alarms on the floors. It picks a night, and shows you who hears one.",
+   "url": "audit/"
+  },
+  {
+   "tipo": "CDC",
+   "grupo": "record",
+   "para": "Know the signs",
+   "nombre": "Carbon monoxide poisoning basics",
+   "desc": "Headache, dizziness, and why sleeping people don't wake up.",
+   "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+  },
+  {
+   "tipo": "Consumer Product Safety Commission",
+   "grupo": "deeper",
+   "para": "Get your questions answered",
+   "nombre": "Carbon monoxide questions and answers",
+   "desc": "Where it comes from, and what to do.",
+   "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers"
+  },
+  {
+   "tipo": "U.S. Fire Administration",
+   "grupo": "deeper",
+   "para": "Get ready for the next storm",
+   "nombre": "Carbon monoxide safety",
+   "desc": "Vents, generators and alarms.",
+   "url": "https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "CDC, Carbon monoxide poisoning basics",
+   "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+  },
+  {
+   "nombre": "Consumer Product Safety Commission, Carbon monoxide questions and answers",
+   "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers"
+  },
+  {
+   "nombre": "U.S. Fire Administration, Carbon monoxide safety",
+   "url": "https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/"
+  }
+ ],
+ "fallo": "warn"
+}

@@ -1,0 +1,8 @@
+// A big red polar ship with a small yellow submarine that slides out from under it.
+export default { n: "A big red polar ship with a small yellow submarine that slides out from under it", de: "one big ship", a: "124,109 votes", d: "votes for the joke", v: t => Math.round(124109*t).toLocaleString('en-US'), cam: { yaw: -.55, alto: .3, dist: 17, y: 1.4 },
+  crea(kit) {
+    const { T, g, sm, lp, caja, cil, esf, toro, grupo, ext, tex, cara, F } = kit;
+    caja(12,.12,7,'agua',0,.1,0,.02);for(const[x,z,s]of[[-4.6,2.4,.8],[4.8,-2.2,1],[-3.6,-2.8,.6]])cil(s,s*1.15,.3,'blanco',x,.2,z,g,7);const b=grupo(0,.1,-.5);const f=new T.Shape();f.moveTo(-3.6,0);f.lineTo(3,0);f.quadraticCurveTo(4.4,.4,4.7,1.5);f.lineTo(-3.8,1.5);f.closePath();ext(f,1.7,'rojo',0,0,0,.06,b);caja(8.2,.12,1.72,'blanco',.35,1.56,0,.02,b);caja(2.6,1.2,1.5,'blanco',1.4,2.2,0,.06,b);caja(2,.8,1.4,'blanco',1.5,3.1,0,.06,b);caja(2.02,.3,1.42,'negro',1.55,3.15,0,.02,b);cil(.3,.36,1.1,'amarillo',-.6,2.5,0,b);cil(.05,.05,1.6,'gris',1.5,4.2,0,b);cil(.9,.9,.1,'gris',-2.7,1.7,0,b);toro(.55,.05,'amarillo',-2.7,1.78,0,b).rotation.x=Math.PI/2;
+    const s=grupo(0,.6,2);const c=cil(.42,.42,2.4,'amarillo',0,0,0,s);c.rotation.z=Math.PI/2;esf(.42,'amarillo',1.2,0,0,s);const k=cil(.42,.08,.9,'amarillo',-1.6,0,0,s);k.rotation.z=-Math.PI/2;caja(.5,1.1,.08,'negro',-1.7,.1,0,.02,s);caja(.5,.08,1.1,'negro',-1.7,0,0,.02,s);const m=tex(420,100,(x,w,h)=>{x.fillStyle='#FFD21F';x.fillRect(0,0,w,h);x.fillStyle='#111';x.font=F(64,700);x.textAlign='center';x.fillText('BOATY',w/2,74);});cara(1.6,.36,m,.1,.08,.43,s);
+    return t=>{s.position.z=lp(-.5,2.5,sm(0,.6,t));s.position.x=lp(-1,2.6,sm(.4,1,t));const q=Math.sin(performance.now()/900);s.position.y=.5+q*.06;b.position.y=.1+q*.04;};
+  } };
