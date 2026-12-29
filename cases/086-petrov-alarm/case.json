@@ -150,6 +150,10 @@
   {
    "nombre": "Stanislav Petrov, summary with sources",
    "url": "https://en.wikipedia.org/wiki/Stanislav_Petrov"
+  },
+  {
+   "nombre": "National Security Archive, The 3 A.M. Phone Call (1979 false alarm)",
+   "url": "https://nsarchive2.gwu.edu/nukevault/ebb371/"
   }
  ],
  "fallo": "single"
